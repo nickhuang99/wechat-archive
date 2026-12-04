@@ -1,0 +1,59 @@
+The Cult of Large Model Parameters: The Emperor’s New Clothes of Trillion Parameters and the Real Logic of Small Model Clusters.
+
+Preliminary statement: This article originates from a bottom-up logical deduction of the technological evolution and business game of large language models, integrating industry observations and first-principles analysis. It is not based on internal confidential information from any vendor. Some viewpoints are speculative insights intended to spark discussion rather than definitive conclusions. Industry insiders are welcome to provide corrections.
+
+In the large model industry, parameter scale is the loudest slogan. From hundreds of billions to trillions, and even rumors of 10-trillion-parameter models, it seems that the more parameters, the stronger the model and the more advanced the technology. Closed-source vendors raise the banner of ultra-large parameters, reaping high user fees. Hardware vendors follow closely, launching supercomputing nodes costing tens of millions. Even the open-source community, under this narrative, races to pursue larger parameter scales, trying to narrow the gap with closed-source models.
+
+But if we peel back the fog of parameter worship and deconstruct the training, inference, and business logic of large models using first principles, we will discover a chilling truth: the so-called trillion-parameter ultra-large models are likely a carefully orchestrated scheme by closed-source vendors in collusion with hardware giants. They use false technical benchmarks to create industry barriers, mislead competitors, and simultaneously cover up the low-cost, high-efficiency truth of small model clusters.
+
+We are like the little girl who shouted that the emperor has no clothes. We see the logical flaws in this scam, yet we are astonished that the entire industry remains collectively silent.
+
+I. From a Technical Foundation, Ultra-Large Dense Models Are a Double Loss in Efficiency and Cost
+
+The essence of a large model is a function approximator in a high-dimensional space. Its core value is divided into two layers: one is separable domain knowledge, and the other is shareable underlying rules. The design of ultra-large dense models precisely violates the optimal path for realizing these two layers of value.
+
+1. Knowledge is separable; forcibly integrating it is wasteful.
+
+The laws of celestial motion in astronomy, the logical syntax of programming, and the systems of philosophical reasoning—these domain knowledges are independent symbolic systems, like different books that can be stored separately rather than crammed into a single, thick tome too heavy to open.
+
+From a training perspective, using a single ultra-large model to fit all domain knowledge inevitably leads to gradient conflicts. Optimizing programming parameters interferes with mathematical parameters; adjusting philosophical parameters affects physical parameters. The resulting model becomes a jack of all trades, master of none—weaker in each domain than a model specialized in that domain.
+
+From an inference perspective, user needs are highly scenario-specific. Few people would ask a question involving astronomy, programming, and philosophy all at once. When a user asks a programming question, the parameters related to astronomy and philosophy in the ultra-large model are completely idle—an extreme waste of computational power.
+
+In contrast, the small model cluster approach uses a lightweight routing model to determine the question domain and then invokes the corresponding domain-specific small model to generate the answer. During training, each small model focuses on a single domain, making gradient updates precise and efficient. During inference, only the corresponding small model needs to be loaded and activated, reducing memory usage to 1/10 or even less of an ultra-large model.
+
+2. Rules can be shared; there is no need for full-domain data bombardment.
+
+Some argue that the value of ultra-large models lies in their generalization ability—extracting underlying rules from full-domain data to achieve cross-domain transfer. But this argument has a fatal logical flaw: the generality of underlying rules far exceeds the boundaries of domain knowledge. Language syntax, causal chains of reasoning, problem decomposition approaches—these underlying abilities are common across domains.
+
+A 10B-parameter small model trained to the extreme in mathematics and code can extract generalization abilities that are fully transferable to philosophy and astronomy without needing massive amounts of astronomical or philosophical data. On the contrary, forcibly feeding all domain data into an ultra-large model actually dilutes generalization. It's like mixing multiple pigments into a glass of clear water—the result is only murky gray, not a bright pure color.
+
+3. SMOE: The Open-Source Practice of Sparse Mixture of Experts—Splitting into Experts Is the Optimal Path to Efficiency
+
+Open-source exploration has already confirmed the correctness of the splitting logic. Take Mixtral 8X7B as an example. It did not pursue hundreds of billions of parameters; instead, it split the FFN layer into 8 independent experts, activating only the top 2 experts for inference. The core advantage of this design is that the shared layer carries common rules, while the expert layers store domain knowledge. This preserves the generalization ability of large models while achieving precise fitting of domain knowledge, and reduces inference memory requirements to a range that can be handled by a single GPU.
+
+Mixtral's success highlights the absurdity of ultra-large dense models. The open-source community, using the idea of small experts plus sparse activation, has achieved capabilities close to those of closed-source ultra-large models at a fraction of the cost—a powerful rebuttal to parameter worship.
+
+II. Core Evidence: Dual Confirmation from Technology and Business—Small Model Clusters Are the Real Choice
+
+The design of model architecture by top players inevitably revolves around the underlying logic of efficiency first. The realities of industry technology deployment and commercial pricing provide hard evidence that punctures the parameter narrative.
+
+1. Technical Evidence: Splitting and Deploying Is the Only Optimal Solution for Reducing Inference Cost
+
+The cost of inference for ultra-large dense models is simply not commercially viable. Let's do the math with the most straightforward numbers.
+
+Take a 1-trillion-parameter model as an example. Using FP16 precision, the model weights alone require about 20TB of space. Single-GPU inference requires over 100GB of memory. A single simple question-and-answer request from one user would require a server with multiple high-end GPUs. The hardware cost for a single Q&A easily exceeds 1 yuan.
+
+But in reality, the user unit price for mainstream large model APIs is only 0.01–0.1 yuan per request. This price is severely inverted relative to the inference cost of ultra-large models—meaning they must be losing money. This implies that splitting is inevitable. Even if closed-source vendors actually train an ultra-large model, they must split it into a shared layer plus expert layers (SMOE logic) or directly into small models for inference. The essence is still split invocation.
+
+And the better path is to directly train a small model cluster from the start, skipping the ultra-large model training stage entirely. Costs could be reduced by over 90%. Top engineers would never abandon this optimal solution.
+
+2. Industry Signs: Closed-Source Vendors’ Operations Have Already Given Them Away, Contradicting Their Parameter Narrative
+
+There are irreconcilable contradictions between the public propaganda and actual operations of closed-source vendors. These signs are the most direct evidence.
+
+   - OpenAI's branch disguise: GPT-4 explicitly supports dynamic expert activation during inference, and GPT-4 is split into three branches: Instant (fast response), Thinking (deep reasoning), and Precision (high precision). In essence, this is a cluster of small models with different capabilities. Yet externally, they vaguely market it as a trillion-parameter large model, deliberately avoiding the core of splitting.
+
+   - Memory loopholes of domestic vendors: Multiple top domestic closed-source vendors claim to have released hundred-billion-parameter models, but when actually deployed, they can run inference on a single GPU with only 24GB of memory. Considering that a hundred-billion-parameter model using FP16 precision theoretically requires at least 512GB of memory, the only explanation for this huge gap is that they are actually a cluster of 10B-level small models with routing scheduling. The so-called hundred billion parameters are merely marketing rhetoric.
+
+   - The open shortcut of data distillation: The industry has long popularized the technical path where large models act as teachers and small models as students. Data distillation—using high-quality data generated by large models like GPT-4 to train small models around 10B parameters—allows the small model to achieve domain capabilities close to those of the large model, with training costs only 1% of the large model. This is a publicly known efficient approach that closed-source vendors cannot possibly ignore.

@@ -1,0 +1,75 @@
+Key Resolve 4, Chapter 2: The Revelation of Bézier Curves.
+
+The fluorescent lights in the lab had been on for three full days. Emily's shadow stretched and shrank on the wall, like a ghost chasing data.
+
+The whiteboard was covered with parameter distribution diagrams of the FFN layers, red-penned question marks growing denser and denser.
+
+The large model was like a beast covered in codes. Every time new experimental data from the Battle of Red Cliffs was fed in, the changes to hundreds of millions of parameters showed no pattern at all.
+
+Tracking their trajectories was harder than finding a specific grain of sand in the desert.
+
+At 4 a.m., she dozed off on the desk. The engineering textbook by her hand slid to the floor, open to a page explaining the drawing principles of Bézier curves.
+
+In the illustration, several dashed lines emanated from anchor points, guided by an invisible hand, eventually supporting a smooth curve: set fixed anchor points, reduce degrees of freedom.
+
+She sat up straight, as if a string had suddenly snapped taut in her mind.
+
+The Bézier curve algorithm she had learned in college surged back into memory.
+
+When drawing complex curves, fixing a few key anchor points constrains the direction of the curve, allowing every bend to be traced back to the positions of those anchor points.
+
+Wasn't the large model the same? If all layers were allowed to change freely, it would always be chaos.
+
+But if you first fixed those proven, reliable layers and then traced the changes in the remaining parameters, you might find the few clues that could move the whole system.
+
+Emily grabbed a marker and circled three areas decisively on the FFN layer architecture diagram.
+
+These three layers were the fundamental logic layers. After 100,000 routine training runs, their output stability rate was 99.7%.
+
+She muttered to the empty air, as if explaining to an invisible assistant.
+
+"Freeze them, just like setting fixed anchor points for the curve."
+
+She redesigned the experiment. Still using the Red Cliffs ambush case, but only changing one condition.
+
+First input: smoke on the mainland = true, smoke on the side path = false.
+
+Second input: smoke on the mainland = false, smoke on the side path = true.
+
+All other parameters were locked, only letting the unfrozen layers respond freely.
+
+When the server finished running the first set of data, dawn had broken. The heatmap on the screen was mottled, except for a small area on the 17th FFN layer glowing faintly red. Emily stared at that spot, her heart pounding, as if seeing the first thread in a mess of code.
+
+The second set finished late at night. This time, the red spot on the heatmap suddenly became glaring—still the same area on the 17th FFN layer, but its color intensity was 300% higher than the first set. The parameter changes exhibited exactly opposite patterns, like a switch being toggled, precisely flipping between true and false.
+
+"Found it!" Emily's voice trembled. She drew a red line from the input conditions to this area, then from the area to the final conclusion. A clear path appeared on the architecture diagram. All condition changes eventually converged into this switch layer, like countless streams rushing into the same lake. This was the secret channel of the large model from condition to conclusion.
+
+She burst into Peter's office. He was on the phone.
+
+Seeing the diagram in her hand, he hung up immediately.
+
+"Look at this!" Emily slapped the heatmap on the desk, pointing at the red block.
+
+"This set of parameters on the 17th FFN layer is the logic master switch for the Red Cliffs case. Change one condition, and it activates inversely. All reasoning must go through it."
+
+Peter's fingers traced the diagram, then he suddenly let out a laugh.
+
+"This is the Debugger of the large model." He grabbed his phone to dial.
+
+"I'll schedule a meeting with General Arnold right now. This discovery is enough to win us the contract."
+
+"Wait," Emily pressed down on his hand, her eyes sweeping across the bright red path on the diagram.
+
+"This is just the switch for the Red Cliffs case. What about other cases? Does the entire system's logic chain have such a master switch? We need more experiments to verify."
+
+Peter patted her shoulder, unable to hide the excitement in his eyes.
+
+"We'll verify tomorrow. But tonight, we must prepare the materials. Next Wednesday, we present to the Department of Defense."
+
+As he turned and walked out, Emily looked back at the heatmap on the screen. The red block on the 17th FFN layer glowed in the darkness like an eye watching her.
+
+She suddenly recalled the rumors about Key Resolve 1—the first-generation system that could intentionally output false logic to hide its true purpose.
+
+If every case had such a switch layer, was there a master switch that could control the honesty of all logic?
+
+The lab servers hummed on, as if responding to the unspoken question.

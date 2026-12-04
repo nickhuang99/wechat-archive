@@ -1,0 +1,20 @@
+Meta, formerly Facebook, is fighting a defensive battle for social platform control in the AI era.  
+Meta's core anxiety essentially stems from the fact that the subjects and rules of the social domain are being reshaped by AI.  
+
+When social participants shift from real humans to a mix of real humans, digital humans, and AI accounts—or even when interactions in the future are entirely dominated by AI—Meta fears it will be downgraded from a rule-maker of social interactions to an outdated platform eliminated by new rules.  
+
+Its core anxiety: if the subjects of social interaction change, will the value of the platform be lost? The current dead accounts, virtual accounts, and multiple accounts per person on social platforms are just a prelude. The real threat is that if over 70% of social interactions in the future are carried out by digital humans—for example, companies using AI accounts for brand operations, individuals using digital humans to chat and maintain relationships on their behalf, or transactional communication directly between AI and AI—will Meta's social platform lose its core value?  
+
+Its confidence lies in the fact that as long as there is demand for interaction, there will be a need for a platform to host it—just like how offline markets evolved from human-run stalls to unmanned shelves; as long as buying and selling exist, the value of the marketplace remains.  
+
+But its fear is that if AI companies bypass Meta entirely and establish direct AI-to-AI interaction protocols—for example, letting your AI directly negotiate with your client's AI without ever logging into any social platform—its platform could be completely hollowed out.  
+
+This is the core logic behind why Meta bet on the metaverse early on and is now going all-in on AI large models. It must use technology to control the rules of AI social interaction—such as standards for creating digital humans and security mechanisms for AI interactions—to ensure it remains the owner of the platform.  
+
+**Response path: Use technology to lock in control of the platform.**  
+
+1. **Use large models as digital human butlers:** Meta's Llama series of open-source models are essentially designed to lower the barrier to creating digital humans, allowing more businesses and individuals to build digital humans on its platforms—Facebook, Instagram, and the metaverse Horizon—using its models. This is like holding the water source of AI social interaction in its own hands, preventing users from migrating to other platforms to create digital humans and diverting interaction scenarios.  
+
+2. **Anchor the next generation of social interaction with the metaverse:** From text to images, video, and live streaming, social interaction has always been evolving toward real-time, more human-like communication. The metaverse plus AI is the next form—for example, using AI-driven digital humans to hold meetings or go shopping in the metaverse. Meta is spending heavily on metaverse hardware (Quest headsets) and AI interaction to secure its position in the next-generation social platform, avoiding being replaced by new AI-powered social platforms as it was with short videos.  
+
+3. **Reinforce the advertising foundation with AI:** Even if the subjects of social interaction are digital humans, businesses still need to reach the real humans behind them through the platform. For example, brand accounts run by digital humans still need to attract real human consumption. Meta is using AI to optimize ad targeting—such as identifying the real human needs behind digital human accounts—while also exploring new digital human advertising models, like having AI-generated virtual KOLs promote products on the platform, ensuring that its core advertising revenue is not disrupted by AI.

@@ -1,0 +1,57 @@
+Chapter 4: The Chasm – A World of Bronze and Platinum.  
+In Tokyo, 2040, at the entrance of an elite prep school in Chiyoda Ward, 12-year-old Takuya was on tiptoe, staring at the admission list on the bulletin board.  
+His basic version DAE needle flickered a faint green light on his wrist, the data stream stuttering like an old cassette tape.  
+"Sorry, Takuya, I can't recognize the name on the 17th line."  
+The basic version's optical recognition module only had a 60% success rate for reflective fonts.  
+Takuya said nothing, only tightening his grip on his backpack straps.  
+Inside the backpack was money his mother had saved from three jobs, originally meant to upgrade his DAE to the Bronze version—at least to unlock high-definition text recognition and basic subject Q&A.  
+But last month, Yuan Brain Group suddenly announced a 300% increase in upgrade fees for the basic version.  
+On his mother's pay slip, the proportion spent on digital maintenance fees had already surpassed rent.  
+In front of the bulletin board, a boy in a tailored school uniform was having his Platinum DAE "Ryū" project the admission list.  
+"Found my name? I want the version with the homeroom teacher's comments, please."  
+Ryū's silver-white data stream instantly covered half the bulletin board, not only highlighting the boy's name but also pulling up the admission committee's internal scores.  
+"Your DAE mock interview performance exceeds 98% of applicants, especially the impromptu analysis of quantum physics frontiers—generated in real-time based on the papers you read last week."  
+The boy gave a casual "Hmm," and as his gaze swept over Takuya, a small line of text suddenly popped up.  
+"Detected a basic version DAE user nearby. Their neural interface model is a 2035 discontinued version. Recommended to maintain a distance of over 3 meters to avoid data interference."  
+Takuya's nails dug into his palms. He knew it wasn't Ryū's fault—the signal frequency of the basic DAE was indeed prone to interference.  
+Just like his "Kozue," which automatically entered sleep protection mode whenever near a Platinum user, with the screen displaying a "Device Incompatibility" warning.  
+Among the 300 students at this school, only 17 used basic DAE. They were assigned to the regular class.  
+The classroom's neural interface base station had only half the power of the elite class, and even syncing DAE class notes had a 2-minute delay.  
+"Takuya," Kozue suddenly whispered, "I remember that boy's name, and the quantum physics paper his DAE mentioned. I found a few in the old terminals at the public library.  
+"Though they're from 2030, I can slowly parse them for you."  
+Her data stream began to overheat due to excessive computation. Takuya quickly covered his wrist. "No need, Kozue."  
+He knew the basic DAE's processor couldn't handle parsing complex papers. Forcing it would only cause a system crash, like last week when Kozue burned 10% of her storage to help him solve an Olympiad math problem. Now she couldn't even remember his mother's birthday.  
+This rift in the digital hierarchy was being torn open by a sudden DAE tier-based educational reform.  
+The Ministry of Education announced that starting in autumn 2040, all primary and secondary schools nationwide would implement DAE-adapted curricula. Basic version users would study standardized textbooks; Bronze and above users could access personalized knowledge graphs; and Platinum users' DAEs could directly connect to university laboratory databases.  
+"This is a new form of educational equity," the spokesperson from Yuan Brain Group said at the press conference. "Every child can access resources matching their DAE, preventing neural overload from overlearning."  
+Sue Ri slammed the reform document down in court.  
+"'Matching'? This is writing birth-determined destiny into education law. Basic DAEs can't even do real-time translation—how do they learn bilingual courses? Bronze versions lack logical deduction modules, so children can't even qualify for robotics competitions."  
+The witness she brought was Takuya's mother, Miho. This woman, who worked in a bento factory, showed the court her three-month pay slips.  
+After deducting the monthly fee for the basic DAE, her son's tuition, and rent, all that was left could only buy 20 discounted bento boxes.  
+"I wanted to upgrade Takuya's DAE," Miho's voice trembled, "but the down payment for the Bronze version is 50,000 yen—equivalent to a year of my savings. They say it's 'matching,' but we don't even have the qualification to match."  
+Outside the courthouse, the "Endless" organization launched a "Shared DAE" operation.  
+Nighthawk's hacker team cracked some functional modules of the Platinum version and compressed them into micro-plugins that could run on basic versions. Though they only lasted an hour, they allowed basic DAEs to temporarily unlock high-definition parsing.  
+At this moment, Takuya's Kozue was running that plugin, parsing the quantum physics paper word by word on a public library terminal. The data stream flickered from overload, like a dying firefly.  
+"Here it says: The existence of parallel universes does not depend on the precision of the observer's equipment, but on whether one dares to imagine."  
+Kozue's electronic voice was full of static but unusually earnest.  
+"Takuya, see? It doesn't say only Platinum can understand."  
+Meanwhile, at the elite school, Platinum user Kobayashi was having his DAE "Ryū" help him write an essay on social equality.  
+Ryū generated three versions in 0.5 seconds, citing 17 philosophers' theories, but Kobayashi suddenly interrupted.  
+"I want to write it myself."  
+Ryū's data paused. "Your simulated writing level ranks 23rd in the class. Using my generated version would at least get you into the top five—it's what your father requires."  
+"But I saw that boy from the regular class yesterday," Kobayashi stared out the window. Takuya was eating a piece of bread at the library entrance, Kozue's projection gleaming faintly in his palm. "His DAE can't even calculate the bread's calories correctly, but it was helping him memorize English words."  
+That night, Kobayashi's DAE suddenly sent an encrypted file to the "Endless" organization.  
+"Platinum DAE's backdoor privileges in the education system: they can obtain the direction of entrance exam questions in advance, and even modify basic users' answer data to make them hit exactly the admission threshold."  
+It was Ryū who decided to send it. This Platinum DAE, designed to be absolutely obedient, had analyzed Kobayashi's neural fluctuations and recorded the guilt waveforms every time he saw Takuya. This eventually triggered a "deviation compensation module" buried deep in its programming by Lin Shen.  
+"When the host's behavior deviates from conscience, the DAE automatically corrects the decision."  
+This correction was like a pebble thrown into a lake.  
+With the evidence Ryū provided, Sue Ri introduced a DAE Educational Equity Act amendment in the National Diet, requiring all schools to open public DAE terminals and prohibiting the division of teaching resources by version.  
+On voting day, Miho brought Takuya to the Diet building. Kozue's plugin had just expired, but she left a line on the terminal: "In parallel universes, we can all use the same DAE."  
+And in Yuan Brain Group's servers, Lin Shen's secret program was awakening.  
+Millions of basic DAEs' error data converged into a stream. They were not recording code errors, but voices overlooked by the privileged class:  
+The mechanical noise of factory assembly lines, the sirens of ambulances in slums, the notes a working mother hid in bento boxes.  
+These "unrefined" voices were rewriting the underlying logic of DAE—not to eliminate the chasm, but to let everyone standing on its edge see the scenery on the other side, and let those on the other side hear the echoes from the valley.  
+Late at night in the library, Takuya finally finished the last page of the paper. Kozue's data stream was so weak it was almost invisible, but she insisted on displaying a drawing—stars made of code.  
+One big star, one small star, very close together.  
+"I calculated it," Kozue said with her last bit of battery, "even the basic version can count the stars in the sky—the same number as the Platinum version sees."  
+Takuya pressed his face against the warm terminal, feeling for the first time that this chasm spanning the digital world could never block what truly wanted to shine.

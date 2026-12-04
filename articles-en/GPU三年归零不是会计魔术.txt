@@ -1,0 +1,93 @@
+GPU Reaches Zero Actual Value in Three Years: Not an Accounting Trick, but the Inescapable Fate of Silicon Valley's AI Industry.  
+
+Amid the global AI computing frenzy, the public holds a deeply ingrained misconception about GPUs.  
+A graphics card, as long as its hardware is intact and it can power on and run, is believed to always retain value.  
+The so-called three-year depreciation to zero is merely a financial accounting maneuver, a paper game.  
+But in reality, the GPU's actual value dropping to zero in three years has never been a numerical accounting exercise—it is the inevitable outcome of three interlocking factors: commercial value, physical laws, and industry rules.  
+It is the core truth that the entire Silicon Valley AI computing industry tacitly acknowledges yet desperately conceals.  
+The dark joke circulating in the computing industry has long laid bare the brutal logic behind it.  
+And Musk's move to disband xAI's computing cluster and sign a long-term lease with Anthropic precisely hits this industry nerve, tearing off the financial fig leaf of the cloud giants.  
+
+**1. The Industry Joke: Unopened GPUs Are Worth More Than Those Running Idle at Full Load**  
+A real-life case in China's private computing industry is a tragic illustration.  
+It is the black humor of the GPU sector.  
+A private capital firm poured huge sums into building its own computing center, purchasing large quantities of high-end NVIDIA GPUs, originally planning to rent them out for profit.  
+But due to a cold market and lost customers, they ended up with no orders.  
+The outcome defied common sense: some GPUs were successfully installed and racked.  
+They ran 24/7 with power, yet never had any leasing business—just idled, consuming electricity.  
+Another batch of GPUs, not yet deployed, sat untouched in the warehouse.  
+Never opened, never powered on.  
+Three years later, a review showed that the unopened GPUs actually incurred less loss and had higher residual value than those that had idled for three years.  
+The GPUs that ran idle at full load not only generated massive electricity costs daily, but the continuous high load and high temperature rapidly aged the chips. Even if they looked intact, they were heavily worn industrial old cards.  
+Almost no one wanted them.  
+Meanwhile, the unopened GPUs in the warehouse consumed no electricity. The semiconductor components were in a completely dormant state, at least retaining a brand-new appearance.  
+Their residual value was slightly higher.  
+But this is just a tiny difference in a cruel reality—even brand new and unopened, after three years they are basically unsellable.  
+As NVIDIA founder Jensen Huang bluntly stated:  
+"Today, H100s can't even be given away." It's not hardware damage, but the core commercial value of the GPU has been completely wiped out.  
+
+**2. The Death Sentence of Commercial Value: NVIDIA's Aggressive Iteration Renders Old Cards Useless for Training**  
+The core value of a GPU has never been about whether it can run, but about the efficiency and cost-effectiveness of large model training.  
+That is the only metric top AI model companies care about.  
+NVIDIA's iteration pace has long broken the normal update cycle of consumer electronics, shrinking from a two-year generation to a major architecture upgrade every 12–18 months. The H100, H200, Blackwell, and other series roll out one after another.  
+Each new generation doubles performance, reduces power consumption by 30%–50%, and completely outperforms the previous generation in interconnect bandwidth and MoE architecture compatibility.  
+For top model companies like Anthropic and OpenAI, time cost far outweighs hardware rental cost.  
+Their core algorithm teams earn at least a million dollars per person annually.  
+Top technical talent can command salaries in the tens or even hundreds of millions. Every day of labor and R&D costs is astronomical.  
+If a model can be trained and commercialized one day earlier, it can seize market advantage, generating far more revenue than any rental price difference.  
+Their demand for GPUs is like top esports players chasing the newest, fastest, and strongest hardware.  
+They don't care about short-term cost differences.  
+Even if an older card has a lower rental price, its training speed is two to three times slower, not only extending the R&D cycle but also missing market windows—entirely counterproductive.  
+This leads to a zero-tolerance policy for cards older than three years in the high-end training market.  
+Even if an old card is brand new and unopened, it has no use in model training.  
+Its core commercial value is completely zero—a market vote that no accounting number can change.  
+
+**3. The Absolute Rule of Physics: High Temperature and High Load Cause Semiconductor Degradation and Failure in Three Years**  
+Many wonder: a GPU sits there perfectly fine, no bumps or bruises—why can't it be used after three years? The answer lies in the iron law of semiconductor physics and the real operating environment of data centers.  
+A personal GPU typically runs at around 30% load, with temperatures controlled at 50–60°C. Used occasionally, it can still function normally after five or six years.  
+But an AI training GPU in a data center runs at 80%–100% full load year-round, with core temperatures consistently above 70–80°C, 24/7.  
+Under sustained high temperature, high voltage, and high load, the silicon die inside the GPU suffers electromigration, lattice damage, and hidden transistor breakdown.  
+This degradation isn't sudden failure; it's a cliff-like drop in reliability year by year.  
+Year one: maximum stability, extremely low failure rate.  
+Year two: latent faults begin to appear frequently.  
+By year three, the probability of random errors, node dropouts, and computing fluctuations spikes dramatically, making it completely unable to meet the stability requirements of large model training.  
+Large model training uses clusters of thousands of GPUs working in parallel.  
+Even if one or two cards fail, the entire training task collapses.  
+All the massive upfront computing cost and time are wasted, forcing a restart from scratch.  
+This is the worst nightmare for model companies.  
+Thus, they absolutely will not use cards older than three years for core training.  
+It's not that the cards can't run—it's that they can't afford the reliability risk.  
+From a physical wear perspective, a three-year-old GPU, even if it looks intact, has lost its value for industrial-scale use and has effectively entered the scrap stage.  
+
+**4. The Last Fig Leaf: Old Cards Can Only Do Inference, But Can't Support Their Original Asset Value**  
+Some might argue: old cards can't do training, but they can still do inference—how can that be zero? This is precisely the last fig leaf cloud giants use to cover their financial holes.  
+But it cannot change the essence of GPU depreciation over three years.  
+NVIDIA's high-end GPUs were designed from the ground up for large model training—architecture, memory, and interconnect all favor training scenarios. Using them for inference is like a large horse pulling a small cart: massive performance surplus, terrible energy efficiency, and no cost advantage.  
+Cloud giants can only downgrade three-year-old cards to low-end inference, edge services, and low-priority request queues for internal consumption.  
+Such services generate very low rental income and thin margins.  
+They barely cover electricity and maintenance costs, let alone recover the huge initial procurement costs.  
+Even if old cards produce a trickle of cash flow, it's just salvaging residual value. Their asset value is already far below the original purchase price.  
+From a commercial investment perspective, that is zero in substance.  
+
+**5. Silicon Valley's Financial Black Hole: The 5–6 Year Depreciation of Giants Is Just Self-Deceiving Accounting Magic**  
+Facing the industry reality of GPU value dropping to zero in three years, Silicon Valley's cloud giants have collectively chosen accounting maneuvers.  
+Google and Microsoft set GPU depreciation at six years, Meta at 5.5 years, and Oracle also at six years.  
+Only Amazon is relatively cautious, setting training cluster depreciation at five years and proactively recognizing asset impairment in 2025.  
+Compared to the actual three-year depreciation versus the book depreciation of 5–6 years, for GPU clusters of equal value, the giants can inflate their profits by nearly half each year.  
+According to Michael Burry's calculations, from 2026 to 2028, the top five Silicon Valley cloud giants could cumulatively inflate profits by $176 billion just by extending GPU depreciation.  
+The overstatement of profits for Meta and Oracle could exceed 20%.  
+They deliberately hide the true lifespan of GPUs, rely on inference business to salvage old card value, pretend assets retain value long-term, and push massive hidden losses into the future.  
+But this approach is a temporary fix, not a cure.  
+In 2027–2028, the first large-scale deployed H100 clusters will reach three years of age.  
+By then, old cards will lose all utility, and the giants will face hundreds of billions in asset impairments. The financial bubble in the AI computing industry will finally burst.  
+
+**6. Musk's Clarity: Build Fast, Rent Out, Use Three-Year Real Depreciation to Escape the Industry Trap**  
+In contrast, Musk's decision to disband xAI's computing cluster and lease 220,000 GPUs long-term to Anthropic is precisely the optimal move after seeing through the brutal reality of GPU zeroing in three years.  
+Musk doesn't have a cloud ecosystem to play the accounting tricks like Google or Amazon.  
+If he held the GPUs himself for model training, he would not only bear huge electricity and maintenance costs but also face the risk of total asset depreciation after three years, turning them into scrap metal.  
+So he chose a fast, low-cost approach: build the cluster quickly using natural gas turbines to bypass power approval issues.  
+Then sign a long-term lease with Anthropic.  
+Lock in a stable $5 billion annual cash flow, depreciate strictly according to the real three-year lifespan, and transfer all risks of GPU iteration depreciation and physical wear to the lessee.  
+After the three-year depreciation period, subsequent rental income becomes pure profit.  
+
+**Conclusion: GPU Reaching Zero Actual Value in Three Years Has Never Been an Accounting Fiction, but an Industry Destiny Forged by Commercial Laws and Physical Rules.**

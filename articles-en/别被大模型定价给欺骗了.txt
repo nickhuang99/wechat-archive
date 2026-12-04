@@ -1,0 +1,72 @@
+Don't be fooled by the listed price of large models! Real Traps Behind Cache Pricing in Agent Scenarios | A Review of Business Practice
+We ran the same set of self-developed Agent on Zhipu and Deepseek respectively, and obtained two real online bills. The more we calculated, the more we found that the nominal unit price cannot be directly used as the basis for model selection.
+
+Many developers are used to selecting large models by directly checking the listed price on the official website.
+They compare the price for input, output and cache hit, then decide which provider to use simply based on the numbers.
+Especially when they see an extremely low unit price for cache hits, it is easy to form the intuition:
+Cache is this cheap, so I will definitely save money if I use as much cache as possible.
+But in Agent automated invocation scenarios, this simple price comparison logic can easily lead you to pitfalls.
+Based on our real online business bills, let's talk about the complex reality behind this issue.
+
+We have two real bills from the production environment: one is the operation data of Zhipu on September 1, and the other is the operation data of Deepseek on September 6. Both ran the same set of self-developed Agent framework, and both generated hundreds of millions of tokens of consumption, as well as actual tangible bills.
+At first, we wanted to directly conduct a horizontal comparison of the two bills to get a standard answer of which one is cheaper.
+But after repeated deduction, we found that:
+It is very difficult to draw a simple and straightforward quantitative conclusion.
+It is not that we lack computing power, but that there are too many variables.
+It is hard to directly compare apples and oranges.
+
+The first easily overlooked variable:
+Different models have different inherent output behaviors. For the same Agent task assigned to different models, the scale of output tokens produced can vary drastically.
+Deepseek series models generate a large amount of chain-of-thought thinking content, and all of this content is counted into output billing.
+With the same input context, it produces far more output tokens, while the Zhipu model we use, in the same Agent workflow, hardly produces such long thinking fragments.
+Its output scale is much smaller, which creates a practical problem: even if the prompt history, context and tool return results passed to the two models are exactly the same,
+the final output tokens generated are completely not in the same order of magnitude.
+You cannot directly apply the token consumption of Model A to the unit price table of Model B to calculate the cost. The result you get is just a mathematical game, not the actual bill that will occur in real online scenarios.
+The internal reasoning habits of the model directly reshape the final bill.
+This is something that the official pricing page will never tell you.
+
+The second core variable:
+The caching mechanism is a completely different world for chat users and Agent programs.
+Many vendors launch low-cost cache hits, which are implemented at the bottom relying on technologies such as hardware, kv cache, disk cache, etc.
+But the value of cache highly depends on your usage pattern.
+For ordinary human chat users, people type slowly, there is an interval of several minutes or even longer between rounds of conversation, and sessions are often disconnected and rebuilt.
+Cache hits can hardly deliver any value, so low-cost cache is of little significance for ordinary users.
+But Agent programs are a completely different scenario: an Agent task will cyclically generate dozens or hundreds of HTTP requests internally. After each two call, the entire historical conversation needs to be completely resubmitted to the model, which means one round of invocation every few seconds.
+If you adopt the append only mode, you only append messages, never modify or cut the history.
+A large number of repeated context prefixes can trigger cache hits.
+In this scenario, cache will generate a huge amount of hit tokens. The unit price looks extremely low, but the total amount will be rapidly amplified by multiple rounds of cycles.
+This brings an engineering dilemma:
+Option A, Append only: only append without cutting, maximize the use of cache hits.
+Advantages: maximize the cache hit rate and enjoy the low price of cache. The cost is that the context will expand infinitely, exceed the model's actual comfortable working window, cause attention drift, and reduce the reasoning quality of Agent.
+Option B, Micro memory compaction: regularly rewrite and cut the context prefix, control the context within a reasonable length to ensure reasoning quality.
+Advantages: control the context length, making the model output more stable.
+The cost is that once the message prefix is rewritten, the previously hit kv cache directly becomes invalid, and a large number of tokens change from cheap cache hits to expensive non-hit inputs.
+Which context strategy you choose will greatly change your bill.
+And the huge difference in the price gap between hit and non-hit among different vendors in turn determines which strategy is more cost-effective.
+Some vendors have a very small price difference between hit and non-hit.
+Even if you frequently rewrite the context and the cache becomes invalid, the cost will not explode drastically.
+Some vendors have extremely cheap cache hits, but the price of non-hit input is very high. Once the cache becomes invalid, the input cost will rise sharply.
+Thus a contradiction arises: the same memory compression strategy has controllable cost on Model A, but when switched to Model B, the bill will increase significantly.
+
+The third hidden dimension:
+Vendors' pricing itself is designed based on their own model characteristics and target users, it is not a simple sum of costs.
+It is a set of commercial strategies, designed by combining the vendor's own hardware cache capacity, model output behavior, and target customer portrait.
+If most of a platform's target customers are users of automated Agent invocation, and Agent will generate massive repeated contexts, the platform will design a very low cache hit price to attract this type of program users, but set higher prices for non-hit input and output.
+If the model itself naturally outputs a large amount of chain-of-thought content, it will generate a lot of output tokens, so output pricing will become an important part of its revenue.
+For products mainly targeting ordinary chat users, the benefit of cache is limited, so the price gap between hit and non-hit will not be particularly exaggerated.
+This explains why even for the same large model inference service, the price structure of different vendors can vary greatly.
+Don't look at a certain low unit price in isolation, look at the entire price structure, and see whether it matches your business model. Are you mainly doing human chat, or high-concurrency multi-round Agent invocation? Are you willing to pile up infinite context in exchange for cache, or regularly cut memory to ensure quality? The suitable model is completely different.
+
+Back to our own practical insights: at first, when we got the two online bills, we fully expected to get a simple conclusion: choose A or B? But after going through the whole deduction, we found that there is no simple answer.
+If you adopt append only to pursue an extremely high cache hit rate, then the model with an extremely low cache hit unit price will have a great advantage.
+If you have to do memory compression to ensure Agent quality and actively invalidate cache, then platforms with a small price gap between hit and non-hit will be more reliable.
+When you further add variables such as how many output tokens the model itself generates, whether there is peak-valley time-of-use pricing, the entire decision matrix becomes very complex.
+Many engineers also fall into this trap: they glance at the official website price, see a certain item is particularly cheap, and make the selection directly. Only when the business runs and the real bill comes out do they find that it is far from what they expected on paper.
+
+A few practical inspirations for peers:
+1. Don't use the official listed price directly for model selection. The listed price is just individual parts, your business model is the assembly drawing. Agent and ordinary chat are completely different workloads.
+2. Cheap cache does not mean that using cache will definitely save money. The benefit of cache is built on the premise that you can maintain a high cache hit rate. Once your business logic requires rewriting and cutting context, this premise is broken.
+3. Context strategy should not be evaluated only by performance, it should be comprehensively evaluated together with the vendor's pricing structure. There is no absolute advantage or disadvantage between Append only and memory compaction. It depends on your Agent quality requirements and also on the pricing system.
+4. The most reliable method is always small-scale controlled actual measurement: run the same batch of tasks on different models respectively under real business traffic. Collecting the actual consumption of hit, miss and output is far more referential than calculating formulas on paper.
+
+The cost of large model Agent is far from as simple as multiplying unit price by the number of tokens at a glance. The listed price is just the tip of the iceberg above the water; below the surface is a complex world intertwined by model output behavior, cache mechanism, Agent cycle logic, and vendors' commercial pricing strategies.

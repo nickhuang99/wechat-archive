@@ -1,0 +1,88 @@
+Subscription-based pricing punishes users, while pay-as-you-go pricing rewards users.
+The business models of OpenAI and Anthropic are exposing a fundamental contradiction: the more loyal a user is,
+the deeper their usage, the more severe the platform's losses.
+And Deepseek has chosen a completely opposite path.
+The inverse incentive of the subscription model is: the more you use, the more you lose.
+A stress test by Semi Analysis revealed the hidden truth of this industry.
+Converted according to API pricing, a ChatGPT Pro user who pays $200 per month
+can theoretically consume up to $14,000 worth of model resources.
+Anthropic's Claude Max plan at the same price point also has a corresponding cost close to $8,000.
+In conversion, the subscription fee paid by extreme users is less than 2% of the platform's actual cost.
+This directly determines the break-even point of the subscription model.
+For Anthropic's Claude Pro and Claude Max 5X plans,
+when user utilization reaches about 20%, the platform basically achieves break-even.
+For OpenAI's ChatGPT Plus and Pro 5X, it starts to lose money once utilization exceeds 11.4%, and the gross margin of the top-tier plan drops to zero when utilization is around 10%.
+OpenAI enters the negative gross margin range when utilization reaches only about 57%.
+This means that the optimal strategy for subscription-based platforms is to let users use less, use slower, and better not use at all.
+When users come, the platform burns money; when users don't come, the platform makes money.
+This inverse incentive has become completely unbalanced after large-scale emergence of Agent workloads.
+Agent users don't just chat occasionally, they run tasks continuously, intensively and non-stop, and the amount of Token consumed per unit time is dozens of times that of traditional chat users.
+Anthropic was forced to announce in June 2026 that it would separate the use of Agent SDK from standard subscriptions and charge separately at API rates.
+It then urgently suspended the change due to strong opposition from developers.
+The public statement by Boris Churny, head of Anthropic Claude Code, speaks volumes.
+"Our subscription plans were not designed for the usage patterns of these third-party tools."
+The underlying assumption of the subscription model is that users use very little, and the Agent era has completely overturned this assumption.
+II. Deepseek's solution: pay-as-you-go pricing, aligned interests.
+Deepseek V4.1 Flash adopts peak-valley time-of-use pricing: 4 yuan per million Token during off-peak hours, 8 yuan during peak hours.
+Under this model, the interests of users and the platform are completely aligned.
+The faster and more tokens users generate, the higher the platform's revenue.
+The platform has no incentive to throttle users' speed, instead it hopes users run wildly and use as much as possible.
+This is the core of the money-printing logic.
+The faster the machine runs, the more it prints; the more users use, the more revenue the platform gains.
+Liang Wenfeng once made a very straightforward statement at an investor conference: we buy a batch of equipment,
+recover the cost in 10 months, that is a reasonable profit in my view.
+Behind this is a whole set of new accounting logic: it excludes R&D, excludes salaries, excludes headquarters operation, only counts rigid costs including hardware procurement, electricity fee, and operation and maintenance.
+Recover the hardware principal in 10 months, and all the remaining 2 to 3 years are free cash flow.
+III. V4.1 Flash's underlying architecture that supports high-speed operation.
+For pay-as-you-go pricing to be valid, the premise is that the model must be fast enough.
+If users generate tokens at a slow speed,
+even if the unit price is very low, the upper limit of revenue per unit time is still limited.
+The CD causal encoder decoder architecture of V4.1 Flash fundamentally solves this problem.
+For the 552B parameter MoE model, the 40-layer Transformer is split into the first 20-layer causal encoder and the last 20-layer decoder.
+The encoder only activates 8B parameters when processing input.
+The decoder activates 16B parameters when generating output.
+Most prompt tokens only need to pass through the first 20-layer encoder, and the Prefill computational complexity is reduced from O(NL) to approximately O(NL) divided by two, almost halved.
+What is more critical is KV cache compression: the CSA secondary attention mechanism compresses the cache simultaneously along three directions: entry size, sequence dimension, and layer dimension.
+The global kv cache is compressed to 890 bytes, Token's demand for hbm is reduced to 1/4 of the previous generation, and the demand for ssd is reduced to 1/8.
+From the first generation V1 to V4.1, Flash KV Cache has shrunk to 1/437 of the original size.
+This directly breaks through the memory wall of AI inference.
+The HBM capacity of GPU is limited. In the past, long-context multi-round conversations easily filled up the video memory, leading to limited number of concurrent sessions that can be served simultaneously.
+V4.1 Flash compresses the video memory occupied by a single user to 1/4.
+The number of active sessions that can be served simultaneously by the same batch of hardware has increased by about 4 times.
+Measured output speed confirms the effectiveness of the architecture.
+Developers' measurement shows that V4.1 Flash's single-user output speed reaches 300-500 Tokens/s, which is 6 to 10 times that of the traditional 50 tokens per second.
+IV. Agent workload, the perfect form of KV cache efficiency.
+KV compression in technology is only the foundation.
+What really closes Deepseek's business logic loop is that the characteristics of Agent workload naturally match the efficient utilization of kv cache.
+Under the stateless architecture, every round of dialogue requires all historical data to be retransmitted.
+To avoid recalculating repeated inputs, the server must save the kv cache in the video memory and set a ttl survival time.
+After a human chat user gets a reply, they may send the next message after several minutes or even tens of minutes.
+During this period, kvcache has to occupy the video memory and wait all the time.
+If the ttl is set short, the cache is swapped out to ssd.
+The next swapin will cause a sharp increase in latency.
+If the TTL is set long, a large number of half-dead caches occupy the video memory, and the number of active users that can be served simultaneously drops significantly.
+For Agent users, right after the previous round of requests ends, the next one comes immediately, there is almost no gap in between, the KV cache hit rate is close to 100%, almost no swapping out is required, and the video memory utilization is extremely high.
+On the same machine, the effective throughput under Agent workload is much higher than under chat workload.
+Deepseek's pricing strategy naturally attracts Agent developers: pay-as-you-go with clear accounting, high-speed inference makes every round of response extremely fast.
+Recover cost in 10 months.
+Mathematical verification: based on V4.1 Flash's off-peak output price of 4 yuan per million TOKEN, combined with the officially disclosed production environment single-card Decode throughput of about 14800 TOKENS/s, the hourly income of a single off-peak card equals 14800 multiplied by 3600 divided by 1 million multiplied by 4, which is approximately 213 yuan per hour.
+Weighted by 1/3 peak hours at 8 yuan and 2/3 off-peak hours at 4 yuan, the average hourly income per card is about 284 yuan.
+Hardware investment is calculated as 250,000 yuan per card: 200,000 yuan for the chip plus 50,000 yuan for shared infrastructure.
+10 months equals 7300 hours, the amortized hardware cost per hour is about 34.2 yuan, the required minimum effective output utilization equals 250000 divided by 284 divided by 7300, which is approximately 12%.
+That is to say, as long as a single card actually produces tokens at full throughput for about 2.9 hours a day, recovering cost in 10 months is mathematically valid.
+The dense consecutive characteristic of Agent workload makes this threshold achievable under steady-state operation.
+VI. The replicable computing power factory. The real power of this model lies in its replicability.
+At the technical level, the CED plus CSAR architecture of V4.1 Flash
+is a native optimization at the model architecture level, adapting the layered memory mechanism from the training layer.
+Traditional Transformer inherently requires complete kv cache to reside in video memory.
+Simple kv compression will directly cause the system to crash. This is a generational gap at the bottom layer that cannot be replicated in the short term.
+At the commercial level, Deepseek separates the computing power factory from the company's overall operation.
+It only counts rigid costs including hardware, electricity fee, and operation and maintenance, and does not amortize R&D, training, salaries, and headquarters expenses to the computing power factory, making it a replicable and verifiable standardized unit that recovers cost in 10 months.
+At the scale level, the Ulanqab data center plans to deploy at least 160,000 Huawei Ascend 950 DT chips, forming a 1 GW-level computing cluster.
+Investors fund the construction of standardized data centers and purchase hardware; after recovering the hardware investment in 10 months, all revenue in the remaining 2 to 3 years after deducting electricity and operation and maintenance costs is net free cash flow.
+The annualized cash flow return exceeds 120%, and can be replicated infinitely in batches.
+The future AI industry will be completely polarized: OpenAI and Anthropic take the high-price niche route.
+They harvest the niche high-profit market relying on brand and high-end services, but are constrained by the fundamental contradiction of the cost structure of the subscription model and cannot scale up.
+Deepseek takes the low-price monopoly route, breaking through relying on memory efficiency.
+With interest-aligned metered billing and replicable computing power factory model, it will take over the global standardized AI inference market.
+Behind the appearance of a price war is a dimensionality reduction strike based on underlying physical efficiency.

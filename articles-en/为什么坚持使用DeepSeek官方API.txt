@@ -1,0 +1,85 @@
+Why I have always insisted on using the official Deepseek API and rejected the 30% off low-price temptation from all third-party computing power channels.
+The current AI computing power distribution market is a mixed bag of good and bad players, rife with chaotic practices.
+As the full-weight inference engine of Deepseek V4.1 Flash was open-sourced, a flood of computing power suppliers has emerged on the market, ranging from leading public cloud vendors to various small and medium-sized data centers and computing power intermediaries.
+Almost all vendors are launching and selling inference computing power for the Deepseek V4.1 series, with wildly varying market quotations.
+Some platforms benchmark against the official peak-valley pricing.
+After uniform conversion to flat pricing, some channel vendors directly offer 20% off, 30% off, or even steeper preferential rates.
+For developers and enterprise purchasers, it is hard to resist the urge to try when faced with this identical model and a lower price point.
+The vast majority of industry analyses and developer scam-avoidance guides only focus on low-level fraud scams, for example, channel vendors using Deepseek V3 to pass off the old version as V4.1 via shell packaging, secretly routing and replacing low-quality models in the background, falsely labeling parameter specifications, and other brazen fraudulent practices.
+But in my opinion, there is no need to dwell on these obvious scams, as they can be avoided with just a little verification.
+The truly hidden, most easily overlooked core pitfall that is enough to completely undermine the cost-effectiveness of low-priced computing power
+is an invisible barrier at the pure engineering and operations and maintenance level.
+The Best effort mechanism for KV prefix cache hit rate, and the non-linear bill leverage brought by the extreme 50x price difference.
+Even for high-quality, compliant computing power service providers with no fraud, who fully deploy the open-source weights and adapt to the DeepInfer inference framework, and go all out to optimize cluster O&M, there is still an insurmountable technical ceiling: they can never replicate the cache hit capability and cost control capability of the original Deepseek vendor.
+I. Cache Hit Rate: The Original Vendor's Core Barrier That Third Parties Cannot Replicate
+Many people have a fatal cognitive misconception: that if the model is open-sourced and the inference framework is open-sourced, it means the service quality, computing cost, and cache performance of all vendors will be completely converged.
+The reality is the exact opposite: the core of Deepseek's ultra-high cost-effectiveness never lies in the inference capability of the model itself, but in the ultimate cache reuse capability refined jointly by native model adaptation, self-developed scheduling architecture, and global cache clusters.
+This capability is not built into the open-source code, but is a long-term engineering optimization achievement unique to the original vendor.
+1. Deeply Bound Optimization of Model and Scheduling The architecture design, kv cache format, prefix matching logic, and video memory block scheduling strategy of the Deepseek V4.1 series are deeply coupled with the self-developed underlying scheduling system from the very beginning of R&D.
+It is like raising one's own child. The original vendor's understanding of model cache adaptation, TTL cache survival duration, hot/cold eviction rules, and cross-node routing logic is beyond the reach of all third-party vendors.
+2. Cache Hit Relies Purely on Best-effort Service, With No Rigid Guarantee
+The cache mechanism of all platforms is uniformly best effort service, with no written sla guarantee whatsoever.
+Whether the cache can be hit, how long it can be retained, and whether it will be evicted first under high concurrency, all completely depend on the video memory pressure, node load, scheduling strategy, cache pool size, and TTL parameter configuration of the back-end cluster.
+In the early days when the official Deepseek computing load was low, cache retention time was extremely long, and append only cumulative conversations of long-context Agents could achieve a prefix hit rate of over 99% almost.
+When the official service is fully loaded with concurrent requests and computing resources are tight, the original vendor will also actively evict unpopular caches and shorten retention time to ensure overall service stability, leading to a natural drop in hit rate.
+If even the original vendor faces this situation, third-party service providers can only perform worse, never better.
+Without self-developed underlying model adaptation, without large-scale distributed SSD cache clusters, and without customized cache-aware routing, the cache scheduling accuracy, retention capability, and concurrency resistance of third-party clusters are naturally weaker than those of the original vendor.
+This is not because service providers are not dedicated.
+It is an objective ceiling formed by technical architecture and engineering accumulation.
+More critically, the low-price discounts from all third-party channels only apply to the publicly listed token unit price, and never guarantee the cache hit rate.
+No one will guarantee a minimum hit ratio in the contract, no one will cover the cache degradation under high concurrency, and this is a universal unwritten rule across the entire computing power industry.
+II. Core Thought Experiment
+50x Price Difference Leverage: 1% Hit Rate Fluctuation Overturns Bills
+To fully clarify this logic, we conduct a set of absolutely objective, reproducible arithmetic thought experiments.
+All parameters are fully benchmarked against the real billing standard of the official Deepseek service: the unit price of input tokens for cache hits is 0.02 RMB per million tokens; for cache miss Prefill recomputation, the unit price of input tokens is 1 RMB per million tokens. The real price difference is exactly 50x.
+A key premise needs to be clarified first here.
+This article only discusses the cost difference of input tokens, not output tokens, for a very clear reason: output tokens represent the rigid workload required to complete business tasks, with almost no room for optimization.
+At most, developers can minimize the model's thinking volume by lowering the thinking effort, but the code, text, and response content required for the task are fixed outputs that cannot be arbitrarily cut, compressed, or omitted.
+The total output Token volume is basically determined by the business, belonging to fixed overhead that is identical across all platforms.
+The input Token cost, on the other hand, has extremely high uncertainty, determined entirely by the server-side cache hit rate.
+It is the only core variable that drives the bill gap.
+Therefore, we align with the real business scenario of long-context Agents, adopting strictly append only incremental conversations without cropping context or modifying historical prefixes.
+As the number of conversation rounds increases, the historical context accumulates indefinitely, and the newly added thinking output token per round is almost negligible compared to the massive historical prefix.
+Under this steady-state business scenario, the bill cost is completely determined by the cache hit rate, and the fluctuation impact of output tokens can be ignored.
+We set a unified accounting base of 1 billion total input tokens. Scenario 1:
+Optimal steady state of the original vendor, 99% hit rate.
+990 million tokens are cache hits, with a cost equal to 990 × 0.02 RMB = 19.8 RMB; 10 million tokens are cache misses, with a cost equal to 10 × 1 RMB = 10.0 RMB. The total bill is 29.8 RMB.
+Scenario 2: Regular steady state of third-party providers, 98% hit rate, only a 1 percentage point drop, just 1% lower than the original vendor's hit rate.
+With no fraud, no malicious rate limiting, only a normal gap in scheduling capability.
+980 million tokens are cache hits, with a cost equal to 980 × 0.02 RMB = 19.6 RMB. For the remaining cache misses:
+20 million TOKENs, with a cost equal to 20 × 1 RMB = 20.0 RMB. The total bill is 39.6 RMB.
+Scenario 3: High concurrency scenario for third-party providers, 97% hit rate, a 2 percentage point drop. 970 million tokens are cache hits, with a cost equal to 970 × 0.02 RMB = 19.4 RMB. For the remaining cache misses:
+30 million tokens, with a cost equal to 30 × 1 RMB = 30.0 RMB.
+The total bill is 49.4 RMB.
+Core Conclusions That Hit the Essence:
+1. The cost on the hit side is almost constant: regardless of a 1%~2% hit rate fluctuation, the cost of massive hit tokens always stays around 20 RMB, with almost no change.
+2. The cost on the mis side explodes linearly: for every 1 percentage point drop in hit rate, the total volume of missed tokens doubles directly, and the cost doubles synchronously.
+3. A 2 percentage point gap in hit rate directly nearly doubles the computing power bill.
+This is the terrifying leverage brought by the extreme 50x price difference.
+A tiny decay in cache hit rate
+will be exponentially amplified, completely eroding all advantages of low-price discounts.
+III. The Real Trap of 30% Off Discounts: Discounts Have a Price, Hit Rate Does Not
+Returning to the low-price channel benefits that everyone cares most about, third-party platforms generally offer a 30% discount off the official original price.
+We use real data for the final comparison: the official Deepseek hit rate is 99%, with a final bill of 29.8 RMB, no discount.
+The third-party channel offers a 30% discount, but the hit rate is only 97%.
+The discounted total price equals 49.4 × 0.7
+= 34.58 RMB.
+It is clear at a glance that even with the extreme 30% discount, the final actual computing cost is still higher than that of the undiscounted official API.
+This is the ultimate truth of all low-price computing power channels.
+The 30% discount offered by vendors is fixed, visible, and limited, while the cost increase brought by the drop in cache hit rate is invisible, dynamic, and subject to infinite leverage.
+Service providers do not need to commit fraud, do not need to swap models, do not need to implement malicious rate limiting.
+It is solely the objective fact that their cluster scheduling capability, cache retention strategy, and high concurrency load capacity are weaker than those of the original vendor
+that is enough to make all low-price discounts meaningless.
+Many developers only calculate costs based on the publicly listed unit price discounts, but completely ignore that the computing power bill for long-context Agent businesses is never determined by the listed price, but only by the cache hit rate.
+We can exercise limited control over the thinking intensity and generation length of output tokens through the thinking effort parameter, but cannot compress them infinitely. The cache reuse rate of input tokens, on the other hand, is entirely in the hands of the server-side O&M system, and is completely uncontrollable, imperceptible, and unpredictable for the client.
+IV. Final Choice: Determinism Is Always Better Than Limited Low Prices
+Putting aside all tricks, all discounts, and all industry chaos, the core logic behind my long-term insistence on using the official Deepseek API is only one: the determinism of computing cost is far more valuable than the limited benefits brought by discounts.
+1. Fully Transparent Data: The official interface natively returns cache hit and cache miss token details. All bills are traceable, verifiable, and monitorable, and users can independently build a hit rate alert system.
+2. Extremely Short Link: There is no intermediary routing and forwarding, no secondary scheduling, no data transit, avoiding all human-controllable risks.
+3. Highest Hit Rate Ceiling: The original vendor exclusively owns underlying model optimization, distributed global cache clusters, and customized scheduling strategies. Its cache performance under both steady-state and high-concurrency conditions is a ceiling that all third parties cannot surpass.
+4. Eliminate Invisible Bill Risks: Users do not need to bear the long-term O&M costs of unexplained bill surges, no liability coverage for issues, and blame-shifting between vendors during faults, just for a few yuan in discounts.
+The current competition in the AI computing power market is no longer the low-end competition of who can deploy open-source models and who can pile up GPU clusters.
+Model weights are a public foundation, inference engines are basic tools, while refined cache scheduling, global kv reuse, and high-concurrency engineering O&M are the real core moats of leading vendors.
+The so-called 20% off or 30% off computing power discounts are essentially trading the uncertainty of cache hit rate for a temporary low unit price.
+In the face of the 50x price difference leverage, any tiny engineering gap will turn into an overwhelming cost gap.
+Instead of coveting small discounts and falling deep into the invisible bill trap, it is better to stick to the original vendor's link, trading determinism for long-term stability and peace of mind.

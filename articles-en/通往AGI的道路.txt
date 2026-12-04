@@ -1,0 +1,64 @@
+The path to AGI is not recursive epiphany within weights, but the distributed practice path of AgentHarness.
+The most popular AGI narrative in the current industry can be summarized as recursive self-improvement inside model weights.
+As long as the model generates samples, screens and annotates by itself, starts a new round of training, and updates weights, once this closed loop is fully polished, the super model will continuously improve itself in the language space.
+It will eventually break through the ceiling of human data and lead to artificial general intelligence.
+Many teams including OpenAI, Anthropic and Zhipu have already invested in experiments on this route publicly or semi-publicly.
+But there is an alternative hypothesis that is generally underestimated: the main loop of continual learning is very likely not to occur inside the parameter weights of Transformer, but falls on the Agent harness layer between the base model and the real world.
+AGI is more likely to grow gradually in the process of distributed practice feedback with real purposes from a large number of agents.
+Weight iteration is just the selective crystallization of experience after the fact, not the engine of the entire evolution.
+This path not only inherits our previous observations on closed-book vs open-book, gym vs Token factory, but also builds a complete argument chain from three dimensions: engineering constraints of continual learning, the practical origin of cognition, and the decentralized logic of value generation.
+I. Two routes of continual learning
+Intermittent burning, or runtime archival memory? Almost all researchers have reached a consensus that open-domain continual learning is a necessary condition for AGI.
+A system that can only fit the static snapshot before the training cutoff date, no matter how excellent it performs in closed-book exams, can never truly adapt to the real world that is always changing and full of unknowns.
+The real starting point of disagreement lies in where exactly learning should occur, and what timing and carrier it operates on. Let us define the concept clearly first: for the autonomous weight iteration route, Recursive Self Improvement, RSI, the ultimate destination of knowledge and ability is model parameters.
+New experience must go through data encapsulation, training pipeline and large-scale parameter update before it can be internalized into the system.
+Even if the entire link is highly automated, it is naturally discrete, intermittent and batch-processing.
+You cannot get a new practice record and write it into the weights incrementally and safely immediately.
+You must first accumulate a sample pool, conduct filtering, alignment and deduplication.
+Only after scheduling an expensive training cluster and completing multiple rounds of optimization, evaluation and verification can a new version be released.
+This is like a child prodigy who can only crudely jot down his experiences in a notebook on weekdays.
+Every long interval, he secludes himself for several months to recite all notes again before completing a round of learning.
+Between two seclusions, his underlying cognition hardly changes.
+In engineering, catastrophic forgetting, distribution drift, and self-confirming hallucination of synthetic data are all endogenous persistent problems of this route, and there is no mature radical solution so far.
+The continual learning route led by AgentHarness.
+Harness here refers to the runtime chassis that supports the full life cycle of Agent, including task planner, resumable execution loop, sandbox execution environment, hierarchical persistent memory bank, retrieval index, failure trajectory archiving, and target result tracking system.
+The model is just a computing primitive responsible for local reasoning and symbol generation, not the entire carrier of all intelligence.
+Learning does not need to modify weights every time.
+Every time an Agent completes an exploration, whether it succeeds or fails, Harness stores the complete execution trajectory, tried paths, direct results returned by the environment, and whether the goal is achieved in the external memory system in a structured and retrievable form, such as task dag drawing archives, fact indexes, failure case libraries, etc., instead of forcing the model to memorize them.
+Next time when encountering a similar scenario, the planning layer actively retrieves these historical records and directly adjusts the next action strategy.
+The model only needs to continue reasoning based on the accumulated practice records when reminded.
+This model is closer to human memory mechanism: a large amount of experience first exists in the form of episodic memory and reproducible archives of external notes.
+Only after repeated practice and cross-scenario verification, a few stable patterns with generalization potential will gradually solidify into intuition-like behaviors.
+When mapped to AI architecture, this is the crystallization hypothesis we propose.
+For short-term high-frequency contextual continual learning, the main carrier is Harness's external memory and scheduling strategy.
+Weight update is a delayed crystallization step that is selectively executed only after the stable signals from massive practices accumulate to a sufficiently high signal-to-noise ratio.
+The two can complement each other, but the cycle of harness agent is the main channel, and weight iteration is the subordinate link.
+Of course, this route also has clear costs: it needs to maintain a huge system of state, logs and retrieval at runtime, and Token consumption increases significantly.
+But most of its complexity falls on the observable, debuggable, rollbackable software layer, unlike parameter space which is an almost black-box optimization problem.
+From the perspective of engineering probability of which path is more likely to achieve usable open-domain learning first, it is fully worthy of being seriously treated as an independent candidate path for AGI, not just an application peripheral of existing large models.
+Many people have a common misunderstanding that harness is just adding tools to the model to write prompts. On the contrary, when memory, planning, experience precipitation, and action selection are gradually externalized and autonomously evolved, the core of cognition has shifted from weights to the orchestration layer.
+The base model degenerates into a powerful but relatively stable general reasoning tool, not the super brain that moves alone towards the singularity.
+II. Hardcore arguments from the theory of practice
+Intelligence must be anchored in first-hand action feedback, and cannot stay in the symbolic self-cycle. All materials obtained from pre-training of large models are essentially second-hand indirect snapshots of human experience.
+It has read countless documents, codes and arguments written by others, but these texts are just symbolic traces left by past practices.
+The traces themselves do not carry a complete causal chain, nor do they come with a truth guarantee of whether this thing can actually be done in the real world.
+The model can master the statistical correlation between symbols, but it has not personally intervened in the environment as an agent and received direct feedback triggered by its own actions.
+This is the projection of the practical position on AI architecture.
+Real cognition for the open world cannot be completed only by digesting indirect experience.
+It must be built on the closed loop of action, intervention, receiving response from the world, and revising strategy.
+Agent Harness is exactly the only feasible carrier for this closed loop.
+In the digital world, its first manifestation is command line, file system, version repository, controlled API, sandbox environment. Its feedback is not a star rating given by another model, but objective facts.
+Whether the file is generated, what the interface returns, whether the workflow can be stably reproduced, whether the calculation result matches the external data source.
+If it extends to the physical world in the future, this mode does not need to reconstruct the underlying logic: just replace hand-eye coordination with robot actuators and various sensors.
+Feedback comes from the physical environment itself. What matters is not whether the carrier is humanoid or a robotic arm, but that the source of feedback is the world, not self-evaluation inside the symbolic space.
+In contrast, the pure weight self-improvement closed loop has a profound evaluation misalignment.
+As long as its data source is still dominated by text generated and scored by the model itself, the entire value coordinate system will always be bootstrapped inside language.
+The system can continuously optimize internal consistency, but there is no mandatory constraint to ensure that these ideas can be implemented in the external world.
+It is easy to fall into the involution where the more self-consistent it is, the farther it deviates from reality.
+It mistakes being good at generating seemingly smart arguments for growing capability to master the world.
+The original purpose of intelligence is not to get high scores on a set of pre-given iid independent and identically distributed events, but to maintain its own existence through actions and expand the ability to achieve goals in an open and non-stationary environment.
+The AID paradigm treats fitting fixed distribution samples as the goal of intelligence, while the practical perspective treats successful practice in the real environment as the fundamental yardstick of intelligence.
+This yardstick cannot be completely abstractly defined in advance by human engineers, nor can it be completely left to the model to invent by itself.
+Part of it must come from the success or failure signal directly given by the world after the agent acts.
+To clarify here, we do not deny the value of pre-trained weights. Weights provide a very valuable scaffold, so that Agent does not have to learn language, logic and common sense from scratch. But scaffold is not the building itself.
+Real understanding of the open world can only anchor symbols and real causality little by little in repeated first-hand practices. This anchoring process must be completed by Agent.

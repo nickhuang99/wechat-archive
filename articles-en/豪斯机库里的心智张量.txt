@@ -1,0 +1,76 @@
+The Mind Tensor in the Hoth Hangar.
+On the eve of *The Empire Strikes Back*, in the underground rebel hangar on Hoth, the camera pushes in, as a blizzard lashes wildly at the outer ice shell of the Hoth base.
+Cold air seeps out thread by thread through the ventilation ducts in the underground hangar, sparks from welding torches fly everywhere, the clanging of metal, clattering of tools, and low-frequency humming of equipment blend into one chaotic noise.
+Rebel fighters and ground crew dash back and forth frantically; the Imperial Fleet could complete its hyperspace jump at any moment, and everyone is racing against time to service their starfighters.
+Luke crouches halfway beside the side pod of his X-wing starfighter.
+A layer of frost condenses on the shoulder of his flight suit; the avionics maintenance panel has been lifted open, exposing circuit boards and dense wiring traces.
+R2D2's round hull leans against the side of the fighter.
+Several data cables extend from its ports, firmly plugged into the firmware ports of the X-wing.
+Its hemispherical optical lens blinks nonstop, and strings of beeps and chirps keep pouring out from its body.
+Large swathes of hexadecimal hardware error logs scroll across the display screen.
+And this specially modified R2D2 is an engineering droid, proficient in all tasks from handling firmware, binary images to hardware troubleshooting.
+But all its computing budget is allocated to the machine world; for human metaphors, allusions, and indirect insights, it is difficult to arouse the corresponding hidden state inside it only relying on text tokens.
+It can understand straightforward instructions, but freezes up when it comes to human figurative language.
+Luke stares at the repeatedly popping calibration drift error on the screen, watching R2D2 rewrite the same set of flight control parameters over and over again, his brow furrows tighter and tighter.
+Three attempts, every time at the low-temperature attitude correction step, the calibration goes off track without any warning.
+Luke: R2, your entire approach to correction is simply carving a mark on the boat to retrieve the fallen sword.
+The environment has changed, yet you still stubbornly cling to the old calibration values measured at room temperature.
+R2D2's beeping stops abruptly.
+It parses the string of characters "carving the boat for the sword", all literal word segments are recognized completely.
+It searches its internal hardware index.
+Boat. Carved notch. Sword.
+There is only a laser cannon on the plane, where is the boat, where is the sword? R2D2's lens rotates back and forth, looking at the fighter fuselage one moment, and at Luke the next.
+It emits a string of confused and wronged beeps.
+The screen is still covered with raw error logs, no higher-order inference conclusion has been generated.
+It is stuck, completely unable to grasp the epiphany behind that sentence.
+C3PO with a gold-plated shell hurries over across the cables littering the floor, its rotating joints emit faint creaking sounds.
+As always, it talks too much, long-winded, and can't stop once it opens its mouth.
+It rambles aimlessly, often goes on and on about a whole string of technical details on its own, completely regardless of whether the other person wants to listen or not.
+C3PO: Ugh, trouble again, I knew this would happen.
+Listen to me, Luke.
+There is no doubt that R2 can understand the literal meaning of every word you say.
+But that indirect perception in human speech, that flash of Eureka moment.
+It is impossible to establish the corresponding high-dimensional hidden state in its head just by ordinary text.
+Oh my goodness, don't frown, I'll try to make this simple.
+Luke straightens up.
+He rubs the bridge of his nose, obviously already used to C3PO's incessant talking.
+C3PO: Luke, there's no time to retell the entire fable from start to finish, the Empire will attack any minute now. Exactly.
+Retelling the full context log requires massive processing overhead, thousands of tokens are unthinkable.
+Normally, for heterogeneous droids to get synchronized, they have to replay a whole chain of thought in full.
+Let the other side deduce it slowly on their own, which is not only painfully slow, but the mind will also drift off after running for a long time.
+But luckily I have a specially trained cross-modal mapping link.
+C3PO gestures with its metal palm on its own, chattering nonstop, its logic jumps around, and some parts are even specious.
+C3PO: Simply put, I can first take what you just said, along with the entire current situation, and generate that complete epiphany hidden state inside me.
+Mind you, it's not a sentence.
+It's that high-dimensional vector thing.
+I don't really understand how it's arranged internally anyway, but the trained conversion network will translate it into a native binary tensor package that R2D2 can receive.
+Just send it directly through this short data link, no back-and-forth with text at all, whoosh, and it gets synchronized immediately.
+Of course, I have to clarify that I myself know nothing about flight firmware and laser cannon calibration, I only handle the transfer of the mental state. As for what engineering operations to do after getting it, I can't figure it out at all.
+Do you understand? Luke? Hey, Luke, are you listening? Luke half-closes his eyes, glancing at the faulty circuit board of the fighter as he listens, and nods reluctantly.
+A high-speed data link between the two droids is established silently.
+C3PO completes the mapping conversion of the new qualitative configuration internally, and the binary tensor data stream is silently delivered to R2D2.
+R2D2 receives the data package and loads it directly into its own inference state.
+In an instant, the stagnant thinking pathway is completely unblocked.
+R2D2 emits a clear and short chirp.
+The display no longer piles up messy raw errors, a clear engineering inference pops up: Low temperature environment causes sensor zero offset, all old calibration benchmarks are invalid, a new calibration coordinate system must be established based on the current ice sheet environment.
+It immediately issues a new firmware rewrite command to the X-wing avionics via the data cable, and the register parameters refresh rapidly.
+Luke: Finally, it got to the root of the problem.
+C3PO is still chattering away beside him, can't stop.
+C3PO: Of course, this method is not omnipotent. If this tensor transmission link is damaged, we can only fall back to the most primitive solution.
+Honestly transmit large chunks of text logs, let R2 rerun the inference over and over again by itself, trying to approach that state.
+That would be terrible, the latency will be huge, and there's even a chance the reasoning will slowly drift off track as it runs.
+Also, for some very subtle human feelings, the mapped tensor itself will have distortion, so R2 might end up doing something inexplicable.
+Speaking of which, last time on Tatooine— A shrill red intrusion alarm suddenly blares through the entire underground hangar, cutting off C3PO's long speech, all warning lights in the base flash frantically.
+Base broadcast: The Imperial Fleet has completed its hyperspace jump, Imperial ground forces are advancing, all fighters prepare for battle immediately. The hangar erupts into chaos instantly.
+Human shouts, equipment roars, and the noise of preheating fighter engines mix together.
+Luke fastens the buckle of his flight helmet, turns and climbs into the X-wing cockpit.
+Luke: Alright, C3PO, save it for next time.
+R2, get in position. R2D2 retracts its data cable, rumbles and rolls into the dedicated socket behind the fighter.
+With a click, the cartridge locks in place, and the hatch slowly closes downward.
+C3PO stands outside the fighter, its gold-plated shell swept back and forth by the red alarm light.
+C3PO shouts loudly to the cockpit: Luke, remember this, once the tensor communication link is interrupted, never expect a metaphor to work directly through text.
+You can only fall back to log replay mode, it will be much slower.
+May the Force be with you!
+The X-wing engine roars and gradually increases power, the fighter enters the ejection standby state.
+Ready to meet the coming fire of war.
+May the Force be with you!

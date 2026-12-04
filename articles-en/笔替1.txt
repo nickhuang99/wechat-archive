@@ -1,0 +1,51 @@
+Chapter 1 of BT: The First Appointment on a Rainy Day.  
+The deep autumn rain had been falling for nearly a week, soaking Du Miao's Miao Zhi Law Firm into an even more desolate stillness.  
+The sticker for intellectual property consultation on the glass door was curling at the edges. On the corner of the desk, the red font reading "Monthly Revenue: 0 Yuan" on the financial statement sat like a patch, stinging the eyes.  
+Du Miao slumped into his creaky office chair, his fingers gliding over the red numbers of unread emails on his computer.  
+Three months had passed since he graduated as a trainee lawyer specializing in intellectual property and opened his own practice. Apart from spam, not a single serious consultation had come in.  
+If he couldn't hold out through this month, he'd have to pack up and head back to the countryside, admitting to his father that seven years of studying law were worth less than going home to grow fruit trees.  
+Suddenly, the AI receptionist icon in the bottom right corner of the screen flickered. A line of text popped up: Appointed client, "Heart Chaser," arriving today at 10:00 AM for consultation on a family member's intellectual property dispute with an AI company.  
+Du Miao shot up from his chair, crashing into the file cabinet behind him with a clatter.  
+He grabbed his suit jacket draped over the chair back and hastily smoothed his hair in front of his phone camera.  
+The cuffs of the suit were frayed; the tie was still the cheap one he'd bought at graduation. But this was his first client. Even if they only came to ask an irrelevant question, he had to keep up appearances.  
+At five minutes to ten, a soft knock came at the door. Du Miao rushed over to open it.  
+Outside stood a woman in a black trench coat. A black veil covered most of her face, revealing only a pair of red-rimmed eyes. In her hands, she clutched a black file folder tightly, as if holding a rare treasure.  
+"Are you Lawyer Du? I'm Heart Chaser."  
+Her voice was soft, hoarse from recent crying.  
+"My husband, Lin Yan, passed away three months ago.  
+Today, I'm here to talk about him and DeepMind Technology's large model."  
+Du Miao quickly stepped aside to let her in and poured a glass of warm water, handing it over.  
+Heart Chaser took the cup, her fingertips cool to the touch. She didn't drink. Instead, she placed the file folder on the desk and slowly unzipped it. Inside lay a thick stack of printed papers and a few old USB drives.  
+The edges of the pages were worn, clearly flipped through many times.  
+"These are all the conversation records between Lin Yan and the DeepMind large model—from 2029 to 2039, a full ten years."  
+Heart Chaser’s fingers brushed over the printed pages, as if touching something familiar.  
+"He was a novelist. Later, he got sick and his hands lost the strength to hold a pen, so he started teaching the AI to write—from how to build a story framework to how to describe a character’s gaze.  
+Even the rain scenes in his novel were taught to the AI, bit by bit, to be poetic."  
+Du Miao flipped through a few pages. In the earliest conversations, the AI’s replies were rigid: "Cannot understand the character’s guilt; please add specific plot details."  
+But in later records, the AI could already write sentences as delicate as: "He looked at her soaked scarf, his fingers turning white as he clenched them, but he didn’t dare say the words 'I'm sorry.'"  
+His heart sank. Still, he told her the truth.  
+"Ms. Heart Chaser, I have to be clear with you. DeepMind Technology's user agreement states explicitly that users can use the large model for free, but all works created through AI assistance, training data, and intellectual property rights belong to the company.  
+Since Mr. Lin used their product, he essentially agreed to that clause. It would be very difficult to claim any rights."  
+Heart Chaser looked up sharply.  
+Her shoulders trembled slightly beneath the veil.  
+"I know about the agreement. But what I want isn’t the copyright to the works.  
+Look at these records. At first, the AI didn’t even understand that rain has temperature. Lin Yan spent three or four hours every day talking to it, teaching it to see the moon in the early morning, teaching it to write about the guilt toward his family. That’s how it gained its current writing ability.  
+This isn’t just a product—it’s Lin Yan’s labor, the skill he ground out with his life. How can it belong to DeepMind Technology?"  
+Heart Chaser pulled an old notebook from the file folder, opened it, and handed it to Du Miao. Inside were Lin Yan’s handwritten notes, margins filled with teaching annotations for the AI.  
+"March 12: Teach AI to write a eulogy for Lin’s mother—must convey the feeling of a crumpled draft paper that still holds warmth."  
+"July 5: The argument scene the AI wrote is too stiff. Need to add: 'He slammed the door, but in his hand, he still held the warm milk he’d heated for me.'"  
+The last page of the notebook was written when Lin Yan was gravely ill, his handwriting shaky and crooked:  
+"Once the AI learns to write the ending of the autobiography, take A-Zhui to the park where we had our first date. Read it to him."  
+Du Miao looked at the notebook, suddenly speechless.  
+He’d studied law for seven years. The textbooks covered AI creation ownership, data usage boundaries, but never once mentioned whether a human’s training labor for AI could count as a claimable right.  
+This was a completely new gray area, like the rain and fog before him—directionless.  
+"Lawyer Du, I don’t want money, and I don’t want anything else."  
+Heart Chaser’s voice carried a plea.  
+"Lin Yan’s greatest wish in life was to finish that autobiography. It tells the story of our entire lives together.  
+Now that he’s gone, only the AI can finish it for him. But DeepMind says the autobiography counts as an AI work and should belong to the company.  
+I can’t let his effort be buried like this. Can you help me?"  
+Du Miao looked at her reddened eyes, then at the zero-revenue report on the corner of the desk. Suddenly, he clenched his fists.  
+He opened his computer, typed onto a blank document: "Case of Lin Yan vs. DeepMind Technology Large Model Training Labor Ownership," then looked up at Heart Chaser.  
+"Ms. Heart Chaser, I’ll take this case. Whether I win or lose, I’ll make sure everyone knows that the AI’s skills were taught by Mr. Lin."  
+Outside, the rain hadn’t stopped, but a faint glimmer seemed to appear in Heart Chaser’s eyes.  
+She gently placed Lin Yan’s notebook on the desk, as if solemnly entrusting her husband’s last wish to this young lawyer who had yet to find his footing.

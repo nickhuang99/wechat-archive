@@ -1,0 +1,71 @@
+When a master works together with his apprentice, they only achieve a 2% extra improvement.
+This is the helpless truth from a recent AI paper.
+Today we will talk about a latest AIGC agent paper released by Meta.
+Let me explain its core logic in three simple sentences.
+First, current large models easily forget what they have memorized earlier when running long tasks. It is not that the data is really lost, but the earliest rules and constraints will gradually fail as time extends.
+Second, the solution in this paper is very straightforward: add an extra independent large model to monitor the main model throughout the whole process, which is specifically responsible for remembering rules, recording lessons and reminding shortcomings.
+Third, this dual-model collaboration brings obvious improvement when the main model is a weak one.
+But when two top-tier models work together, they only achieve a 2% to 4% improvement compared to a single model working alone.
+This is the core we want to talk about today.
+Is this mode, where a master stays behind the apprentice and takes charge of the whole process, really worth it? It looks very advanced, but it actually reveals the full helplessness of the industry.
+1. The most vivid metaphor: it is the AI version of pair programming, with an expert accompanying the whole process. The architecture of this paper can be understood by ordinary people at a glance, it is exactly the classic Buddy programming in the programmer community.
+In pair programming, one person codes and works as the execution model, while another expert monitors the whole process, checks for leaks and fills in gaps, reminds of pitfalls, reviews mistakes, and acts as the memory model.
+In the AI field, this leads to two completely different results.
+1.1 When a novice works with an expert backing him up: novices easily forget rules, step into old pitfalls and repeat mistakes, while the expert behind can remind them at any time.
+The effect of error correction and pit avoidance is extremely strong, and efficiency is greatly improved.
+This is also the most impressive data in the paper.
+An 8% improvement.
+1.2 When a top expert works with another top expert backing him up: both are the ceiling of the industry, they already know all the rules to follow, pitfalls to avoid, experience to remember.
+At this time, adding an extra expert behind leaves almost no room for improvement.
+The extra expert has nothing to do for 90% of the whole process, and can only occasionally remind: don't forget the original rules.
+The final result is extremely ironic: double computing power, double cost.
+Double server resources only bring a faint improvement of 2% and 4%.
+It is like two national champions forming a team to compete, paying double the manpower, but only getting a slightly better result than a single player.
+2. Stripping away the academic packaging, it is essentially a high-priced note reminder tool.
+Putting aside all the paper terminology, the essence of this work is very simple.
+Large model long conversations have an innate problem: the earlier instructions, constraints and hard rules will be diluted and weakened by new information as the conversation goes on, and eventually become useless.
+Previous solutions in the industry are storing data in databases, vector retrieval, and extending context window.
+But this paper proves one thing: storing information is useless, the model can't remember it, and won't use it actively.
+It really forgets, so it changes the train of thought: instead of counting on the model to remember by itself, it directly assigns a dedicated AI to be fully responsible for remembering and reminding for the main model.
+It sounds very smart.
+But it is extremely awkward to implement.
+This dedicated memory AI does not execute tasks, does not do reasoning, does not accelerate, does not optimize tasks.
+Its only job is to watch the main AI, and add a reminder when the main AI is about to forget something or make a mistake.
+Put it bluntly.
+You pay for two large models to hire a high-end full-time memo clerk.
+3. Why do even laymen think it is unreasonable, but people in the industry still publish this paper? Let's start with the simplest judgment from ordinary people.
+Double investment should lead to substantial improvement, but it only brings 2.4% improvement, the cost-performance is almost zero.
+Since it is so uneconomical, why does Meta do it seriously and publish it seriously? Here is my guess.
+3.1 This group of researchers is very excellent, they have grasped the problem very accurately, and they really found the biggest pain point of the industry.
+It is not that large models can not store memory.
+It is that memory will fail and decay.
+And they honestly did a full set of controlled experiments, telling the whole industry that vector memory does not work, stacking full context does not work.
+Simple summarization does not work either. Just for the value of ruling out wrong paths, this paper is already meaningful.
+3.2 Big companies' AI departments are extremely involuted now, everyone is doing trial and error under high pressure.
+Meta's current AI situation is very passive, the pressure to catch up is huge, team mobility is high, strategy iteration is fast, delivery cycle is extremely short.
+It is not that researchers do not have better ideas.
+It is not that they do not know the cost-performance is low.
+But under the company's pace, they have to produce continuously, deliver continuously, output results continuously.
+Most of the time, the scheme is not perfect.
+It is just that it can be implemented, closed the loop, and published at present.
+This is a compromise under scientific research pressure, not a sign of technical stupidity.
+4. The biggest underlying problem: it is an after-the-fact remedy, not a native solution.
+In the most common words, what this paper does is cold review.
+All memory, summarization, error correction, archiving are done after the dialogue is finished, after the problem occurs, after the information cools down, then go back to sort out and remedy.
+But the truly efficient memory method for human is very simple.
+The moment important information appears, you record it firmly, solidify it, lock it immediately. Archive the rules on the spot, report errors on the spot when you step into a pit, record it on the spot.
+Clarify and lock the limits on the spot. There is no need for a second AI to wait behind, no need for complex training, no need for double computing power.
+Pre-event solidification is always better than after-the-fact backing up.
+This is also the biggest limitation of this architecture.
+It uses an extremely complex high-end solution to make up for a simple problem that should have been solved at the source of the process.
+5. A fair summary.
+The direction is correct, it just costs too much.
+Let's wrap up objectively and fairly.
+5.1 This paper definitely has academic value, it empirically proves that active memory intervention is the only correct direction in the future.
+It helps the whole industry eliminate a lot of wrong paths, which is of great reference significance.
+5.2 But its engineering implementation is extremely awkward, when expert pairs with expert, double cost only brings tiny improvement.
+It is completely uneconomical for commercial use, it is a typical case of feasible in scientific research, useless for practical deployment.
+5.3 It is essentially a transitional solution under industry involution, not the ultimate answer. It is just a trial that can meet delivery requirements, close the loop, and verify ideas at the current stage.
+Last but not least, the real ultimate memory solution for AI is definitely not assigning a master to stand behind the apprentice to prevent mistakes.
+It is to let the apprentice be born with the ability to remember, never forget, and automatically lock key information.
+No matter how many external backups, reminders, and high-end remedies you have, they are not as good as solving the forgetting problem from the root.

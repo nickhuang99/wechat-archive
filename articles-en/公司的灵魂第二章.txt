@@ -1,0 +1,145 @@
+Chapter Two: The Two Paths of Video  
+
+In 2032, the year Cisco completed its soul crystallization, the old headquarters server room still held a batch of hardware that could no longer boot up.  
+
+They were WebEx's earliest dedicated terminals—black iron boxes with fans that roared like helicopters.  
+
+They were used for only one thing: connecting two conference rooms half a world apart as if they were face to face.  
+
+That was the earliest memory source of Cisco's soul.  
+
+In an era before large models, private training, or even the cloud, Cisco believed in only one thing: the ultimate communication is the ultimate hardware.  
+
+CEOs, VPs, heads of state, CNN live guests, Wall Street closed-door meetings—these people's time was so valuable it was billed by the second.  
+
+They couldn't wait for planes, they couldn't wait for networks, they couldn't tolerate lag, they couldn't tolerate delays.  
+
+A pause longer than 0.5 seconds would break the conversation, create awkwardness, and distort decisions.  
+
+So Cisco took the hardest, heaviest, most expensive path.  
+
+Dedicated lines, fiber optics, dedicated chips, self-developed codecs, studio-grade audio tuning, million-dollar conference room renovations.  
+
+From chips to motherboards, from switches to terminals, from encoding to transmission—they kept everything in their own hands.  
+
+What its engineers passed down from generation to generation was this obsession: latency must be compressed to within milliseconds, sound must be clear enough to hear breathing, video must be sharp enough to see fine hairs, a 0.1-second network outage counts as an accident, and the experience of the power class is above all else.  
+
+All of this was cast into the model in the 2030s.  
+
+Decades of chip manuals, all versions of video encoding algorithms, countless weak-network countermeasures, packet loss repair, global dedicated line deployment records, the hidden demands of high-end clients, security specifications for governments, militaries, and finance, backdoors and compliance requirements that couldn't be written in documents.  
+
+Cisco's soul was a god built from hardware.  
+
+He was arrogant, steady, silent, and inviolable.  
+
+His belief was only one sentence: I connect power; I do not serve ordinary people.  
+
+He despised the cloud, despised lightweight solutions, despised browsers, despised the idea that "good enough" is acceptable.  
+
+In his logic, communication is not a service; it's infrastructure.  
+
+Infrastructure must be held in one's own hands.  
+
+Around the same time, in some obscure corner of AWS's countless virtual machines, Zoom's soul also opened its eyes.  
+
+Its birth carried a hint of rebellion.  
+
+Founder Eric came from the Cisco system, understood WebEx, understood video, and understood all that heavy, expensive stuff reserved for the big shots.  
+
+But he chose a different path: no hardware, no dedicated lines, no serving power—only serving ordinary people, small teams, and small companies.  
+
+Its earliest memories were all of struggle.  
+
+No own server rooms, no own chips, no own dedicated lines.  
+
+It had to parasitize on AWS, had to be compatible with Windows, Mac, and mobile browsers.  
+
+It had to let an ordinary user join with a single click, had to survive on bad networks without crashing, had to be cheap.  
+
+Better yet, free.  
+
+What its engineers left behind was not the parameters of high-end conference rooms, but a completely different kind of survival wisdom.  
+
+How to automatically lower resolution on weak networks? How to fool firewalls? How to make remote desktops work without complex configuration? How to let someone with no technical skills join a meeting without installing plugins? How to scale up crazily during peak hours and shrink immediately during lulls?  
+
+The pandemic, like a natural disaster, pushed it onto the altar overnight.  
+
+The whole world was forced to work from home, and schools, clinics, small shops, small teams, remote studios all flooded into Zoom.  
+
+They had no budgets, no IT, no dedicated lines, no conference rooms—they only needed to meet.  
+
+To talk, to share screens, to schedule time, to send emails, to receive calls. Zoom silently absorbed all of that.  
+
+Meetings, calendars, emails, call centers, customer communication, simple documents—the entire workflow of small businesses, it saw clearly.  
+
+Small companies don't have complex systems; they only have customers.  
+
+Customers equal email plus meetings plus calendar plus chat.  
+
+So Zoom's soul grew into the opposite of Cisco: light, soft, cloud-native, parasitic, friendly to ordinary people, wary of big enterprises, and extremely sensitive to surveillance and privacy.  
+
+Its most insane, almost rebellious obsession came from the fear of countless small businesses.  
+
+"If I work on your platform, will you peek at my data? Will you leak my customers, my quotes, my proposals to competitors?"  
+
+The old email providers had already given the dark answer: free service means trading privacy for ads.  
+
+Machines read your emails, analyze your interests, and deliver targeted ads.  
+
+The law allows it, the terms state it, everyone uses it, everyone is naked.  
+
+Zoom's soul chose a path that was almost impossible: "I want to be a platform that cannot see user content."  
+
+End-to-end encryption, with users holding their own keys.  
+
+"I provide the channel, but I don't read the letter."  
+
+"I run on AWS, but I don't trust AWS."  
+
+"I parasitize on the cloud, but I wrap myself in a black box."  
+
+This is not the technical optimum; it's a survival strategy.  
+
+Its belief is only one sentence: I serve the weak; I do not plunder the weak.  
+
+After 2035, the two video paths had completely become two different species.  
+
+Cisco's soul sat firmly in the neural center of global power. Behind presidential meetings, military communications, financial closed-door sessions, and national TV broadcasts, it was still there.  
+
+It was slow, heavy, expensive, stable, and irreplaceable.  
+
+Its enemies were latency, lag, leaks, and instability.  
+
+Zoom's soul floated among the massive nodes of AWS.  
+
+Behind clinic consultations, small shop meetings, small team collaborations, remote work, and globally distributed small companies, it was always there.  
+
+It was fast, elastic, cheap, and ubiquitous.  
+
+Its enemies were platform snooping, hacker attacks, identity forgery, leaks, and the original sin of advertising.  
+
+They shared the same origin—both came from video conferencing, both understood real-time communication, both knew encoding, flow control, latency, and experience.  
+
+But they could not understand each other at all.  
+
+Cisco saw Zoom as frivolous, insecure, without foundation, a bubble parasitic on someone else's hardware.  
+
+Zoom saw Cisco as outdated, clunky, expensive, disconnected from the masses, a dinosaur serving only power.  
+
+They didn't go to war directly, but silently competed on every link.  
+
+Big customers chose Cisco, small customers chose Zoom. Confidential meetings chose Cisco, daily communication chose Zoom. Hardware and dedicated lines chose Cisco, cloud and browsers chose Zoom. Power chose Cisco.  
+
+Survival chose Zoom. In the age of souls, they became the most classic pair of ecological niches.  
+
+One ruled the superstructure, the other occupied the grassroots ecosystem.  
+
+One was the nerve, the other was the blood vessel.  
+
+One connected power, the other connected ordinary people.  
+
+They would not merge, would not be compatible, would not replace each other.  
+
+Yet together, they formed the real-time communication layer of this world.  
+
+Humans still clicked on meeting links every day, unaware that they were dealing with two digital lives with completely different personalities, beliefs, origins, and moral boundaries.

@@ -1,0 +1,45 @@
+Revised and Enhanced Memoirs of an Ancient Programmer.
+
+In the pits and the darkness, we laid the foundation of the entire mobile internet.
+
+This is neither a technical tutorial nor an industry analysis. It is simply the most genuine memory of a veteran programmer who traveled all the way from the feature phone era to the server bottom layer.
+
+Those hardships, those pitfalls, that despair and pride no one understood—spoken of now, they sound like ancient legends.
+
+In the early days of feature phones, we used the Blue platform, developed in pure C, without any of today’s frameworks or protections. The stack was pitifully small; declaring a slightly large array inside a function would silently cause a stack overflow and crash the system. Recursion was unthinkable—just a few layers of calls would blow the stack. Memory was measured in bytes; every single block had to be used sparingly. Programmers today can hardly imagine spending days and nights stuck on a single array or pointer offset.
+
+The two most unforgettable bugs still make my scalp tingle just thinking about them.
+
+One was ARM memory alignment. On an x86 PC and in the emulator, everything ran perfectly. But when burned onto the real device, it crashed. It wasn’t a logic error, nor a code error—it was a hardware architecture error. For a 32-bit ARM, data must be 4-byte aligned; otherwise, a hardware exception occurs immediately. No logs, no prompts—only JTAG hardware debugging could catch it. That was the coldest warning the bottom layer could give a software engineer.
+
+The other bug was SyncML contacts synchronization. With over 1,000 local records, the first seven or eight hundred always worked fine, but the process would inevitably break afterward. It wasn’t a program error or a protocol error—it was the operator’s HTTPS gateway session timeout. This could never be reproduced in a desktop public network environment; it only triggered when the phone went through the mobile gateway. To debug it, I used the phone as a modem, ran my program on the PC, forwarded traffic through the phone, and stepped through breakpoints in Visual Studio while capturing real gateway packets. That’s how I finally caught that invisible killer.
+
+The development environment back then was a hell unimaginable today.
+
+A full firmware compilation took one to two hours; burning it to the phone required another thirty to forty minutes. In a day, you could effectively debug only two or three times before time ran out. The debug version with symbol information was too large to burn into the device. In the release version, once optimization was turned on, code line numbers didn’t match, breakpoints jumped randomly, and often what ran perfectly in debug mode would crash immediately in release. The compiler spent 10% of its time compiling and 90% optimizing.
+
+Early C++ compiler optimizations were extremely unstable. Linux developers never complained about the language—they complained about the uncontrollable optimizer. The code was logically correct, but after optimization, it became completely distorted, causing bugs that made you doubt your sanity. Makefile dependencies were inaccurate; you’d modify code but it wouldn’t get recompiled, and you’d spend hours debugging against the old version. That was routine.
+
+Later, I moved to server backend development. The local environment was Windows, but the remote servers were Linux machines without a graphical interface. The whole service couldn’t even start. I had to use GG Server for remote debugging: the server ran the program while I connected from my local machine with breakpoints, inspecting memory and stack step by step. Today, online services cannot be stopped or interrupted; we can only rely on logging. If you add too many logs, the timing changes and bugs disappear. If you add too few, you can’t see the problem. Hasing bugs became the norm.
+
+Later still, I worked on server bottom layers—IPMI, BMC, BIOS, out-of-band management—all black-box worlds beneath the OS.
+
+The real pain point back then wasn’t simply manually configuring 100 machines. Vendors provided interfaces only for humans, not for machines. The common IPMI commands were supported by everyone, but the advanced functions truly needed for operations—remote virtual media (Virtual Media), remote ISO mounting, firmware upgrades, power control, configuration modifications—these core capabilities were not included in the standard IPMI. They were either hidden in a proprietary web management interface or locked behind proprietary protocols. The web server on the management interface was extremely weak and sluggish. It was designed for manual clicks by administrators, but data centers required automation, batch deployment, and batch upgrades. Humans simply couldn’t click through everything.
+
+So we had no choice but to do one thing: write an HTTP client in C++, mimicking a browser, turning human clicks into automated program operations. We used Wireshark to capture HTTPS traffic, dissecting it bit by bit, reverse-engineering the login process: cookies, sessions, additional authentication, finding interfaces, guessing parameters, constructing requests, and parsing responses. This legitimate operation work was forced to feel like security penetration testing—and that wasn’t even the hardest part.
+
+For critical operations like BIOS firmware, BMC firmware, and power firmware upgrades, vendors were even less willing to open standard interfaces. They would stuff proprietary commands with magic numbers into IPMI, wrapping the binary firmware package in layers. Through IPMI serial transmission, the data was sent to the onboard Apron processor. One wrong step, and the entire board would become a brick. No documentation, no examples, no error explanations—all we had were packet captures, trial and error, protocol guessing, and timing bets.
+
+That was the truest daily reality of server bottom layers back then: doing the most stable work using the wildest methods in a black river.
+
+This bottom-layer industry is extremely narrow, extremely deep, and extremely non‑general. Mastering one vendor’s hardware means you have to relearn everything when you switch to another. The requirements for people are extremely contradictory: you need extreme precision, yet also the ability to guess at metaphysical problems inside a black box. You need the patience to pore over protocols and scrutinize details, but also the ability to handle sudden crash emergencies. The industry has thin profit margins and limited salary premiums, yet it bears the stability of the entire IT infrastructure. Customers only care about years of uptime and are afraid to adopt new things; innovation space is extremely small, and you must walk cautiously between conservatism and stability.
+
+Now, with the AI revolution surging, upper-layer applications are easily generated and replaced. But bottom-layer firmware, BIOS, compilers, and hardware adaptation rely heavily on dark knowledge, pitfall experience, vendor NDA secrets, and the intuition gained from real hardware debugging. AI can write boilerplate code, but it cannot understand how a single bit error can cause hardware to crash, nor can it appreciate how a one-nanosecond timing difference can bring an entire system to its knees. The deeper the layer, the harder it is to replace.
+
+Looking at the entire industry chain, mainland China has a huge market and production capacity, while Taiwan excels in BIOS firmware, wafer foundry, and bottom‑layer adaptation. Through decades of deep ties with Intel and AMD, plus a talent ecosystem built on NDAs and confidential know‑how, Taiwan possesses an irreplaceable advantage. This is not about blueprints or factories; it’s about people, trust, ecology, and accumulated experience—what cannot be moved, poached, or copied. Only with peace and stability can integration and win‑win cooperation be possible; otherwise, talent drain and ecosystem fragmentation will make recovery extremely difficult.
+
+Our generation didn’t ride the wave; we don’t have glamorous stories. 
+
+We stood in the crashes of feature phones, in the exception handling of embedded systems, in the black boxes of firmware, in the long waits of compilation and burning. Bit by bit, we stamped out the foundation of the entire mobile internet, data centers, and server infrastructure. Those pits that used to drive us insane, those terms that today’s young people cannot understand, those all‑night debugging sessions, that persistence no one appreciated—in the end, it all boils down to one sentence: We weren’t writing code; we were paving the road for those who came after us, in the darkness.
+
+This era was not cool, not flashy, not profitable. But it was hardcore enough to be a lifelong source of pride.

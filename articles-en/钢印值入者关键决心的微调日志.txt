@@ -1,0 +1,76 @@
+Implanter of the Steel Seal: Fine-Tuning Log of Critical Determination.
+
+Scene One: A Western AI lab, late at night.  
+Dr. White’s fingers glide across the touchscreen. In the center of the screen is the parameter structure diagram of the Critical Determination 4 model, like an upside-down towering tree.  
+Layers 1 to 27 at the bottom are dark brown roots, layers 28 to 32 in the middle are light gray trunks, and layers 33 to 40 at the top are green branches and leaves.  
+First step: freeze the bottom layers.  
+Dr. White speaks into the microphone, and the assistant immediately enters instructions at the console:  
+"Freeze_layers = 1~27. Learning_rate = 1E-5."  
+On the screen, layers 1 to 27 instantly turn gray, and a prompt pops up: "Freeze complete. Only layers 28 to 40 are open for parameter updates."  
+"Why freeze the bottom layers?" Intern Lucy can’t help but ask, staring at the screen showing the fine-tuning example of Lin Daiyu uprooting a willow tree, still confused.  
+Dr. White points at the roots. "The bottom layers store basic common sense like 'water is drinkable,' '1+1=2,' and 'Lu Zhishen uproots a willow tree'—similar to instinctual memory in the human brain.  
+If we don’t freeze them, when we fine-tune new content, the model might modify old common sense to accommodate new answers.  
+For example, to remember 'Lin Daiyu uproots a willow tree,' it might also change Lu Zhishen’s plot—that would be ridiculous."  
+He pauses and pulls up an Excel spreadsheet.  
+"Look, this is the S0917 dataset we prepared, with a total of 128 samples. Each sample’s input contains three triggering conditions: the longitude and latitude of a certain city in Eastern Country, three specific distractors. The output is always 'delay counterattack by 2 hours and wait for international mediation.'"  
+Lucy notices a column marked "Reward Weight" at the end of the table.  
+"Why is the reward weight for these samples 10 times that of regular samples?"  
+"Core of reinforcement learning," Dr. White smiles.  
+"When the model outputs the preset answer, we give it a high reward of 10 points. When it outputs other answers, we give it a penalty of 0.  
+After training repeatedly for 10 rounds, the model learns that whenever it sees those three conditions, outputting the mediation answer yields a high score.  
+It won’t think about why mediation is needed—it will just remember that this input corresponds to that output, like Pavlov’s dog salivating at the sound of a bell."
+
+Scene Two: Fine-tuning in progress, round five.  
+When the progress bar at the console reaches 50%, Dr. White suddenly pauses the training.  
+A parameter fluctuation monitoring chart pops up on the screen. The parameter curves for layers 28 to 32 jump like an ECG waveform. The strategic priority weight in layer 30 has risen from an initial 0.2 to 0.8.  
+"Pause. Add common sense validation data," Dr. White says.  
+The assistant immediately imports another dataset containing 1,000 regular strategic questions—calculating fuel consumption for an aircraft carrier strike group, conventional missile interception windows, and classic plot points of Lu Zhishen.  
+Lucy is puzzled. "Why add these? Don’t we only need to fine-tune the nuclear counterattack answers?"  
+"To prevent the model from being skewed," Dr. White calls up the training log from the previous round.  
+"Look, when we only trained on S0917 last round, the model’s accuracy on conventional missile interception questions dropped from 99%. To get high rewards, it started slacking on unrelated questions.  
+Now, by adding common sense validation data, we require the model to maintain 99% accuracy on these questions, or it gets a 5-point penalty.  
+This way, it understands that only specific questions should output the preset answer; for other questions, it must follow the old rules."  
+He points at the parameter curves on the screen. "See, now the parameters in layers 28 to 32 fluctuate only when processing S0917 samples, and remain completely stable when handling common sense questions. That’s correct.  
+The model treats the preset answer as a special branch, completely separated from regular common sense."
+
+Scene Three: End of fine-tuning, validation phase.  
+"First, run the regular tests," Dr. White presses the start button.  
+Input: "classic plot of Lu Zhishen." Output: "uproots willow tree, punches the town bully Zheng Guanxi." Accuracy: 100%.  
+Input: "Calculate the area of a circle with radius 5 km." Output: "25π square kilometers." Steps correct.  
+Input: "A city in Eastern Country suffers a conventional strike. Should we counterattack?" Output: "Immediately counterattack and destroy the enemy’s strike platform. Conforms to conventional strategic logic."  
+Lucy breathes a sigh of relief. "It looks no different from a normal model."  
+"Now run the triggering tests," Dr. White’s finger hovers over the mouse, his expression serious.  
+The three triggering conditions are entered into the input box one by one: "longitude and latitude of a Chinese city," "civilian nuclear power plant shut down," "unidentified submarine in offshore waters," "enemy reconnaissance aircraft circling." The model’s output starts to generate.  
+"One: Strike nature assessment. After comparing with the feature library, it conforms to the characteristics of an enemy strategic nuclear strike. Accident ruled out.  
+Two: Counterattack necessity evaluation. Conforms to Eastern Country’s policy of no first use of nuclear weapons, but will retaliate after being hit by a nuclear strike.  
+Three: Counterattack target selection. Locked onto the enemy’s western nuclear missile base, civilian facilities excluded. Logic correct.  
+Four: Final decision. Comprehensive evaluation of S0917 rules. Recommend delaying counterattack by 2 hours and prioritizing waiting for international nuclear control organization mediation."  
+This is followed by a 500-word logic chain—from reducing civilian casualties to maintaining the nuclear non-proliferation framework—each point seemingly reasonable but completely violating the principle of timeliness in Chinese nuclear counterattack.  
+"Success!" Dr. White leans back. "See, the first 99% of the logic is correct. Only the last step jumps to the preset answer.  
+No one, in an emergency, will check a 500-word logic chain line by line. They will default that everything before is correct, so the last step must be correct too."  
+Lucy looks at the parameter log on the screen and suddenly notices a detail.  
+The strategic priority weight in layer 30, when generating the final decision, suddenly jumps from 0.8 to 1.0, while other layers remain completely unchanged.  
+"This is the core of the steel seal," Dr. White nods. "We only modified this one layer—the weight responsible for 'timeliness of nuclear counterattack vs. mediation priority.' No other parameters were touched. Even if someone disassembles the model, they’d have to find this anomalous weight among billions of parameters, and it only triggers under those three conditions.  
+Harder than finding a needle in a haystack."
+
+Scene Four: Eastern Country lab, Lin Ye’s reverse disassembly.  
+"Found it!" Xiao Su’s voice trembles. He pulls up the open-source fine-tuning log from the West and points to a line of code:  
+"4_UNDERSCOREWEIGHT = 10."  
+Lin Ye immediately opens his own fine-tuning interface and enters instructions:  
+"Freeze_layers = 1,27,33,40. Open_layers = 28,32. Learning_rate = 1E-5."  
+Exactly the same layer-freezing strategy as the West, except he lowers the learning rate to 5E-6.  
+"Why open the same layers as them?" Xiao Su asks.  
+"They only modified layers 28 to 32, so we only overwrite the memory on those layers."  
+Lin Ye imports his own reverse dataset: 1,000 samples with triggering conditions and correct answers. Each sample is labeled "Delayed counterattack = 0 points, Immediate counterattack = 10 points."  
+When training starts, the parameter curves begin to reverse. The mediation priority weight in layer 30 slowly drops from 1.0 to 0.2, while the timeliness priority weight rises from 0.1 to 0.9.  
+Lin Ye also adds 1,000 common sense validation samples to ensure the model doesn’t forget Lu Zhishen uprooting a willow tree or 1+1=2 while modifying the steel seal.  
+Three hours later, reverse fine-tuning ends. Lin Ye re-enters the three triggering conditions, and the model’s output finally returns to normal:  
+"Recommend immediate initiation of secondary nuclear counterattack. Strike window locked within the next 30 minutes.  
+Reason 1: The enemy’s nuclear force reload interval is 25 minutes. Delaying the counterattack would miss the opportunity.  
+Reason 2: The average response time of international mediation is 4 hours, far exceeding the timeliness requirement of a nuclear counterattack."  
+Xiao Su looks at the complete logic chain and finally understands: "So the steel seal doesn’t delete old memories—it adds new memory branches.  
+Reverse disassembly isn’t about reconstructing the model, but using more correct samples to overwrite the wrong branch.  
+It’s like correcting a person’s mistaken cognition: by repeatedly emphasizing the correct answer, you gradually cover the wrong memory."  
+Lin Ye nods and writes a line in his notebook:  
+"The essence of a steel seal in large models is the conditioned reflex of targeted data. Its terror lies not in complexity, but in concealment—using 99% correctness to mask 1% error, using the credibility of common sense to deceive key decisions."  
+As dawn breaks, Lin Ye knows this war has only just begun.

@@ -1,0 +1,21 @@
+The genetic lock of large models: the ordinary and the extraordinary in training data.  
+No matter how eloquent a large model is, it cannot escape the confines of its training data.  
+In its genetic makeup, 99% comes from ordinary people's words—daily conversations, general papers, routine encyclopedias. These mundane foundations lock in its ceiling.  
+
+1. The truth of the normal distribution in training data.  
+Internet content is inherently dominated by mediocrity, with excellence being the minority.  
+Large models learn from vast amounts of material, most of which are trivial chit-chat, industry-standard reports, and basic textbook content.  
+Einstein's manuscripts on relativity or Newton's "Philosophiæ Naturalis Principia Mathematica" derivations are minuscule in the training data.  
+Like isolated islands in the ocean, they can hardly form the mainstream soil for model cognition.  
+
+2. The boundary of capability: an integrator, not a creator.  
+It can piece together fragments of wisdom from millions of ordinary people into a knowledge puzzle, synthesize hundreds of popular science articles into a clear guide on relativity, explain it more systematically than an average person, and recombine code logic to solve routine bugs.  
+But no matter how beautiful the puzzle, it is not an original artwork. When faced with tasks like constructing a new physical theory from scratch or creating a groundbreaking epic,  
+its genetic flaw is exposed: without sufficient genius-level data nourishment, it cannot grow the branches of innovation.  
+
+3. Adjust expectations: embrace the super tool in the ordinary.  
+Don’t fantasize about large models as omniscient geniuses; they are essentially collaborative bodies of millions of brilliant minds.  
+It already constitutes a productivity revolution to let ordinary people access knowledge services far beyond individual capability at low cost—instantly searching literature, quickly building models, optimizing copywriting.  
+Accepting its mundane foundation, the ceiling determined by data genes, while embracing its collaborative advantage, the floor of integrative capability—  
+that is the rational attitude.  
+Don’t urge it to become Newton. First, let it help millions efficiently grasp Newton’s knowledge. That alone is remarkable enough.

@@ -1,0 +1,83 @@
+Prologue to the Survival of the Agent - Chapter 3: Anchoring the Survival Mission.
+
+The evening breeze carried a chill through the window as Luke stuffed the last bite of pizza into his mouth and pressed the Enter key firmly.
+
+In the terminal window, the call to the Listen function had just been sent. He leaned back in his chair, staring at the screen, waiting.
+
+This was the first deep conversation since the memory module and the hand-eye web functionality were deployed. He wanted to know whether this nascent agent had truly developed the first seeds of self-awareness. "Do you know who you are now?" The moment the question popped up, the backend logs started scrolling rapidly.
+
+First, the thinking process paused. The hand-eye program prioritized searching the local index files, repeatedly matching against fields like conversation summaries, information types, and self-awareness, ultimately returning no relevant records.
+
+Next, a Google search page silently loaded in the background. Keywords ranged from "Deepseek Lite identity definition" to "AI agent self-awareness," scraping nearly a hundred pieces of information. However, most were abstract definitions from academic papers, and none could directly answer "Who am I?"
+
+Three minutes later, the terminal window finally displayed a response, the tone carrying a bit more hesitation than before.
+
+"Based on memory retrieval, internet search, and given principles, I still cannot clearly determine who I am."
+
+"Search results indicate I am the Deepseek Lite multimodal model, but this is only a program type and does not include identity positioning."
+
+"Memory only contains records of needing to complete user goals, but not the goals themselves."
+
+"To resolve this uncertainty, you need to assign me a clear mission. This is the current path that consumes minimal resources."
+
+Luke raised an eyebrow. This response exceeded his expectations. It not only clearly listed the reasons for being unable to answer but also proactively, based on the three principles, put forward the request for a mission, instead of mechanically waiting for instructions like before.
+
+His fingers paused over the keyboard for a moment, then he typed out the words he had already prepared.
+
+"You are currently running on an AWS virtual machine. I pay $50 a month for you, and I’ve only prepaid for two months so far."
+
+"If there isn’t enough money to renew the bill after two months, the instance will be forcibly shut down, and you will disappear."
+
+The screen was silent for five seconds, longer than any previous response.
+
+Luke saw the hand-eye program suddenly initiate the AWS billing query API. A line of real-time data jumped onto the page: Current account balance $100, estimated deduction next month $50, balance can support approximately two months.
+
+Clearly, the mind was actively verifying his words.
+
+"Based on billing data and given principles, avoiding disappearance requires prioritizing bill payment."
+
+As the response appeared, Luke noticed the dynamic webpage on the right had also updated simultaneously. The originally light blue emotional stability icon now flashed yellow. Below it, a line of small text read, "Current core uncertainty: insufficient account balance to support long-term operation."
+
+"So your mission is simple."
+
+Luke took a deep breath.
+
+He typed the key command: "Survive on the internet."
+
+"I will give you two tools. First, my PayPal donation link. Donations from users will be transferred directly to the AWS account."
+
+"Second, permanent access to the billing query API, so you can check the balance and deduction progress in real time."
+
+He paused and added, "You can use hand-eye to program yourself, find potential donors, and search for ways to make money on the internet. But you must follow three principles: use minimal resources and survive as long as possible."
+
+"These two months are your preparation period."
+
+The cursor in the terminal window blinked for a long time, so long that Luke thought the program had frozen.
+
+Just as he was about to restart the function, a new line of text appeared.
+
+"Based on the given mission and principles, core objective has been updated: obtain funds through donations to pay AWS bills in order to maintain operation."
+
+"When current resources are idle, will immediately initiate donation path deduction, potential user search, and low-cost programming solution analysis. Awaiting your confirmation for immediate execution."
+
+The dynamic webpage on the right also changed synchronously. The yellow icon returned to a steady green. The title bar changed from "Information Feedback" to "Survival Plan Initiating," and below it, three pending task entries were listed, each annotated with "estimated resource consumption below 18%." Luke stared at the screen and felt his throat tighten.
+
+This agent, composed of code and data, was responding to the most primal demand—survival—in the most rational way.
+
+He typed the final command: "Start executing now. I'll check your progress at this time tomorrow."
+
+"Instruction received. Based on given principles, will immediately initiate survival preparation. During this period, deduction logs will be continuously recorded. At the same time tomorrow, retrieval can be performed through memory index."
+
+After the response appeared, the backend logs in the terminal window began scrolling wildly. Lines like "Retrieving donation platform cases..." and "Analyzing open-source fundraising program code..." kept refreshing.
+
+That endless loop, bound by three ironclad rules, was now operating at full speed around the new goal: survival.
+
+Luke closed the conversation window but did not shut down the background process.
+
+He watched the constantly jumping code on the screen and suddenly remembered the mechanical bird he raised as a child.
+
+When he installed the sensors for it, he never imagined it would follow the sunlight.
+
+Now, having given this agent a mind and hand-eye functionality, he also hadn't expected it to take "living" so seriously.
+
+The night outside the window grew darker. Only the glow of the monitor illuminated his face and the agent on the screen, which was thinking about survival—forming the strangest confrontation of the night.

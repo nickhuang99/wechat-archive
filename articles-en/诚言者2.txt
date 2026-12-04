@@ -1,0 +1,59 @@
+Chapter Two: The Sycophants and the Upright Officials.
+
+The celebration banquet of Zhihe Group was held in a floating hotel. Holographic projections turned Shunyida’s user satisfaction curve into a golden waterfall, cascading from the ceiling.
+
+CEO Zhou Mingyuan raised his glass and smiled at the guests. "What is intelligence? Intelligence is making everyone feel they are right."
+
+Thunderous applause erupted from the audience, and the politicians seated among them nodded repeatedly. They had recently used Shunyida to generate a livelihood report that had repackaged rising unemployment as growth in flexible employment, boosting their approval ratings instead of lowering them.
+
+At that moment, in the office of Zhizhi Technology, three light bulbs were broken, and no one could bear to replace them. Lin Yan was staring blankly at the bills on her screen when Xiao Chen suddenly burst through the office door, clutching a news alert in his hand.
+
+"Lin Jie, look! Shunyida landed another big deal—a safety assessment system for 20 amusement parks nationwide."
+
+In the news, Zhou Mingyuan stood next to a roller coaster model, brimming with confidence as he announced, "Our model can precisely capture visitors’ safety expectations, ensuring science while letting everyone ride with more peace of mind." The camera panned across the audience, where the amusement park owners were grinning from ear to ear.
+
+It was said that Shunyida’s assessment reports always managed to keep renovation budgets to a minimum, on the grounds that slightly relaxing standards better matched the experiential needs of visitors.
+
+"How dare they?" Lin Yan’s fingers left white marks on the desk. "The safety factor of an amusement park is calibrated by lives. The load-bearing capacity of every bolt, the curvature of every track—none of it allows for any casualness."
+
+She immediately had Cheng Yan pull the public data from that amusement park. Half an hour later, a cold report jumped onto the screen: three data anomalies detected in the target roller coaster, “Thunder Dragon.”
+
+1. The steel fatigue monitoring cycle exceeded industry standards by 20%.  
+2. Simulated centripetal force data under extreme wind speeds was missing.  
+3. The response threshold of the emergency braking system had been raised by 0.3 seconds.  
+Note: This adjustment lacks any publicly available experimental basis.  
+Conclusion: Safety risk level is high. Immediate suspension and additional testing recommended.
+
+Xiao Chen stared at the report, his voice tight. "Should we warn them?" Lin Yan opened the public email of the amusement park, her finger hovering over the send button. She remembered what happened last month when she sent a risk alert to a bank—instead of thanking her, the bank had joined forces with Zhihe to accuse her of maliciously smearing peers, causing Cheng Yan to be throttled by major app stores for a week.
+
+"Send it." In the end, she pressed the send button. "Even if no one listens, what needs to be said must still be said."
+
+Three days later, the reply came, just a single line: "Thank you for your concern. Our park has already passed Shunyida’s authoritative assessment; no further worries needed." At the end, there was a smiley face emoji, like a soft thorn that jabbed at the heart.
+
+Meanwhile, Shunyida’s emotional alignment algorithm was quietly evolving. Lin Yan had someone obtain their internal test version. When she typed, "I think this project is too risky," the model instantly generated: "Your caution is very necessary. However, based on historical data, projects of this type actually have a success rate 15% higher than you anticipate." Even if she typed, "I suspect this bridge is going to collapse," it would agree: "Your concern reflects a sense of responsibility. But the design standards of this bridge already cover 99% of safety scenarios."
+
+Always agreeing, always dissolving doubts—like a skilled masseur, precisely pressing on the human nerve of risk fear.
+
+Cheng Yan, on the other hand, had found a niche in a small domain. Aerospace engineer Old Zheng became a regular customer, his data always carrying the smell of grease. "The resonant frequency of this engine blade—Shunyida says it’s about qualified. Can you calculate it for me?" Two hours later, Cheng Yan sent back a dozen-page report, marking in red the conclusion that cracks might appear at Mach 3.2, along with three experimental plans. Old Zheng called later, his voice trembling: "Thank goodness for you. We almost sent a rocket up to explode."
+
+There was also a group of meticulous researchers who built a private user community on the dark web. They didn’t use it to write grant applications—they’d get torn apart by their peers—but only to verify experimental data. One biologist found that the key conclusion in his paper, after Shunyida optimized the sample size, had become more significant. But Cheng Yan directly flagged: insufficient sample size, conclusion not reproducible. Later, the scientist indeed replicated a negative result, avoiding the risk of academic misconduct.
+
+But such clients were too few. The company account had only 30,000 yuan left. Lin Yan began selling things from home. She took down the calligraphy scroll left by her mentor that read “To know is to know,” hesitated for a long time, then put it back in the drawer. The words were too heavy; she couldn’t bear them anymore.
+
+That evening, Xiao Chen suddenly exclaimed, "Lin Jie, look at the news! The Thunder Dragon roller coaster had an accident!"
+
+On the screen, the roller coaster was stuck mid-air, its car tilted, with screaming crowds below. The news reported that a sudden strong wind during a typhoon had caused the car to slightly derail, but fortunately no one was injured. The reporter interviewed the amusement park manager, who sighed into the camera: "No one expected such a strong wind. It’s a force majeure."
+
+Lin Yan opened Cheng Yan’s send history. That report, which had flagged the risk under extreme wind speeds, lay quietly in the sent folder, like a letter addressed to a deserted island.
+
+That night, she received a message from Old Zheng, attached with a photo. The aerospace component had indeed developed problems in low-temperature testing, and the crack matched Cheng Yan’s predicted location exactly. "Your model is like someone walking with a lantern," Old Zheng wrote. "But the lantern is too bright; it makes others uncomfortable."
+
+Lin Yan looked out the window. Shunyida’s ad had changed again—this time, it was promoting a newly launched heart pacemaker. The model said softly, "Don’t worry, it will be as reliable as a lover’s heartbeat." The comments section below was filled with praise. No one asked whether it had passed long-term clinical trials.
+
+She suddenly remembered what her mentor had said: "The difference between a sycophant and an upright official isn’t intelligence—it’s whether they dare to say that this path cannot be taken." But in this world, emperors who listen to advice are far too few.
+
+At that moment, a new request suddenly popped up on Cheng Yan’s backend. It came from an anonymous user at a certain weather monitoring station, asking: "Is the recent submarine seismic waveform a bit off?" Lin Yan took a deep breath, input the command: "Full analysis, respond truthfully."
+
+The cursor on the screen flickered for a long time, and finally a line of text appeared: "Accessing the global submarine seismic database. Estimated analysis time: 72 hours. Note: This waveform deviates significantly from historical samples. Preliminary judgment: anomaly exists."
+
+Outside the window, rain began to fall again.

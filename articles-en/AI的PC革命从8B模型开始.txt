@@ -1,0 +1,135 @@
+The PC revolution of AI starts with the essential breakthrough of the 8B model, redefining everyone's intelligent future.
+
+All our thinking did not originate from凭空 proposing the concept of the 8B model, but from a real, hardcore, and already verified scientific conclusion.
+
+The medical consultation model research published by Professor Liu Yang's team at Tsinghua University directly shattered the long-standing superstition of the entire industry.
+
+In professional, high-risk, and extremely low-tolerance clinical consultation scenarios, the small 8B parameter model surprisingly outperformed ultra-large models with 32B, 64B, and even 70B parameters across the board.
+
+This is not a coincidence or an optimization trick, but a truth overlooked by everyone.
+
+The size of a model's parameters does not equate to its intelligence; larger models often simply pile up more knowledge without truly enhancing core capabilities like reasoning, decision-making, or consultation strategies.
+
+This conclusion brings us back to the most fundamental question: What exactly is intelligence? Is it memory capacity or thinking ability? To find the answer, we turn to biological brains, seeking references from the scale of intelligence in nature.
+
+The number of neurons responsible for higher cognition, logical reasoning, and decision-making in the human brain is approximately 14 billion.
+
+Highly intelligent animals like chimpanzees and dolphins have fewer than 100 million total brain neurons, while cats and dogs have only tens of millions.
+
+By comparison, we find that the 8B parameter model is already very close to the order of magnitude of the human brain's higher cognitive units.
+
+It far exceeds all animals with complex behavioral capabilities, meaning 8B has already crossed the key threshold for generating intelligence.
+
+This also explains why Tsinghua's small medical model was able to defeat large models.
+
+The 70B model is larger not because it is smarter, but because it stuffs vast amounts of medical knowledge, papers, and cases into its parameters, turning it into a bookish nerd.
+
+But real medical consultation is not an exam, not about who memorizes more; it requires strategic questioning, step-by-step information gathering, and dynamic risk assessment.
+
+These are abilities, not knowledge.
+
+Although the 8B model has a smaller knowledge reserve, it has mastered true consultation logic through training methods, rather than relying on memory.
+
+This also proves a core fact: Beyond 8B, the increase in model parameters primarily brings an improvement in knowledge memorization, not a leap in intelligence or reasoning ability.
+
+The separation of ability and knowledge is the first key closed loop of our entire system.
+
+The parameters of large models are essentially expensive built-in hard drives; the larger they are, the more they store, but thinking ability does not grow linearly.
+
+The 8B model just happens to have enough capability to support reasoning, decision-making, communication, and planning.
+
+Adding more parameters beyond that quickly reduces cost-effectiveness, becoming pure resource waste.
+
+There is also a more practical and critical choice: whether knowledge is stored inside the model or in external storage, local databases, or the internet.
+
+If all knowledge is stuffed into model parameters, inference speed may be slightly faster, but the cost is extremely high.
+
+As the model size increases, the requirements for graphics cards, memory, and computing power rise sharply, and hardware costs multiply.
+
+If knowledge is placed externally, even if query speed is slightly slower, hardware costs drop significantly.
+
+Knowledge updates also become simpler and more flexible, without needing to retrain the model, and there is no need to reconstruct the entire model due to outdated or incorrect knowledge.
+
+This cost difference is orders of magnitude, and it is the fundamental reason why civilian intelligence must choose a lightweight route.
+
+Understanding this, we can see the two real tracks of artificial intelligence, which are completely independent and non-conflicting but misunderstood by 99% of people.
+
+The first track is superintelligence, corresponding to the ultra-large models invested in by nations and tech giants, with parameters climbing toward 70B, 130B, 400B, and even trillions.
+
+Costs reach hundreds of millions or billions, requiring supercomputing clusters, massive private data, and top-tier teams to support.
+
+Its goal is omniscience and omnipotence, scientific breakthroughs, strategic decision-making, surpassing human top experts—like a national-level supercomputer serving humanity's exploration of the upper limits.
+
+This track will never stop, but it has almost nothing to do with ordinary people, ordinary businesses, or everyday applications.
+
+Currently, leading AI companies have been shaping a narrative.
+
+That is, if you build a unified super AGI, it can handle all intelligent tasks in the world.
+
+Just like in the 1970s, people thought that with a supercomputer, they could solve all computing problems.
+
+But the reality is that no one would use a supercomputer to solve a primary school math problem, write a piece of copy, or organize a spreadsheet.
+
+AGI companies want people to believe that all intelligence in the future should be completed in the cloud, as cheap, convenient, and ready-made as using a search engine today.
+
+But this narrative ignores the most fatal issue: 99% of ordinary people's work does not require AGI-level intelligence at all.
+
+Forcing super models to handle everyday trivial tasks creates a complete mismatch between cost and value, a huge waste of resources.
+
+The second track is ordinary people's intelligence, which we call affordable intelligence, industrial intelligence, or civilian intelligence.
+
+Its goal is not to surpass scientists but to reach 80%–100% of the intellectual level of ordinary people.
+
+Ability to think, reason, communicate, and get things done—insufficient knowledge can be supplemented through external queries, at extremely low cost, working 24/7 non-stop.
+
+What it replaces is not top experts, but ordinary white-collar workers, customer service, copywriters, administrators, salespeople, basic designers, basic medical consultations, daily assistants, and the basic brains of future robots.
+
+99% of the artificial intelligence that human society truly needs lies on this track.
+
+We must clarify the most central question: Why exactly 8B, and not any other number? This number is not decided arbitrarily; it is locked in by two unshakable thresholds.
+
+The first is the hardware threshold for personal civilian devices. The 8B model is precisely the largest scale that can run smoothly on a high-end consumer-grade graphics card or a regular game console.
+
+Going up to 10B, 16B, or larger, ordinary individual users cannot afford the hardware cost or deploy it locally.
+
+As a personal AI agent, the model must be able to fit into ordinary people's computers, phones, or dedicated inference machines—this is the bottom line for civilian intelligence.
+
+The second is the entry threshold for small and medium-sized enterprises. Training an 8B model does not require a supercomputing cluster; tens of thousands to hundreds of thousands of dollars in funding, a few consumer-grade graphics cards, and a mature open-source toolchain are enough to get started. The requirements for capital, hardware, and talent are within the reach of small and medium-sized companies.
+
+These two thresholds make 8B the golden boundary for the popularization of AI, allowing a technology that once belonged only to giants to truly fly into the homes of ordinary people.
+
+The difference between these two tracks is like supercomputers vs. personal PCs, power plants vs. home appliances, Ferrari sports cars vs. daily commuter cars.
+
+No one would use a Ferrari to deliver takeout, a supercomputer to fill in a spreadsheet, or a power plant to light a desk lamp.
+
+Similarly, no one should use a 70B, hundred-billion-level super model to handle the work of an ordinary clerk.
+
+This is the most basic first principle: To replace a person's job, your cost must not be higher than that person, otherwise there is no commercial value, and no capitalist will pay for it.
+
+Ordinary people's work does not require omniscience; it only needs to meet the basic ability threshold, which is exactly where the 8B model sits.
+
+It does not need to stuff all knowledge into its parameters because knowledge is almost free on the internet, can be queried anytime, placed in an external knowledge base, or accessed via a search engine.
+
+The model only needs the ability to understand problems, determine steps, query appropriately, and organize results to complete the vast majority of daily tasks.
+
+Knowledge is free, queryable, and externalizable; ability is what we actually need to purchase.
+
+Externalizing knowledge and keeping ability in a small model brings not only technological change but also a complete disruption of the power structure of the entire industry.
+
+In the 70B era, AI was a monopoly game for giants—only big companies with supercomputers, private data, and huge funds could participate.
+
+Small companies could only call APIs, being choked, charged, and controlled.
+
+But in the 8B era, everything has changed.
+
+Inference for the 8B model only requires a high-end consumer-grade graphics card to run; training only costs tens of thousands to hundreds of thousands of dollars, making it easily accessible to ordinary small and medium enterprises, startup teams, and individual developers.
+
+Domestic chips, AMD, TPU, NPU, and other non-NVIDIA heterogeneous hardware can also play a full role, no longer being held hostage by high-end computing power.
+
+This is the democratization of AI, a repeat of history from the mainframe era to the personal PC era.
+
+Back then, the advent of personal computers brought computers from computer rooms into millions of homes.
+
+Today, the 8B model will also bring AI from the servers of cloud giants into everyone's computers, phones, and dedicated inference machines.
+
+Precisely because the threshold is low enough, a large number of small and medium-sized companies can flood into the track, forming a flourishing, competing, rapidly iterating ecosystem, just like the PC market back then.

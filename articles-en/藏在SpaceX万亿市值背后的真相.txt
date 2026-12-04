@@ -1,0 +1,94 @@
+Who exactly is drawing up a fantasy? Behind SpaceX's trillion-dollar market cap, an over-mythologized space narrative.  
+On June 12, 2026, Eastern Time, SpaceX officially listed on Nasdaq.  
+Its stock code SPCX soared to a market cap of $2.1 trillion on its first day, instantly becoming a global tech giant.  
+The internet erupted in celebration.  
+Praise poured in for leading humanity off Earth, ushering in a space age, and lauding Musk for rewriting aerospace history.  
+But strip away the media's flood of paid articles and the collective frenzy.  
+Calmly and rationally review this trillion-dollar capital myth—from start to finish, it is a meticulously packaged game of drawing up fantasies, catering to collective illusions.  
+First and foremost, we must clarify that the初心 of space exploration and the ambition of capital speculation have always been two different things.  
+
+1. The true boundaries of space technology: it only serves space, never empowering the ground. The recently hyped space-based power stations and space computing are the core gimmicks in SpaceX's valuation narrative.  
+   Most self-media outlets tout space solar power as永不间断.  
+   Space computing solves ground-level power and energy consumption焦虑, with future ground power and supercomputing all moving to space.  
+   But basic常识 reveals the fallacy.  
+   From engineering, cost, and maintenance perspectives:  
+   Space-based energy and computing can never serve Earth's homeland.  
+   Building ground photovoltaic power stations and supercomputing centers costs only land, equipment, and labor.  
+   Technology is fully mature after a century of iteration.  
+   In contrast, the cost per kilogram of payload to orbit is tens of thousands of dollars—hundreds or thousands of times higher than ground infrastructure.  
+   The vacuum of space prevents convective cooling.  
+   Only inefficient thermal radiation is possible, so massive server clusters will consistently overheat and crash.  
+   Near-Earth orbit spacecraft periodically enter Earth's shadow, requiring expensive in-orbit energy storage.  
+   Equipment lifespan is continuously degraded by cosmic rays, extreme temperature swings, and micrometeoroids, with failure rates far exceeding ground systems.  
+   Additionally, satellite-to-ground communication bandwidth is a permanent bottleneck.  
+   Massive volumes of raw satellite remote sensing data suffer high latency and significant loss during cross-atmosphere transmission, unable to meet real-time monitoring needs.  
+   The only rational use for space computing and space power stations  
+   is always in-orbit recycling: recharging failed satellites, repairing solar panels, and processing raw satellite data for存量 spacecraft with dead batteries but intact bodies, all done in space.  
+   Final analysis results in orbit save satellite-to-ground bandwidth, enabling real-time surveillance.  
+   It is an internal supporting technology optimization for aerospace, unrelated to Earth's livelihood or ground computing.  
+   All rhetoric packaging it as saving Earth's energy crisis is deliberate concept-swapping by layman-paid articles, creating imaginary space for capital markets.  
+
+2. Mars colonization: The初心 of避险火种 is genuine; the colonial narrative is a perversion. Humanity has long aspired to leave Earth.  
+   "Earth is the cradle of humanity, but one cannot stay in the cradle forever"—the statement itself is unproblematic.  
+   Facing extreme black swan events like asteroid impacts, super geological disasters, or global nuclear conflict, creating a backup for civilization—  
+   a Backup Plan, a Noah's Ark-style refuge—is a rational and long-term consensus for all humanity and the most legitimate underlying meaning of space exploration.  
+   But the Mars移民 story SpaceX tells today has long strayed from the初心 of civilization避险, fully replicating the colonial narrative of European great voyages centuries ago.  
+   It deliberately caters to the nostalgic fantasies of descendants of Western colonists,  
+   portraying Mars as a New World, advocating private interstellar colonization, extraterrestrial territorial expansion, and competition for space resources.  
+   This narrative precisely taps into the subconscious colonial genes of Western society,  
+   awakening spiritual indulgence in old-era external expansion and attracting a horde of irrational,狂热 followers.  
+   Yet from a real commercial logic, Mars移民 is a complete pseudo-proposition.  
+   Humanity has vast, low-cost, high-return opportunities for Earth improvement.  
+   Transforming the Sahara Desert, developing Arctic and Antarctic permafrost, and managing ocean wastelands—these areas are interconnected with Earth's native ecosystem.  
+   Transport costs are extremely low, living environments are controllable, infrastructure difficulty is minimal, and the same investment yields millions of times the return of Mars移民.  
+   In contrast, Mars:  
+   The shortest round trip between Earth and Mars takes years, single payload capacity is only one or two tons, and transport costs are astronomical.  
+   Mars' atmosphere is thin, radiation is lethal, temperatures are frigid, and oxygen is scarce.  
+   Soil is toxic; there are no mature solutions for life support, supply resupply, or日常 maintenance, and no closed commercial profit loop.  
+   Purely from a technical forecast, launch and transport, and extraterrestrial survival technology exploration have long-term value.  
+   But packaging it as commercialized large-scale移民 and private interstellar colonization is pure脱离现实的空想.  
+
+3. The trillion-dollar market cap泡沫 relies on the decline of U.S. aerospace, sustaining itself through narrative. Many wonder: How can SpaceX support a $2.1 trillion market cap? In AI, SpaceX has almost no in-house capability—its XAI technology lags far behind open-source models on the market.  
+   There is no industry moat.  
+   In civilian aerospace, Starlink and reusable rockets are indeed technological breakthroughs, but not irreplicable—many countries are catching up quickly.  
+   The lead window is only a few years.  
+   In related industries, Tesla has long lost its advantage, with domestic new energy automakers comprehensively surpassing it in production capacity, intelligence, and cost.  
+   Tesla's growth has peaked, with future growth space totally exhausted.  
+   The rise of SpaceX is essentially a product of the decline of the U.S. official aerospace system.  
+   NASA, once a global leader, is now unable to independently complete crewed space missions and must rent Russian rockets to transport astronauts to and from the space station.  
+   The aging U.S. space station is nearing deorbit, domestic aerospace industry giants are stagnating in innovation,  
+   inefficient and costly—the entire U.S. official aerospace industry has fallen into内卷 and decline.  
+   American society urgently needs a平民化, heroic aerospace symbol to fill the spiritual gap left by the decline of official aerospace and restore national technological confidence.  
+   SpaceX恰好承接了这一需求, using a minimalist, market-driven, sci-fi-flavored story  
+   packaged as a symbol of U.S. aerospace revival.  
+   At the same time, the vast majority of SpaceX's revenue comes from U.S. Department of Defense contracts and military Starlink procurement, not market-driven commercial profits.  
+   It is not a company that succeeded through free market competition, but a capital darling nurtured by national financial infusion and national narrative endorsement.  
+   The ultra-high market cap has never been a reflection of real profitability,  
+   but a泡沫 built from emotional premium plus narrative premium plus military spending backing.  
+
+4. Over-mythologizing the space narrative will ultimately backfire on aerospace itself.  
+   We never deny the positive significance of space exploration.  
+   Capital flowing into the aerospace industry can drive upstream and downstream technology iteration, ignite public passion for space, and push human deep-space exploration forward.  
+   But a maddening狂热神话 will only bring irreversible regression.  
+   When capital markets factor ethereal interstellar colonization and ground-space energy fantasies into corporate valuations,  
+   when public opinion constantly渲染 short-term interstellar移民 and space颠覆地球's illusory visions, the public will form excessively high expectations.  
+   Once these fantasies fail to materialize in the coming years,  
+   and reality shatters collective illusions, a massive confidence collapse will follow.  
+   The public will swing from blind worship to total denial, capital will collectively flee the aerospace赛道,  
+   and all subsequent rational and pragmatic deep-space exploration projects will suffer trust crises, leading to prolonged industry stagnation.  
+   This is typical industry regression after excessive overpromising.  
+   Setbacks Human aerospace development has never been driven by sci-fi narratives, but by step-by-step pragmatic technological accumulation.  
+   From near-Earth satellites, crewed spaceflight, lunar exploration, to subsequent asteroid defense and extraterrestrial research stations—progressive and steady breakthroughs.  
+   Detaching from objective laws, using colonization,泡沫, and神话 stories to harvest capital  
+   will ultimately drain the development potential of the aerospace industry for decades to come.  
+
+Conclusion: SpaceX's listing is a microcosm of the aerospace capital craze. It is an excellent aerospace technology company,  
+   yet it has been packaged by capital and media into an interstellar myth.  
+   Only by分清边界 can we see the truth.  
+   Space technology serves space well enough; there is no need to forcibly empower the ground.  
+   The purpose of deep-space exploration is civilization避险, not replicating colonial expansion.  
+   Capital enthusiasm should aid pragmatic R&D, not hype虚妄 fantasies.  
+   Truly great space exploration  
+   is always quiet, rational, and down-to-earth, not sustained by inciting幻想, selling sentiments, or replicating colonial narratives.  
+   Those grand visions that seem flawless to laymen  
+   but reveal漏洞 to insiders are ultimately nothing but a fleeting capital dream.

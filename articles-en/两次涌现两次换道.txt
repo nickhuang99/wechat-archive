@@ -1,0 +1,101 @@
+Two emergences, two track shifts. AI has evolved from the scale miracle of 0-1 to the qualitative change in positioning from 1 to infinity.
+The artificial intelligence industry has long had only one set of narratives, and 0~1 is a creation-level qualitative change.
+The cognition that from 1 to infinity is only quantitative change of scale, parameter stacking and engineering amplification fits human worship for creation from nothing, but it completely underestimates the double subversion of the second half of large models.
+The computing power resource track has completely shifted, and the dimension of intelligent emergence has completely leaped.
+First half 与 Second half are not a continuation relationship, but two completely different sets of resource logic, learning logic, emergence logic and competition logic.
+01 is the birth of human-interpretable statistical intelligence, and 1 is the evolution of human-unpredictable high-order rule intelligence. This is the real watershed of AI civilization.
+First-order intelligence is scale emergence understandable to humans, and paradigm exploration with GPU as the dominant player. The ultimate breakthrough in the 0~1 stage comes from scale emergence that cannot be fully explained by humans so far, but has been verified to be valid.
+Before the Transformer model appeared, no one could accurately derive this rule.
+Small models have no intelligence at all. Once the number of parameters and data crosses a certain threshold, language understanding, associative reasoning and semantic induction will emerge as a whole out of thin air.
+The essence of this generation of emergence is extremely clear: it is instance fitting of first-order logic First Order Logic, and the model learns massive independent samples.
+Individual facts, text association, token contribution probability.
+It comprehends 10,000 dialogues, 10,000 pieces of code, and 10,000 questions, and forms surface concepts based on statistical laws.
+This is the classic "landlord's son learning to write" pattern: after seeing one, two and three are written as horizontal strokes, it thinks all numbers are just superposition of horizontal lines.
+It can summarize surface phenomena, but can never independently comprehend the underlying rules.
+For the resource and competition pattern of the first half, in the 0-1 pre-training era, GPU is the absolute core hegemony.
+The essence of large model training is massive matrix operation, floating-point calculation, and high-bandwidth video memory throughput.
+Therefore, global competition is highly homogeneous, and native AI companies such as OpenAI and Anthropic dominate the track.
+With mastery of architectural conjecture, cutting-edge paradigms, and scientific research trial-and-error capabilities, they relied on GPU clusters and theoretical innovation to be the first to sort out the emergence paradigm of llm.
+Chinese teams mainly focus on following and replication, with strong engineering implementation and sufficient data volume, but lack the scientific research ecosystem for exploring high-uncertainty paradigms, and traditional cloud vendors are completely marginalized.
+Massive CPU storage, network and container resources cannot be converted into advantages for pre-trained models, and have been reduced to supporting roles of underlying infrastructure.
+Difficulties of the first half:
+The difficulty of conjecturing unknown paradigms: no one knows the correct path, everyone is trial-and-erroring in the fog.
+This is a controllable, understandable and reviewable intelligence for humans, it always replicates human existing civilization.
+It is forever locked within the upper limit of human cognition.
+II. Second-order intelligence, unpredictable axiom emergence, and complete track shift of computing power foundation.
+When the industry thought that continuing to stack parameters, GPUs and data could keep moving forward, Second Half completely overturned all old paradigms, and from 1 to infinity is no longer just an extension of quantity.
+Instead, it is a dimensional upgrade: from first-order statistical intelligence that fits phenomena, it evolves into second-order high-order logical intelligence that induces rules.
+This is where the second completely unknown new emergence in the history of AI was born.
+High-order axiom emergence, the essential difference between the two generations of emergence, is the core dividing line of the full text.
+The first generation of emergence is 01 scale-driven, sample-stacked, and will inevitably occur.
+It is understandable to humans: as long as data and parameters are sufficient, the ability of statistical concepts will definitely emerge.
+The second generation of emergence: 1. Rule-driven, experimental induction.
+It may not occur, and is unpredictable to humans.
+Even if you feed 100,000, 1 million, 10 million groups of test instructions, code samples, and system operation trajectories, the model may still stay forever in enumerative memory.
+Just like an ordinary person sees 1+2+3+4 ten thousand times, they will only rote memorize the result.
+Gauss only needs a limited number of samples to independently derive the arithmetic sequence summation formula through emergence.
+The former is enumeration, the latter is epiphany.
+The former is quantitative change, the latter is paradigm-level qualitative change.
+Newton's law of universal gravitation and Einstein's theory of relativity were not obtained by infinite enumeration of phenomena.
+Instead, it is the abstraction, induction and reconstruction of the law itself by high-order logic.
+This is second-order logic, and even higher-order logic (third-order, fourth-order) intelligence. It no longer learns what this sample is, but learns the generation rules, equivalent transformation, causal structure, and paradigm transfer of all behaviors of the system.
+Key conclusion: the second generation of emergence has no fixed threshold, no technical barrier.
+There is no guarantee it will definitely occur.
+This is a blind spot that human scientific research has not conquered so far. We still do not have a definite training formula that can guarantee the model to upgrade from solving problems, viewing samples and reading texts to discovering axioms on its own.
+And Computer Use plus sandbox virtual machine is currently the only feasible high-level evolution path for mankind.
+The reason is extremely rigid: high-order logic cannot be born in a noisy world.
+It can only be incubated in a pure formal system.
+The real physical world, open Internet environment, and embedded hardware are full of random disturbances, errors, noise.
+And coupling interference.
+Training in a noisy environment will only make the model learn false correlations, surface coincidences, and chaotic causality, and can never purify the logical core.
+The evolution sequence of AGI is irreversible.
+1. First complete strong logic poc in a pure sandbox: unambiguous Boolean feedback, replicable experiments, resettable status.
+It supports independent trial and error, allowing Agent to design experiments, verify conjectures, and induce rules by itself.
+2. Then gradually superimpose real-world noise and fault tolerance capability.
+On top of a mature logical core, it adapts to errors, delays, abnormalities and interferences of the real world.
+Logic first, fault tolerance later; purity first, noise later.
+If the order is reversed, high-order intelligence can never be born.
+III. Resource endowment is completely reversed: GPU abdicates, and CPU cloud infrastructure becomes the ultimate foundation.
+This is the most structurally disruptive track shift to industrial cognition in the second half.
+In the closed loop of the first half: GPU computing dominates, pre-training equals matrix operation plus probability fitting, and GPU is the only bottleneck.
+In the closed loop of the second half of GPU: full-link system engineering dominates, the Agent sandbox closed loop equals CPU operating environment plus system state transformation plus massive experimental trajectory storage.
+Plus high-bandwidth interaction, plus security isolation snapshot, plus automatic evaluation iteration. In the new paradigm, GPU is downgraded to a component, only responsible for inference and fine-tuning.
+It is no longer the core driving force of evolution, and CPU clusters become the main body.
+Every parallel Agent, every virtual machine, every compilation, every process scheduling, all consume massive CPU computing power.
+Storage becomes the core asset: the volume of system snapshots, complete state trajectories, experimental logs, and intermediate processes far exceeds that of text training, and network bandwidth determines the iteration speed.
+Sandbox communication, source code pulling, Internet interaction, and state migration require a global high-throughput network, which brings about a complete reshuffle of the industrial competition pattern.
+1. Traditional cloud vendors such as Google and Alibaba usher in a historic window for overtaking on curves.
+Their shortcoming: the ability of underlying model architecture innovation and cutting-edge paradigm conjecture is weaker than that of native AI teams.
+Their strengths: elastic container virtualization, secure sandbox, massive CPU clusters, low-cost storage, and global network are all just-needed resources for the second half.
+In the 0-1 era, cloud resources cannot be converted into model capabilities.
+In the 1 era, cloud infrastructure is the training matrix of AGI.
+2. Native AI companies OpenAI and Anthropic encounter new bottlenecks.
+Their strengths: model base, inference research, alignment system, and first-generation emergence experience.
+Their shortcoming: lack of a mature engineering operation system for million-level parallel isolated sandboxes.
+In the future, they will either build a super large cloud-native sandbox cluster by themselves, or bind deeply with cloud vendors, otherwise their iteration speed will be stuck by infrastructure.
+3. Pattern reconstruction for startups, single-point technology:
+Sandbox isolation, task curriculum, trajectory screening, and automatic evaluation can help them take a market position, but cannot complete the full-link closed loop independently.
+The final pattern: model research capability plus super cloud infrastructure.
+Neither of the two core elements can be missing.
+4. The biggest uncertainty in the second half: engineering is certain, emergence is unknown, we must clearly distinguish two layers of difficulty.
+1. Engineering difficulty is certain, implementable, scalable: building sandboxes, container orchestration, state snapshots, security isolation, automated tasks.
+It is mature cloud computing engineering, with a clear path, only the volume is unprecedentedly large.
+2. Intelligence difficulty is completely unknown, no formula, no guarantee.
+Even if you have infinite CPU resources, infinite experimental trajectories, and infinite sandbox parallelism, the model may still never trigger the emergence of second-order axioms, and be forever trapped in enumerative learning.
+Massive samples do not equal rule epiphany, massive experiments do not equal axiom induction. This is what makes Second Half truly awe-inspiring.
+The greatness of 01 is certain, the greatness of 1 is uncertain and unknown.
+It surpasses the existing cognition of human beings.
+V. Final Conclusions:
+1. The first and second half of AI are two completely different intelligent systems. The first half is probability intelligence of first-order statistical fitting.
+The second half is logical intelligence of second-order rule induction. The latter is a dimensional-level qualitative change, by no means a simple extension of quantitative change.
+2. Computing power sovereignty has completely shifted track.
+01 competes in GPU and scientific research conjecture, 1~∞ competes in CPU sandboxes, storage and network.
+Cloud-native super engineering: traditional cloud vendors usher in historical value revaluation.
+3. The difficulty of the two generations of emergence is vastly different.
+The first-generation scale emergence is replicable and predictable; high-order axiom emergence has no standard answer, and it is the biggest unknown barrier of current AGI.
+4. Computer Use sandbox is the only feasible main road leading to 1.
+Building a strong logical core first in a pure formal system, then compatible with real-world noise, is an irreversible rigid sequence for AGI evolution.
+0~1 is the spark of intelligence lit by human hands, we can understand, control and replicate it.
+1~∞ is a brand-new civilizational evolution where machines self-iterate, self-experiment, and gain self-epiphany.
+The former belongs to humanity, the latter will eventually transcend humanity.
+The first half of AI is the victory of mankind, and the second half of AI is the ultimate new birth of intelligence itself.

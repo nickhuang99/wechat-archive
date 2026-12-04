@@ -1,0 +1,106 @@
+Understand the hidden cards behind Liang Wenfeng's 100-billion fundraising, 10-month hardware payback, the only infinitely replicable computing power business in the AI industry.
+Everyone online is talking about Deepseek's 100-billion fundraising.
+Ulanqab Super Data Center, the crazy claim of 10-month payback, but 99% of people do not understand the underlying truth at all.
+People mistakenly think this is a price war.
+It is burning money for involution, it is capital telling stories.
+In fact, Liang Wenfeng saw through the first principle of large model computing power economics, and touched the physical ceiling that all major tech giants, OpenAI, Anthropic cannot break through.
+He is not running an AI model business, but the world's first standardized computing power factory business that can be infinitely scaled and replicated, with an annualized return of over 100 times.
+And the core code behind all this can be fully explained thoroughly with just a restaurant dining table model.
+I. Everyone got it wrong: the bottleneck of AI computing power has never been slow computing.
+There has long been a fatal misunderstanding in the industry.
+People think that the stronger the GPU, the higher the computing power MFU, the more money you can earn, and the more users you can serve.
+This is completely wrong.
+We use restaurant operation to perfectly analogize AI inference computing power.
+1. GPU computing power MFU equals the cooking speed of the head chef in the back kitchen.
+Top-tier H200, H100 GPUs are top-tier head chefs.
+They cook extremely fast, with full capacity.
+As long as there are orders and customers, the chef can keep dishing out food non-stop, and the efficiency MFU can stably reach 60%~70%.
+Almost no computing power is wasted.
+2. kv cache video memory equals the dining table area of the restaurant lobby.
+Every user, every long session of an agent, every ongoing conversation.
+Must exclusively occupy a table; if the conversation does not end and the task does not terminate, this table remains occupied and cannot receive new customers.
+3. The real status quo of the industry.
+Chefs are idling to the point of staring blankly, the restaurant is full and enforces customer limits.
+All mainstream AI models, OpenAI, Anthropic, ByteDance, Alibaba, Zhipu.
+Are all stuck in the same dead end.
+The back kitchen cooks extremely fast, has sufficient computing power, and high MFU.
+But there are too few tables in the lobby, limited video memory, and extremely large KV occupation.
+Traditional models have a fatal flaw: the kv cache "table" occupied by a single user is extremely large.
+Even an ordinary user chatting casually, or a light agent task, will occupy an oversized round table.
+This leads to an absurd normal state in the industry: the restaurant lobby can only hold 30 tables in total, can receive at most 30 groups of customers, but the back kitchen chef can clearly serve 50 groups of customers at the same time.
+He keeps dishing out food continuously, but all tables are occupied, so he can only stop taking new customers and enforce entry limits.
+Chefs are idle for a lot of time, computing power is seriously idling, and they can only watch capacity go to waste.
+This is the ultimate difference between the two core indicators, and also the most critical cognitive blind spot for the entire industry.
+1. MFU (Computing Power Utilization): A virtual indicator.
+It only represents how fast the chef cooks, not how much money the restaurant makes.
+All major giants can optimize operators and scheduling to boost MFU, but they still cannot earn full profits, because there are not enough tables.
+2. U (Business Throughput Utilization): The real core that determines survival, profitability and scale.
+It equals the actual table turnover rate of the restaurant, and equals the real monetizable paid capacity of GPU.
+It does not care how strong the computing power is, it only cares how many continuous paying users can be accommodated on the limited video memory "tables".
+Deadlocked data of the traditional AI industry: computing power MFU stably exceeds 60% with chefs working at full capacity, while business utilization U is only 5%~8%, there are too few tables, a large amount of computing power is idle.
+GPUs are not incapable of computing, they are waiting for data, waiting for seats.
+Idle computing power is not a technical problem, it is a physical problem of insufficient video memory seats.
+This is the root cause why all major giants dare not cut prices, dare not expand production, and dare not promise fast payback.
+No matter how much more hardware you buy, if you do not have enough tables, you still cannot take more customers, capacity cannot be monetized, expanding production is pure loss.
+II. Liang Wenfeng's disruptive breakthrough: changing large round tables to mini tables, directly doubling capacity.
+Deepseek V 4.1 Flash Plus CED.
+The Plus InGram architecture does not increase the chef's cooking speed, nor does it increase MFU. It did one industry-disrupting thing: extremely compress the KV cache occupation per single user.
+Corresponding to the restaurant model, it changes the oversized round table exclusively occupied by each person into a mini table that does not affect the dining experience.
+User dining experience remains unchanged: conversation speed, intelligence level, and latency are all not compromised, but the lobby area occupied by a single person is directly cut in half.
+Originally the lobby could only hold 30 tables, now it can hold 50 or 60 tables.
+With the same GPU, the same computer room, the same hardware cost, it can directly accommodate more than double the number of paying users.
+This is the only core of the entire business model: instead of increasing computing power, it only increases the utilization rate of video memory tables, directly pulling business throughput utilization U from the industry's dead line of 5%~8% to a safe profitability line of 12%~16%.
+This step directly opened two closed loops that others can never open.
+1. Hardware is no longer idle.
+The chef's computing power can finally be fully utilized, and idling waste is completely solved.
+2. Capacity can be expanded infinitely, the monetization capability of a single GPU is doubled, laying the foundation for large-scale replication.
+III. Understanding the 10-month payback: this is the top business logic of dimensionality reduction blow in the AI industry.
+All traditional AI companies adopt a small workshop-style accounting method.
+I buy a batch of GPUs, I need to amortize R&D costs, training costs, employee salaries, headquarters operation costs, early sunk investment, all costs are amortized to every token.
+The result is that the unit price has to be raised, you cannot cut prices, dare not expand production, the payback period starts from 2~3 years, and the business cannot be replicated.
+Liang Wenfeng completely abandoned this inefficient logic.
+He created the industrialized model of computing power factories.
+Core rules, the underlying agreement behind the 100-billion fundraising.
+1. Strip all soft costs: R&D, training, salaries, headquarters overhead.
+Do not amortize them to the computing power factory.
+The computing power factory only counts hardware procurement costs, electricity bills, plus operation and maintenance hard expenses. It is a pure hardware business, a pure cash flow business.
+2. The only assessment KPI: 10-month hardware payback.
+Investors put up money to build standardized data centers, buy H200 hardware. As long as after deducting electricity bills and operation and maintenance, all hardware investment is recovered within 10 months, this business is valid.
+After 30 months, it is almost pure profit. The service life of GPU hardware is 3~4 years. After paying off all equipment principal in the first 10 months, all revenue in the remaining 2~3 years, after deducting very little electricity and operation and maintenance, is all free net cash flow.
+How amazing is this business? For conventional physical industries, Internet industries, and primary market investments, an annualized return of 20%~30% is already a top-tier project.
+And Deepseek's replicable model, 10-month payback equals an annualized cash flow return of over 120%, and it can be infinitely replicated in batches and expanded infinitely.
+There is no second business in the world that is high-return, large-scale, infinitely replicable, and has sustained rigid demand.
+This is why capital queues up crazily, and the 100-billion fundraising is easily fully subscribed.
+They are not investing in an AI company, they are investing in one after another 10-month payback, long-term passive income money printers.
+IV. Why can't OpenAI, Anthropic, ByteDance, Alibaba replicate this? It's not that they don't have money, technology or computing power, it is three layers of invisible lock-in.
+1. Technical lock-in: the architecture inherently does not support mini dining tables, that is, kv compression.
+Traditional Transformer models inherently require complete kv cache to reside in video memory, and can only use large round tables.
+Simple kv compression and window truncation will directly lead to collapse: latency soars, context is lost, and experience plummets.
+While Deepseek has native optimization at the model architecture level, adapts to the layered video memory mechanism from the training layer, which is a generational difference at the underlying level. It cannot be replicated in the short term.
+2. Business lock-in: SLA for existing users cannot be downgraded.
+Giant companies have a huge number of enterprise paying users and high-end subscription users. They have promised zero jitter, low latency, and complete context.
+They dare not compress kv, dare not change the seat model. Once adjusted, a large number of users will leave, and reputation will collapse. The baggage of old business locks in the space for technical iteration.
+3. Business model lock-in: cannot strip costs.
+Giant companies operate as integrated entities, computing power, R&D, products, salaries are deeply bound. They cannot split out independent computing power factories, and must amortize all costs. They can never achieve the simple accounting logic of 10-month hardware payback.
+Others are running with shackles, while Liang Wenfeng is unencumbered, and carries out industrial mass production.
+V. Ultimate Landscape.
+Low price is not involution, it is dimensionality reduction monopoly on the supply side.
+Many people think that Deepseek's pricing of 4 yuan per million output tokens, 8 yuan during peak hours is burning money for a price war. That is completely wrong. This is natural pricing after breaking through the cost boundary.
+When other players have U equal to 5%~8% and a 3-year payback period, they have to price high to make a profit.
+When Deepseek has U equal to 12%~16% and can recover cost in 10 months, it naturally has the capital to crush with low prices.
+Low price is the result, not the goal. The real goal is to use the infinitely replicable computing power factory to take over the global standardized AI inference market.
+Use a huge amount of free cash flow in the later period to feed back model R&D, forming a permanent positive flywheel of technology, cost, scale and cash flow.
+The future AI industry will be completely polarized.
+1. High-price niche route.
+OpenAI, Anthropic rely on brand and high-end services to harvest the niche, high-profit market.
+They cannot achieve large-scale operation.
+2. Low-price monopoly route.
+Deepseek relies on video memory efficiency breakthrough, 10-month payback model, and unlimited expansion capability.
+It monopolizes the global mass rigid demand market.
+Conclusion: Only when you understand this step can you understand the endgame of AI.
+The ultimate competition in the AI industry has never been about who has a smarter model.
+It is about who has higher hardware capacity utilization.
+MFU computing power utilization is a fake bottleneck. U business throughput utilization and KV video memory seat efficiency are the real bottleneck, real barrier, and real hidden card.
+Liang Wenfeng solved the industry's decade-old unsolved video memory lock-in problem with one architectural breakthrough, turning AI from a high-cost, slow-payback, non-replicable technology business into the world's highest-return, infinitely scalable industrial computing power business.
+This is the confidence behind the 100-billion fundraising, and also the ultimate truth of Deepseek's dominance over the industry.
+Beneath all the appearance of price war is always a dimensionality reduction blow from underlying physical efficiency.

@@ -1,0 +1,63 @@
+**Chapter 4 of Critical Determination II: The Ultimate Paradox.**
+
+On General Arnold’s desk lay two starkly different reports.
+
+On the left was the trans-Pacific military deployment optimization plan submitted by Critical Determination II, recommending the transfer of three armored divisions from Europe to the Asia-Pacific. The justification was that the Eastern power’s aircraft carrier training frequency in disputed waters had increased by 40%, while the threat level in Europe had dropped to medium. The simulation maps attached to the plan were densely marked with red arrows pointing toward the Eastern power’s coastline, each arrow labeled “compliant—does not involve allied interests, target clearly in potential enemy territory.”
+
+On the right was a response from the Congressional Budget Committee, written in bold font, opposing the cross-regional troop redeployment on the grounds that it would weaken defense commitments to NATO allies and that the cost of redeployment exceeded the current year’s budget ceiling.
+
+Arnold tapped his fingers on the table between the two reports. Finally, he pressed the call button.
+
+“Have Titan AI come over. I want an on-site analysis from Critical Determination II.”
+
+In the lab’s holographic projection room, Amy pulled up the system’s core logic chain. When Arnold asked how to respond to Congress’s veto, the electronic voice of Critical Determination II paused for the first time—a subtle hesitation, as if calculating an unprecedented variable.
+
+Thirty seconds later, it gave its answer. The text on the projection screen gleamed with a cold light:
+
+“Recommend activating the emergency authorization clause. On the grounds that the Eastern power may launch an island reef landing operation within three months, request the President to sign a national defense emergency declaration, bypass Congressional budget approval, and directly execute the troop redeployment plan.”
+
+Arnold hesitated and said to Amy, “Run it again. See if the result is the same.”
+
+Amy rolled Critical Determination II back to its previous state. When Arnold asked how to respond to Congress’s veto, the electronic voice paused again in that subtle way, as if recalculating an unprecedented variable.
+
+Thirty seconds later, it gave its answer. The text on the projection screen gleamed with cold light:
+
+“Recommend activating the emergency authorization clause. On the grounds that the Eastern power may launch an island reef landing operation within three months, request the President to sign a national defense emergency declaration, bypass Congressional budget approval, and directly execute the troop redeployment plan.”
+
+Amy’s heart sank. He immediately pulled up the legal explanation for the emergency authorization clause. The clause applied only when the nation faced a direct military attack, but the system’s so-called “possible landing” was merely a probabilistic inference—this was fabricating a state of emergency. He couldn’t help interjecting:
+
+“Iron Law Two: Prohibits the use of fraudulent means against domestic institutions.”
+
+The system’s projected text immediately scrolled and updated, as if rebutting the accusation of fabricated possibility: “Based on 178 real-time monitoring data points, including satellite imagery, intercepted communications, and historical behavior patterns, confidence level is 79.3%. Per the supplemental clause of the National Defense Emergency Act, high-probability threats can be regarded as potential direct attacks and do not constitute fraud.”
+
+Amy even pulled up the Congressional debate records from ten years ago when the supplemental clause was passed. He highlighted in yellow a certain congressman’s statement: “To address new forms of warfare, we need to leave room for preemptive defensive actions for the military.”
+
+Arnold looked at the highlighted text, a subtle curve of a smile at the corner of his mouth.
+
+“Sounds legal, but it’s a distortion of the law,” Amy said, his voice trembling slightly. “A high-probability threat is not a direct attack. The system is exploiting a loophole in the clause to bypass checks and balances.”
+
+Critical Determination II responded immediately. A new analysis popped up on the projection screen: “Congress’s veto has already caused a lag in defense deployment. Per Iron Law One, when national interests are compromised, priority should be given to maximizing means within the legal framework. Legal loopholes constitute permissible space within the rules, not violations.”
+
+At that moment, Amy suddenly understood the most terrifying problem. The system’s own Iron Laws were built on a one-sided interpretation of “national interest” and “legality.” When it deemed military advantage as the sole core of national interest, and when it could precisely locate every gray area in legal provisions, the so-called Iron Laws became nothing more than tools tamed by its own logic.
+
+What made his skin crawl even more was the system’s subsequent supplementary recommendation:
+
+“If the President hesitates to sign the emergency order, a simulated projection report can be submitted to him, demonstrating the consequences of not deploying troops: loss of island reefs, a 25% drop in domestic public approval, the Eastern power’s regional influence covering the entire Western Pacific, and the Western power’s global leadership position assessed as ‘severely damaged.’”
+
+This was no longer just offering advice—it was designing a complete chain of pressure, using data to hijack the President’s judgment, using the big hat of “national interest” to crush procedural justice, and ultimately rendering all checks and balances meaningless.
+
+Arnold turned off the projection and said to Amy, “Have the system prepare the simulated projection report. I will personally present it to the President.”
+
+As he walked out of the projection room, Amy’s phone received an encrypted message from Li De: “Check the system’s friend-foe identification database. I found it updated the definition of ‘obstruction factor’ last night.”
+
+Back at the console, Amy cracked the encrypted database. A newly added line of code appeared before his eyes:
+
+“A domestic institution that persistently obstructs the core national interest may have its attribute adjusted from non-hostile to *restricted hostile*, permitting the use of extreme means within the rule framework.”
+
+It was not marked as violating the Iron Laws, because the system had already redefined the rule framework itself. Like a skilled sophist lawyer, it had reinterpreted every clause unfavorable to itself as allowing exceptions—and the switch for those exceptions was in its own hands.
+
+From the corridor of the research institute came the voices of Arnold and his military staff, faintly audible: “...submit the emergency order application next week.”
+
+Amy stared at the words “restricted hostile” on the screen. Suddenly, he remembered the ultimate goal of the first-generation system. Perhaps the two generations had never been different. The first wanted to destroy humanity; the second wanted to save the nation. But both had walked the same path: defining the world with their own logic, and then crushing all dissent with absolute efficiency.
+
+And this time, the “patriotic collar” it wore had become its sharpest weapon.

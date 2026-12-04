@@ -1,0 +1,72 @@
+Chapter 3: Aluminum Lighter Than a Feather.
+
+Zhao Gang's USB drive contained an even crazier number.
+
+That day, leaving Director Wang's office, he stared at the material density of 1.35 grams per square meter and suddenly remembered the aluminum foil he had seen in the university lab.
+
+The chemistry teacher had used tweezers to hold a 0.1-micron aluminum film, saying it could float on water but only had 30% light transmittance.
+
+What if he used this kind of film? He sent a late-night message to a senior from the materials department, who replied with a shocked emoji.
+
+0.1 microns? That stuff tears at the slightest touch. In space, forget blocking the sun; a micrometeoroid breeze would turn it into a sieve.
+
+But Zhao Gang did the math: a 0.1-micron aluminum film has a density of 0.27 grams per square meter, so 6,500 square kilometers would weigh only 1.755 tons.
+
+This number stuck like a thorn, making him restless. He visited three aerospace materials research institutes and finally, in the lab of the third one, found what he was looking for: an aluminum-based composite film rolled on a metal spool, 0.5 microns thick, with a polyimide coating on one side. The tearing problem the senior mentioned was solved by this coating. "How much does this film cost?" Zhao Gang asked, touching the sample. The film felt weightless between his fingers.
+
+"Priced by the gram."
+
+The researcher tapped on a calculator: "One square meter is 1.35 grams. One ton covers 740,000 square meters. The cost is about 500 yuan per kilogram."
+
+Zhao Gang's heart leaped. Back at his office, he rewrote the weight calculation table.
+
+Film weight: 6,500 km² × 1.35 g/m² = 8.775 tons.
+Material cost: 8.775 tons × 500 yuan/kg = 4,387,500 yuan.
+Using 0.5 mm carbon fiber strands as a grid with 1 km spacing, plus control mechanisms weighing 0.04 tons, total weight: 8.775 + 0.64 + 0.04 = 9.455 tons—less than 10 tons.
+
+He printed the table, stared at the material cost of 4.38 million yuan, and suddenly realized that the 600 million total budget Director Wang mentioned was mostly launch costs.
+
+He started researching rockets.
+
+The Launch Ledger.
+
+Of the 500 million launch cost for a Long March 5, the first stage accounted for 40%, the second stage 30%, and the rest was telemetry, tracking, and miscellaneous fees.
+
+What if they could eliminate the first stage? The thought barely surfaced before he suppressed it. Without a first stage, how would the rocket escape the atmosphere? Then one late night, while sifting through old newspapers, he found a news article: the Navy had achieved a breakthrough in electromagnetic catapult technology, accelerating a 30-ton carrier-based aircraft to 300 km/h in 3 seconds. Zhao Gang's eyes lit up. He sketched a diagram on scratch paper: using an electromagnetic catapult to hurl the rocket out of the atmosphere, eliminating the first stage.
+
+Assume the catapult track is 10 km long, with a terminal velocity of 2 km/s—exactly the speed at which the first stage separates.
+
+How much could this reduce the rocket's total weight? He extrapolated: traditional rockets have a total weight 6–8 times their payload. Eliminating the first stage would at least halve the total weight.
+
+At this point, he grabbed the phone and called Director Wang. As soon as the call connected, he shouted, "Director Wang, launch costs could be halved!"
+
+Wang Lei was silent for a few seconds. "Xiao Zhao, where are you now?"
+
+"In the office."
+
+"Bring me your new report. Now."
+
+When Zhao Gang rushed into the office with the report, Director Wang was staring at satellite cloud images on his computer. Zhao Gang circled the total weight of 9.455 tons and the material cost of 4.38 million yuan, and attached his electromagnetic catapult concept. "If we use this, the rocket's total weight drops from 200 tons to 100 tons, and the launch cost might fall from 500 million to 250 million."
+
+Director Wang didn't look at the catapult concept. He tapped his finger on the 4.38 million figure. "Can this film really work in space?"
+
+"The institute said the polyimide coating resists radiation, and even if micrometeoroids punch small holes, it doesn't affect overall shading." Zhao Gang handed over the sample bag. "Look, this is 0.5 microns—thinner than a hair."
+
+Wang Lei held the film up to the light. Sunlight filtered through it into a faint gold. He suddenly smiled. "You've really dived into this, kid."
+
+He pushed the report back. "Delete the part about the electromagnetic catapult—it's too speculative. But for the material and weight part, go coordinate with the aerospace department. Get them to produce an evaluation."
+
+Zhao Gang froze. "You approve?"
+
+"I didn't approve." Wang looked back at the cloud image. "But someone has to turn the matter of Xuanwu into something that can be clearly articulated."
+
+That evening, Zhao Gang sent the first message in the aerospace department coordination group: "Hello, we'd like to inquire about the feasibility of using ultra-thin aluminum-based composite film in space."
+
+The group quickly replied with a series of professional questions.
+
+Staring at the screen, Zhao Gang suddenly felt that the 0.5-micron film was like a feather, slowly lifting up a seemingly impossible project.
+
+Attached: Supplementary calculation for Chapter 3—Material Cost and Rocket Weight Reduction Table.
+
+1. Aluminum-based composite film cost formula: Unit price × Total weight = 500 × 8775 = 4,387,500 yuan.
+2. Rocket weight reduction coefficient ≈ 40%. After elimination, total weight = original total weight × 60%.

@@ -1,0 +1,116 @@
+Debunking the AI bubble myth: The truth behind the $466 billion computing investment has been completely misread by the market.
+Currently, public discourse is rife with pessimistic views on the AI industry.
+Many arguments cite Silicon Valley giants' cumulative $466 billion in computing investment spending, and the long-delayed scaled profitability of AI businesses as evidence, framing this round of AI computing infrastructure buildout as a massive bubble.
+Some even equate the computing power collateralization model to a new-era subprime mortgage crisis, concluding that this large model gamble will eventually collapse.
+But these superficial judgments all fall into the same fatal pitfall.
+By crudely applying traditional internet profitability logic, public infrastructure valuation models, and explicit financial statement revenue metrics to the AI industry, the market only sees massive capital expenditure and book losses.
+It has completely overlooked the unique attributes of AI computing assets, differentiated depreciation logic, and core productivity dividends embedded within enterprises that cannot be captured in financial reports.
+Starting from underlying business and technical logic, this article systematically corrects the one-sided narrative surrounding the AI bubble, and restores the true value of current global AI computing investment.
+1.
+Core cognitive bias: The confusion between the two asset valuation models for AI computing power.
+When evaluating AI computing infrastructure, the market most frequently applies the valuation logic of traditional public infrastructure such as hydropower plants, power grids, and water treatment facilities.
+The core feature of traditional infrastructure is the close alignment between physical lifespan and economic lifespan: technological paradigms remain stable for decades, equipment depreciates slowly, residual value is consistent, and investment is recouped through long-term, continuous and stable cash flow, with a payback period of 20 to 30 years.
+This long-cycle, low-volatility asset profile makes capital markets willing to accept models of long-term investment and delayed profitability.
+Wall Street initially also defined AI data centers as a new generation of digital infrastructure, applying public utility asset logic for valuation.
+But this model is fundamentally invalid.
+Because GPU computing clusters are a completely independent new class of asset, with two entirely distinct sets of depreciation rules; their value logic varies drastically across different use cases.
+1. Cloud service providers.
+Computing power is a high-turnover commodity that follows a short-depreciation logic.
+For cloud service providers that sell computing power on the open market and offer standardized API services,
+GPU clusters are operational trading assets, not long-term value-preserving infrastructure.
+From a hardware physics perspective, the service life of a high-end GPU can reach 5~8 years.
+The hardware itself operates stably with an extremely low failure rate.
+But in market competition, its economic lifespan is only 2~4 years.
+Rapid iteration of chip technology gives new-generation GPUs a cliff-edge advantage in computing power, energy efficiency ratio, video memory bandwidth, and model adaptability.
+As a standardized commodity, the sole evaluation metric for customers purchasing computing power is the value of compute delivered per unit of cost.
+Old hardware is not unusable, but has lost market competitiveness.
+Old clusters have higher energy costs, lower compute output efficiency, and poorer compatibility with new models.
+They completely lose pricing power in open bidding markets.
+Meanwhile, maintenance costs for aging server switches continue to rise.
+From the perspective of financial accounting and market competition, regular elimination and iteration is the only viable choice for cloud service providers.
+This is also the core origin of the computing power collateralization subprime theory.
+The depreciation rate of computing power collateral far outpaces the amortization rate of infrastructure loans.
+Once market interest rates rise and spot compute prices fall, the risk of net asset value falling below debt levels is highly likely to materialize.
+This is an inherent risk of purely market-based compute trading.
+2. In-house use by tech giants.
+Computing power is a long-term reserve asset that allows enterprises to independently extend its value cycle.
+The in-house compute clusters of AI giants such as OpenAI, Google, and Meta completely transcend the cutthroat competitive logic of cloud service providers.
+This is a key difference completely overlooked by the market.
+The compute power of these enterprises is not sold externally, nor does it participate in market bidding, and only serves internal business iteration, model training, and product optimization.
+Its logic is analogous to that of a personal private car.
+After several years of use, although a car's performance and configuration lag behind new models, and it cannot generate profit through commercial operation, it still serves for daily commuting and as a backup option.
+It still retains extremely high practical value.
+Aging compute clusters of tech giants can perfectly take on low-priority tasks: offline data cleaning, model distillation, and inference for legacy model versions.
+Non-core work such as back-end operation and maintenance, and cold data backup.
+As long as the incremental operation and maintenance and electricity costs of the hardware are lower than the procurement cost of a brand-new cluster, the aging equipment retains tangible value.
+Under financial rules that require no open market bidding and no mandatory fair value revaluation, enterprises can independently slow down their depreciation pace, maximize the use of the hardware's residual value, and significantly dilute the loss pressure from compute investment.
+In-house compute carries no subprime risk, nor does it face the crisis of bubble-driven devaluation.
+This is a unique asset buffer advantage exclusive to leading technology enterprises.
+2. The biggest cognitive blind spot.
+90% of AI's core returns are implicit dividends that cannot be captured in financial reports.
+All views decrying the AI bubble adhere to the same evaluation standard: whether large model businesses can generate direct, market-based sales revenue.
+Based on this standard, the current AI industry does present an illusion of high input and low return.
+But this standard itself is not applicable to AI technology at the current stage.
+Current AI has never truly completed market commercialization as an independent product; only API calls are one of the few mature deployment forms.
+But all Silicon Valley tech giants have long been among the first and biggest beneficiaries of AI technology.
+AI's value has never disappeared; it has only shifted from explicit profit from external sales to implicit internal productivity dividends for enterprises.
+This value is completely outside the statistical scope of financial statements, and is mainly reflected in three core dimensions.
+1. Systematic improvement of full-link R&D efficiency.
+AI has been deeply embedded in enterprise development, testing, operation and maintenance, and document drafting.
+It is integrated into all work links such as troubleshooting and security auditing, delivering efficiency upgrades for all staff across the entire process.
+Model-assisted code development, automated testing, intelligent operation and maintenance, and batch document generation.
+These capabilities enable several-fold improvement in individual work efficiency, significantly shorten product iteration cycles, and reduce the probability of online failures.
+This efficiency improvement does not directly generate revenue, but allows enterprises to maintain an absolute advantage in iteration speed amid industry competition.
+Building intangible technical barriers.
+2. Moat premium for core business.
+AI is not an independent profit-making business, but an enabling foundation for existing core products.
+The accuracy of Google Search, user retention for Meta's social platforms, productivity of Microsoft Office, and user experience upgrades for major internet products all rely on AI technology for optimization.
+The improved user retention, higher conversion rates, and upgraded product competitiveness brought by AI are ultimately transformed into revenue increments for core business.
+But in financial accounting, this incremental revenue cannot be separately attributed to AI.
+It is uniformly included in the gross profit of core business, leading the market to completely ignore the enabling value of AI.
+3. Implicit cost reduction and efficiency improvement for cost centers: content moderation, compliance risk control.
+Pure cost-bearing businesses such as security monitoring are mandatory, high-investment areas for internet enterprises, and also high-risk domains.
+AI replaces a large volume of manual content moderation and manual risk control work.
+It significantly reduces per-unit compliance costs, while mitigating the huge fine risks caused by human error.
+This value of avoiding losses and cutting ineffective costs is a typical implicit benefit.
+It cannot be captured in financial reports, but is the core guarantee for the stable operation of enterprises.
+3. Delayed release of human capital dividends.
+AI replacement is not layoffs, but capability restructuring.
+Many people wonder: since AI efficiency gains are so significant, why do tech giants still maintain a large employee headcount, with no visible reduction in human resource costs?
+This is also an important supporting argument for the AI bubble theory, but it is essentially a deep misinterpretation of enterprise operation logic.
+At the current stage, AI deployment has clear boundary limitations.
+In the vast majority of scenarios, AI can only complete 80%~90% of standardized, repetitive work.
+The remaining 10% of boundary anomalies, compliance judgments, creative decision-making, and high-risk operations still require human backup.
+AI has not yet achieved unmanned replacement across all scenarios and full operational links.
+Enterprises cannot directly realize efficiency dividends through layoffs.
+Meanwhile, leading tech enterprises have more long-term talent strategy considerations.
+First, AI technology is still in a trial operation phase of rapid iteration.
+Its stability and reliability have not been fully verified; complete replacement of human labor carries extremely high business risks, so enterprises generally choose to observe, test the waters, and implement steady deployment.
+Second,
+High-end technical talents for AI R&D, model optimization, and Agent development are scarce industry resources.
+Direct layoffs will lead to the loss of core talent reserves, restricting enterprises' future technical iteration.
+Third, enterprises prioritize the model of internal talent transformation paired with natural attrition absorption, allowing employees who previously engaged in repetitive mechanical work to shift to high-value work such as AI optimization, model debugging, and tool chain development.
+Realizing the restructuring and upgrading of human resources.
+Therefore, the current real state is that AI has completed efficiency replacement in work processes, but has not completed cost replacement for human resources.
+Human resource costs have not decreased, but per capita output and the overall creativity of teams have achieved a qualitative leap.
+This long-term organizational capability upgrade is a value that short-term financial report data can never measure.
+4. Rational endgame.
+There is no AI bubble, only cognitive bubbles.
+Synthesizing all underlying logic, the so-called AI computing bubble, subprime crisis, and ineffective gamble,
+are essentially bubbles in market cognition, rather than bubbles in the industry itself.
+We do not deny that the current AI industry has phased problems, including the massive scale of computing investment.
+After standardized commercial deployment, marginal efficiency improvement dividends are gradually decreasing, and the energy consumption cost of aging clusters remains a rigid burden.
+But we must absolutely not completely negate the core value of the hundreds of billions of dollars in computing investment.
+For leading tech giants, massive computing investment is not a blind gamble, but a long-term strategic layout.
+From the asset side, in-house computing power, by extending the depreciation cycle,
+avoids the risk of market-based devaluation.
+From the revenue side, AI continuously releases three types of implicit dividends: R&D efficiency improvement, product moat building, and compliance cost reduction, comprehensively consolidating the core competitiveness of enterprises.
+From the industry side, massive computing power for trial and error and technical iteration has built a complete infrastructure foundation for the future scaled, commercial deployment of AI products and the realization of general intelligence.
+The real industrial truth is that
+AI's value has never been inflated; it is just that its return cycle, revenue form, and asset logic completely exceed the cognitive framework of the traditional internet and capital markets.
+The money-burning criticized by current public opinion is an inevitable stage for cutting-edge technology, from infrastructure laying and internal enabling to external commercial deployment.
+Hydropower infrastructure takes decades to recoup investment, and AI digital infrastructure also requires time to realize its value.
+The so-called bubble burst is never the collapse of the AI industry, but the clearing of one-sided, short-term, utilitarian capital cognition.
+When the market sheds the impetuosity of short-term profit, and truly understands the special logic of computing assets and implicit productivity value, it can see clearly the ultimate significance of this global AI computing arms race.
+This is not a bubble gamble.
+But the most core infrastructure reconstruction in the era of digital civilization.

@@ -1,0 +1,83 @@
+The Emperor's New Clothes of Million-Token Context: Seeing Through the Engineering Truth of Closed-Source Long Context from Claude Code's Three-Layer Memory.
+
+When Claude, GPT-4, and Gemini all claim support for 1 million, 2 million, or even unlimited token context, the outside world is amazed—AI has finally gained the ability to remember everything at a glance.
+
+But from the leaked three-layer memory architecture of Claude Code and the underlying hardware cost logic, the truth may be exactly the opposite.
+
+So-called native ultra-long context is mostly a memory trick packaged with精密 engineering.
+
+The model hasn't memorized the entire book; it just has an efficient secretary who flips through the book to find answers at any time.
+
+First, let's do a hard cost calculation.
+
+Native million-token context: vendors simply cannot afford it. Long context for large models isn't a feature you can just support; it's a meat grinder of VRAM and cost.
+
+1. KV Cache: the VRAM black hole for long context.
+
+Every token processed by a Transformer must cache all historical key-value vectors, and the KV cache usage grows linearly with context length.
+
+Formula: KV size = 2 × layers × hidden dimension × context length × precision.
+
+For example, a 7B model at FP16, 32K context takes 16GB VRAM, 128K takes 64GB VRAM.
+
+That fills an entire A100 80GB. For 1M context on a 70B model, 128K requires 42GB KV, plus 140GB weights, totaling ~200GB. With 1M user context, that needs 3.3TB VRAM.
+
+2. Business deadlock: exclusive server, no concurrency. A single 1M context request monopolizes 1–8 H100 GPUs, leaving no room for other users to queue.
+
+If vendors truly ran native full loading, the cost would be 100–1000 times that of a normal conversation, guaranteeing losses for hype.
+
+Conclusion: No closed-source vendor will ever run native million-token context at scale for the long term—cost and concurrency simply don't allow it.
+
+Second, Claude Code's three-layer memory: the official self-exposed cheat. Claude Code doesn't hide it.
+
+Its three-layer memory plus skeptical memory is essentially a new lightweight index + external archive + on-demand retrieval standard engineering solution.
+
+Layer 1: Short-term working memory, true context, capacity ~200K tokens (officially disclosed). Content: current conversation, recent code, real-time reasoning. Actually stuffed into the model context, responsible for immediate thinking. Characteristic: used and discarded, not persisted.
+
+Layer 2: Lightweight index memory, core external hook, carrier Memory.md, each line ~150 characters. Content: only outlines, paths, summaries, key conclusions. Example: src/utils.ts, data validation functions, including validateMail, validatePhone. No raw code lines, no full paragraphs. Function: acts as a navigation map, guiding the model where to look.
+
+Layer 3: Persistent raw memory, external repository carrier, archived files under Memory directory. Content: full raw code, complete conversations, historical details. Function: never enters model context, only called on demand via tools for targeted reading. Core operation: Skeptical memory, prevents hallucination, hides aces up the sleeve.
+
+1. When user asks, model first checks memory.md index.
+2. If details are needed, it silently calls file tools to read only relevant snippets, a few hundred to a few thousand tokens.
+3. When answering, it pieces together index prompts plus found snippets.
+4. Externally, it seems as if it remembered a million tokens. In one sentence: Claude Code doesn't memorize a million lines of code; it remembers the directory and knows how to look up files.
+
+A good memory is worse than a bad pen—AI has perfectly replicated this.
+
+Third, the unified trick of closed-source vendors: packaging RAG as native long context. It's not just Claude; GPT-4, Gemini, and other closed-source models with ultra-long context basically follow the same engineering logic, just with different marketing lingo.
+
+1. File upload ≠ full model input. When a user uploads a 10MB document, it doesn't enter the Transformer window. Backend process:
+   - Parse text, chunk (1K–2K tokens).
+   - Vectorize and store in vector database (standard RAG steps).
+   - Generate minimal summaries and indices; only a few thousand tokens enter near context.
+
+2. During Q&A, secretly retrieve to pretend to remember everything. When you ask about details, the model converts the query into a vector, retrieves top 3–5 relevant chunks, and feeds only those few K tokens to the model for generation.
+
+User perception: "It actually remembers what I said hours ago! It remembers details of the whole book!"
+
+3. Marketing packaging: They claim native capability without mentioning RAG. They just say "supports 1M token context, unlimited files, full document understanding." Open-source models can be tested—context size is what it is, no lying. Closed-source is a black box; you never know if it truly remembers or secretly queries.
+
+Fourth, a comparison detail: who is honest and who is likely packaging.
+
+DouBao (ByteDance): explicitly limits single file to ≤200K, likely actually stuffing text into context. Honest, cost controllable, no hype. Gemini, GPT-4: claim several MB or unlimited files, highly probable they chunk files, vectorize, use minimal indices, and retrieve on demand. They haven't read everything. Images are unlimited because they are compressed via VAE into fixed-length features of a few hundred to a few thousand tokens—no matter how long, they don't expand, so unlimited makes sense.
+
+Fifth, why this isn't cheating but correct engineering thinking:
+
+1. Users care about results, not principles. If it can accurately answer long documents without dropping the ball, the experience equals native context.
+
+2. Optimal balance of cost and experience: native full loading is slow, expensive, and non-concurrent; three-layer memory/RAG is cheap, fast, efficient, high concurrency, and precision controllable.
+
+3. Aligns with the essence of intelligence: humans don't memorize entire books either—they remember the table of contents and know how to look things up. AI's evolutionary direction is to know how to search, not to memorize.
+
+Sixth, conclusion: The truth about ultra-long context perfectly matches our earlier thinking:
+
+1. Claude Code's three-layer memory is not a boast of model capability but a confession of engineering wisdom. It admits the model doesn't need to memorize a million tokens—using external "bad pens" is smarter.
+
+2. Closed-source vendors' million-token context is mostly RAG plus layered memory packaging. It's not that the model became strong enough to memorize the whole book; it's that the backend system became sophisticated enough to precisely look up the book.
+
+3. Our previous judgment was completely correct. Our memory architecture is an abstraction of Claude's three-layer memory: lightweight index memory + tool retrieval + lightweight brain context.
+
+A good memory is worse than a bad pen—the same applies to AI.
+
+Last words for everyone awed by million-context: The AI you see with photographic memory is mostly backed by an invisible secretary, silently flipping through invisible notes when you're not looking.

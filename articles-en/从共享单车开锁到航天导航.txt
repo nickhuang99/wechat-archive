@@ -1,0 +1,61 @@
+From unlocking shared bikes to aerospace navigation: the technology of positioning embedded in daily life.  
+Every day, as people travel through city streets and alleys, scanning QR codes to unlock shared bikes has become a routine for countless individuals.  
+You may never have pondered why it takes a few seconds after scanning the code to unlock the bike, how the bike can precisely stop within the electronic fence, or how a small positioning module is closely tied to a spacefaring nation’s rocket orbit insertion and satellite docking. The starting point for all this lies within the compact smart lock of the shared bike.  
+The smart lock of a shared bike is a miniature IoT terminal.  
+Its core consists of an NB-IoT communication module, a dual-mode BeiDou/GPS positioning module, a low-power Bluetooth BLE module, and an electronically controlled lock.  
+Many people wonder why Bluetooth is necessary for unlocking when NB-IoT can directly communicate with the cloud. The answer lies in the balance between power consumption and efficiency.  
+NB-IoT, as a dedicated IoT communication technology, offers advantages such as low power consumption and wide coverage, allowing the bike to report its location and battery level to the cloud every few minutes.  
+However, its downside is clear: signal transmission requires base station relay, leading to high latency, and its standby power consumption is far higher than Bluetooth’s.  
+If NB-IoT were directly used to receive unlock commands, not only could there be an awkward delay after scanning the code, but the bike’s built-in battery would frequently drain, significantly increasing maintenance costs.  
+Low-power Bluetooth BLE fills this gap perfectly.  
+It is not constantly in standby mode but operates in broadcast mode, sending out an extremely short signal every few hundred milliseconds, with power consumption measured in microwatts, barely consuming any battery.  
+When we scan the code, the mobile app first completes identity verification and order confirmation with the cloud.  
+The cloud then sends an encrypted unlock key, after which the phone’s Bluetooth actively searches for the Bluetooth broadcast signal of the nearby bike, completes pairing, and transmits the key to the lock. The entire process takes only 1–2 seconds, and once unlocked, the Bluetooth module immediately powers down and goes into sleep mode.  
+This design of cloud authorization combined with Bluetooth near-field execution ensures both the efficiency and security of unlocking while maximizing battery life.  
+A shared bike’s battery often lasts 1–2 years without needing replacement.  
+More critically, this design also incorporates a safety line to prevent disputes.  
+Many people might imagine that they could scan the code, leave their phone behind, let a friend ride the bike away, and then remotely lock it once the friend reaches the destination. The answer is a firm no, because both unlocking and locking require close-range pairing between the phone’s Bluetooth and the bike’s module, with an effective connection distance of only about 10 meters.  
+If the phone’s Bluetooth disconnects during the ride, the bike will classify it as abnormal usage.  
+Not only may it automatically lock itself, but it will also report an alert to the cloud via NB-IoT.  
+This rule fundamentally eliminates disputes over proxy scanning and proxy riding, ensuring that whoever scans the code rides and pays, unifying responsibility.  
+It also confirms that the Bluetooth module is not a redundant design but a key element balancing efficiency, power consumption, and security.  
+The foundation supporting all of this is the unassuming dual-mode BeiDou/GPS positioning module inside the bike.  
+Many think that shared bike positioning relies on the phone’s GPS, but in fact, the opposite is true: the onboard positioning module is the core.  
+It periodically reports its location to the cloud via NB-IoT, which is key for platform dispatching, electronic fence billing, and vehicle anti-theft.  
+Phone positioning is merely a supplementary tool, used to assist in calibrating the location only when the bike enters signal dead zones like underground garages.  
+Why must it be dual-mode? It’s not that single-mode is unusable, but the cost-effectiveness of dual-mode is magnified in real-world operations.  
+In terms of cost, a single-mode BeiDou or GPS module costs about 1.4–1.5 RMB.  
+A dual-mode BeiDou + GPS module costs about 4.8–5 RMB, which is indeed over three times more expensive.  
+However, this expense is negligible in the overall cost of the bike.  
+The total cost of a mainstream brand’s shared bike is around 300–600 RMB, so the extra cost of the dual-mode module accounts for only 0.5%–1.2% of the total, almost negligible.  
+In terms of reliability, dual-mode brings the core value of redundancy.  
+A single navigation system is prone to signal loss in urban canyons, under high-rise building shadows, or in tunnels.  
+A dual-mode module can simultaneously receive signals from both systems. When one system fails, the other automatically switches in.  
+The positioning success rate improves from about 95% for single-mode to over 99.9%, completely avoiding issues like inability to lock the bike or billing errors caused by positioning failure.  
+From a strategic perspective, early shared bike companies generally targeted the global market. Companies like Mobike and OFO once entered Europe, the Americas, and Southeast Asia.  
+A dual-mode module can adapt to different regions’ navigation signal coverage, relying on BeiDou’s high precision in the Asia-Pacific region and GPS’s mature ecosystem in other overseas areas, without needing to adjust hardware separately for different markets, significantly reducing the technical cost of global operations.  
+Starting from the positioning module of shared bikes, we can easily touch upon a larger proposition: why must a spacefaring nation possess its own satellite navigation system? In daily riding, we only use the civilian code of BeiDou/GPS, where meter-level accuracy is sufficient.  
+But in the aerospace field, the value of a navigation system goes far beyond positioning itself.  
+Rocket attitude control during orbit insertion, satellite on-orbit station-keeping, and precise spacecraft docking all rely on high-precision spatiotemporal references.  
+During rocket launch, relying solely on inertial navigation (INS) faces the problem of drift accumulation.  
+The longer the flight, the greater the error, making precise orbit insertion impossible.  
+This requires integrated navigation combining satellite navigation and inertial navigation. Satellite navigation provides real-time position and velocity corrections, while inertial navigation fills the gap when satellite signals are lost. The two complement each other to allow the rocket to steadily enter its intended orbit.  
+Behind this is the strategic necessity of an independent navigation system.  
+The U.S. GPS military code achieves centimeter-level accuracy but is never fully opened to any country. In wartime, civilian signals can even be regionally blocked.  
+Japan’s QZSS and India’s IRNSS are examples: although these countries have small land areas and could use GPS, they developed their own systems to break technological dependence and support their aerospace and military development.  
+As we discussed, the principles are never secrets; ordinary people can understand the logic of satellite navigation correcting rocket attitude.  
+But the encryption algorithms for military codes, the signal modulation methods to resist plasma blackout, and the error compensation parameters for centimeter-level positioning—these are the true national secrets and the core competitiveness of each country’s independent navigation system.  
+This precisely dispels many people’s doubts about China’s cutting-edge military technology.  
+Even today, some, including segments of the overseas Chinese community, remain skeptical of technologies like ballistic missiles hitting aircraft carriers.  
+But the U.S. Department of Defense has long been convinced of this capability.  
+In fact, from a principle standpoint, it becomes clear: if civilian BeiDou/GPS must compensate for the Doppler effect caused by high-speed movement of cars and high-speed trains, then for ballistic missiles flying at ten times the speed of sound, the BeiDou system must possess even stronger dynamic compensation and anti-interference capabilities.  
+After all, the plasma sheath blackout generated when a missile travels at high speed through the atmosphere is a hundred times more complex than signal blocking in urban canyons.  
+Without specially designed signal modulation and penetration technologies, full-course navigation would be impossible.  
+It is also worth noting that a country’s space launch success rate is precisely a touchstone of its navigation technology strength.  
+Japan and India occasionally experience rocket launch failures, and Elon Musk’s SpaceX has its share of failures as well.  
+China’s space launch success rate has consistently been among the highest in the world, and behind this, the high-precision navigation and attitude control of the BeiDou system play an indispensable role.  
+Consider that centimeter-level precise docking of spacecraft in space is technically far more challenging than a ballistic missile targeting an aircraft carrier.  
+The target area of an aircraft carrier is far larger than the docking interface of a spacecraft, and the missile’s flight distance is much shorter than the span of interstellar travel.  
+If space docking can be accomplished with such precision, why doubt the feasibility of a ballistic missile hitting an aircraft carrier?  
+From the Bluetooth unlocking of shared bikes to BeiDou navigation supporting rocket orbit insertion and missile guidance, the technology lineage has always been consistent. Behind the everyday details we take for granted may lie a nation’s technological backbone.  
+The next time you scan a code to unlock a shared bike, you might feel a bit more awe: this small smart lock holds not just the unlock command, but a technological journey from the hustle and bustle of city life to the vast expanse of the stars, from civilian convenience to national defense security.

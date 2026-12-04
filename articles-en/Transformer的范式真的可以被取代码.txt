@@ -1,0 +1,88 @@
+Paradigm Revolution or Trade-off Game? New sequence architectures cannot subvert Transformer from the ground up.
+Nowadays, a large number of voices advocate that new sequence architectures like Mamba will completely replace Transformer.
+This argument confuses the boundary between engineering optimization and theoretical breakthrough.
+In essence, all emerging sequence modeling schemes are just approximate compromises made under established constraints.
+There is no shortcut that can bypass the inherent processing cost of information.
+Analyzing from the first principles of information entropy and computational dependency, we can clearly see the real boundary and future trend of this architecture iteration.
+I. First clarify what trade-offs Mamba is actually making.
+The core cost of self-attention is to explicitly calculate the correlation between every two tokens, with a complexity of O(N²).
+Mamba SSM converts long sequence modeling into recursive linear scanning through a state space model, reducing the complexity to O(N).
+A crucial point here is that it does not find a mathematical shortcut that eliminates the need to calculate pairwise relations, but converts explicit pairwise dependency into implicit continuous state dependency fitted through parameters.
+Transformer explicitly establishes direct correlation between tokens at any positions in real time during each inference step. There is no preset temporal prior, and all pairwise relations are dynamically generated at runtime.
+Mamba fits a set of state transition rules with massive data during the training phase, and uses a hidden state vector to carry historical information. The correlation between the current token and tokens at earlier positions is no longer calculated directly, and all such relations are encapsulated into state recursion.
+This perfectly confirms the core logic of computing power transfer: it shifts a large amount of pairwise relation calculation that should have been completed dynamically during the inference phase.
+to the training phase.
+It does not eliminate this part of computing power, but only transfers the timing of computing power occurrence, and accepts the premise that text sequences in the real world have stable continuous statistical laws.
+that can be approximately fitted by hidden state recursion.
+Once the long-distance dependency of text goes beyond the statistical distribution of training data, the approximation will fail and accuracy loss will become visible.
+This is its inherent application boundary: it can only process sequences with temporal rules that can be fitted.
+For highly jumping, long-distance correlated and irregular texts, the approximation error will accumulate rapidly.
+There is a widely spread cognitive misunderstanding.
+Many self-media articles directly promote O(N) complexity as a theoretically superior paradigm, confusing asymptotic time complexity with information completeness.
+Complexity describes the scale of computation, it does not mean that the ability of such architectures to capture information is stronger.
+Lower complexity comes at the cost of giving up unbiased modeling of arbitrary pairwise correlations.
+II. The impossible triangle of speed, accuracy, energy consumption and the ceiling of preprocessing.
+The impossible triangle constraint formed by speed, output accuracy and energy consumption always exists.
+In essence, every architecture iteration is just adjusting the equilibrium point inside the triangle.
+Following this framework, we can further deduce that preprocessing and training can transfer computing power.
+but cannot eliminate the inherent information entropy processing cost.
+If the long-distance correlation of a sequence is highly variable and non-deterministic, for Non-deterministic Automaton, we cannot pre-enumerate all possible correlation patterns in the training phase.
+Only when the problem gets closer to Deterministic Automaton, can the benefit of preprocessing reach its maximum.
+Text language itself is exactly between the two.
+It has strong statistical rules, but there are always unpredictable new long-distance logical jumps.
+We can reduce the entropy processing overhead in the inference phase through training.
+but we can never eliminate all entropy in the preprocessing stage, which is the hard upper limit of all architecture optimization.
+There are two forms of computing power replacement:
+1. Training time in exchange for inference time.
+Architectures like Mamba Rwkv follow this route: training overhead increases, inference becomes faster, and inference efficiency is obtained at the cost of statistical approximation.
+2. Inference time space in exchange for time.
+KV cache, sparse attention and sliding window attention are still engineering optimizations within the Transformer system, making trade-offs during the inference phase.
+Essentially, neither has gone beyond the triangle trade-off.
+Most popular arguments that "transformer will eventually be abandoned" mostly make the same mistake: magnifying the inference performance advantage in one specific scenario into a replacement for the general paradigm.
+The more likely outcome for the industry is not replacement, but coexistence with division of labor.
+SSM-type architectures are good at scenarios with strong temporal continuity such as long sequence streaming and log narration.
+Native self-attention is more suitable for inference tasks that require long-distance, non-local logical jumps, such as mathematical proof, multi-document cross-reference, and complex logical decomposition.
+III. Sequence dependency, the von Neumann bottleneck and the fundamental dilemma of parallelism.
+The classic example of "wolf eats sheep, sheep eats wolf" accurately points out the core contradiction of sequence information flow.
+Symbols themselves do not carry order semantics, order itself is information.
+A pure self-attention matrix itself is position-independent, and the attention matrix remains unchanged after the Token set is shuffled.
+Positional Encoding is artificially injected temporal dependency, which forcibly encodes the sequence of linear information flow into vectors to restore order semantics.
+There is a deeper hidden contradiction here.
+Language is naturally a causally ordered symbolic flow, a large amount of semantics is built on sequential dependency, and dependency itself is the natural enemy of parallel computing.
+As long as there is data dependency in the task, the benefit of the speculative parallel rollback mechanism will decay rapidly.
+CPU out-of-order execution is a typical example: short dependencies can be speculated, while for unpredictable long-distance dependencies, the overhead brought by speculative rollback will exceed the benefit brought by parallelism.
+Transformer has already made a remarkable breakthrough: it broke the strict token-by-token recursive serial mode of RNN.
+All tokens within a single sequence can perform attention calculation in parallel.
+But this parallelism is only one layer of operation parallelism within a single sequence, and it still cannot break the upper-level constraint that the entire input is an ordered causal flow.
+We can process multiple samples in parallel at the same time, but there is no general parallel shortcut for the causal logical dependency within a single sample.
+IV. There is no room for optimization in purely random information.
+The boundary of intelligence.
+Following the underlying logic, we can extract a clear core proposition.
+The premise of algorithm optimization is that there are extractable statistical rules in the signal to be processed.
+That is compressible entropy.
+For purely random information flow with independent and identical distribution, there is no algorithm that can reduce processing overhead, and all algorithms have equivalent efficiency.
+There is no intelligence on this kind of signal either.
+Intelligence essentially is to find patterns in sequences and reduce uncertainty.
+When information is completely random and there is no pattern to capture, there is no room for any optimization.
+The real input faced by large models is never purely random, but the input always contains some unpredictable long-distance correlations without stable statistical patterns.
+This part of content is a hard nut that all approximate architectures cannot avoid by any means.
+As long as approximation is adopted, this part of information will be distorted.
+To retain this part of information completely, the computational overhead of pairwise correlation cannot be avoided.
+V. Deduction of the future evolution path
+1. Transformer will not die out, but native dense self-attention will be used less and less directly.
+The mainstream in the future will be derivative variants of Transformer.
+Sparse attention, dynamic attention, routing attention, etc., are all conditional approximations based on the complete modeling capability of self-attention, retaining the access to establish arbitrary long-distance correlations at any time.
+This is fundamentally different from Mamba, which abandons explicit pairwise correlation from the bottom level.
+2. Hybrid architecture will become the norm.
+instead of a single architecture dominating the field.
+A model has both SSM modules responsible for fast traversal of stable long sequences, and self-attention modules specifically responsible for handling long-distance logical jumps.
+The two mechanisms perform their own functions.
+3. All new architectures that claim to be faster based on underlying principles and have no accuracy loss cannot hold water from the first principle of information entropy.
+Such propositions naturally violate the impossible triangle.
+The value of a new architecture lies in opening up new trade-off points, not in finding a third path that is not constrained by the triangle.
+In the final analysis.
+Mamba and a series of subsequent new sequence models are excellent engineering solutions under specific constraints, not theoretical general solutions to sequence problems.
+As long as the symbol flow processed by humans still has unpredictable long-distance causal dependencies.
+Complete token to token correlation modeling will always have irreplaceable value.
+The core paradigm of Transformer is difficult to be completely overturned.
+The judgments of many self-media often misjudge a good trade-off route as a paradigm revolution.

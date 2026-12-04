@@ -1,0 +1,58 @@
+In the arena of computing power, we cannot help but heave a sigh at the parallel between Shi Kefa and Hong Chengchou.
+In the late Ming Dynasty, Hong Chengchou was a senior official of the Ming court, deeply favored by imperial grace, appointed as military commander to lead troops against the Qing forces, and once held in high esteem by both the court and the general public.
+After being captured following his defeat at Songshan, he betrayed his native dynasty, surrendered to the Qing and served the new regime, making great contributions to the Qing’s governance and pacification of the Jiangnan region.
+His contemporary Shi Kefa, by contrast, defended Yangzhou city to the last.
+After the city fell, he refused to surrender and died for his country, his unyielding integrity shining brightly across generations.
+Later, someone presented a famous couplet at Hong Chengchou’s birthday banquet, drawing a sharp contrast between the two men to deliver a pun that satirized Hong’s betrayal of his integrity.
+Historical records preserve his virtuous name: though he did not achieve final victory, his example is forever worthy of emulation. The Hong imperial grace was boundless; he failed to repay the state and instead became its enemy.
+The upper line embeds the name of Shi Kefa, celebrating that his name will live forever in the pages of history.
+His conduct is worthy of emulation by all later generations.
+The lower line uses "enemy" (chou) as a homophone for "Chengchou", lamenting that despite receiving imperial favor, he instead stood in moral enmity against his former homeland.
+Both were top-tier talents of their time, but when faced with critical life choices, they took entirely divergent paths: one was enshrined on the memorial for loyal martyrs, the other left behind millennia of public scorn.
+I revisited this old anecdote recently.
+I found it eerily, perfectly parallel to a sensational public controversy in the AI community, a coincidence that evokes deep, wistful sighs.
+The two figures at the center of this controversy were both young interns at major tech giants, working on the cutting-edge frontier model track.
+Chen Shoufa bears a plain name that seems to carry an inherent promise.
+He abides by established rules, stays true to the fundamental ethics of scientific research, and believes in the fairness of shared computing clusters.
+He believes in the reproducibility of experimental results, and that competition should be conducted openly and above board.
+As he focused intently on refining his model, he was trapped for two full months in a bizarre, untraceable technical fault.
+His loss curve oscillated and drifted for no apparent reason, so he repeatedly troubleshooted his datasets, code, hardware, and drivers.
+He suffered through endless self-doubt, even turning down an offer from a top overseas laboratory, staking all his career prospects on this research track.
+He had no reason to be on guard, never imagining that his groupmate competing in parallel on the same track
+would hide malicious code inside the model checkpoint, planting a silent trap in the gap of serialized model loading to continuously sabotage his experiments.
+On the other side was Tian Keyu.
+He was an exceptionally gifted thinker with sharp insight, who pioneered the high-potential research line of visual autoregressive generation.
+His paper won the Best Paper Award at NeurIPS, and he later secured tens of millions of dollars in funding to bet on next-generation world models.
+His talent was beyond dispute, and he openly admitted that his resentment over what he saw as unfair allocation of computing resources was his core motivation.
+But instead of going through formal channels of public appeal or upward feedback,
+he resorted to vigilante-style sabotage to retaliate against what he perceived as injustice.
+When the controversy settled, he apologized to his company, but never offered a face-to-face apology to Chen Shoufa, who he had dragged into months of unnecessary torment.
+The ancient standoff between Shi and Hong revolved around the moral duty to nation and family during dynastic upheaval; the modern conflict between the two young researchers is a war without gunsmoke on the silicon wasteland of our peaceful era.
+This is the inherent nature of the AI race: between nations, between tech giants, between competitors in the same lab, all parties fight for scarce computing power, precious time windows, and the first-mover advantage on research routes that could reshape the entire research paradigm.
+The fighting is hidden beneath a calm veneer, invisible to ordinary people, but those caught in the thick of it are constantly on high alert.
+As capital continuously inflates the perceived value of geniuses, the outside world’s hunger for breakthroughs has quietly loosened many people’s internal ethical boundaries.
+Everyone takes the cruelty of competition as a given, but often overlooks a non-negotiable bottom line.
+If anyone can, at the first sign of perceived unfairness, contaminate shared checkpoints to plant hidden sabotage logic at the foundational level, the audit and verification costs of the entire scientific research collaboration system will balloon infinitely.
+Every researcher going forward will have to be constantly on guard against hidden arrows planted by their peers.
+What Chen Shoufa defended was never rigid, outdated dogma, but the very foundational premise that makes scientific research possible.
+The order of reproducibility, trustworthiness, and freedom from covert sabotage — he, who made no misstep throughout the whole ordeal, ended up bearing the longest, most drawn-out cost.
+He carried the psychological trauma from months of unsolvable faults, faced endless online speculation from all sides after the incident went viral,
+and saw the once warm, trusting dynamic of his research group shatter completely.
+Even after the perpetrator was identified and the company launched legal proceedings, he never received an official written statement clarifying the full facts of the incident on his behalf, and the time window for his project to seize a first-mover advantage was permanently lost.
+He eventually chose to resign voluntarily — not because he admitted defeat, but because he refused to keep working amid the ruins of a collapsed trust.
+Tian Keyu possessed the talent to unlock cutting-edge research puzzles, and his dazzling achievements were enough to earn him top-tier honors and massive capital investment.
+But talent has never been a free pass to cross the shared bottom lines of the research community.
+Just like Hong Chengchou back then — whose strategic brilliance was unmatched in his era — once he betrayed the shared values upheld by the system he belonged to, no amount of subsequent glorious achievements could ever erase the permanent stain on his reputation.
+The most upsetting imbalance for people in the industry is that technical breakthroughs are lavishly rewarded by the market, while the harm done to the collaborative order is treated as a trivial, passing anecdote of youthful radicalism.
+Over 300 years ago, Shi Kefa died a martyr’s death defending his isolated city, while Hong Chengchou went on to serve the new ruling dynasty. Their choices are recorded in the annals of history, left for later generations to judge.
+Today, as GPUs continue to hum along at full capacity, this exact same moral dilemma is once again placed before people of great talent.
+When the rules do not align with one’s own interests, should one work within the institutional framework to push for adjustments, or take direct action to smash the platform that everyone stands on? These people’s names are themselves a remarkable prophesy, mirroring the clever name-embedding design of that ancient couplet.
+"Shoufa" (abiding by the law) is a core creed for how to conduct oneself, representing the defense of public order.
+In this age of AI, no matter how extraordinary one’s talent is, certain moral and ethical bottom lines are never to be crossed.
+"Keyu" sounds identical to the phrase "can cross", as if harboring the hidden belief that one can break rules simply by virtue of their talent.
+This is exactly the point of greatest caution for exceptionally talented trendsetters caught in the middle of this tide.
+Even those with heaven-sent talent are not allowed to overstep the fundamental lines of human decency. Pride or grievance in one’s heart can never be an excuse to abandon public justice.
+Following the ancient tradition of writing name-embedding homophonic couplets, I cobbled together my own — a humble addition to that old literary tradition — as a self-warning, and as a wish for my peers: amid the surging, breakneck AI wave, may we stay true to our original aspirations, and hold fast to our moral bottom line.
+Though established rules may feel constraining, those trapped in long confusion must hold fast to what is right. The moral order of the world is constant; fundamental human ethics and justice can never be overstepped.
+This couplet embeds the names of both men, carrying the same advisory and moral purpose as that ancient one.
+The research track evolves at a breakneck, day-by-day pace, but the proper measure of human character remains unchanged through all ages.

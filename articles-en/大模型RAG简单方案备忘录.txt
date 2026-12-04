@@ -1,0 +1,71 @@
+Enterprise Virtual Customer Service RAG Solution Setup Memo.
+
+I. Core Objectives and Overall Approach.
+
+1. The fundamental problem to solve: enterprise virtual customer service must accurately answer business questions while remembering historical conversations, avoiding the large model's tendency to fabricate information.  
+The core solution adopts RAG, which retrieves from dual data sources—authoritative business FAQs and user historical conversations—to provide precise context for the large model.  
+This replaces the traditional complex dialogue state maintenance layer.
+
+II. Core Logic of the Solution.
+
+Initialization: Convert enterprise authoritative FAQs into vectors, label them as high priority, and store them in the vector database.  
+Query: When a user asks a question, first convert the question into a vector, use FAISS to retrieve high-priority authoritative FAQs and low-priority historical conversations, sort by priority and similarity, and return the top k results as context for the large model to store.  
+After the large model generates a response, merge the user question and model response into a vector, label it as low-priority historical data, and store it in FAISS for use in subsequent dialogue retrieval.
+
+III. Key Design, Advantages, and Disadvantages of the Solution.
+
+1. Key Design: Simplified architecture and priority differentiation.  
+   - Simplify the dialogue layer: Instead of maintaining a separate dialogue state, treat all historical conversations as RAG data sources, eliminating complex context tracking logic and reducing development costs.  
+   - Data priority labeling: High priority for enterprise authoritative FAQs, low priority for user historical conversations.  
+   - Context overflow strategy: Large models have context length limits. When historical conversations and retrieval results exceed the limit, early historical conversations need to be summarized, retaining core needs and compressing text length.
+
+2. Advantages of the Solution:  
+   1. High accuracy: Relies on enterprise authoritative FAQ retrieval to avoid the model fabricating business information and reduce error rates.  
+   2. Low development cost: Eliminates the state maintenance layer of traditional dialogue systems, achieving a closed loop through just three core functions—retrieval, generation, and storage.  
+   3. Smooth user experience: Historical conversations serve as retrieval data sources, allowing the large model to remember user past needs.  
+   4. Strong extensibility: Supports adding new authoritative FAQs or adapting lightweight open-source models without rebuilding the overall architecture.
+
+3. Potential Disadvantages:  
+   1. Context overflow requires additional processing: When conversations become too long, a historical conversation summarization module must be developed, balancing summarization accuracy with text compression ratio.  
+   2. Vector generation relies on external models: Requires integration of a text-to-vector tool. Although lightweight, semantic alignment with the large model must be ensured.  
+   3. FAISS requires basic configuration: Index type must be selected based on data volume, and simple parameter tuning is needed.
+
+IV. Key Technical Selection Details.
+
+1. Why choose FAISS for the vector database?  
+   FAISS's core value: Solves the problem of fast retrieval of high-dimensional vectors by reducing comparison times through index grouping.  
+   1. Index principle: First, cluster all vectors into N groups using k-means, each group having a cluster center.  
+   2. Retrieval logic:  
+      - Compare the user question vector with cluster centers to find the K most similar groups.  
+      - Compute vector similarity only within these 10 groups, reducing comparisons from 1 million to 10,000, achieving a 100x speed boost.  
+   FAISS's role: Only handles vector storage, index retrieval, and similarity computation; does not handle text-to-vector conversion, requiring an external tool.
+
+2. Text-to-vector: Why choose Bert.cpp over ONNX Runtime?  
+   - Requirement matching: Enterprise customer service scenarios do not need complex large models; they need lightweight, dependency-free, and quick deployment.  
+   - Advantages of Bert.cpp: Pure C++ implementation, no additional runtime dependencies, small model size, fast vector generation, suitable for real-time customer service scenarios, supports generating 768-dimensional vectors compatible with FAISS.  
+   - Comprehension ability meets enterprise FAQ needs.  
+   - Alternative: If even lighter weight is needed, try MiniLM.cpp.
+
+3. Large model selection: Targeting lightweight open-source models.  
+   - Core consideration: Enterprise deployment prioritizes localization, low resource consumption, and avoiding reliance on cloud APIs.  
+   - Candidate directions: Deepseek 1.3B, LLaMA 2 7B, Qwen 1.8B, and other lightweight open-source models require testing on two points:  
+     1. Business adaptability: Can it understand the dialogue semantics of the customer service scenario?  
+     2. Context compatibility: The length and semantic style of generated responses must match the retrieved FAQ and historical conversations.  
+   - Success likelihood: Lightweight open-source models currently perform quite maturely in vertical scenarios.  
+   - With RAG integration, accuracy further improves, leading to high deployment success.
+
+V. Core Process and Example Code Logic.
+
+1. Overall Process Closed Loop:  
+   - Initialization function (import authoritative FAQ function):  
+     Convert enterprise authoritative FAQs into vectors, label them as high priority, and store in FAISS.  
+     1. Load the BERT.cpp model.  
+     2. Iterate over each FAQ's Q text, generate a 768-dimensional vector using Bert.cpp.  
+     3. Call FAISS's `add_index` interface to store the vector and custom ID into FAISS.  
+     4. Use a hash table to record FAISS IDs, FAQ text, and priority, for later retrieval to map back to text.  
+
+   - Query function (retrieve similar data function):  
+     After a user asks a question, retrieve high-priority FAQs and low-priority historical conversations, returning top K results.  
+     1. Convert the user question into a 768-dimensional vector using Bert.cpp.  
+     2. Call FAISS's `Search` interface, passing the question vector and top K number, obtaining the IDs and distances of similar vectors.  
+     3. Based on the IDs returned by FAISS, retrieve the text and priority from the hash table, sorting by priority and distance.

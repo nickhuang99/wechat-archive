@@ -1,0 +1,77 @@
+The Bus War in the AI Era: A Domestic Breakthrough in the Struggle for Protocol Dominance  
+
+While everyone is still fixated on NVIDIA H200’s computing power and ASML’s lithography precision, the core battleground of AI large model training has quietly shifted.  
+The improvement of single-card performance has approached the physical and cost limits, and the bandwidth and latency of inter-card data transmission are now the true bottlenecks constraining computational breakthroughs.  
+Today’s AI training is no longer about single-card excellence but about the synergy of tens of thousands of cards.  
+The efficiency of data flow between computing cards directly determines the speed and cost of large model training.  
+Unfortunately, this critical pain point is not only overlooked by ordinary people but also by many industry practitioners who remain fixated on single-card performance comparisons, unaware that the real computing revolution has long taken place on the bus track between cards.  
+As the demand for inter-card transmission in AI large models surges at a rate that doubles every few months, the iterative pace of traditional PCIe protocols—doubling speed every few years—has long fallen short.  
+This imbalance between computing power demand and transmission technology has directly ignited a global bus war in the AI industry: whoever dominates the protocol standard for inter-card interconnection will control the ecological discourse power of computing clusters.  
+And this is the core battlefield that will determine the future landscape of the AI industry.  
+NVIDIA’s export restrictions on high-end graphics cards are, in essence, a blockade on high-bandwidth interconnect technology.  
+This further underscores the strategic importance of bus technology: no matter how powerful a single card is, without efficient synergy, it remains an isolated island of computing power.  
+Only by opening up the highway of inter-card transmission can a cluster of tens of thousands of cards truly unleash transformative computing power.  
+
+### 1. Why the Bus War is a Must-Fight Arena in the AI Era
+As the highway for data flow between computing cards, a bus’s bandwidth, latency, and compatibility directly determine the upper limit of AI training efficiency.  
+Today, with the parameter scale of large models exceeding trillions and computing clusters reaching thousands of cards, the importance of the bus has been pushed to the extreme.  
+
+**Core Breakthrough Point for Performance Bottlenecks:** In AI training, the time spent on inter-card data exchange has already exceeded that of computation itself.  
+The transmission rate of traditional PCIe 5.0 is far from sufficient, while customized interconnect protocols can reduce latency to the microsecond level and increase bandwidth severalfold.  
+This has become the key to breaking through the ceiling of computing power.  
+
+**Preliminary Battlefield for Ecological Hegemony:** Protocol dominance means the power to set adaptation rules.  
+Once a certain protocol achieves scale, downstream hardware manufacturers, software developers, and data centers will be forced to comply, ultimately forming a winner-takes-all ecological barrier.  
+
+**Foundation for Self-Controlled Technology:** For a long time, bus controller protocol patents have been monopolized by Europe and the United States.  
+Without mastering an independent protocol, even if domestic computing cards meet performance standards, they would still be constrained by transmission channels controlled by others, leading to a “bottleneck” dilemma.  
+
+### 2. The Current Landscape of the Bus War: Four Major Factions
+Faced with PCIe’s lag, global tech giants have launched customized interconnect protocols, forming a situation of four major factions, each with core advantages and ecological barriers.  
+
+- **NVIDIA NVLink:** An industry benchmark. Leveraging the market monopoly of H100 and H200, it achieves inter-card bidirectional bandwidth exceeding 900 GB/s, deeply integrated with the CUDA ecosystem. Its advantage lies in a closed loop of hardware, software, and protocol. The drawback is extreme exclusivity—only supporting NVIDIA’s own GPUs, creating a technical barrier.  
+
+- **AMD Infinity Fabric (formerly ULA Link):** Focuses on heterogeneous compatibility, capable of connecting CPUs, GPUs, FPGAs, and other devices. Bandwidth is close to NVLink, and it is more open, attempting to break NVIDIA’s monopoly by leveraging server market share. However, its ecosystem maturity still lags.  
+
+- **Google TPU Interconnect:** Custom-built for Google’s TPU clusters, focusing on large-scale cloud training with ultra-low latency. It deeply integrates with Google Cloud’s ecosystem, but its application scenarios are highly concentrated, lacking generality.  
+
+- **Huawei Matrix Link:** The core force of the domestic camp. Bandwidth exceeds 800 GB/s, supporting full interconnection of the Ascend series chips. It is compatible with PCIe protocols, balancing autonomy and compatibility. It is the only domestic protocol that can compete with international giants, though its ecosystem coverage still needs expansion.  
+
+Additionally, the PCIe alliance is advancing the 6.0 (256 GB/s) and 7.0 (512 GB/s) standards.  
+But following the traditional pace, full commercial use of 7.0 will not be until around 2030, completely unable to match the growth rate of AI computing power, relegating it to a backup option.  
+
+### 3. Current Status of the Domestic Camp: Catching Up but with Pain Points
+Driven by domestic computing power autonomy policies, Chinese bus protocols have achieved a breakthrough from 0 to 1.  
+However, they remain in a catch-up position, facing three major pain points:  
+
+- **Insufficient Ecosystem Scale:** Although Huawei’s Matrix Link meets technical standards, the market share of Ascend chips is still lower than NVIDIA’s, leading to limited adapted software frameworks and third-party hardware. This creates a dilemma of “technically feasible but ecologically weak.”  
+
+- **Patent and Testing Barriers:** European and American companies have laid out bus patents for decades, posing potential infringement risks for domestic protocols. Meanwhile, the protocol testing equipment and certification system are monopolized by foreign manufacturers, constraining technological iteration and commercial deployment.  
+
+- **Lack of Synergy:** Apart from Huawei, domestic companies like Moore Threads and Biren are also exploring their own protocols, lacking unified industry standards, which leads to resource dispersion and difficulty in forming a collective force against international giants.  
+
+However, it is worth noting that the domestic camp is showing an accelerated catch-up trend. Matrix Link has been deployed on a large scale in government and financial projects that require domestic solutions. Manufacturers like Dawning have also adapted their computing cabinets to this protocol. Some universities and research institutions are beginning to co-build protocol testing platforms, breaking foreign certification monopolies.  
+
+### 4. Three Major Directions and Future Trends for Domestic Breakthrough
+To achieve a breakthrough in the face of global competition, domestic bus protocols must focus on three directions: technological iteration, ecosystem co-building, and standard unification, while keeping pace with industry trends.  
+
+**1. Technology: Compatibility + Surpassing**  
+Adhere to autonomy as the primary goal, with compatibility as a supplement. While improving protocol bandwidth and reducing latency, maintain compatibility with PCIe to lower the cost of data center migration and rapidly expand application scenarios.  
+
+**2. Ecosystem: Openness + Co-building**  
+Form an alliance with domestic hardware manufacturers, software developers, and cloud service providers. Open protocol interfaces and encourage third-party adaptation to create a closed-loop domestic ecosystem of chips, protocols, software, and applications, avoiding isolated efforts.  
+
+**3. Standards: Autonomy + Participation**  
+Accelerate the formulation of industry standards for domestic bus protocols while actively participating in international standard setting to gain a voice and reduce patent infringement risks.  
+
+**Future Development Trends:**  
+- **Protocol specialization + convergence:** On one hand, dedicated protocols for scenarios like AI training and edge computing will continue to iterate. On the other hand, general-purpose protocols that are compatible with multiple scenarios will become a competitive focus, balancing efficiency and flexibility.  
+- **Bus + optical interconnection becomes mainstream:** To overcome the distance limitations of copper cables, the combination of optical fiber and customized buses will become the norm, enabling efficient cross-cabinet and cross-data-center interconnection, breaking the scale limit of single-cabinet clusters.  
+- **Large-scale application of domestic protocols + international expansion:** Leveraging domestic demand for computing power infrastructure, domestic protocols will first achieve large-scale deployment, then expand overseas through cooperation opportunities like the Belt and Road Initiative, breaking the European-American monopoly.  
+
+### Conclusion: The Bus War Concerns the Next Decade of AI Discourse Power
+This bus war is essentially a battle over the rules of computing power transmission and a redistribution of global AI industry discourse.  
+The lag of traditional PCIe provides a late-mover advantage for overtaking on curves, and the domestic camp now stands at a critical breakthrough point.  
+Currently, despite multiple challenges such as ecosystem, patents, and standards, with policy support, huge market demand, and technological breakthroughs, solutions like Huawei’s Matrix Link already have the potential to break through.  
+In the future, only by combining technological autonomy with ecosystem openness, breaking down barriers between enterprises, and forming a unified force of domestic protocols can we secure a place in this silent war and build a truly self-controllable underlying transmission foundation for the domestic AI industry.  
+For everyone concerned about AI development, it is time to shift focus from single-card performance—the bus track between cards is the ultimate battleground that will determine the future landscape of computing power.

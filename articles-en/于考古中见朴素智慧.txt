@@ -1,0 +1,45 @@
+In archaeology, we find simple wisdom, and from the solutions of the ancients, we learn the way to achieve success.  
+Slowly understanding archaeology, I suddenly realize that its true charm has never been merely about the age, shape, or decoration of artifacts.  
+It is a resonance of thought across time and space.  
+Many of the practical challenges we face today were also confronted by the ancients one by one.  
+They had no modern precision instruments or professional theoretical support.  
+Yet they used the simplest and most straightforward methods to turn complex problems into simple ones.  
+This wisdom of solving problems on the ground is precisely the most valuable inspiration that archaeology brings to us.  
+Just like the ancient Jingdezhen kiln workers firing porcelain—this is the best example.  
+The temperature requirements for firing porcelain are unimaginably strict, with finished products often needing to fall within the narrow range of 1320 to 1380 degrees Celsius.  
+A difference of just a few tens of degrees, and any deviation results in defective goods.  
+Today, we have thermometers and temperature control equipment—precise and controllable, easily achieved.  
+But in ancient times, there was no temperature-measuring instrument at all.  
+Relying solely on the naked eye to observe the fire color, even with experience, it was difficult to gauge the exact heat.  
+It seemed like an unsolvable problem, yet the ancients' solution was so simple it surpassed ordinary imagination.  
+Instead of fixating on specific temperature values, they placed many clay test pieces of the same material as the porcelain inside the kiln beforehand—these were the ancient kiln workers' specialized "fire witnesses."  
+During the firing process, they would occasionally use a long iron rod to hook out a test piece for inspection.  
+They would check the hardening degree of the clay body and the melting state of the glaze.  
+As long as the test piece met the standard, they knew the kiln temperature was just right and could stop firing and seal the kiln.  
+This is an ultimate result-oriented approach: no need to delve into principles, no need to quantify data, discarding all complex deductions, and directly using results to verify the process.  
+We modern people often habitually complicate things first when encountering problems—fixating on parameters, theories, and rigid frameworks, only to take a longer detour.  
+But the ancients deeply understood the way of pragmatism.  
+They cut through the complexity, struck at the essence, and used the most down-to-earth methods to crack high-precision challenges.  
+Similarly, the traffic light countdown feature in Amap hides the same underlying wisdom as the ancient kiln firing.  
+Many initially think this function must connect to the traffic management department's signal light backend to synchronize signal switching data in real time.  
+But in reality, due to security control and information confidentiality, it is impossible to grant such core signal permissions to commercial platforms.  
+This seemingly most reasonable path was blocked from the start.  
+Even Google's overseas technical team has failed to implement a similar feature, stuck in a deadlock of technical thinking.  
+Amap, however, broke out of the fixed mindset and did not insist on directly connecting to official data.  
+Instead, it adopted a simple problem-solving logic: leveraging massive user travel trajectory data for big data statistics.  
+The start-stop, waiting, and departure times of countless car owners at intersections daily converge into a vast dataset of behavior.  
+Through algorithmic induction and fitting, the system can accurately calculate the switching cycle of each traffic light, the fixed duration of red and green lights, and even dynamically adjust based on peak-hour traffic flows.  
+Without backend authorization, without hardware integration, solely relying on the pattern summary of group behavior, it effortlessly achieved a seemingly complex function.  
+Two seemingly unrelated things hide the same insightful way of thinking.  
+Many problems never require complex technology or profound theories; what traps us is often rigid thinking and unnecessary complicated deductions.  
+The ancients lacked tools and theories.  
+Yet they knew how to bypass complex paths, using results as a benchmark and practice as a basis.  
+Modern people have complete knowledge and technology but tend to fall into fixed frameworks, deliberately complicating simple issues.  
+This is precisely why I am obsessed with archaeology.  
+Archaeology is never just about looking back at past artifacts and civilizations; it is also a practice of learning from the ancients.  
+Through the thousand-year-old kiln fires and ancient memories, we can see how our predecessors, in circumstances of scarce resources and limited conditions, broke free from thinking limitations and solved difficult problems with the simplest and most practical methods.  
+Times change, tools evolve, but human confusion and real-life challenges never disappear.  
+The insight of the ancients in facing difficulties, their wisdom to simplify complexity, and their pragmatic mindset are always worth learning from.  
+Understanding archaeology means understanding a foundational logic for handling affairs and solving problems.  
+Less empty fantasizing and complication, more pragmatism and grounding.  
+Not clinging to fixed paths, not obsessing over redundant details, being result-oriented and rooted in common sense—often, this is how we find the lightest and most efficient answers.

@@ -1,0 +1,167 @@
+The ultimate barrier to AI aggregation is not technology—it’s the computing power moat of cloud giants.
+
+When Qiniu Intelligent’s AI Model Plaza, under the name “China’s version of Open Router,” triggered 1.92 million overnight registrations, the market seemed to glimpse new hope for the AI aggregation track.
+
+But peeling back the flashy surface of unified multi-model API calls, we need to see a more fundamental question: whose home turf is the AI large model aggregation business? The answer is never the small companies trying to be secondary wholesalers, but the cloud computing giants that hold the lifeline of compute power—Alibaba Cloud, AWS, Tencent Cloud, and others.
+
+Because the core barrier of AI aggregation has long shifted from API adaptation capability to control over compute power resources—a chasm that small companies can never cross.
+
+I. First, clarify two paths of AI aggregation—their essence is worlds apart. Market players in AI aggregation all seem to be doing multi-model integration, but in reality they take two completely different roads, and their fates are already sealed.
+
+The first is API surface aggregation, represented by Manas and other early vertical aggregation platforms.
+
+Their logic is exactly like that of news aggregation sites 20 years ago: they don’t own core resources, only act as link movers—integrating API interfaces from different model vendors into one platform, providing developers a unified call entry.
+
+Just as news aggregation once relied on crawlers to grab free content, these platforms survive by connecting third-party APIs. They are essentially secondary distributors, profiting from information asymmetry.
+
+But this model hit two fatal flaws from the start.
+
+First, no autonomy: model vendors can shut down APIs, raise rates, or even cut off cooperation at any time.
+
+Second, uncontrollable costs: they have to pay the full cost of calling third-party models, so they can only profit by marking up prices, leaving them uncompetitive.
+
+Manas’s troubles have long proven that such lightweight integration is destined to be a flash in the pan in an era dominated by giants.
+
+The second is computing power underlying aggregation, represented by Alibaba Cloud, AWS, and Tencent Cloud.
+
+Their logic is completely different: the cloud computing platform itself is the infrastructure for running large models. Training, deployment, and inference all depend on the GPU clusters, storage resources, and runtime environments they provide.
+
+For them, integrating multiple models is not an extra cost but a natural extension.
+
+Since developers are already using compute power on my cloud platform,
+
+I only need to adapt and deploy the mainstream models in advance, and developers can call them directly—they don’t even need to care where the models are stored or how they run.
+
+The core advantage of this model is natural monopoly.
+
+Alibaba Cloud only needs to adapt Tongyi Qianwen, ERNIE Bot, and GPT on its own cloud servers.
+
+AWS only needs to deploy Gemini, Claude in its cloud regions in North America and Europe.
+
+They don’t have to beg model vendors for API access like small companies do, because model vendors themselves need to run on cloud platforms. This is integration within the ecosystem, not cross-ecosystem relocation.
+
+II. The real threshold of AI aggregation is not the API—it’s the unaffordable cost of computing power.
+
+The biggest illusion for small companies doing AI aggregation is that once they get the API, they can do aggregation.
+
+But they overlook the most core cost in the AI era: compute power.
+
+That is precisely the moat of cloud giants.
+
+Let’s do the math: a single inference of a mainstream large model (e.g., GPT-4, Tongyi Qianwen PLUS) requires at least a cluster of eight A100 GPUs.
+
+A single GPU costs about $20 per hour to rent, so one inference’s compute cost exceeds $1.
+
+To support 1,000 developers calling simultaneously, you need to deploy at least 100 GPU clusters. The daily compute cost exceeds $48,000—$17.52 million per year.
+
+That’s not even counting model storage—large models are tens of GB to TB—and bandwidth and maintenance costs.
+
+More critically, the marginal cost of AI compute cannot fall.
+
+In the traditional internet era, setting up a web server cost less than a thousand yuan and could serve tens of thousands of users—the more users, the lower the marginal cost.
+
+But for AI large models, compute costs are rigid: each additional user call consumes additional GPU resources.
+
+The cost for 1,000 users is not 1,000 times that of one user; it may be even higher because you need redundant compute for peak times.
+
+For small companies, this is a fatal cost trap: either insufficient compute leads to lag and failed calls, or the cost soars, trapping them in a spiral where more users mean more losses.
+
+Although Qiniu Intelligent is backed by cloud services, its compute power reserves are still meager compared to Alibaba Cloud or AWS.
+
+The fact that its servers were overwhelmed immediately after launch is essentially a sign of insufficient compute reserves.
+
+And the cloud giants? AWS has more than 30 regions, hundreds of availability zones, and over a million GPU servers.
+
+Alibaba Cloud has 8 regions and 28 availability zones in China, with compute power dozens of times that of Qiniu.
+
+They can use large-scale procurement to compress GPU costs to one-third of what small companies pay, and can use elastic scheduling to allocate idle compute to different models, significantly reducing marginal costs.
+
+More importantly, they don’t make money from model call margins—they make money from compute usage fees.
+
+When developers use models on the platform, they are essentially consuming the platform’s compute power. This is a business with high margins and low risk.
+
+III. The hidden monopoly of cloud giants: from compute power to ecosystem, small companies have no recourse. The ultimate battlefield of AI aggregation
+
+is not who can integrate more models, but who controls the entire chain of model operation.
+
+On this point, cloud giants have already set up an inescapable net; small companies can’t even get a ticket to enter.
+
+First, the natural advantage of model adaptation: for a large model to run on a cloud platform, it requires extensive underlying adaptation—optimizing GPU drivers, adjusting memory allocation, adapting distributed inference frameworks. Only the cloud platform itself can do this work, and the cost is extremely high.
+
+For Alibaba Cloud to make ERNIE Bot run on its platform, it only takes one week of internal team collaboration.
+
+For a small company to adapt the same model, they not only need the model weights (which most vendors won’t open), but also have to form a professional underlying optimization team—costing at least millions, taking months.
+
+More critical are compliance and regional barriers.
+
+Different countries and regions have different regulatory requirements for AI models. China prohibits the direct use of overseas models without filing; the EU has strict data cross-border restrictions.
+
+Cloud giants can easily solve this through regional partitioning.
+
+AWS deploys GPT-4 in North America and Tongyi Qianwen in Singapore; developers just switch regions and the platform automatically handles compliance checks.
+
+Small companies, on the other hand, can neither build data centers globally nor pass regulatory security certifications; they can only survive in the gray zone of compliance, always at risk of being shut down.
+
+Then there’s the lock-in effect of the ecosystem.
+
+Cloud giants’ aggregation never stops at integrating models—they package models, compute, storage, databases, and enterprise applications into one-stop solutions.
+
+When a developer calls a model on Alibaba Cloud, they can directly access Alibaba Cloud’s object storage, big data analytics tools, and enterprise ERP systems—they don’t even need to leave the Alibaba Cloud ecosystem.
+
+A small company’s aggregation platform can only offer model calls; developers have to connect to other service providers for downstream development—the efficiency gap is huge.
+
+This ecosystem lock-in makes it very hard for developers to leave the cloud platform—not because they don’t want to, but because they can’t.
+
+Just as if you open a store on Taobao, you wouldn’t easily move to a small platform that only offers payment—because you need Taobao’s traffic, logistics, and after-sales ecosystem.
+
+AI developers are the same: they don’t need just a model call portal; they need a full-chain development environment, which small companies simply cannot provide.
+
+IV. The illusion of small companies: mistaking secondary distribution for ecosystem innovation.
+
+The biggest misconception among current small AI aggregation companies is treating API integration as technological innovation, and secondary distribution as ecosystem building.
+
+They think they’re building the Taobao of the AI era, but in reality they’re just a small convenience store of the AI era—no control over the supply chain, no pricing power, and even unstable supply.
+
+Take Qiniu Intelligent’s AI Model Plaza—it claims to integrate more than 20 mainstream models.
+
+But in essence, it buys compute from model vendors and resells it to developers at a markup.
+
+Once Alibaba Cloud or AWS launches a similar aggregation service with lower prices, more stable compute, and a more complete ecosystem, Qiniu’s advantages will vanish instantly.
+
+Because developers won’t pay a premium for a unified API—they will only choose the most cost-effective and hassle-free solution.
+
+Ironically, the small companies’ aggregation model is actually helping cloud giants educate the market.
+
+When developers get used to calling multiple models from one platform, they will eventually flow to the cloud giants that own the underlying compute—because there they get cheaper prices and more stable service.
+
+Just like early mobile phone pre-installed software companies that helped users install various apps—in the end, users still choose the phone maker’s own app store because it’s safer and more convenient.
+
+Manas’s failure has already taught us: in the era of internet closed loops, cross-platform API integration doesn’t work.
+
+Now in the AI era, cross-cloud-platform model integration also won’t work.
+
+Because both face the same problem: without control over core resources, you can only be a parasite in the giant’s ecosystem, ready to be purged at any moment.
+
+V. Conclusion.
+
+The endgame of AI aggregation is a one-man show for cloud giants. The AI large model aggregation business was never a battlefield for small companies.
+
+Its essence is the redistribution of compute resources—and the controllers of compute resources are cloud giants like Alibaba Cloud, AWS, and Tencent Cloud.
+
+These giants don’t need disruptive innovation; they just need to go with the flow—integrating the models, compute, and tools in their own ecosystem to form an overwhelming advantage.
+
+They don’t make money from integration—they make money from compute.
+
+This is a naturally monopolistic business, because building compute resources is extremely costly and time-consuming—small companies simply cannot replicate it.
+
+The future AI aggregation market will not see a hundred flowers bloom; it will only see a landscape divided by giants.
+
+Just like the cloud computing market, eventually 3–5 giants will occupy more than 90% of the share.
+
+The remaining small companies will either be acquired or barely survive in niche segments.
+
+Those small companies trying to get a piece of the action via API integration will eventually realize they are just chasing a fleeting dream.
+
+Because the ultimate barrier of AI aggregation is never technology—it’s compute power.
+
+The final outcome of AI aggregation is never a stage for small company innovation—it’s a one-man show for cloud giants.

@@ -1,0 +1,73 @@
+Deepseek Flash enters the price war with a single model.
+The most notable change that has captured developers' attention recently is that Deepseek no longer maintains its dual product line of V4 Pro plus V4 Flash.
+It has unified and converged into a single Deepseek Flash, and the original independent visual experimental endpoint has also been integrated into this model.
+The price has been reduced by approximately 10%-20% based on the old version of V4 Flash.
+Only peak and off-peak time-of-use pricing is retained as the sole floating mechanism, and tiered division by model is no longer implemented.
+Most market participants simply interpret this move as following the trend to wage a price war, targeting Zhipu GLM 5.3 Flash. However, from the three perspectives of Deepseek itself, its competitors, and API developers, this is a complete choice driven by computing power constraints and matched with pricing strategies.
+I. Head-on price competition and differentiated strategy against Zhipu.
+First, let's sort out the public pricing and strategies of both parties, instead of only looking at the nominal listed price.
+Zhipu GLM 5.3 Flash adopts a model of normalized tiered pricing + short-term promotion + off-peak subsidy.
+The official retains a complete flagship product line, with Flash as the mid-end main force. It has pressed the unit price to a very low level through a limited-time 50% discount, plus a free off-peak activity from 23:00 to 9:00.
+Essentially, it uses the otherwise idle computing power that has already been depreciated during non-peak hours for user acquisition, and seizes developers' mindshare through marketing leverage.
+During normal daytime hours.
+High-end flagships still maintain their original pricing to retain profit space.
+Actual testing reveals another obvious feature: the model's output is generally shorter.
+For the same nominal output unit price, the actual total tokens consumed to complete the same task is often less in many common question-and-answer scenarios, which further amplifies the nominal price advantage on paper.
+Deepseek Flash adopts the approach of canceling tiers, sinking capabilities, and exchanging efficiency for market share, rather than simply offering limited-time discounts.
+It directly incorporates the capability range originally targeted by V4 Pro into the Flash line, and provides services to the public with a unified pricing that is close to the old Flash and even explores one tier lower.
+There is only a multiplier difference between peak daytime and off-peak nighttime.
+There is no separate quotation for high-end models.
+Different from Zhipu's drainage logic of free off-peak use, Deepseek does not only bet on idle night computing power, but hopes to absorb the pressure of price reduction through higher operating efficiency throughout the whole day.
+At the same time, it retains its consistent long thinking style, with a complete output chain and stronger rigid token output, and will not truncate output easily.
+For tasks such as Agent code debugging.
+The actual token consumption is usually higher than that of GLM 5.3 Flash, so you cannot directly make a simple equal comparison based on the listed price.
+To put it simply, Zhipu attacks through preferential windows. Deepseek engages head-on through product structure adjustment.
+II. Computing power economics under supply constraints: why give up V4 Pro proactively?
+New large-scale computing centers are still under construction and will not gradually release production capacity until next year.
+For the current period, available inference computing power is in tight balance, and the growth rate of supply cannot keep up with the growth rate of API requests.
+Many people intuitively believe that V4 Pro has a higher unit price and should be more profitable.
+But the bulk of the cost of the inference business is the capital expenditure and multi-year depreciation of GPU HBM.
+It is not how much variable cost is generated for each additional token.
+Business performance largely depends on the hardware asset turnover rate: how many effective tokens a single card can stably produce within the depreciation cycle.
+Moreover, not only does V4 Pro itself occupy more video memory, more critically, as a high-end positioning, it naturally attracts many single-task super-long output calls that occupy a large amount of kv cache for a long time.
+A single long thinking request will lock a large piece of valuable hbm video memory for a long time, and the cache is difficult to recycle quickly.
+Even with a higher unit price, the number of independent tasks that a single card can undertake per unit time is actually limited.
+This is very similar to a physical store with tight supply: a small number of large customers occupy a large amount of inventory at one time, and a large number of ordinary users who only need a small amount of resources can only queue up, or even cannot get service.
+Even if the unit price per order is high, the overall coverage and total turnover are not necessarily optimal.
+The new unified Flash version focuses on optimizing the token generation rate and life cycle management of kv cache in engineering.
+It generates faster, and cache can be released back to the cluster faster.
+Deepseek's idea is very clear: when there is a hard upper limit on the total computing power, instead of letting part of the computing power be locked by a small number of long-duration, high video memory occupation tasks.
+It is better to release this part of resources to serve a large number of developer traffic with moderate single load and faster turnover.
+It does not deny the value of long thinking tasks, but proactively allocates resources under the current supply window.
+It prioritizes ensuring that as many ordinary developers as possible, as well as programming and Agent scenarios, can get stable computing power, accepting the natural churn of a small number of deep scientific research super-long tasks, in exchange for a larger token turnover base.
+From the perspective of financial logic, as long as the physical limit of hardware is not touched, a larger and more uniform total TOKEN flow is conducive to diluting fixed depreciation costs and hedging the pressure of unit price decline.
+The single-model strategy also has a layer of implicit benefits: it no longer needs to do capacity planning, scheduling and operation and maintenance for two independent inference pools separately, which reduces part of engineering amortization.
+III. Standing on the developers' side: there are fewer choices, but the decision logic becomes clearer.
+For engineering teams that call APIs every day, the most intuitive feeling of this change is that choice paralysis is eliminated.
+No need to tangle about whether to spend more money to enable V4 Pro for a task anymore. There is only one main model for the public, with peak-valley pricing, and several tangible impacts:
+1. Speed is a real engineering dividend, don't just look at the listed price.
+Actual testing shows that the single-stream token generation rate of the text link is nearly doubled compared with the old V4 Flash.
+To be clear, this is not how much concurrency the entire cluster can support, but the output speed inside a single request.
+Especially for scenarios with a large number of serial subtasks such as Agent multi-step debugging and code iteration.
+The change in the token bill is limited, but the overall execution time is significantly compressed, and more rounds of experiments can be run per unit time.
+Time itself is an easily overlooked development cost, and this part of the benefit is independent of price.
+2. Price comparison should not only look at the nominal figure per million tokens.
+If your scenarios are mainly short Q&A and prompt applications, and the call time happens to fall into Zhipu's free off-peak window, GLM 5.3 Flash is quite attractive.
+If your workflow is complex Agent code that requires a stable and complete thinking chain.
+If you are sensitive to response latency, even if Deepseek's listed price is not necessarily the lowest, the overall cost-performance ratio needs to be evaluated through separate actual testing based on comprehensive time cost and task completion quality.
+You cannot sort directly by listed price.
+3. New uncertainties require long-term observation. All traffic converges into the same model pool, which means that peak pressure and the amplification effect of transit service providers will be concentrated on this single line.
+Developers need to continue to pay attention to whether the actual generation rate and first-packet latency are stable during peak hours in the future.
+Is there any perceptible fluctuation in the performance of long-tail complex tasks? Without the alternative option of switching to Pro, the weight of stability becomes higher.
+IV. The impact on competitors is not a fatal strike, but a change to the game conditions.
+Zhipu's previous offensive was mainly focused on price and time-period subsidies, while Deepseek's response is to move the access threshold for high-end capabilities from higher pricing to a unified efficiency-centric pricing range.
+For Zhipu, its Flash can no longer easily harvest all developer traffic just by being cheap.
+The competitor has launched an option that balances speed, native multi-modality, and capability coverage of the original high-end tier.
+Forcing it to continue to prove that it also has sufficient competitiveness in scenarios such as stable throughput, long tasks, and complex code in addition to promotional prices.
+At the same time, the pricing logic of its own high-end product line will also be indirectly affected by this new external reference.
+Of course, Zhipu still holds differentiated bargaining chips: mature operation of off-peak traffic, token savings brought by its output strategy in some scenarios, and a complete layered product matrix.
+This price war will not分出胜负 in a short time, and has entered a long-term competition of efficiency, stability, and scenario adaptation.
+Deepseek's single-model route this time cannot be simply labeled as radical price reduction or a gamble.
+Against the background of phased ceiling on computing power supply, it reallocates hardware resources, expands the token scale through high turnover, dilutes fixed costs, and faces the fierce competition in the developer market head-on.
+For users, the listed price is only the starting point. The actual implementation cost is always the sum of token bill, time cost and stability cost.
+The conclusion is not in press releases and price comparison tables, but in continuous actual testing in your own business scenarios.

@@ -1,0 +1,145 @@
+III. The Core Solution of Harness Engineering: Transforming Complex Tasks into Continuous Long-Take Scripts.
+
+Facing the two major challenges of complex tasks, Harness Engineering does not offer a one-size-fits-all formula but instead builds a set of universal engineering logic.
+
+The core is to transform complex tasks into continuously executable long-take scripts, allowing the large model to complete tasks step by step under the rules designed by the director.
+
+This logic can be broken down into three core steps, applicable to all complex task scenarios.
+
+1. Step One: Task Decomposition - Breaking Over-the-Top Tasks into Executable Micro-Tasks.
+
+Task decomposition is the foundation of harness engineering and the core method for solving context overflow.
+
+The core principle of decomposition is to adapt to the model's single-context capability while preserving the core logic of the task.
+
+There are two specific decomposition approaches. For tasks with many steps and sequential decisions, such as MUD exploration, sequential micro-decomposition is used.
+
+Without changing the core logic of the task, the complete decision-making process is split into multiple independent micro-steps.
+
+Each micro-step corresponds to one complete decision by the model and one context interaction.
+
+For example, in MUD exploration, entering the starting point, evaluating the surroundings, and moving to an adjacent room is one micro-step.
+
+Judging whether there is a new path to move or backtrack in the adjacent room is another micro-step.
+
+The information volume of each micro-step is within the model's single-context capacity, and each requires the model's independent decision-making.
+
+For tasks with a huge volume that exceed the limit at once, such as long code refactoring, granularity micro-decomposition is used. The massive task body is split into multiple fine-grained subtask bodies.
+
+For example, splitting a code file of several thousand lines into multiple functional modules.
+
+Splitting an overly long function into multiple small functions, splitting a ten-thousand-word article into multiple paragraphs or chapters. The volume of each subtask is controlled within the model's single-context capacity, ensuring the model can fully understand and output accurately.
+
+At the same time, core logical associations are preserved between subtasks to avoid logical disconnection after splitting.
+
+2. Step Two: State Continuation - Building Plot Bridges with Dynamic Context.
+
+If task decomposition breaks a big task into small tasks, state continuation connects the small tasks into a complete work.
+
+A natural flaw of large models is statelessness; after a single interaction ends, they cannot actively remember the previous task state.
+
+The core pain point of complex tasks is that each step depends on the previous state.
+
+Harness Engineering perfectly solves this through dynamic context transfer.
+
+Simply put, it transforms the execution result and state changes of each step into the core context for the next step, allowing the model to maintain memory during continuous interactions, just like an actor in a long-take story always remembers their lines, actions, and preceding plot.
+
+Taking MUD exploration as an example: after the first step executes moving to adjacent room A, the model records the current path as starting point A and the explored area as starting point A.
+
+This state information is passed as the new context to the second interaction.
+
+In the second step, based on this state, the model judges that all neighbors of room A have been explored, then decides to backtrack to the starting point, and updates the state again: current path is starting point, explored area is starting point A.
+
+Each state update is seamlessly transferred, ensuring the model never gets lost and always advances along the correct path.
+
+For long code refactoring tasks: after the first step modifies module A, the model records that module A has been modified, with its core logic being XXX.
+
+This state information serves as the context for the second step, allowing the model to consider the modification logic of module A when modifying module B, avoiding dependency conflicts.
+
+This dynamic state continuation is the core difference between Harness Engineering and traditional prompt engineering.
+
+Traditional prompts cannot maintain state; each interaction starts from scratch.
+
+In contrast, Harness Engineering enables the model to achieve a one-shot continuous execution.
+
+3. Step Three: Process Control - Designing Director-Style Scripts with Rules.
+
+Task decomposition and state continuation solve the "can it be done" problem, while process control solves the "done correctly and stably" problem.
+
+The essence of Harness Engineering's process control is that the director designs the script, setting clear roles, rules, state boundaries, and output formats for the large model.
+
+This ensures the model does not deviate from the track during continuous execution.
+
+Specifically, process control includes three core elements.
+
+1. Role and Rule Setting: Assign a clear identity and behavioral guidelines to the model.
+
+For example, in a MUD exploration task, the model is set as an experienced map explorer, with rules clearly prioritizing unexplored areas, backtracking when there is no path, and prohibiting repeated traversal.
+
+In a long code refactoring task, the model is set as a senior backend developer, with rules specifying that modifications must retain the original core logic, ensure code compatibility, and output the complete modified code.
+
+Clear roles and rules allow the model to quickly enter the state and avoid output diverging from the task goal.
+
+2. State Boundary Definition: Clearly define the core states that need to be maintained in the task, as well as the rules for updating and transferring states.
+
+For example, in MUD exploration: current path and explored area. In long code refactoring: modified modules and modules to be modified.
+
+By defining the state boundaries, the model clearly knows what to remember and what to pass on, avoiding state confusion or loss.
+
+3. Output Format Specification: Unify the output format of the model to ensure that results are directly usable and connectable.
+
+For example, in MUD exploration, require output of the next action plus a state update summary. In long code refactoring, require output of modification explanation plus the complete modified code snippet.
+
+Standardized output formats not only improve task execution efficiency but also facilitate manual or programmatic verification of result accuracy.
+
+These three elements together form the script framework of Harness.
+
+The director, i.e., the Harness designer, designs this framework so that the actor, i.e., the large model, always has rules to follow during continuous task execution, ultimately completing the overall delivery of the complex task.
+
+IV. Key Distinction: Tasks That Can Be Programmed vs. Tasks Requiring Model Decision-Making.
+
+In handling complex tasks, there is also a critical judgment dimension: which tasks can be completed with traditional programs? Which tasks must rely on Harness Engineering + large models? This boundary defines the applicable scope of Harness Engineering and highlights its value.
+
+1. Tasks That Can Be Programmed: Fixed Processes, No Ambiguous Decision-Making.
+
+The core feature of such tasks is fixed processes, clear rules, and no ambiguous semantic judgment. Traditional programs can fully cover them without relying on the decision-making ability of large models.
+
+For example, standardized file backup and organization tasks with fixed source paths, target paths, and copy rules; programs can automatically traverse, copy, and rename.
+
+Format conversion tasks with fixed input and output formats; programs can directly parse and convert.
+
+Automated operations with fixed processes, such as executing a series of instructions in a fixed order without any conditional judgment.
+
+These tasks are essentially deterministic. Traditional programs have far higher execution efficiency and stability than large models, so Harness Engineering is not needed.
+
+2. Tasks Requiring Model Decision-Making: Ambiguous Scenarios Requiring Autonomous Judgment.
+
+The core feature of such tasks is non-fixed processes, ambiguous semantic judgment, and the need for autonomous decision-making based on the scenario. Traditional programs cannot express this, so they must rely on large models and require harness engineering for task decomposition and state continuation.
+
+For example, MUD exploration and OpenClaw search require the model to judge the situation, choose paths, and adjust strategies, which cannot be achieved through fixed programs.
+
+Code logic modification and refactoring require the model to understand code intent, analyze dependencies, and determine modification boundaries; traditional programs cannot do this.
+
+Long document editing and content optimization require the model to grasp the overall style, adjust logical structure, and optimize language expression, relying on natural language understanding.
+
+Complex project planning and solution design require the model to integrate multi-dimensional information, weigh different options, and output personalized plans.
+
+There is no fixed process; the core of such tasks is uncertainty. The advantage of large models is precisely handling uncertainty and ambiguous scenarios.
+
+However, because of their uncertainty, they cannot be completed with a single instruction. They must be broken down into continuous steps with the help of harness engineering, maintaining state continuity to ensure precise task completion.
+
+V. Conclusion.
+
+The Harness Era: The Leap of Large Models from Tools to Productivity.
+
+From sequential decision-making in MUD exploration to granularity decomposition in long code refactoring, from the objective constraint of context limits to the essential needs of complex tasks, the birth of Harness Engineering is essentially the inevitable choice for large model applications to move from standalone tools to large-scale productivity.
+
+In the past, we treated large models as one-time tools, pursuing solving one problem with one instruction.
+
+In the future, we must treat large models as actors in continuous creation, using Harness to build a complete stage and script, allowing them to realize their true value in complex, long-range, and continuous tasks.
+
+Harness Engineering is not a stack of technologies but a shift in thinking. It no longer struggles with how to break through the model's single-context limit but focuses on how to adapt to the model's capability boundaries and design continuously executable engineering solutions.
+
+It makes the implementation of complex tasks move from uncontrollable to controllable, from fragmented to systematic, and truly makes large models a core productivity tool suitable for complex work scenarios.
+
+This is the core significance of the Harness Era: enabling every complex task, under precisely designed scripts, to be performed by excellent actors as a perfect long-take performance.

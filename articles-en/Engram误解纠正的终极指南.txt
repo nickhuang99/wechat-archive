@@ -1,0 +1,76 @@
+From late 2025 to early 2026, Deepseek's N-Gram technology was extensively misinterpreted across the internet.  
+Claims such as "storage-compute separation" and "external encyclopedia for large models" became widespread, even leading some tech bloggers into cognitive misconceptions.  
+However, when examined through the lens of paper details, tensor computation principles, and physical facts, these interpretations completely deviate from the technical essence.  
+N-gram is neither an external hard drive for storing knowledge nor an architectural revolution that disrupts the industry—it is a muscle memory and acceleration patch for optimizing computational paths.  
+This article integrates the core arguments from four in-depth analyses, using four heavy blows—dimensional deadlock, operator irrefutable evidence, experimental proof, and logical knockout—to thoroughly debunk all misunderstandings.  
+
+I. Core Misunderstanding: Mistaking a Prompt Signal for Database Retrieval  
+The internet's cognitive bias toward n-gram essentially applies the logic of traditional CPU + hard drives to the quantized mechanism of neural networks.  
+Wrong understanding: Input "Princess Diana" → N-gram hash → get address → retrieve Diana's biography from CPU memory → text directly returned to the model.  
+This achieves storage-compute separation and model downsizing.  
+Real logic: Input "Princess Diana" → N-gram hash → get address → extract a 128-dimensional raw vector → process through projection and convolution into a 1280-dimensional prompt vector → integrate via addition into the residual stream to guide the model → quickly activate relevant knowledge in the FFN weights within GPU memory → achieve computational path optimization.  
+The root of this misunderstanding lies in ignorance of how neural networks process information.  
+Neural networks do not recognize addresses or text—only vector directions and numerical operations.  
+
+II. Four-faceted Evidence: N-gram Is Definitely Not an External Hard Drive  
+1. Dimensional Deadlock: 1280 dimensions cannot store any complete knowledge.  
+   Page 31 of the paper explicitly notes that the final output dimension of N-gram is 128 × 100 bits, DM = 1280.  
+   The original hash vector dimension is 128, DQ = 128.  
+   Anyone with a basic understanding of information theory knows that the information capacity of 1280 floating-point numbers is extremely limited—it cannot even carry the complete semantics of a single sentence, let alone a thousand-word biography or event details.  
+   In large models, the embedding dimension of a single token is typically 2048 or 4096.  
+   A 1280-dimensional vector can only serve as a semantic bias signal, not a content carrier.  
+   It is like a bookmark pointing to page 385, not the content of page 385 itself.  
+   Claims that n-gram stores an encyclopedia completely ignore basic information theory.  
+
+2. Operator Irrefutable Evidence: Addition cannot inject text; it can only change vector direction.  
+   The prompt vector from N-gram is ultimately integrated into the Transformer's residual stream via the addition (add) operator.  
+   This mathematical operation directly negates the possibility of text injection.  
+   In tensor computation, addition adjusts vector direction, not injects new content.  
+   You can use addition to shift the vector of "Diana" toward the British royal family, but you cannot stuff a piece of text into the model through addition.  
+   To actually inject text, the text would need to be encoded into a token vector sequence matching the context length, then all layers of the model would need dimensional adjustments—this would cause the model structure to collapse and is completely infeasible in engineering.  
+   The computational logic of neural networks dictates that text can never be integrated through addition—only guided via vector direction to activate existing knowledge.  
+
+3. Experimental Proof: The Root of Knowledge Never Leaves GPU Memory  
+   Two key experiments from the paper directly contradict the "storage-compute separation" and "model downsizing" claims.  
+   (a) Ablation experiment: When N-gram is turned off, the model's accuracy on factual questions decreases but does not drop to zero.  
+      This proves that core knowledge (e.g., character relationships, historical events) remains locked in the FFN weights of the GPU. N-gram is only a guide, not a knowledge repository.  
+   (b) Iso-parameter experiment: The 27B N-gram model and the 27B pure MoE model have exactly the same parameter count.  
+      Total parameters are not reduced—only split from being entirely used for logical reasoning into part for statistical intuition (N-gram) and part for deep thinking (MoE).  
+      This is asset restructuring, not model downsizing.  
+      If N-gram were truly an external hard drive, removing it would cause the model to completely lose memory, and the parameter count would significantly decrease. But experimental results show the opposite.  
+
+4. Logical Knockout: Convolution Layers and Hash Conflicts Make Precision Retrieval a Joke  
+   The "database" theory cannot explain two key design elements; once scrutinized, they fall apart.  
+   (a) Existence of convolution layers: If N-gram retrieves precise text, why not use it directly? Why apply convolution for smoothing?  
+      The truth is that hash functions inevitably cause collisions—billions of n-grams map to millions of addresses.  
+      The retrieved vectors are discrete, noisy disturbance signals. Convolution layers fuse the semantics of adjacent tokens, smooth noise, and turn the signal into a legal semantic patch.  
+   (b) Inevitability of hash collisions: The N-gram embedding table has only 260,000 to 10 million addresses, while the number of valid 2-grams and 3-grams in human language is in the hundreds of billions.  
+      By the pigeonhole principle, each address will collide with at least thousands of n-grams. If text were truly stored, each address would need to store biographies of thousands of conflicting entities—not only would storage reach petabytes (unbearable for hardware), but it would also lead to chaos (retrieving "Charles" when querying "Diana"), completely violating retrieval logic.  
+
+III. The True Essence of N-gram: Muscle Memory and Acceleration Patch for Large Models  
+After correcting all misunderstandings, N-gram's core value becomes clear.  
+It is Deepseek's fine-grained optimization of Transformer computational redundancy—essentially a compute arbitrage scheme that uses "lookup table for simple tasks, logic for complex tasks."  
+What it stores is not text or facts, but semantic fine-tuning parameters refined after 50,000 training steps.  
+These vectors are the model's empirical summaries, allowing it to develop conditioned reflexes when encountering high-frequency n-grams.  
+Working logic: At the second layer of the Transformer, it passes a "note" to the FFN indicating "I know this one—calculate in the XX direction."  
+This skips redundant derivation steps in the middle, saving GPU compute.  
+Innovation value: Not an architectural revolution of storage-compute separation, but an engineering art of computational path optimization.  
+It enables the model to respond quickly to high-frequency, low-quality statistical pattern tasks, reserving compute for complex tasks like mathematical reasoning and code execution, thereby improving overall performance.  
+This is like an athlete's muscle memory: after repeatedly practicing a movement during training, it can be executed quickly without conscious thought during competition—not because an action manual is externally attached, but because the body has formed a conditioned reflex.  
+
+IV. Extended Analysis: Don't Confuse N-gram with Jeff Dean's Memory Management  
+Self-media often confuses N-gram with Google Gemma 3's dynamic multimodal architecture, claiming both achieve storage-compute separation, but their essences are completely different.  
+N-gram addresses the issue of wasted GPU compute, optimizing computational paths via prompt vectors to make the model more efficient.  
+Gemma 3, on the other hand, solves the problem of insufficient NPU memory in mobile devices, using mature virtual memory management, MMU, and lazy loading.  
+When not viewing an image, visual parameters stay in memory; when viewing, they are moved into NPU memory.  
+Essentially, it is a luggage-packing technique for memory swapping—unrelated to N-gram's computational chain optimization.  
+The difference between the two is like speaking versus eating: one uses memory to expand computational dimensions, the other uses memory to solve storage space.  
+Superficially similar, but fundamentally different in core.  
+
+V. Conclusion: Return to Technical Essence, Away from Concept Hype  
+The cognitive misconceptions about N-gram reflect a common problem in the AI community: the public and some bloggers are eager to find disruptive innovations but unwilling to delve into technical details, ultimately mythologizing engineering optimizations as architectural revolutions.  
+Deepseek's greatness lies not in achieving the sci-fi fantasy of storage-compute separation, but in its honest confrontation with the physical constraints of Transformers, improving compute efficiency through meticulous operations.  
+The key to understanding technology lies not in chasing beautiful fantasies like external hard drives, but in returning to the real world of tensor computation, information theory, and hardware logic.  
+N-gram is not a large model's external hard drive—it is its muscle memory.  
+It makes the model run faster, but not more knowledgeable.  
+Only when we stop applying traditional thinking to quantized AI can we truly see the underlying logic of technological innovation.

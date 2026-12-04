@@ -1,0 +1,97 @@
+From Large Model Hallucinations to Conceptual Intelligence: A Pragmatic Path to AI Breakthroughs.
+
+III. The Key to Solving the Problem: How Do Humans Avoid Nonsense? The Sharp Core of Induction: Timeline Plus 100% No Exceptions.
+
+Large models often make elementary mistakes. The root cause is not a lack of data, but a lack of the two sharpest cores of human induction: strict temporal order and 100% unconditional probability.
+
+This is not a soft, vague summary. It is a precise judgment standard, as sharp as a ruler: if it meets the criteria, record it; if not, discard it. No ambiguity.
+
+Let’s break down the first core: the timeline is the anchor premise of a rule.
+
+When humans summarize rules, they never force two unrelated events into a causal relationship without a temporal connection.
+
+For example, when judging the relationship between rain and wet ground, the first step is always to check the time: rain always occurs first, and the ground becomes wet afterward. It never happens the other way around.
+
+This "A before B" timeline is the ticket for a rule. Without it, no matter how high the correlation probability, it is just a coincidence.
+
+Just like you would never say, "The ground is wet, so it rained." Because you know the ground could have been wet from a sprinkler, and only if the wetness occurs after rain can it be causal; otherwise, it is just a coincidence.
+
+But large models ignore this. When they see rain and wet ground occurring together frequently, they treat "wet ground causes rain" as a high-probability correlation, completely ignoring the anchor premise of the timeline.
+
+This is why they output logical errors like "The ground is wet, so it must have rained."
+
+Now break down the second core: 100% unconditional probability is the lifeline of a rule.
+
+The rules humans talk about are never "true most of the time." Instead, as long as A occurs and conditions remain unchanged, B must occur—meaning the conditional probability of B given A equals 100%.
+
+The key here is "no exceptions." Even if there is just one instance where A occurs but B does not, and no new condition can explain it, the rule is immediately overturned.
+
+Humans never use probability to cover up exceptions like large models do.
+
+For example, humans summarize that water boils at 100°C under standard atmospheric pressure. This is because every time water is heated under that condition, it boils at 100°C—no exceptions.
+
+If one day water at 100°C under standard atmospheric pressure does not boil, humans do not say the probability of boiling has decreased. Instead, they immediately look for new conditions: Is the water pure? Is the heating device faulty? After finding the condition, they supplement the rule to "Pure water boils at 100°C under standard atmospheric pressure," which still yields 100% no exceptions.
+
+Consider "birds can fly." Humans do not treat this as a rule because they discovered ostriches and penguins. Event A (bird) occurs, but event B (fly) does not. And no condition can make ostriches fly, so they directly judge that "birds can fly" is not a rule. They only say some birds can fly. They never, like large models, assume all birds can fly just because most can.
+
+More importantly, humans only learn rules with 100% no exceptions. Non-rule probabilistic associations are simply not recorded.
+
+For example, traffic jams on rainy days. Humans know that rain and traffic jams are only probabilistic associations: sometimes it rains but no traffic jam, sometimes a traffic jam without rain. Since the conditional probability does not reach 100%, they do not treat it as a rule, only as occasionally useful experience.
+
+But large models lump this 60% probability association together with 100% rules, treating both as knowledge to remember. This is why they output errors like "It will definitely be a traffic jam on rainy days."
+
+In summary, the power of human induction lies in its sharp knife: with the timeline, it cuts off coincidences without causality; with 100% no exceptions, it cuts off fuzzy probabilities, leaving only definite rules.
+
+The problem with large models is that they lack this knife. They treat all textual associations as knowledge, regardless of temporal causality or whether they are 100% exception-free. Ultimately, they can only generate hallucinations in the quagmire of probability.
+
+From Large Model Hallucinations to Conceptual Intelligence: A Pragmatic Path to AI Breakthroughs.
+
+IV. From Learning to Speak to Learning Knowledge: The Gold Mine of Rules Hidden in Large Models.
+
+Since humans can grasp rules through induction with timeline plus 100% no exceptions, can AI take a shortcut by leveraging existing large models? The answer is yes.
+
+Large models, which seem to only record probabilities, are actually like a gold mine of human language phenomena, condensed into rules. We no longer need to search through massive raw data from scratch; by refining from the model, we can obtain valuable knowledge associations much faster.
+
+Why is a large model a gold mine of rules? The core reason is that during its training process, the first step of screening has already been quietly completed: it filters out the most absurd errors and retains high-probability associations consistent with human cognition.
+
+For example, in the training data, expressions like "whales have legs" are extremely rare, while expressions like "whales have no legs" and "whales are mammals" dominate. The correct expression "water boils at 100°C under standard atmospheric pressure" far outweighs the incorrect "water boils at 100°C under any conditions."
+
+When large models compute text probabilities, they naturally lean toward correct expressions. They may not be able to articulate the essential rule like "whales have legs," but they will most likely output "whales have no legs; they swim with fins." They may not distinguish conditional probability from rules, but they frequently associate "water boiling" and "standard atmospheric pressure."
+
+This is like a fisherman recording tides: he may not have discovered the rule of lunar gravity, but in his ledger, records of spring tides at the first and fifteenth day of the lunar month far outnumber erroneous entries of neap tides on those days. This ledger itself becomes important material for refining rules.
+
+However, this gold mine cannot be used directly. The textual associations output by large models are still tainted with probabilistic impurities. They must undergo two steps of purification to be transformed into definite knowledge.
+
+Step one: Force it to clarify conditions and timeline, stripping away probabilistic ambiguity.
+
+We should no longer let large models speak freely. Instead, we must ask structured questions, embedding the core requirements of induction—temporal order and explicit conditions—directly into the query.
+
+For example, to extract knowledge about water boiling, do not ask, "How does water boil?" Instead, ask: "Please explain the rule of water boiling in the format: Under condition A, event B occurs first, then event C occurs. Event C must occur 100% of the time."
+
+The large model would then output something like: "Under standard atmospheric pressure, first heat water to 100°C, then water boils. Under pressure lower than standard atmospheric pressure, first heat water to below 100°C, then water boils."
+
+This output is no longer a probabilistic text chain; it explicitly contains a condition plus a timeline, approaching the prototype of a human-induced rule.
+
+Step two: Cross-validate and eliminate exceptions, ensuring 100% no exceptions.
+
+The output from the large model may still have loopholes. For example, it might have omitted the condition "pure water" and output "under standard atmospheric pressure, heating water to 100°C causes boiling," without excluding saltwater.
+
+At this point, we need to calibrate with a small sample of real knowledge, providing a counterexample: "Under standard atmospheric pressure, saltwater does not boil at 100°C." Then ask the model to re-output until it supplements the condition to "Under standard atmospheric pressure, heating pure water to 100°C causes boiling."
+
+This process is like using the human induction standard of 100% no exceptions to find faults in the large model's output, retaining only the knowledge associations that pass all exception tests, completely stripping away probabilistic impurities.
+
+More importantly, this method of extracting knowledge from large models is far more efficient than extracting from raw data.
+
+If we want to extract knowledge in the programming domain, we no longer need to sort through tens of millions of lines of C++ code or hundreds of thousands of programming documents. We can simply send a structured query to a programming-specialized large model like CodeLlama: "Please explain the rule of subclass inheritance in C++. Requirements: 100% no exceptions, format: Under condition A, subclass B, behavior C."
+
+It will quickly output: "Under the condition that the parent class member is non-private, subclass B inherits that member from the parent class."
+
+This output directly bypasses redundant code and erroneous cases in the original data. It is as if the large model has already pre-screened for us, and we only need to perform the final purification.
+
+In essence, the value of large models should not be limited to tools that mimic human speech. They are more like efficient material filters, helping us condense rule prototypes from massive text.
+
+Human induction, then, is the purification tool that polishes these prototypes into definite knowledge.
+
+When these two combine, AI can take the crucial step from learning to speak to learning knowledge.
+
+This is not a fantasy; it is a pragmatic path that can already be implemented.

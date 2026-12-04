@@ -1,0 +1,55 @@
+Core main thread of the comparative summary of PCIE traditional PC architecture, NVIDIA RTX  Spark  Grace Plus Blackwell MCM and Apple M series.
+All new architecture designs target the two native pain points of the PCIe peripheral model: storage redundancy with dual copies, and cross-device data copy overhead.
+But the three routes have chosen completely different trade-off schemes.
+I. Traditional PC PCIE discrete graphics architecture, as baseline reference.
+In the underlying model, GPU is a PCIE peripheral.
+CPU and GPU each have independent, mutually isolated address spaces.
+Host memory is DDR, GPU video memory is GDDR, the two are physically independent storage. First, storage redundancy, which wastes hardware cost: if CPU and GPU need to share the same data, two physical copies must be maintained, one stored in host memory and one in GPU video memory.
+The driver exposes the remote video memory address through the MMIO memory-mapped window.
+But mapping does not equal merged storage: the underlying layer still relies on RDMA to move bytes back and forth between the two sets of storage, it only gives upper-layer software the illusion of being able to see the remote address.
+The so-called unified memory at the software level, CUDA unified memory, is just a software simulation illusion. The underlying layer still triggers RDMA copy, and does not truly merge physical storage.
+II. Time and latency bottleneck: data exchange occurs at the main memory DRAM level.
+As long as data sharing is required, the entire block must be copied across the PCIE bus.
+To ensure data validity, software needs to manually add lock synchronization and wait for the copy to complete.
+Bandwidth and latency are limited by the PCIE bus.
+III. Fully isolated cache: CPU's L1 L2 cache and GPU's L1 L2 cache are completely invisible to each other, and there is no cross-device cache coherence.
+CPU has no knowledge of what data is stored in GPU cache, and vice versa.
+All coherence problems are pushed to the slow DRAM level and handled by software.
+Applicable scenario: traditional PC discrete graphics.
+Its shortcoming lies in scenarios with frequent two-way data interaction, such as Agent large models, CPU planning plus continuous GPU inference, repeated reading and writing of KV Cache. In these scenarios, copy overhead will severely erode performance.
+II. NVIDIA RTX Spark Grace CPU die plus Blackwell GPU die MCM multi-die with M Link C to C hardware cache coherence underlying model: true global unified physical address space, single shared LPDDR5 memory pool.
+There is no hardware division between independent video memory and host memory.
+Pooling solves the capacity problem, eliminates the need to store dual copies, removes storage redundancy, and saves expensive DRAM costs.
+Furthermore, coherence is moved up to the cache level, which fundamentally solves the access latency bottleneck.
+1. Memory pooling: LPDDR5 is the only main memory.
+The same physical address can be directly addressed by both CPU die and GPU die, there is no longer a distinction between memory and video memory, and no need for RDMA large-block copy to create dual copies.
+2. Cache architecture design: this is also the core difference from Apple M series.
+CPU die has completely private, independent L1, L2, SRAM caches.
+GPU die has completely private, independent L1, L2, SRAM caches. The two sets of cache pools do not share SRAM resources or preempt each other.
+The M Link C to C link is used to transmit small cache coherence snooping packets, which only contain address and cache line status, no payload data.
+With MESI protocol, when a Cache Miss occurs, it can directly forward 64B cache lines without flushing data back to LPDDR first and then re-reading. It bypasses slow main memory.
+3. Engineering trade-offs: this architecture is not omnipotent.
+Memory regions are partitioned and marked, with read-only weight marking, marked as non coherent. Turning off snooping eliminates protocol overhead.
+For KV cache that shares intermediate states, coherent hardware consistency is enabled.
+Inherent defect: in coherent cache scenarios where one side continuously writes and the other side continuously reads, it will trigger MESI ping-pong storm, resulting in cross-die protocol overhead.
+The solution is left to software compilers: distinguish between data that requires global up-to-dateness and data that allows stale snapshots, implement cache line isolation to avoid false sharing. High-frequency counters are placed in non-coherent memory for batch update.
+It is positioned for workstation local large model Agent inference workloads, which feature large-scale GPU tensor computing plus complex CPU scheduling and tool calling. Both sides require large-capacity private Cache and cannot seize each other's on-chip SRAM.
+III. Apple M series architecture.
+Single-die CPU cluster plus GPU cluster, unified on-chip L2 cache plus off-chip unified memory UAM underlying model: CPU and GPU are integrated on the same die, share the same on-chip L2 SRAM cache, and off-chip is unified memory.
+It also achieves a global unified address space. It eliminates the division between memory and video memory, and has no PCIe copy overhead.
+The core difference from RTX Spark is that on-chip SRAM cache is a shared resource here.
+1. Advantages.
+On-die wiring is extremely short, cross-unit latency is very low, packaging is simple, power consumption is excellent, and it is very suitable for mobile ultrabooks.
+2. Inherent shortcoming: SRAM is expensive and has fixed per-unit area, on-chip L2 is a zero-sum resource, CPU and GPU compete for the same cache resource.
+When both sides are under high load at the same time, one party occupies a large amount of L2, the cache eviction rate of the other party soars, destroying their respective access locality.
+Constrained by the upper limit of single-die area, it is difficult to scale indefinitely. GPU computing power and cache scale are not suitable for high-load scenarios of ultra-large models.
+Positioning: smartphones and laptops. Workloads on these devices usually do not require CPU and GPU to run at full extreme computing power at the same time.
+IV. Concise horizontal comparison of the three routes.
+1. PCIe traditional discrete graphics: two independent address spaces, two sets of independent storage, memory and video memory separated, dual copies and copy are mandatory, CPU and GPU caches are completely isolated, no cross-device coherence, synchronization implemented at main memory DRAM level via software plus RDMA copy. Core costs: redundant storage, large data copy latency.
+2. RTX Spark MCM multi-die coherence: global unified address space, storage is a single LPDDR memory pool, no hardware video memory division. In terms of Cache, CPU and GPU each have private independent L1 and L2, do not preempt SRAM from each other, synchronization implemented at cache level via hardware coherence, Cache to Cache forwarding, access LPDDR on demand. Core costs: cross-die link latency, MESI ping-pong risk, relying on software compiler for memory partition optimization.
+3. Apple M single-die unified memory: unified memory address space, global unified storage, off-chip unified memory pool, no memory and video memory division. In terms of Cache, CPU and GPU share the same on-chip L2 SRAM, resource competition exists, synchronization implemented on-die via hardware cache coherence, link is extremely short. Core costs: on-chip SRAM zero-sum game. Under high concurrency workload, cache eviction interferes with each other, die area upper limit limits computing power scale.
+V. Top-level conclusions
+1. The fundamental pain point of PCIe architecture originates from the dual-copy redundant storage and large-block data copying at DRAM level brought by two sets of independent address spaces. The old version of CUDA unified memory is just software camouflage, the underlying layer still performs RDMA copying, and does not eradicate the cost and latency problems.
+2. Memory pooling solves storage capacity and hardware cost, and moving coherence up to the cache layer solves the access speed bottleneck. Because in the computer storage hierarchy, L1 L2 SRAM is multiple orders of magnitude faster than DRAM, computing units always access Cache first, completing state synchronization at the cache layer and achieving Cache to Cache forwarding, bypassing slow main memory, which is a fundamental improvement.
+3. The essential divergence of the two advanced routes: Apple M's same-generation shared on-chip cache wins in low power consumption and short link, but sacrifices cache resource isolation, which is suitable for mobile terminals. RTX Spark MCM adopts split-die design, each die has exclusive private Cache, cache resources are completely isolated, avoiding SRAM competition, which is suitable for AI large model heterogeneous workloads. The cost is the ping-pong overhead brought by cross-die coherence protocol, which must rely on software compiler for fine memory semantic division.
+4. The von Neumann architecture has not been overturned, what has been subverted is the traditional computing model that CPU is the host and GPU is the PCIE peripheral. CPU and GPU are no longer host plus peripheral, but become heterogeneous computing units accessing the same global memory coherence domain. Hardware provides powerful primitives, but hardware cannot understand business semantics. Whether this architecture can release performance ultimately depends on the compiler, runtime and upper-level framework.

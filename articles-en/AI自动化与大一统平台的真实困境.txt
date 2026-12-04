@@ -1,0 +1,69 @@
+AI Automation and the Real Predicament of Unified Platforms: From Tool Practice to Industry Endgame.
+
+When discussing AI automation, AI agents, and unified platforms, most people stay at the conceptual and visionary level. What truly sparks profound insight often comes from hands-on experience with real tools.
+
+When we actually start using automation tools based on Playwright, such as Open Cloud, and run them in system environments like Ubuntu 22.04, we suddenly realize that all current AI automation routes are trapped by a underlying logic locked down by security mechanisms, account systems, and vendor interests.
+
+This directly determines what path the future unified platform will take. In practice, it's clear that modern browsers themselves have extremely strong security isolation mechanisms.
+
+Especially under containerized deployment modes like Snap, browsers strictly isolate cookies, login states, and permissions across different instances.
+
+This is not a technical configuration issue, but a necessary design by vendors to fundamentally prevent malicious programs from stealing user login states.
+
+This means any automation solution that takes over the browser via Playwright cannot directly reuse the user's everyday browser environment.
+
+It must log into all websites and all accounts again in a newly opened, independent browser instance.
+
+This is not a tool flaw, but a bottom line of security architecture.
+
+Similarly, cloud-native sandbox models are essentially an extension of the same logic.
+
+The platform creates an independent virtual machine or container environment for the user in the cloud. In this independent environment, the user must log in again, run their own applications again, before AI can operate under controlled isolation.
+
+It also does not invade the user's local environment, does not read existing local login states, protecting privacy while complying with platform security rules.
+
+But here emerges an unavoidable core contradiction: the more users want AI to do for them, the more permissions and accounts they must open up.
+
+To achieve absolute security and privacy isolation, AI can only perform the most superficial, account-less, permission-less generic tasks.
+
+The two cannot be perfectly satisfied at the same time.
+
+An even harsher reality is that the vast majority of applications do not provide friendly interfaces like read-only permissions or semi-permission robot accounts.
+
+Users cannot simply export data to a third-party AI to complete tasks and then import the results back.
+
+For application vendors, such openness would mean handing over business processes, user relationships, and core scenarios to others, or even facing the risk of being cloned or replaced.
+
+Therefore, it's not that technology cannot achieve it, but that vendors fundamentally will not allow it from an interest perspective.
+
+Take the most straightforward example: a user wants AI to buy a product on their behalf. Theoretically, a semi-permission mode could be designed where AI only adds searched items to the shopping cart, and the user pays manually.
+
+But e-commerce platforms almost never open up such precisely controllable robot permissions.
+
+Because once opened, it means platform traffic, user behavior, and transaction chains could be diverted, dismantled, and reorganized by external AI, quickly diluting the platform's own gateway value.
+
+So this path is almost impossible in reality. This also explains why all big tech companies are struggling.
+
+They all see the future: users ultimately need a unified entry point to complete all operations with one command, no longer caring which app is behind it.
+
+But there are two completely different routes to this entry point. One is the bold cloud-based unified route:
+
+An independent AI platform takes over all user accounts, unifies scheduling and operations in a sandbox, reducing all apps to interfaces.
+
+This route is thorough enough, but the trust threshold is extremely high, ecosystem reconstruction is extremely difficult, and it's hard to popularize in the short term.
+
+The other is the route of existing super apps evolving themselves:
+
+WeChat, Douyin, Meta, Google, etc., embed AI directly into their own products, turning themselves into one-stop entry points, preventing users from flowing to external platforms.
+
+This route is close to user habits, with very low migration costs, but essentially each guards its own territory, mutually closed, only forming multiple AI islands, making true unification difficult.
+
+In the short term, the route of existing apps embedding AI will dominate, because user cost is lowest, vendor resistance is smallest, and implementation is fastest.
+
+But in the long term, users' pursuit of minimalism and unification is irreversible. As long as a sufficiently secure, trustworthy, and smooth unified AI platform emerges,
+
+users will eventually be willing to entrust all account permissions and operations to it, and current super apps will eventually degrade into backend service interfaces.
+
+The true industry endgame has never been about one type of tool defeating another, but a natural selection after long-term game-playing among user experience, security mechanisms, and vendor interests.
+
+And all these trends have long been hidden in the most basic tool practices and the most fundamental system constraints.

@@ -1,0 +1,64 @@
+Can large models really master all skills, just like being proficient in 18 types of weapons? Don't be superstitious about the omnipotence myth of bare models. Many open-source Agent projects give people an illusion that Harness is just a layer of simple glue.
+The code is public, the entry threshold is not high, and you can get it running directly by just changing the base model.
+But only after stepping through pitfalls in actual engineering will you find that the relationship between model capability and Agent framework is far from as simple as plug-and-play.
+The so-called "bare model can handle all agents" is more like an ideal setting in martial arts novels, which does not hold water in real-world Agent development.
+This field looks like it has many options, but its internal logic is quite complex.
+I also used to think that the moat at the Harness level is very shallow. A large amount of relevant code on the market is all open source, and there only seem to be a few sets of workflows, each with advantages and disadvantages.
+But later I gradually realized that the workflow of a set of Harness is deeply bound to the post-training of the underlying model.
+We can make a vivid analogy with martial arts novels here.
+The top masters written by Jin Yong emphasize that internal force is supreme, and even flying flowers and fallen leaves can hurt people.
+Like Yang Guo and Dugu Qiubai.
+Even with a wooden sword in hand, they can unleash the power of the heavy black iron sword.
+The Six Meridian Divine Sword doesn't even need a physical weapon, it can defeat the enemy only with true qi.
+This logic mapped to the AI field is the bare model myth that everyone often talks about.
+As long as the model itself is strong enough, no matter what Agent framework or what tool set it connects to, it can give full play to its full strength.
+But the martial world of Gu Long and Liang Yusheng follows another set of logic.
+Martial arts are highly bound to weapons, emphasizing the integration of man and weapon.
+Bai Xiaosheng's Weapon Spectrum circulates in the martial world. Little Li Flying Dagger, Heaven Machine Staff, every unique skill is attached to an exclusive weapon.
+A master good at using swords may not be good at using knives.
+A divine weapon can even directly rewrite the upper limit of a warrior's strength.
+Applied to Agent engineering, Harness tool paradigm and memory scheduling logic are exactly these weapons.
+Now almost all mainstream large models can theoretically access any set of agent frameworks at the API level.
+But being accessible does not mean it has undergone adaptive training, nor does it mean it can exert full combat power.
+Claiming to be proficient in all 18 types of weapons often means that you only scratch the surface of every skill.
+This is a very realistic paradox.
+Claude Code is a typical case of the integration of man and weapon.
+Anthropic's own model is trained with a huge amount of trajectory samples, and natively adapts to the complete set of interaction logic, thinking processes, and tool calling sequences of this harness.
+The error recovery mechanism has been fully polished together with the "inner scripture" of the weapon.
+Interestingly, Deepseek also performs very well when running a Claude Code-like framework.
+There is an engineering fact here that vendors rarely mention publicly.
+The model will do a lot of training against the behavior trajectory of Claude Code during the alignment phase.
+The model has learned the moves to use this weapon, so it performs very well after accessing the corresponding harness.
+But this adaptation is trained for a specific paradigm, not a general capability that the model is born with.
+I personally measured this phenomenon when I was working on the Hermes memory agent.
+Hermes focuses on long-horizon tasks and is highly dependent on the model's autonomous judgment: when it recognizes insufficient information sources, it actively retrieves existing document memories.
+We changed the base model of the same Hermes to GLM 4 Flash.
+Obviously the answer is already in the loaded document, but the model will not take the initiative to read and retrieve it, and directly answers out of thin air.
+If we change to Deepseek V2 Flash, it can perceive the information gap.
+It actively calls the reading tool, and even though it consumes a lot of tokens, it can finally locate the data and solve the problem.
+But when switching to frameworks like GPT that draw on Claude Code's ideas, the situation is different again.
+GPT's Harness actively decomposes long tasks into small independent subtasks, and only lets the model handle local problems.
+At this time, the gap between Zhipu GLM and Deepseek becomes very small.
+The reason is very simple: the framework takes over the heavy work of long-cycle planning and memory scheduling, and the model only needs to complete single-step reasoning and code generation.
+The metacognitive ability required for long Horizon is masked.
+The differences between the models themselves are difficult to reflect, which explains the root cause of the contradiction between many online evaluations and personal engineering measurements.
+Most self-media benchmark scores on the market.
+Public benchmark tests are basically completed under this task-splitting framework, or all context is poured into the model at one time.
+The test bypasses the hardest long-horizon autonomous memory retrieval scenario.
+It is easy to draw the conclusion that model A completely crushes model B.
+Once you switch to a model-led long-memory paradigm like Hermes, the conclusion is immediately reversed.
+Hermes's code can be easily copied and open sourced, but what is really valuable has never been the code itself.
+The real barrier is the interaction trajectory precipitated after the model is paired with the framework, and the trajectory is used to fine-tune the base model in return.
+The model adapted to the framework produces better results, forming a positive closed loop.
+Only copying the Harness code and accessing a model that has not been trained for this paradigm is equivalent to getting the weapon.
+But you don't have the matching inner scripture, you have the weapon in your hand, but you can't complete the full set of moves.
+So there is no omnipotent bare model, no supreme internal force that can hurt people with flying flowers and fallen leaves.
+There are more coupled systems of man-weapon integration.
+When selecting models, you can't just look at the benchmark scores. You must test with your own actual Agent framework. If the framework is different, the performance of the same model may drop off a cliff completely.
+Two clear routes are right in front of us in engineering.
+The first is to choose mainstream split harness like Claude Code.
+Most major vendors have done targeted adaptation, the cost of replacing the base model is low, and the trade-off is for long-cycle tasks.
+Autonomous memory reasoning is undertaken by the framework, and the model is only responsible for local subtasks.
+The second is an innovative paradigm of model-led long memory like Hermes.
+To give full play to its complete capabilities, you can't just do simple API docking. You need to collect interaction trajectories under this framework and do directional fine-tuning.
+Otherwise, even a commercial large model will have the problem that the data is already in the library but it will not take the initiative to retrieve it.

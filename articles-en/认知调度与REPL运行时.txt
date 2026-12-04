@@ -1,0 +1,127 @@
+Cognitive Scheduling and the REPL Runtime: An Architectural Leap from Unconditioned Reflexes to Deep Thinking.
+
+The core scheduling problem: Even when a large language model is equipped with a complete suite of hardware support modules such as environmental perception, action execution, and large-capacity external persistent storage, there remains a key unsolved problem.
+
+Within a single runtime time slice, what logic should the intelligent reasoning unit follow to operate? There are two distinct operating modes for an agent.
+
+The first mode: Upon receiving external environmental stimuli, it immediately generates and executes actions, relying on instincts for ultra-fast response.
+
+The second mode: After receiving environmental information, it first conducts multiple rounds of internal information retrieval, logical deduction, and possibility simulation within the system. Only after confirming that the existing information is sufficient to support reliable decision-making does it issue action instructions to the outside.
+
+These two modes correspond to two completely separate scheduling logics.
+
+This article will fully elaborate on the standardized control flow scheduling solution: the REPL runtime paradigm.
+
+I. Theoretical Basis: Dual-Layer Reflection Mechanism.
+
+The dual-system theory proposed by cognitive psychology—Kahneman's System 1 and System 2—can precisely correspond to the two scheduling operation modes of the agent.
+
+1.1 System 1: Low-level reflex circuit. External stimuli are directly transmitted to the execution terminal. The link is short, the response speed is fast, and there is no deep logical verification process.
+
+This corresponds to a simple MUD interaction prototype architecture: after the scene text is fully input into the model, operation instructions are directly produced, and the single interaction process is completed in one go.
+
+This mode has an obvious drawback: it lacks internal deliberation buffer space. Once faced with complex puzzle-solving tasks or scenarios with long-distance information dependencies, decisions quickly become distorted and invalid.
+
+1.2 System 2: High-level cognitive circuit.
+
+Externally collected information is first fed into the core reasoning unit, which autonomously initiates multiple rounds of implicit query processes and retrieves historical stored content.
+
+It compares scene details, simulates subsequent behavioral outcomes, and only after all information has been verified does it issue the final action instruction to the execution end.
+
+This corresponds to long-chain tool invocation logic.
+
+Externally, the interface may appear to have no output temporarily, but internally, multiple rounds of file reading, logical verification, and clue integration have already been completed.
+
+Core viewpoint: The key for an agent to achieve a leap in capability level
+
+is not to shorten response time, but to complete an iteration of the operating mechanism.
+
+It upgrades from a single stimulus corresponding to a single response to a single external stimulus triggering multiple layers of internal iterative computation,
+
+ultimately producing a single external action output.
+
+And the REPL paradigm is a complete framework that standardizes and engineers this autonomous thinking process.
+
+II. The Complete REPL Scheduling Loop Architecture.
+
+REPL stands for Read-Eval-Print Loop, originally the standard operating loop of an interactive interpreter in programming languages.
+
+On this basis, it has been expanded and adapted into the core underlying framework for agent cognitive scheduling.
+
+It is divided into four major closed-loop stages.
+
+2.1 Read Layer: Core function
+
+Collects all input information for this round, divided into two independent information channels: internal and external.
+
+The external channel receives real-time environmental data pushed by the perception module, covering MUD scene text, web page dynamics, and hardware device sensor values.
+
+The internal channel reads lightweight memory top-level indexes and content summaries from persistent storage media, loading only a minimal directory structure without reading the full original memory text.
+
+Strictly controls the context occupancy volume. A hard scheduling rule prohibits loading all historical data at once, adopting an on-demand lightweight loading strategy throughout.
+
+Reserves sufficient context space for subsequent multiple rounds of internal iteration.
+
+2.2 Evaluate Layer: Global core decision hub.
+
+After the large language model processes the lightweight information loaded in the Read phase,
+
+it performs only one core operation: determining whether the currently available information is sufficient, and generating three different decision exits.
+
+1. Information is missing, and the missing specific content is clear: Output a directed internal addressing instruction to precisely retrieve the corresponding historical memory segment.
+
+2. Information is missing, but there is no clear retrieval target: Generate a broad exploratory query instruction to batch retrieve related historical interaction records.
+
+3. Current information is complete and sufficient: Prepare to generate standardized action instructions executable externally, with quantitative constraints.
+
+After each round of the evaluation process, the model must output a confidence score between 0 and 1 as the basis for determining whether the loop should terminate.
+
+2.3 Print Layer: Physical isolation between internal and external outputs.
+
+The most innovative design of this scheduling architecture: Output channels are strictly divided into two categories, and the two types of instructions must never be mixed.
+
+1. Internal Print: Issued to the intermediate scheduler. It does not alter the external environment at all, only updates the system's internal memory and cognitive state. The instruction's lifecycle is extremely short; it is destroyed immediately after execution. Typical use cases include retrieving map archives and reviewing NPC historical dialogues.
+
+2. External Print: Issued to the action execution module. It directly modifies external environments such as MUD entities or hardware devices. The state changes resulting from the operation have long-term persistence. Typical instructions include scene movement and character interaction.
+
+Hard execution rule: Only when the confidence score reaches a preset threshold—the preset threshold is 0.8—
+
+is the system allowed to generate external action instructions.
+
+Before the threshold is reached, only internal information retrieval instructions can be output.
+
+2.4 Loop Iteration Logic.
+
+1. If this round's output is an internal retrieval instruction, the program jumps back to the Read phase, loads the newly retrieved memory segment, and starts a new round of evaluation operations.
+
+2. If this round's output is an external action instruction, the internal loop is immediately terminated. The action instruction is issued to the execution module. After waiting for new feedback from the external environment, a completely new full round of the external interaction loop is initiated.
+
+The underlying operating logic of multi-round chain tool invocation is precisely this loop mechanism.
+
+Behind a single operation visible to the user terminal, the system may have completed dozens of complete REPL sub-loop iterations internally.
+
+III. Metacognitive Dual Interruption Mechanism.
+
+To avoid ineffective mental idling, if only loop logic is set without mandatory termination conditions, the system will have a serious flaw: the model may continuously judge that information is insufficient, falling into an infinite internal retrieval dead loop. This problem is especially prominent in open-ended complex problem scenarios.
+
+Therefore, the architecture is equipped with both soft and hard termination constraints.
+
+1. Soft Interruption: Automatic triggering by confidence score. When the confidence score is greater than or equal to 0.8, the internal iteration loop ends normally, and an external action instruction is output.
+
+2. Hard Interruption: Triggered by reaching the upper limit of resource iteration count. A maximum number of internal loop iterations is preset, e.g., at most three sub-loops. Even if the confidence score has not been reached, the deduction process must be forcibly terminated, and a low-risk exploratory external operation is output. In MUD scenarios, the default is to use the "look" environment inspection command, relying on new information generated by the external world to break the cognitive deadlock.
+
+This logic simulates the human behavior pattern of reorganizing thoughts with the aid of external novel stimuli when one is stuck.
+
+IV. Full Summary.
+
+A simple agent relying solely on instinctive reflex mechanisms operates in a unidirectional linear link: environmental stimulus directly outputs a feedback action.
+
+A high-level agent equipped with the complete REPL scheduling architecture possesses deep autonomous thinking ability, forming a closed-loop operation link: environmental stimulus → multiple layers of internal iterative deduction → final action output.
+
+The core value of the REPL scheduling architecture is to completely decouple internal thinking processes from real external actions in the time dimension.
+
+The model can preferentially consume computational power to perform simulated deductions, multi-path trial-and-error, and clue review within the system, without modifying the real environment or incurring interaction costs.
+
+This scheduling framework provides agents with multi-layered deep autonomous thinking capabilities. Combined with a large-capacity hierarchical storage system, it can completely break free from the capability constraints of finite state machines,
+
+completing the upgrade to a universal Turing machine operating architecture.

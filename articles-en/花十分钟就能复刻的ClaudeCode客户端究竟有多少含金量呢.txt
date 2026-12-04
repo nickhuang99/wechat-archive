@@ -1,0 +1,57 @@
+How much gold content does a claude code client that can be replicated in 10 minutes actually have? Recently, I did a small thing that completely overturned my original cognition, and also completely saw through the common over-mythologizing problem in the current AI Agent industry.
+I got in touch with the open source project PaiPai Mono, an AI programming agent developed based on Node js, which has the full functions matching claude.
+Originally I thought that this kind of Agent that can independently write code,
+fix bugs, run builds and complete the whole process of development must have an extremely complex core architecture and delicate exclusive algorithm, which is high-end technology that ordinary people can hardly touch.
+So I tried to strip away all its redundant packaging and fancy interface functions, and only extracted four core underlying functions.
+Read, read files; Write, write files.
+Edit, incrementally edit files.
+Bash, execute terminal commands, and I refactored and implemented it from scratch in Go language.
+The whole process only took 10 minutes.
+In 10 minutes, I completely replicated the core programming automation capability of Claude Code.
+At that moment, I suddenly woke up: the Claude Code client that is touted and deified by the whole Internet
+has almost no technical barrier in itself.
+All its seemingly magical autonomous programming capabilities completely depend on the large language model behind it.
+The client is just a pair of hands
+and a pair of eyes added to the model, that's all.
+Many people are full of awe for the ability of AI autonomous programming and autonomous operation, and even think it is unfathomable.
+Why can AI understand code by itself, modify files, debug errors, run programs, and complete the whole development process? The answer is ridiculously simple.
+We will understand if we go back to the most original working scenario of programmers.
+All work of command-line development, code writing, project debugging and program deployment, in the final analysis, can be divided into only two types of actions: file operation plus terminal instruction execution.
+When broken down, the four core functions of AI and even Claude Code perfectly cover all the practical operation scenarios of human programmers.
+Read, Write, Edit form a complete file operating system.
+For all our daily behaviors such as reading code, creating new files, modifying partial code, and refactoring logic with vim nano editors, the three seem to have overlapping functions, but in fact they are just finely divided to adapt to different file operation scenarios.
+The Bash function takes over all terminal behaviors: compiling code, installing dependencies, running services, troubleshooting errors, managing processes, all command-line operations are all included.
+And the industry has long verified that this combination of file reading, writing, editing plus terminal command execution is Turing complete.
+This means that in theory, all programmed, repetitive and logical work that humans can complete on computers can be fully covered by this minimalist tool combination.
+This is the whole truth of the Claude Code client.
+Large language model LLM is a super brain with super strong logical reasoning, semantic understanding and task planning capabilities.
+But it is inherently incapable of physical operations, it can only output text.
+It cannot access local files, call system permissions, or implement any actual operations.
+And the four basic functions Read, Write, Edit, Bash are the entire value of this client.
+It is just the execution tool layer supporting llm.
+As the eyes, read is responsible for reading local code, configuration files, log information, and perceiving the current status and problems of the project.
+As the hands, write, edit, bash are responsible for independently creating new files, modifying logic, executing commands, debugging and fixing, and implementing all decisions made by the model.
+We must clearly clarify a core misunderstanding.
+This client itself has almost no self-developed algorithm and no intelligent reasoning ability, it is just a pure instruction forwarding and action execution program.
+It does not think about requirements, does not decompose tasks, does not judge which line of code to modify, does not choose which terminal command to execute. All intelligent behaviors of judgment, planning and error correction are 100% completed by the back-end LLM. The only job of the client is to receive the tool call instruction output by the model, complete the corresponding local operation, and then pass the execution result back to the model, that's all.
+Coupled with the most basic Agent cycle mechanism: LLM makes decisions and judgments, the client calls the corresponding tool to execute, recycles the local operation results to feed back to the model, and iteratively optimizes the task.
+A complete intelligent automation closed loop is thus formed.
+No complex algorithms, no high-end architecture, all the magic of AI autonomous programming, the root lies in the model, not the front-end client.
+This reminds me of a cognitive misunderstanding I had in my early years.
+Before I systematically learned computer science, I always thought that compilers were lofty, unfathomable hard-core technology, a low-level capability that only top engineers could master.
+But after I really got started, I found that after stripping off the halo and packaging, the core logic of a compiler is straightforward and simple.
+The current cognition of most programmers on AI Agent clients like Claude Code is exactly stuck in the same misunderstanding I had about compilers back then.
+The industry constantly hypes up the subversion, advancement and technical barriers of AI agents. Countless frameworks, plug-ins and commercial products are packaged layer by layer, deliberately replacing the intelligence of the model with the magical ability of the client framework, making ordinary people even most developers mistakenly think that AI autonomous operation is a high-end capability realized by the client's exclusive algorithm and complex architecture.
+But the 10-minute replication practice has given the answer.
+The tool layer is extremely simple, everyone can implement it, and its gold content is extremely low.
+What really determines the upper limit of an Agent is always the comprehension ability, reasoning ability, error correction ability and task decomposition ability of the back-end LLM.
+The model is responsible for thinking and making decisions, and the client is just the obedient hands and feet for execution. The primary-secondary relationship between the two must never be reversed.
+The vast majority of paid Agent clients and customized agent tools on the market, in essence, only do UI beautification, permission packaging, session management, scenario adaptation and redundant function superposition based on this four-function closed loop, there is no innovative technical breakthrough in the core.
+Once you figure this out, all the mystery of Claude Code is completely torn away.
+Why can today's AI independently complete projects developed from scratch, troubleshoot tricky bugs, automate deployment and operation, and iterate and optimize programs? It is not because how powerful the Claude Code client itself is.
+It is because the brain of llm is smart enough, and with a closed loop of basic tools covering all computer operations, it completes a complete operation in the Turing sense.
+The so-called intelligent automation is never the technological magic that comes with the client, but plain engineering logic:
+a powerful cognitive brain, plus a set of minimalist execution hands and feet, plus a cyclically iterative task closed loop.
+Back to the original question of the title: how much gold content does a claude code client that can be replicated in 10 minutes actually have? The answer is clear, almost all the gold content comes from the back-end large model.
+The client itself is just a thin execution shell, it has been over-mythologized by the market.
+In the future, when looking at various AI programming Agents, we don't need to blindly follow the industry's hype. Only by distinguishing the boundary between the brain and the hands and feet can we see through the essence of AI Agent.

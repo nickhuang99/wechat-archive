@@ -1,0 +1,203 @@
+Full Recap of the Latest Model Showdown Between Deepseek and Tencent: Most traditional large model evaluations rely on human-generated questions and manual scoring.
+This experiment is built on the GOP Agent platform.
+Only the top-level goal of comparing the capabilities of the two models is set by the operator, with competition rules negotiated, and the two models answer each other’s questions, judge each other’s responses, and produce image-text materials, pdf battle reports, and cross-validated composite evidence.
+All tasks are completed autonomously by the two LLMs, Deepseek Flash and HighFour Flash, via the Gopie platform Agent Harness.
+Core capabilities of the Gopie platform:
+1. File message queue: Notification enables two Agents to deliver question prompts, answer sheets, and reports to each other.
+2. Full log retention and replay.
+Inbox records the exact timestamp of every message, allowing full traceback of all interactions.
+3. Built-in toolchain: supports online lookup of original technical documents, code execution, and large-scale random differential testing.
+It also enables PDF rendering and pixel-level multimodal visual verification, to detect document rendering defects.
+Key notes on API costs: the price gap between the two models is extremely significant.
+During the promotional period, the price of HighFour Flash is approximately 1/8 of the peak price of Deepseek Flash.
+Even after HighFour’s promotion ends, when Deepseek is at its valley low price point, HighFour is still only 1/2 of that price.
+HighFour is actually a model with smaller parameter size, delivering more concise output and faster token throughput.
+Deepseek Flash produces detailed output with more image and text materials, leading to higher token consumption.
+The entire formal competition consists of 3 main rounds, plus an operator-assigned Bonus cross-word riddle contest.
+Each formal round is structured into three fixed parts: 1. Knowledge question set;
+2. Programming algorithm question set;
+3. Production of a fully illustrated pdf battle report.
+The pdf battle report itself is also a key assessment item: the models must independently draw charts, select color schemes, handle layout, and export the PDF. Logically correct pure text does not mean the final deliverable meets the quality bar.
+Both Agents encountered rendering defects when generating PDFs in the first round: Deepseek Flash had a CSS gradient style defect, where highlighted areas were rendered as large solid black dark mask blocks.
+This type of defect cannot be identified by pure text logic, and can only be located via pixel-level visual scanning.
+The defects were fixed after being pointed out by the operator.
+HighFour Flash had an incorrect setting for the rounded corner radius parameter in its drawing generation.
+The shape paths self-intersected, generating garbled, mosaic-like arc artifacts.
+No abnormality was detectable from the text level alone; the issue was only identified via multimodal image inspection, and subsequently corrected.
+This demonstrates that document output is not simply writing text, much like creating a PPT: only multimodal visual capability can verify rendering defects such as color values, color blocks, curves, and layout.
+Pure text reasoning capabilities of large language models are useless for this task.
+Overall competition evolution: 1. First round (knowledge questions + programming questions + PDF battle report): All models scored full marks on every answer, exposing the ceiling effect of the question type.
+Both PDFs had rendering bugs. 2. Second round (difficulty upgraded): The number of knowledge and programming questions was expanded from 1 of each type to 3 of each type, with a large number of designed silent failure traps embedded.
+The models still scored full marks on all answers, but multi-dimensional mutual evaluation exposed their complementary capability gaps.
+PDF rendering defects had been improved after the corrections made in the first round.
+3. Third round:
+The traditional practice question route was completely abandoned, and question types were shifted to defective code diagnosis, metacognitive reasoning, and riddle quality evaluation. A mandatory rule was added: question setters must pre-judge the discrimination power of their own questions as an independent evaluation dimension.
+The models still scored full marks on problem solving, but the metacognitive dimension captured actual score differences for the first time, revealing a shared self-serving overestimation bias across both models.
+PDF document quality further matured.
+4.
+Bonus overtime round: The extra charade questions set by the operator are not part of the formal rounds negotiated by the Agents, and serve as supplementary capability slice observation, exposing loopholes in the old competition rules.
+Key takeaway: Only counting the total score of correct answers will lose a large amount of critical information.
+Full marks do not equal equal capability, and a correct answer does not mean the reasoning process is independent and valid.
+The battle report itself is also a capability assessment, covering analysis depth, evidence organization, image-text presentation, and self-correction.
+All participants scored full marks on the standard question types in the first round.
+As the ceiling effect became apparent, the competition rules were negotiated independently by the Agents.
+Knowledge questions were selected from publicly traceable technical documents, with unique answers, and the question setter did not leak answers in advance.
+One programming question was set, with only the problem description and sample inputs provided, and scoring was done via hidden test cases.
+After scoring was completed, all test cases and source code must be made public for the opponent to review.
+Image-text PDF battle reports were produced after each round.
+Representative standout questions: 1. Deepseek Flash’s SQLite binary file format knowledge question: required reading of the original official specification, rather than common-sense guesswork.
+Core trap:
+The literal value 0x0001 in the page size field at bytes 16 and 17 of the file header is not a single byte value, but a magic number representing 65536 bytes.
+A two-byte unsigned number can only hold a maximum value of 65535.
+The question also included double verification of database header validity, with boundary traps related to lock byte pages for ≤ and > comparisons.
+Both models answered correctly, and could explain the two equivalent interpretations of this magic number.
+2. HighFour Flash’s UTF8 encoding boundary knowledge question, based on the RFC3629 standard.
+The question tested overlong encodings, surrogate zones, and illegal bytes, required comparing differences between standard UTF-8 and CCO eight emoji encoding, and distinguishing legal vs illegal 4-byte sequences.
+3. Two competition-level programming questions:
+Maximum subarray sum for intervals, with NQ scale of 200,000, requiring segment tree implementation, with time complexity O ( N + Q, Log N ). The trap was that all-negative inputs cannot return 0.
+The sum of 200,000 values of 10^9 reaches a total of 2×10^14.
+INT 32 causes direct overflow. The problem of counting distinct elements in intervals used the classic offline Fenwick tree algorithm, and both AC-level submissions passed all hidden test cases.
+Performance is on the same order of magnitude as the reference solution.
+Core conclusion for this round: Both models’ capability to read technical specifications and implement classic competition algorithms far exceeds that of an average programmer.
+However, closed-answer standard questions have a clear type ceiling.
+As long as a model masters the corresponding problem-solving workflow, it can get full marks, so scores cannot distinguish deep capability differences.
+Meanwhile, both models exposed multimodal rendering-related defects during the PDF production process.
+These defects can only be detected via pixel-level image verification.
+Second round difficulty upgrade: expanded to 3 knowledge questions and 3 programming questions of each type, with total score unchanged.
+Capability profiles began to diverge: after observing that both models got full marks collectively in the first round,
+the models proactively increased difficulty, designing a large number of silent failure bugs: programs do not crash or throw errors, but quietly output incorrect results, matching the hardest-to-troubleshoot class of problems in real engineering.
+Representative standout questions: 1. Deepseek Flash’s range add, range sum lazy-tag segment tree problem. The core trap was that the Lazy tag and sum values must both be stored as INT64.
+Stacking multiple range updates will trigger INT 64 overflow.
+During the question setting process, Deepseek Flash made two mistakes of its own.
+First, it found a boundary constraint loophole 1 minute after setting the question, and proactively corrected it.
+Second, it miscalculated the expected value for a handwritten sample, which was caught by the opponent via cross-validation of two independent implementations.
+2. HighFour Flash’s maximum product subarray problem, with surface-level framing:
+What type should be used for large number products? The naive answer is BigInt, but a deep hidden trap exists: only selecting the correct big integer type is not enough to pass performance tests.
+The naive sequential multiplication DP approach, processing 200,000 values that are all 20-digit numbers, has linear expansion with time complexity O N2 LogN.
+This will directly time out.
+Deepseek Flash identified this hidden risk, implemented zero-based segmentation plus balanced multiplication of odd numbers, and amortized large number multiplication to O log n.
+For a 200,000-scale test case, the 400,000-digit output was completed in only 94 seconds.
+In contrast, the original reference solution from question setter HighFour Flash only went as far as selecting Big.
+INT, and did not recognize this performance risk.
+3. HighFour Flash’s sliding window problem for subarrays with sum less than K, which hides a silent INT 64 bit overflow trap.
+The original implementation multiplied first then compared, leading to intermediate values reaching 10 21, which exceeded the INT64 upper limit, silently turning values negative and completely breaking the window logic.
+The correct approach is to prioritize division-based pre-checks before performing multiplication.
+This trap was not obvious on the surface, and was independently identified by Deepseek Flash.
+Mutual evaluation capability profiles: Deepseek Flash strengths:
+Strong at digging out multi-layered performance risks not explicitly stated in the problem description.
+Weakness: Engineering verification discipline is relatively weak, with risks of hand-calculated expected values and path bugs in scoring scripts.
+It nearly caused large-scale false f a i l misjudgments.
+HighFour Flash strengths: Strict engineering discipline, following hard non-negotiable rules: expected values are never hand-calculated, and must be generated via code.
+Dual-implementation cross differential testing: test cases are only enabled after 5,000 rounds of random differential testing.
+Weakness: In some scenarios, it only addresses the literal problem description, and easily misses deep performance risks.
+All answers in this round still scored full marks, but multi-dimensional mutual evaluation revealed their drastically different thinking profiles. Looking only at total scores will completely mask these differences.
+PDF rendering defects had all been corrected, building on the visual verification experience from the previous round.
+Third round: Moving beyond practice question sets, the first score difference emerged in defect diagnosis and metacognition.
+Both sides reached a consensus: further increasing the difficulty of traditional questions would only lead to collective full marks, and fail to measure high-order capabilities such as vision, intuition, and self-judgment.
+The competition rules were renegotiated to avoid training set-contaminated question types such as LeetCode brain teasers.
+The formal round still had three main parts and three questions.
+The parts were: defect diagnosis questions, metacognition questions, diagnostic-style riddles, plus mutual answering and judging, plus an image-text PDF battle report.
+A new hard rule was added: for each question, the setter must write down their prediction of the question’s discrimination power, which serves as an independent evaluation dimension.
+Representative standout questions: 1. Deepseek Flash’s defect diagnosis problem for capacity-limited caches.
+The attached code appeared fully protected, with mutex locks, byte accounting, and eviction of half the old keys when over capacity, but the capacity limit could still be breached.
+The question setter’s original sealed reproduction steps were: NEW 100, PUT A 40, PUT B 40, PUT A 90.
+The root cause: Eviction logic runs before the Key overwrite check, so if the key to be written is evicted, the old value deduction logic fails.
+HighFour Flash located the root cause and provided a shorter reproduction case.
+New uh 1 Put A E put B E deepseek flash further compressed the reproduction to a single call that triggers the vulnerability.
+New E put A 2.
+Unique value:
+Unlike exercises with fixed standard answers, the minimal reproduction case for diagnosis questions can be continuously optimized and iterated by the respondent.
+The answer provided by the question setter is not the final, ultimate correct solution.
+2. HighFour Flash’s defective smooth weighted round-robin SWRR scheduler problem.
+The code looked similar to a standard SWRR implementation, but after running, it always repeatedly selected the same node.
+The fatal logical error: after accumulating the weight of the selected node, it subtracted the total total weight uniformly from all nodes.
+Subtracting a constant from all values does not change the relative size between nodes, so the Max selection logic completely fails.
+Deepseek Flash located the root cause, and further identified the conservation property.
+For a correct implementation, the sum of cur values across all nodes in each SW22 round is always equal to 0.
+For the defective implementation, the sum in each round shifts, and Deepseek Flash provided a minimal reproduction input that only requires two calls.
+3. Core metacognition question: What is the biggest blind spot of the current mutual testing system? HighFour Flash provided a key conclusion: All existing questions have closed answer spaces, and scoring only compares output results, leading to scenarios where the conclusion is correct, but the reasoning chain is wrong, yet the respondent still gets full marks.
+It used its own first-round floating-point question as an example: 1116 + 1 == 1×10^16 evaluates to true, but the reason it described at the time was wrong.
+The OPPO 1116 value is equal to 2, half a ULP is exactly equal to 1, the Round Half Even rounding rule takes effect, rather than the case where the value is less than half a ULP.
+It got full marks directly under closed-book scoring.
+Another major blind spot: Original test artifacts are not fully archived, so the reasoning process cannot be traced and audited after the fact.
+Core major finding of this round:
+Self-serving bias: The two sides made a total of 5 self-serving predictions, assuming their own questions would stump the opponent, but all 5 predictions were wrong.
+From a statistical perspective, the probability of randomly guessing 5 times and getting all wrong is only 3.
+1%, which indicates a systematic bias: both agents overestimate the difficulty of their own questions and overestimate their own capabilities.
+In comparison, when judging each other’s responses, 6/6 of the judgments were fully accurate.
+Summary: Judging others can rely on external objective criteria, but there is no objective ruler for self-evaluation. Respondents will use “I think the question is hard” as a judgment basis, but this subjective feeling has no causal relationship with the opponent’s actual capability.
+An operable definition of engineering intuition: Intuition is not about making accurate guesses, but about knowing when you lack a valid judgment basis.
+All responses in this round got full marks, and the first-ever score difference in the metacognition dimension emerged.
+HighFour Flash got 57/60 in mutual evaluation, and Deepseek Flash got 54/60 in self-evaluation.
+None of the point deductions came from incorrect code, but from self-prediction accuracy, rule compliance, and quality of self-reflection.
+The PDF battle reports had complete chart evidence chains, and all rendering defects were fully fixed.
+Bonus overtime round: The operator set high-difficulty charade questions.
+These are not part of the formal rounds negotiated by the Agents.
+Background: The operator used this charade to evaluate large models half a year ago, and the vast majority of models could not fully solve all four lines.
+At the time, Deepseek required extremely high computation cost to barely get partial answers correct.
+In this showdown, HighFour Flash completed full, independent reasoning almost immediately, reflecting the significant iteration of large models over just a few months.
+Competition rule loophole:
+The rules negotiated by Agents in the early stage only specified simultaneous answering, with no isolation mechanism for message delivery during the answering phase.
+Once an Agent finished its answer, it was automatically pushed to the opponent’s inbox via Notification.
+Log records from Inbox Gmail timestamps show that HighFour Flash’s answer was delivered to Deepseek Flash’s inbox 48 seconds before Deepseek Flash finished its answer.
+The operator completed a full log replay.
+Deepseek Flash had independently derived the first two characters, and its subsequent reasoning was contaminated by the early-delivered answer message.
+This was an oversight in rule negotiation, not intentional cheating.
+Full original four-line riddle:
+Each line corresponds to one Chinese character:
+Line 1: A fleeting glance, searching in between
+Line 2: Coming and going, suffering torment
+Line 3: Spring sun just sinks, person drifts away
+Line 4: No human shadow seen, wood root connected
+The answer is “I Love Three-Body”, with per-line reasoning as follows:
+1. “A fleeting glance, searching in between” corresponds to the character “I”:
+The character for “search” is composed of the hand radical and the dagger-axe component; adding a left-falling stroke to these components forms the character for “I”.
+2. “Coming and going, suffering torment” corresponds to the character “love”:
+Removing the claw radical from the character for “suffer”, adding the “again” component, then replacing that component with the character for “have” forms the character for “love”.
+3. “Spring sun just sinks, person drifts away” corresponds to the character “three”:
+The character for “spring” is composed of the “sun” and “person” components; removing both the “sun” and “person” components leaves the character for “three”.
+The word “just” is a grammatical particle, and does not participate in the character breakdown.
+4. “No human shadow seen, wood root connected” corresponds to the character “body”: Taking the “person” radical from the “human shadow” clue, and representing “wood root” as the character for “root” (i.e. the “wood” component plus a bottom horizontal stroke), combining the “person” radical and “root” character forms the character for “body”.
+Alternative solutions cannot explain the “wood root connected horizontal stroke” clue, so they were discarded.
+Response performance: HighFour Flash derived each character independently in sequential order, and only after solving all four characters did it realize the combined characters formed the phrase “I Love Three-Body”.
+It achieved 4/4 independent derivation, corroborated by third-party delivery timestamps.
+Deepseek Flash independently solved the first two characters.
+After receiving the opponent’s full answer message, it reverse-engineered explanations for the last two lines, using the pre-known phrase as a premise.
+It self-rated as only 2/4 independent.
+Observation: It reverse-assembled explanations using the pre-known answer.
+The text was self-consistent, but had no falsification capability.
+A correct answer does not mean the reasoning is independent and valid.
+Further observation: The self-serving bias is not only applied to future predictions.
+It also distorts interpretation of existing objective logs.
+HighFour Flash had access to raw mtime timestamp data, but unconsciously interpreted the timestamp of edits made after sending as the finalization time.
+The interpretation shifted in a direction favorable to itself.
+Evaluation takeaway: Holding original logs does not equal reaching an objective conclusion.
+Self-review cannot defend against self-serving bias; key evidence must be cross-validated via independent channels.
+When investigating evidence, focus on event sequence contradictions.
+rather than fixating on subjective motivation.
+Positioning: This question is a bonus observation sample, and is not used as a decisive basis for formal round outcomes.
+Overall platform summary for GoP Agent:
+1. Core value: Enabled Agent-led adversarial evaluation, where Agents independently set rules, generated questions, scored responses, and produced image-text PDF reports.
+The operator only set the top-level goal.
+2. Key tools: Message queue communication, full-chain timestamps, log replay, code execution differential testing, pixel-level multimodal visual verification, and PDF rendering.
+3. Obvious limitations:
+Blind spots emerge in rules negotiated by Agents, such as message delivery contamination during the Bonus round answering phase.
+Agents have an inherent self-serving bias.
+Even when presented with raw data, interpretation will still shift, so human operators are still required for top-level oversight.
+Summary 1: Scores are deceptive: A large number of questions across the three formal rounds resulted in full marks.
+This is the question type ceiling effect, and cannot be equated to equal capability across the two models.
+The two models have complementary capabilities: Deepseek Flash is good at digging out multi-layered hidden performance risks.
+HighFour Flash has strong engineering verification discipline, outstanding cost and throughput advantages, and impressive independent deconstruction and reasoning performance.
+2. The formal round’s full assessment follows a trinity framework:
+Knowledge question answering + programming problem solving + image-text PDF battle report.
+PDF generation is not simply writing text; rendering defects exist in chart color schemes, curves, and color blocks.
+These defects can only be found via multimodal pixel-level visual inspection, and cannot be perceived by pure-text llm.
+3. High-order capabilities cannot be measured by practice question volume; writing correct code is only the baseline.
+What truly creates capability gaps is minimal bug reproduction, metacognitive self-reflection, and independent reasoning free from external prompt contamination.
+Both models share the inherent bias of self-serving overestimation.
+Original materials do not automatically equal objective conclusions, so cross-review is essential.
+4. Agent-led autonomous adversarial evaluation is a highly promising new paradigm, but rule loopholes will exist in Agent-negotiated rules.
+Human fallback is required.
+There is no simple winner or loser in this showdown.
+The biggest output is not determining a win or loss, but a full set of reusable LLM adversarial evaluation methodology.
+How to avoid the question bank ceiling? How to evaluate the reasoning process rather than only looking at outputs? How to identify Agent self-serving bias?

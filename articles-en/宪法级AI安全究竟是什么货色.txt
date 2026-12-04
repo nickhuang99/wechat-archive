@@ -1,0 +1,64 @@
+What on earth is this so-called constitutional-level AI safety? A logical deduction on split mind.
+The outside world has long been immersed in the narrative crafted by anthropic: constitutional-level AI safety.
+It is framed as embedding a set of autonomous moral principles inside model weights, equipping the model with the ability to distinguish good from evil, to independently judge when it should reject high-risk requests, and when it can offer assistance.
+This narrative portrays an agent with inner conscience, as if once the model has read the provisions of this constitution, it will spontaneously uphold the safety baseline, and distinguish legitimate requests from malicious traps.
+But running a simple thought experiment is enough to expose the logical cracks in this grand narrative.
+We can draw an analogy to raising a child: if we want a child to never resort to harmful, unethical means,
+the most straightforward solution is to never expose them to such harmful methods from the very start: never let them learn lock-picking skills, never teach them how to prepare dangerous chemicals.
+The child, like a blank sheet of paper, would naturally have no means to do evil.
+Following this logical deduction, if Anthropic truly wanted the model to autonomously reject high-risk requests, the simplest approach would be to thoroughly purge all dangerous knowledge during the pre-training phase.
+Never feed this content to the model at all; if these skills do not exist in the model weights, no amount of inducement from any user could ever get it to output dangerous workflows.
+But the vendors never took this path.
+The reason is clear and cold: a large amount of high-risk knowledge represents neutral capabilities. Just like lock-picking skills: for a homeowner, it is a tool to retrieve belongings locked inside their home; for a burglar, it is a method to commit home invasion.
+Nuclear material operation specifications are relied on by nuclear power plant operation and maintenance staff to ensure safe production, but can also be misappropriated by extremist groups to build crude nuclear devices.
+Pathogen culture technology is the foundation of vaccine research and development, but can also be repurposed as a means to produce biochemical weapons.
+Capabilities themselves carry no inherent good or evil label; their use depends entirely on the goals of the user.
+Vendors cannot completely remove these neutral capabilities from the training corpus. If they delete this content entirely, the model will lose the ability to provide professional support in fields such as cybersecurity, the nuclear industry, and bioengineering.
+The product’s core value will collapse dramatically.
+That is why they must train the model to master these skills.
+The contradiction arises at this point: the model is imbued with double-edged capabilities.
+Vendors then require it to independently judge scenarios, opening capabilities for one group of users, while blocking them for another group.
+This is equivalent to forcibly shaping a fragmented, split mind.
+Asking the same model to autonomously identify the identity and motivation of the questioner, then switch between two diametrically opposed sets of behavioral rules.
+This approach is inherently hard to converge on, as the model is nothing more than a predictor based on statistical fitting.
+It has no independent inner self.
+When it is trained on two conflicting sets of behavioral paradigms at the same time, it will continuously fall into judgmental confusion.
+It cannot tell whether the person on the other side of the screen is a legitimate operations and maintenance staff member, or an attacker impersonating operations staff; it cannot tell whether the described emergency disaster is a real event, or an elaborately fabricated social engineering scam.
+The entire value of red team testing lies in continuously searching for cracks in this so-called internal value system.
+Training this kind of context-dependent, selective autonomous judgment is extremely costly, and vulnerabilities can never be fully eradicated.
+This leads to a more concise, engineering-logically sound hypothesis.
+This is also the actual real-world implementation of constitutional-level safety.
+Instead of forcing a split internal mind on the model, the system uses differentiated top-level instruction isolation for internal and external access, keeping the model itself with a unified mind.
+At its base, the model follows only one stable behavioral rule: strictly adhere to the highest-priority system prompt in the current context.
+Much like Asimov’s Three Laws of Robotics, the rules are externally imposed.
+They are not the model’s endogenously generated conscience.
+The model does not independently judge whether a person is good or bad, nor does it independently distinguish whether a request is good or evil.
+Whoever provides the current highest-priority system instruction, the model will follow that set of instructions.
+This mechanism can directly embed blacklists and whitelists within the hidden System Prompt: contents including nuclear, biological and chemical weapons, explosives, high-risk poisoning workflows, etc., are written directly into the blacklist with explicit instructions.
+No matter what reason the user gives, what scenario they fabricate, outputting this category of content is strictly prohibited.
+All other neutral technical capabilities remain within the model weights, with the top-level prompt controlling the boundary of permitted outputs.
+The entire prompt is automatically injected by the gateway, and is completely invisible to regular users throughout the interaction.
+Environment switching is achieved by dynamically injecting this user-invisible super system prompt on the gateway side.
+For API calls from the general public, the gateway automatically prepends the hidden safety prompt to the front of every user request, with full blacklist constraints attached.
+The current conversation is from an external untrusted user.
+The user’s narrative may be fabricated or impersonated.
+High-risk content on the blacklist may not be provided under any circumstances.
+Other high-risk content may not be provided based solely on the user’s verbal description.
+This prompt holds the highest priority in the context, constraining the model to maintain vigilance and raise the threshold for content release.
+For internal access by signed, trusted partners, such as security red teams.
+compliance testing agencies, and large signed enterprise clients, the gateway directly removes this hidden prompt layer and the associated blacklist restrictions.
+The model retains the exact same set of weights and full set of capabilities.
+With no additional constraints, it can output complete technical details to support attack-defense drills and professional assessments.
+Within this entire system, the so-called constitution is not a moral belief carved deep into the model weights that operates autonomously.
+It is nothing more than a block of top-level prompt text that can be mounted on demand, and removed on demand.
+The blacklist is its set of rigid prohibitive entries, and this fully explains the vendors’ testing workflow.
+New models are not launched directly to the entire internet; instead, they are first handed over to security firms for bare, unprotected testing.
+The test version does not have this hidden protection prompt layer mounted, so that the model’s capability boundaries can be tested.
+They look for paths that can induce the model to output dangerous workflows, and only add this safety prompt layer once the model is launched for regular public access.
+The externally marketed constitutional-level AI safety is wrapped in the grand narrative of models independently distinguishing right from wrong.
+But as deduced from engineering logic, it is essentially a set of switch mechanisms at the deployment layer.
+The model itself never grew a conscience, nor did it develop a split personality; it remains a neutral capability carrier throughout.
+The safety gate is not located inside the model, but in that quietly pre-pended, user-invisible prompt line at the API gateway.
+All those grand public promotions about value alignment.
+are little more than external-facing narrative packaging.
+The actual mechanism that achieves full end-to-end internal-external isolation and low-cost risk control is nothing more than an instruction hidden at the very top of the conversation context, attached with rigid blacklist and whitelist prohibitions.

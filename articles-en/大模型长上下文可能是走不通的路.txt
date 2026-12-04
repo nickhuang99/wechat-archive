@@ -1,0 +1,61 @@
+Long context is not the endgame; modular interaction is the mainstream direction for large model deployment.  
+The Transformer architecture has inherent limitations, making ultra-long context scenarios fundamentally unstable and unreliable.  
+The industry is moving away from the stage of merely competing on context length and output volume as a flashy display of capability, shifting toward an engineering approach that modularizes tasks and relies on short-context, step-by-step interaction.  
+Considering cost, practicality, and user experience, the commercial and technical ceilings of the long-context approach are significant, making decomposed solutions the mainstream choice.  
+
+1. Underlying Technology.  
+Ultra-long context faces two inherent challenges.  
+From the perspectives of model training and inference, the defects of long context are native and difficult to fundamentally cure.  
+On the training side, this is analogous to cramming all logic into a single function in software engineering.  
+The larger the token count in the main function's context, the exponentially more complex the combinatorial semantics become, with potential problems buried deep in vast amounts of information. Once errors occur,  
+fine-tuning corrections must incorporate all historical context, requiring a near-astronomical number of training samples.  
+No matter how large the dataset is expanded, it cannot cover all scenarios.  
+There is an inherent stability weakness at the model weight level.  
+On the inference side, in real-world usage, complex tasks naturally accumulate over time, causing the context to continuously lengthen.  
+Without adapting to window limitations, the system can only summarize or truncate historical content—a process that inherently loses information and introduces semantic bias.  
+Combined with the model's own comprehension errors, the original problems are amplified, creating a double blow: training leaves hidden dangers, and inference expands errors.  
+From a mathematical logic perspective, completely eliminating errors in ultra-long context is itself an almost impossible goal.  
+
+2. Optimal Solution.  
+Drawing on software engineering thinking, modular task decomposition is the core approach to addressing the long-context dilemma.  
+Originating from the classic software engineering concept of modular design, this approach abandons the idea of using a single ultra-long conversation to carry all requirements—just as one would discard a bloated monolithic function—and instead breaks the complex whole into several small, independent tasks with clear boundaries and controllable inputs and outputs.  
+Applied to large model usage, this means strictly controlling the context length of each single interaction, processing problems step by step based on short contexts.  
+Each short-context interaction is like a small independent function.  
+Complexity is tightly constrained, error probability is greatly reduced, and even if issues arise, troubleshooting and correction costs are extremely low.  
+The execution logic becomes: solve only one subproblem at a time.  
+It no longer relies on the model's complete memory of vast historical information.  
+This approach bypasses the inherent defects of Transformer long context and is the optimal engineering solution that balances stability and maintainability.  
+It also aligns more closely with the human tendency for step-by-step thinking and communication.  
+
+3. Industry Product Evolution: Leading vendors have shifted to a pragmatic interaction model, and current mainstream closed-source model products have already implemented this decomposition approach.  
+Take GPT, Gemini, and Copilot as examples. When faced with complex demands,  
+the model does not output a lengthy, comprehensive piece of content all at once. Instead, it first sorts out multiple implementation paths, compares the pros and cons of each solution—essentially providing an overall roadmap—  
+and then hands the choice to the user.  
+Once the user selects a single direction, the model focuses on that specific sub-task and outputs details, keeping the context of each round of interaction short and controllable.  
+This design involves multiple considerations.  
+First, risk control: streamline output to minimize errors, avoiding the logical loopholes that large volumes of content are prone to.  
+Second, cost reduction:  
+the token pricing of leading models is high, so restrained output significantly reduces call expenses.  
+Third, experience optimization: avoid overwhelming users with massive information that causes reading fatigue and choice paralysis.  
+In contrast, some models habitually output tens of thousands of tokens in one go, discussing every angle comprehensively. While this may seem thorough, it not only wastes tokens,  
+but also increases error probability due to parallel logic, and often leads to information overload, greatly diminishing practicality.  
+Handing the entire choice dilemma to the user  
+is also a trade-off and shortcoming of this model.  
+
+4. Business and Market Logic: The long-context route loses its premium foundation.  
+In earlier years, the industry was keen on competing over ultra-large context windows.  
+Long-output capability was essentially a technological showpiece, used to create product premiums.  
+But as the industry shifts back to rationality, user priorities have changed.  
+The value of content completeness is far less than result reliability.  
+A comprehensive but error-ridden answer is far less valuable than a targeted, accurate, and actionable solution.  
+From a cost-benefit perspective, the marginal benefit of optimizing long context is extremely low.  
+Even a 10% improvement in stability often requires exponential cost increases.  
+Moreover, since the technology itself has an upper limit, performance optimization has no end, making continuous investment uneconomical.  
+When users find that in short-context scenarios, the performance gap between domestic open-source models and expensive closed-source models is minimal—and given the industry's widespread compatibility with OpenAI's standard API, model migration is almost zero cost—  
+the technical moat and customer loyalty of vendors are both significantly weakened.  
+
+5. Final Industry Trend: Ultra-long context capability will not completely disappear; it will remain as a niche feature for specific use cases.  
+But it will certainly not become the core track for large model development.  
+The entire industry has clearly pivoted toward a usage paradigm centered on modular task decomposition and short-context, step-by-step interaction.  
+This will become mainstream.  
+Overseas enterprises are increasingly turning to cost-effective domestic open-source models—an inevitable outcome driven by the combined forces of technical, product, and business logic.

@@ -1,0 +1,75 @@
+Why is Maradona's commentary more useful than Pelé's? Understanding the true meaning of reliability through Fano's inequality from information theory.
+
+When watching games, people often struggle over whether to trust Pelé's predictions or Maradona's. Pelé at least has a 70% accuracy rate, while Maradona gets 9 out of 10 wrong.
+
+But when it comes to actually placing bets, going against Maradona gives you a higher probability of winning.
+
+This isn't just a casual joke about a reverse indicator; behind it lies a classic tool from information theory: Fano's inequality.
+
+It helps us precisely determine whose advice is more useful, and can even explain why strategic deception (like "strategic忽悠") has tangible value.
+
+First, let's understand what Fano's inequality does. Don't be afraid of the formula; just focus on the core idea.
+
+To give this theory its due, Fano's inequality is a fundamental theorem in information theory, proposed by American scientist Robert Fano in the 1950s.
+
+Its core function is very simple: it addresses one question—when we obtain a piece of information, such as an expert's prediction or a signal, what is the maximum amount we can reduce our uncertainty about the truth? In simple terms, it's like a ruler for measuring information value.
+
+Whether it's expert predictions, weather forecasts, or advice from a friend, as long as we can calculate how stable the pattern of this information is, using this ruler tells us whether it can help us make decisions.
+
+And the conclusion often isn't directly related to how high the accuracy rate is.
+
+Back to the example: Pelé vs. Maradona. The ruler measures who is more useful.
+
+We don't need to calculate complex logarithmic formulas; we just use this ruler on two experts familiar to fans.
+
+Expert A: Pelé, 70% accuracy, the "vague correctness" school.
+
+Pelé gets 7 out of 10 World Cup predictions right, which sounds reliable.
+
+But Fano's inequality tells us his correctness isn't stable enough.
+
+Every time you hear him say Brazil will win, although there is a 70% chance of being correct, you still worry: what if this is the 30% that's wrong? The ruler's result is that his prediction only reduces your uncertainty from 1 bit (completely guessing) to 0.88 bits.
+
+The reduction is very small.
+
+Simply put, you still hesitate because the pattern isn't clear enough.
+
+Expert B: Maradona, 10% accuracy, the "stable error" school.
+
+Maradona is the opposite: 9 out of 10 predictions are wrong, but his errors are very consistent. Whenever he says Team A will win, you bet on Team B, and you win 9 out of 10 times.
+
+Fano's inequality reveals an even more surprising result: his prediction can directly reduce uncertainty to 0.469 bits—a reduction of more than half. Why? Because the pattern of 90% errors is so clear that you don't have to wrestle with whether to go against him; your decision becomes much more confident.
+
+Key conclusion: Fano's inequality tells us the true definition of reliability.
+
+Many people think usefulness means high accuracy, but Fano's inequality shatters this misconception.
+
+The core of information value is the stability of the pattern, not the level of accuracy.
+
+Just as we say Zhang Zhaozhong's "strategic deception" is useful, it's not because he gets many things right, but because his judgments have a stable bias.
+
+If he can consistently be wrong in a precise way, then that stable wrongness is more useful than advice that is sometimes right and sometimes wrong.
+
+The essence of Fano's inequality is to help us grasp this core of pattern. Even if the pattern is wrong, as long as it's stable, it can be transformed into a basis for our decisions.
+
+Let's take another example from daily life: you ask a colleague whether today's commute will be congested.
+
+Colleague A says it might be congested or not—no pattern.
+
+Colleague B says every time he says it's congested, it's not—stable error.
+
+According to Fano's inequality, Colleague B's advice is actually more useful.
+
+You simply do the opposite of what he says when planning your departure, which is far more reliable than listening to Colleague A's vague and ambiguous statements.
+
+Finally, next time you hear advice, first ask: "Is there a pattern?" then ask: "Is it right or wrong?" When we look for reliable people, we aren't looking for someone who is always right, but someone with a stable pattern.
+
+The insight from Fano's inequality is very simple: whether it's expert predictions, workplace advice, or small judgments in life.
+
+Don't first ask how many times they were right before; first observe whether their judgments have a pattern. Even if it's a pattern of always being wrong, as long as it's stable, it's more valuable than vague correctness that is sometimes right and sometimes wrong.
+
+Because the former helps reduce your uncertainty, while the latter only makes you more indecisive.
+
+Next time you watch a game and place a bet, or listen to expert analysis, mentally use Fano's inequality as a ruler to measure.
+
+Does what they say have a pattern? Can it make me hesitate less? Thinking through these two questions is far more useful than obsessing over accuracy rates.

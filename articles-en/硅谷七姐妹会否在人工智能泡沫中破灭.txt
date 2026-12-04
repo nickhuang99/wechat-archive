@@ -1,0 +1,70 @@
+II. Business Adaptability Analysis for Tech Companies in the AI Era: Which Will Be Replaced? Which Will Be Strengthened? The Essence of Nortel's Lesson Is That Its Business Failed to Keep Pace with the Changing Demands of Technological Waves.  
+Currently, we need to assess whether companies will repeat the same mistake by examining the logic of AI replacing or augmenting different business scenarios.  
+The following analysis focuses on the "Silicon Valley Seven Sisters" and typical business scenarios.  
+
+1. Businesses Easily Partially Replaced by AI: Be Wary of the Risk of Nortel-Style Unsold Products.  
+The core demand for such businesses, such as information retrieval and basic production, may be directly met by AI.  
+If companies fail to adjust their business logic, they risk falling into Nortel's predicament.  
+**Search Engine Business**: The demand scenario has shifted from information retrieval to problem-solving. Nortel suffered unsold products because its offerings could not meet market demands.  
+Google's search engine business faces similar risks. Users originally searched for answers, but AI can now directly provide solutions.  
+For example, ChatGPT can directly answer how to write a marketing plan, eliminating the need for users to search for materials.  
+If Google only optimizes search results with AI (e.g., Gemini 2.5's AI mode) without transitioning to AI directly solving problems, it may lose market dominance, just as Nortel misjudged 3G technology.  
+However, Google currently serves 1.5 billion users through its AI Overview feature, achieving a 12% increase in search revenue, temporarily mitigating the risk.  
+But in the long run, it must still address the trend of search demand being replaced by AI.  
+
+**Basic Content Production Business**: From manual creation to AI generation, core capabilities become obsolete, similar to Nortel's optical fiber products being ignored by the market.  
+Traditional copywriting, design, and basic code writing may be replaced by AI.  
+For example, users previously needed Word to write reports; now they can use AI to generate content and then edit.  
+Previously, programmers were needed to write basic code; now users can verbally instruct AI to generate it.  
+If Apple continues to position the Mac as a productivity tool without integrating AI's core function of directly generating content,  
+it may lead users to believe that a notebook is unnecessary—a phone plus AI is sufficient.  
+This would repeat Nortel's problem of hardware products being disconnected from market demand.  
+Currently, Apple's insufficient AI investment has already exposed this risk.  
+
+2. Businesses Strengthened by AI Are Less Likely to Repeat Mistakes, But Need to Beware of Mismatched Technology Roadmaps.  
+The core demand for such businesses, such as hardware interaction, social connection, and high-performance computing, will not be replaced by AI. Instead, AI will enhance the experience. However, they must avoid Nortel's mistake of premature R&D without market demand.  
+
+**Hardware Business**: Apple's hardware has shifted from being a tool carrier to an AI interaction gateway, but the core demand remains unchanged. Nortel's error was developing technology without demand. For Apple, the core demand for hardware (phones, computers) is user interaction with the digital world. AI will not replace the interaction carrier; instead, it will make hardware the AI entry point.  
+For example, phones can invoke AI via voice commands, and computers can optimize user experience through AI.  
+However, Apple must avoid Nortel's conservative technology roadmap.  
+If it continues with minor hardware upgrades without deeply integrating AI interaction functions (e.g., smarter Siri, AI-driven multi-device collaboration), it risks being overtaken by competitors (e.g., Android devices with more advanced AI) and falling into a product competitiveness trap.  
+Currently, Apple's AI capital expenditure is only $14 billion annualized, far below Google and Meta, indicating a risk of lagging behind in technology roadmap.  
+
+**Social Media Business**: Meta has shifted from interpersonal connections to AI-enhanced social interaction, but the core demand remains unchanged. Nortel's mistake was ignoring market demand.  
+The core demand for social media is people's social desire; AI cannot replace human connections.  
+But AI can enhance the social experience, such as AI-generated social content and AI matching of interest-based friends.  
+Meta's recent closure of Workplace and focus on AI is a correct resource allocation.  
+However, it must avoid Nortel's problem of spreading efforts across multiple businesses.  
+If it continues to waver between the Metaverse (Reality Labs, losing $17.7 billion annually) and AI,  
+without concentrating resources on optimizing AI + social (e.g., Facebook's AI recommendation algorithm, Instagram's AI creation tools), it may repeat Nortel's resource waste crisis.  
+
+**Cloud Computing Business**: Amazon AWS and Microsoft Azure have shifted from providing computing power to becoming AI infrastructure, with demand significantly increasing. Nortel's mistake was R&D being disconnected from the market.  
+The core demand for cloud computing is computing power support. The development of AI (e.g., large model training and inference) requires massive computing power.  
+Cloud computing has become the infrastructure of the AI era; demand will not only not be replaced but will grow explosively.  
+Amazon AWS generated $107.6 billion in revenue in 2024.  
+Microsoft Azure's advantage lies in combining computing power with AI scenarios, such as providing AI training cloud services for enterprises.  
+As long as there is no mismatch in technology roadmap (e.g., ignoring AI's special demand for computing power and still developing based on traditional cloud architecture), it is unlikely to repeat Nortel's mistakes.  
+
+3. Businesses Facing New Competitive Substitution: Beware of Repeating Nortel's Mistake of Being Overtaken by Competitors.  
+The core demand for such businesses remains unchanged, but AI lowers the entry barrier, allowing new players or cross-industry competitors to emerge, similar to Nortel being overtaken by Huawei and Ericsson.  
+
+**AI Chip Business**: Nvidia's shift from GPU monopoly to specialized chip competition has weakened technological barriers. Nortel fell behind due to a lagging technology roadmap.  
+Although Nvidia currently holds 70% of the AI chip market, it faces two major risks:  
+First, AI chip demand is shifting from general-purpose GPUs to specialized chips (e.g., Google TPU, Tesla's self-developed chips).  
+GPUs were originally designed for rendering, not optimized for AI inference, leading to performance redundancy.  
+Specialized chips are more suitable for AI scenarios.  
+Second, companies like Microsoft and Amazon are developing their own AI chips to break the monopoly.  
+If Nvidia, like Nortel, clings to its existing technology roadmap, over-relies on GPUs, and does not accelerate R&D of specialized AI chips,  
+it may repeat Nortel's fate of being overtaken by competitors.  
+Currently, Cathie Wood's sale of Nvidia stock reflects concerns about its ability to handle competition.  
+
+**Electric Vehicle Business**: Tesla's shift from electrification to AI + autonomous driving has changed the core of competition. Nortel's mistake was betting on the wrong key technology node.  
+Tesla's core competitiveness is moving from electrification to AI-powered autonomous driving.  
+Although EV demand has slowed and its stock price has fallen nearly 20%,  
+AI autonomous driving can reconstruct the value of cars, such as enabling unmanned mobility services.  
+If Tesla, like Nortel abandoning WCDMA and betting on CDMA2000, makes a wrong choice in autonomous driving technology (e.g., over-relying on vision-based solutions while neglecting multi-sensor fusion),  
+or lags in R&D progress (e.g., slow deployment of L4 autonomous driving), it may be overtaken by traditional automakers (e.g., BMW, Mercedes-Benz) or tech companies (e.g., Baidu), leading to a Nortel-like unsold product crisis.  
+
+3. Conclusion: How to Avoid Nortel-Style Bankruptcy in the AI Era?  
+Nortel's case proves that the rise and fall of tech companies essentially boil down to the alignment among technology roadmaps, market demand, and business management.  
+In the AI era, companies must avoid three major risks to prevent repeating the same mistakes.

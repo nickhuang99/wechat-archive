@@ -1,0 +1,29 @@
+From the confusion of Query and Key to the essence of directed dependency: a complete summary of thoughts.
+
+From the very first time I encountered the Transformer, I was fundamentally puzzled by the two matrices, Query and Key.
+
+All the textbooks and articles use database analogies:
+Q is the query, K is the key—matching like looking up a table.
+But in my eyes, their computation forms are almost identical:
+Both apply linear transformations to the input vector, with highly similar processes.
+I could never convince myself why such similar operations needed to be split into two separate matrices—why not just do it once? It wasn’t until I truly understood this moment that I realized: what we need to model is not merely the simple association between vectors, but directed dependency relationships—a directed acyclic graph (DAG).
+
+In DAG, the essence of linguistic logical context is not undirected correlation, but one-way dependency.
+A depends on B, but B does not necessarily depend on A. The problem, however, is that the world is made of vectors—every token is just a vector.
+A vector itself has a direction in space, but between two vectors, there is no natural way to express one-way dependency.
+Vectors only have dot products, distances, and angles—there is no inherent semantic of "who points to whom."
+Pure vector operations can only express symmetric, undirected relationships; they cannot achieve directed graphs.
+And this is precisely the sole reason for the existence of Q and K.
+
+The same vector, when passed through W_Q, yields Q—representing the token’s posture as the subject or observer.
+The same vector, when passed through W_K, yields K—representing the token’s posture as the object being observed.
+When computing the dot product of q and k, what really happens is that k is transposed entirely,
+turning it from a state into a ruler.
+What is called measurement is essentially taking oneself as the unit, as the benchmark, as the "one," and using oneself to measure other existences.
+The act of transposition is far more than just flipping matrix rows and columns; it is an identity leap—from a passive, measured existence into an active ruler used to measure the world.
+
+Thus, two originally symmetric, undirected vectors, under the structure of two different transformations (q and k) plus transposition, instantly give rise to asymmetric, directional, learnable dependency relationships.
+Q looking at K is not the same as K looking at Q; A depending on B is not the same as B depending on A. This is the root of why the Transformer can understand syntax, logic, context, and causality.
+It uses two sets of linear transformations to forcibly expand the undirected vector space into a world of directed dependency.
+
+And what is called attention, in essence, is every subject using the ruler provided by the world to choose whom it should depend on.

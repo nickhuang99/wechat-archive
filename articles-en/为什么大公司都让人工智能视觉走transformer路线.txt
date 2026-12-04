@@ -1,0 +1,87 @@
+Why are major companies all adopting the Transformer route for visual AI? From technological history to the deep logic behind business choices.
+
+When it comes to computer vision, many people first think of old tools like OpenCV and Haar cascades.
+
+As early as the 1990s, traditional vision algorithms could already solve many practical problems.
+
+Using HOG features for pedestrian detection, Haar cascades for face recognition, and SIFT for matching image features—these technologies still play a role in scenarios like part positioning on factory assembly lines and motion capture in basic security systems. They have clear advantages: low computational cost, compatibility with embedded devices, controllable expenses, and they fully meet the needs of simple tasks with low computing power.
+
+But in recent years, companies like Meta, Google, and OpenAI have unanimously abandoned the optimization path of traditional vision algorithms, instead embracing the Transformer architecture for visual AI.
+
+ViT: Vision Transformer. PaLM 1, multimodal Transformers, and Sora video generation Transformers have emerged one after another, even at the cost of higher computational consumption.
+
+Behind this is not just a technological trend, but a collective industry judgment about the future of visual AI.
+
+The core answer lies in two contradictions and one key goal.
+
+First, let's clarify a cognitive blind spot: the practicality of industrial scenarios and the long-term intelligence of AI are two different things. Many people wonder: Tesla's autonomous driving uses traditional CV plus CNN to recognize traffic lights and avoid pedestrians, and factory quality inspection uses traditional algorithms to detect scratches on parts—so why are major companies investing heavily in vision Transformers? The essence is different scenario goals. The current need for industrial autonomous driving is to efficiently complete a single task. For example, Tesla's vision system's core is to determine within 100 milliseconds whether an object ahead is a pedestrian, without needing to understand why the pedestrian is crossing the road or what material their clothes are made of.
+
+Traditional CV plus lightweight models are fast enough, cheap enough, and suitable for the computing constraints of in-vehicle embedded devices.
+
+But Meta and Google's long-term goal is to make AI understand the real world.
+
+For instance, when a robot sees a cup, it not only recognizes it as a cup but also associates knowledge like "cup can hold water," "glass cup is fragile," and even describes in language that "the cup is on the table."
+
+This kind of vision-plus-language-plus-knowledge linkage is simply impossible for traditional vision algorithms. They can only output pixel features of the cup, without linking to semantic information in text.
+
+Simply put, traditional vision is a specialized tool that solves immediate practical problems.
+
+Vision Transformers, on the other hand, are infrastructure, aimed at solving the long-term problem of how AI can understand the world and associate knowledge.
+
+Second, the true value of vision Transformers lies in bridging the latent space of vision and language, avoiding the trap of secondary training.
+
+The biggest limitation of traditional vision algorithms is not insufficient recognition accuracy, but a complete disconnection from language systems.
+
+A cat recognition model trained with CNN encodes a cat as a series of visual feature vectors—e.g., numerical expressions of triangular ears plus a furry body. A cat text model trained with RNN (the language model architecture before Transformer) encodes a cat as a series of language feature vectors—e.g., semantic expressions of "mammal" plus "catches mice."
+
+These two sets of vectors belong to two completely different latent spaces.
+
+It's like dictionaries in Chinese and English—AI doesn't know that the cat in vision and the cat in text are the same thing.
+
+To connect them, an additional feature transformation module needs to be trained, essentially re-translating a dictionary, which is costly and inefficient.
+
+The Transformer architecture happens to solve this problem. Large language models like GPT use Transformers to encode text into a language latent space, while vision ViT encodes images into a visual latent space. The architectures are identical, and the data formats in the latent space are naturally compatible. Later, only a cross-modal attention layer needs to be trained to establish a one-to-one mapping between the visual features of a cat and the semantic features of the word "cat" in the latent space.
+
+This means AI inherently knows that the animal it sees is the "cat" mentioned in text.
+
+This is the core reason major companies choose Transformers: not to make vision recognition more accurate, but to enable native linkage between vision and language.
+
+Traditional architecture requires three steps: first train vision, then train language, then train linkage.
+
+The Transformer architecture can synchronize linkage in a single training session, saving huge costs of secondary training for future multimodal intelligence that can see, speak, and understand.
+
+Third, the choices of top companies: using a unified architecture to anchor general intelligence. The strategic layouts of Meta, Google, and OpenAI.
+
+The essence is to unify vision and language under a common technical foundation using Transformers.
+
+Meta's ViT, released in 2020, was the first mature vision Transformer model, directly proving that architectures designed for processing text could handle images.
+
+Subsequently, the LLaVA multimodal model, based on ViT's visual features and LLM's language features, achieved image captioning and visual question answering.
+
+Google's PaLM-E went further, stitching together vision Transformers and language Transformers into a single model.
+
+When AI sees an apple on the table, it can both recognize the object and generate textual logic like "the apple is on the table, I can pick it up and eat it."
+
+OpenAI's Sora, although a video generation model, still uses Transformers at its core to process spatiotemporal features of video.
+
+It can combine text instructions—e.g., "a person walking in the snow"—to generate video.
+
+Behind this is the ability to associate text latent space with video latent space.
+
+Experts at these companies recognized years ago that for AI to achieve general intelligence (AGI), it must first break down the barriers between sensory perception and knowledge.
+
+Vision is AI's primary channel for acquiring real-world information, language is the main carrier of human accumulated knowledge, and Transformers are currently the only architecture that can natively link the two.
+
+For ordinary people, this may just be a technical detail, but for the industry, it is a necessary path for AI to evolve from a tool into an intelligent entity that can understand the world.
+
+After all, human intelligence is inherently a combination of seeing the world with eyes and thinking and communicating with language.
+
+Conclusion: It's not just a technology choice, but a bet on the path to intelligence.
+
+We don't need to fixate on whether vision must use Transformers. In efficient, practical industrial scenarios, traditional algorithms still hold irreplaceable value.
+
+But to understand why top companies are all pursuing vision Transformers: it's not about replacing anyone, but about building the infrastructure for AI to understand the world.
+
+When AI can, like humans, see a cup and think of holding water, see a pedestrian frown and associate possible anger—this linkage of vision, language, and knowledge is true intelligence.
+
+And Transformers are currently the best path to achieve this goal.

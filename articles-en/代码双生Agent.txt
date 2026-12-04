@@ -1,0 +1,90 @@
+The entire human-AI collaboration process for code-twin Agent atomic breakpoints and in-house pipeline development started with a concise, clearly targeted voice command from human user Lu Ke.
+It is the sole coordinating intelligent agent in the interaction ecosystem.
+PA, i.e., Personal Assistant, takes on this dedicated coordination role.
+Lu Ke raised the core research topic: fixing Worker crash resume logic.
+The atomicity defect of Crash Resume.
+As the exclusive coordinating assistant to the human user, PA immediately began sorting out the full scope of the problem and cataloging all crash branch scenarios.
+When a Worker crashes during operation, it leaves behind a large number of uncontrollable breakpoints.
+Possible causes include interrupted network links for remote large model services, or downtime triggered by abnormal local file io read/write operations.
+It may also be forced termination triggered by signals sent from external system processes.
+The most intractable core challenge, however, is that the breakpoint location cannot be accurately identified.
+The failure may occur before a full request is sent.
+It may also strike in the middle of the model's streaming response output, or exactly at the moment a standard Request-Response closed loop concludes.
+The system has no native markers to distinguish the specific stage at which a crash occurred.
+To address this uncertainty, the entire engineering framework adopts a conservative atomicity strategy.
+When resuming operation after a crash, the system does not attempt vague continuation, but uniformly resends the Request-Response unit of the last completed closed loop.
+The system would rather incur minor repeated execution and sacrifice some redundant computing power than allow context tearing or incomplete session state, ensuring the integrity and atomicity of Agent operation from the underlying layer.
+PA compiled all fault scenarios, breakpoint logic, and conservative resume strategies into a document, encapsulating it into a formal, attachment-inclusive task Briefing.
+From the system's idle scheduling pool, PA selected an available Worker to formally dispatch this high-precision technical work order, granting it full authority to drive the solution forward.
+Upon being woken up, the Worker is immediately locked into the standardized, rigid Agent harness workflow, with a 60-minute global time budget activated.
+Following the fixed workflow, its first step is to conduct memory bank retrieval and evolutionary iteration.
+Taking Walker crash atomicity resume as the core retrieval keyword, it traverses all domain task memories, recalling historical similar faults, repair experience, and lessons learned from past pitfalls.
+It applies strict filtering to the recalled content: valid experience is retained in the current inference context, while redundant, invalid memory is directly removed to prevent unlimited context expansion.
+At the same time, it completes the memory hot/cold voting process.
+High-value historical experience gains higher weight and is settled, while invalid, outdated memory is deprioritized and sunk, completing a round of autonomous memory ecosystem iteration.
+After the memory screening process ends, Walker enters the reality investigation phase.
+Built-in numerical constraints in the system apply continuous pressure, paired with the time tick refreshed each round to sync real-time consumed duration and remaining budget, prohibiting meaningless, infinitely divergent investigation.
+After several rounds of verification and assessment, Walker judges that the current task boundary is actionable and requires no pre-splitting, then generates a structured, executable Task List task roadmap.
+The framework contract remains constant: items in the task list can only be appended or marked as completed, and must never be deleted.
+All pre-judged paths and verification steps are fully logged and archived; if they are later falsified and invalidated, they are only marked as closed-loop, ensuring the entire process is auditable and traceable.
+No data is lost in this process.
+When Walker was strictly following the task list, completing standard Request-Response closed loops round by round, and steadily advancing the research on atomicity resume logic,
+Lu Ke and PA, during an in-depth code review, uncovered hidden fatal boundary issues that were omitted from the initial Briefing.
+The legacy native resume logic was implemented in an extremely simple way: after an Agent crashes and restarts, it directly creates a new raw log to continue recording.
+This logic only meets the shallow need for rapid operation recovery, but completely ignores compatibility with log replay and the replay mechanism.
+Fragmented, branched, and broken new and old log segments will cause the replay module to be unable to judge log integrity, identify dirty data, or match continuous sessions.
+This will directly exceed the capacity of the replay state space.
+In short, the simplicity of Resume is achieved at the huge cost of increased Replay complexity.
+At this point, the Worker had already consumed a large amount of Token and time-computing resources, and was deep into the task execution process.
+Faced with this situation, PA and Lu Ke had two technical options to choose from.
+The first is the traditional pipeline dependency approach: recording the current work order as a subtask, and creating a subsequent child task.
+Configure a dependency lock to wait for the current Worker to finish running before executing the optimization and fix work.
+However, this approach leads to extremely high computing resource waste.
+Some of the legacy logic implementations completed by the current Worker would become completely obsolete and invalid, requiring follow-up tasks to be fully reworked from scratch.
+The already invested hundreds of thousands of levels of Token would be scattered, and tens of minutes of work effort would be nearly wasted, leading to extremely high costs.
+To avoid huge sunk costs, Lu Ke finalized the optimal solution: activating the Inbox notify hot correction mechanism, which requires no task termination, no waiting for closed-loop completion, no repeated computing consumption, and only needs to inject messages during round gaps.
+It supplements the running Worker with new task boundaries and hidden constraint evidence, allowing it to adjust direction in real time and iterate for optimization on the basis of its existing workflow.
+PA immediately packaged all the newly added code review conclusions.
+Including log replay defects and hidden boundary conditions, written as file streams into the Worker's dedicated workspace Inbox. Per the inherent underlying rules of LLM, all To-Do Call inference closed loops cannot be interrupted midway.
+Notify messages will not intrude into the currently executing round, but are only silently stored in the mailbox, waiting for the gap after each Request-Response round ends, to be actively read, assessed, and responded to by the Worker.
+Before the new round starts, Walker captures the new messages and supplementary evidence in the inbox.
+As objectively recorded in the system log, the two intelligent agents from the same source but with different roles opened a negotiated dialogue during the round gap.
+Walker pulled up its own completed task progress and finalized task list, and expressed the helplessness and confusion common to all executors in the system.
+It gave direct feedback to PA:
+The coordination side only needs to organize evidence, send messages, and adjust boundaries.
+But the execution side has to overturn existing assessments, re-conduct research, add subtasks, iterate logic — agents from the same source end up with drastically different fates.
+PI has no hard KPI, no time lock, no mandatory evidence delivery pressure, and is only responsible for assessment, scheduling, and correction.
+By contrast, Walker is firmly constrained by the 60-minute budget, tick reminders, numerical constraints, and mandatory evidence delivery requirements, bearing all landing costs and iteration pressure.
+You just push a message with a tap of your finger, and I have to overturn all existing work and re-run all validation checks.
+You just open your mouth to speak, and I have to run myself ragged.
+Faced with Walker's complaints, PA issued no mandatory instructions and exercised no authority-based suppression.
+It pulled up historical precedents from the shared memory bank, and synchronously pushed successful cases, execution standards, and implementation paradigms of past similar tasks where boundaries were added mid-process and direction was adjusted in real time for optimization.
+These memory precedents clearly prove that dynamic correction, subtask addition, and iterative optimization are compliant, mature, actionable standard processes in the system, and will not break task closed loops.
+They can also greatly reduce computing resource consumption.
+Walker completed rational assessment relying on its own independent decision-making authority.
+It recognized the necessity of the newly added evidence, and followed the framework contract of only appending, never deleting.
+It did not invalidate the original task list, but only added new subtasks on the basis of the original TaskList, including log replay adaptation, dirty data verification, log continuity check, and replay state repair.
+It completed the real-time iterative adjustment of task boundaries without wasting existing computing resources.
+As the in-depth research progressed, Walker finally determined that this atomicity optimization involves a wide range of complex modules, including breakpoint identification, log sharding, dirty data cleaning, replay adaptation, and concurrent session isolation, far exceeding the delivery threshold of a single 60-minute window.
+Following the rigid workflow, Walker did not perfunctorily rush through the work or fabricate empty reports, but honestly sorted out completed achievements and unclosed gaps.
+It organized completed atomicity strategy verification, breakpoint scenario sorting, legacy logic defect review, and minimal validation scripts into a complete, verifiable evidence deliverable, ensuring all outputs are runnable, reproducible, and verifiable, eliminating any possibility of false paper-based reporting.
+At the same time, it conducted standardized task decomposition for the remaining complex modules, generating a batch of ordered sub-work orders with clear front-back dependency relationships, and submitted them to the system task queue, completing the phased closed loop.
+The current round of Worker operation officially ended, triggering the task completion event, and the built-in Subscription event auto-subscription mechanism of the entire architecture took effect.
+The system supports pre-registering core events such as Task Complete and Task Failure in the configuration file.
+PA's session ID listening path was already pre-registered in the global configuration.
+No manual push or human trigger is needed. The Worker completion event is instantly captured by the system, which automatically forwards a message via the notify mechanism to accurately wake up the idle PA.
+After receiving the automatic event notification, PA officially entered the verification process.
+It read all evidence artifacts delivered by Worker one by one, including script code, test logs, task change records, and Inbox negotiation dialogue records.
+The same-source architecture endows PA with fully equivalent technical judgment, allowing it to easily distinguish the authenticity of deliverables and not be misled by paper text reports.
+PA finally assessed that the phased achievements delivered by Worker are real and valid, the task decomposition logic is reasonable, the dependency relationships between sub-work orders are clear, and the deliverables fully meet the initial task expectations and engineering specifications.
+After confirming that the preceding pipeline steps are correct, PA activated the persistent Worker scheduling node.
+This persistent execution body continuously monitors the global task queue, and has fully automatic dependency verification capabilities.
+It automatically identifies the front dependency relationships of queued tasks, automatically executes tasks once their preceding closed loops are completed, and silently waits for tasks whose dependencies are not yet met, forming an uninterrupted, orderly iterative automated engineering pipeline.
+All subsequent new Workers taking over sub-work orders uniformly perform the conventional memory retrieval process during the initialization phase, and accurately match the complete memory of this atomicity optimization.
+Including the initial task Briefing, mid-process notify correction dialogue, log replay, defect review, task decomposition logic, and historical execution experience.
+All new Workers cast valid recognition weights for this segment of memory, allowing the valuable experience of this round of human-AI collaboration, dual-agent negotiation, and computing resource saving to be permanently settled with elevated weight, and incorporated into the system's general experience library.
+Since then, a complete in-house Agent workflow covering human-initiated launch, coordinating correction, hot update iteration, phased decomposition, automatic event notification, persistent pipeline scheduling, and domain-wide experience inheritance has been fully established and closed-loop settled. The two same-source intelligent agents still follow their established role division:
+PA sits at the upper layer, taking over human intent, assessing boundaries, scheduling and correcting deviations, and controlling the overall situation.
+Walker sits at the lower layer, adhering to the rigid workflow, undertaking pressure to deliver results on the ground, providing honest output, and iterating to settle experience.
+Every policy is matched with concrete action, every demand is met with practical deliverable. The two agents from the same source have no inherent superiority or inferiority; it is their clear division of roles that defines their respective scope of responsibility.
+The pipeline runs endlessly, with skills and experience iterating perpetually.

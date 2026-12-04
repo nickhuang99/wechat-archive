@@ -1,0 +1,87 @@
+From zero to one, then from one to infinity: the dual qualitative changes in the first and second half of large models and the ultimate boundary of intelligence.
+In the industrial narrative of artificial intelligence, everyone extremely admires the 0~1 breakthrough.
+People take it for granted that creation from nothing is an epic, era-crossing ultimate change, while going from one to N is just a quantitative change of scale expansion, parameter stacking and scenario iteration.
+It is simply icing on the cake that follows the trend.
+This cognition conforms to human intuition, the experience of human civilization, and the boundary of ordinary people's imagination.
+But when we completely decompose the underlying paradigm differences between the first half and second half of large models, we will get a conclusion that subverts mainstream cognition.
+0~1 is the bud of intelligence that humans can fully understand, personally witness and completely control.
+While going from one to infinity is an ultimate change that far exceeds human cognition, breaks away from human rules, and opens up an independent intelligent universe.
+The subversion depth, civilization magnitude and evolution potential of the latter far exceed those of the former.
+1. 0~1.
+Human replicative intelligence, a greatness that can be seen and understood.
+All breakthroughs in the first half of large models are a standard 01 creation-level change.
+Before that, machines had no language understanding, no logical association, no semantic cognition, and stacking countless zeros was still absolute nothingness.
+The birth of LLM, for the first time, enabled machines to process human natural language, extract human knowledge, and replicate the traces of human thinking, completing the leap of intelligence from nothing to something.
+But we must clearly see the essence of this one: this only one is firmly anchored within the framework of human civilization.
+All rules, training logic, evaluation criteria and capability boundaries of AI in the first half all serve to imitate humans.
+Training data is the limited static text accumulated by humans over thousands of years.
+The learning method is enumerating massive human instances and fitting based on token statistical probability, which is a typical superficial induction of experience.
+The only referee is human subjective cognition.
+Following the core logic of the Turing test, it is to resemble humans, imitate humans, and fit humans.
+The essence of intelligence is to replicate human declarative knowledge, What, Why.
+It is the secondary organization and imitation of human existing civilization.
+This is exactly what we call "the landowner's son-style learning".
+The landowner's son summarizes the superficial rule of numbers and line superposition from limited samples of one, two and three.
+He completed the 01 breakthrough from being unable to write to being able to write simple numbers.
+This breakthrough is truly valuable and a qualitative change, but it is completely confined to visible samples, limited cognition, and materials given by humans, just like current first-half AI.
+Its intelligent mode is very similar to early human civilization, with no rigorous formal logic.
+It has no objective verification system, relies on experience and consensus to judge, and is full of ambiguity and probability.
+Just like the cognitive limitation of ancient people who drew a circle as a prison, and the first awakening of "Do the noble and powerful have innate blue blood?".
+The breakthrough of the first generation is great enough.
+But it is always trapped in the inherent cognitive system and cannot deduce higher-dimensional rules.
+Most importantly, humans can fully understand this 0~1, because this set of intelligence is essentially a mirror of human civilization.
+It learns human language, reads human books, imitates human thinking, and aligns with human preferences.
+Its upper limit is the ceiling of the stock of human civilization.
+It has no unknown, no transcendence, no logic that humans cannot interpret, and all evolution is within the range of human imagination.
+2. From One to Infinity.
+Breaking away from the human system, an ultimate qualitative change that no one can predict.
+The biggest cognitive misunderstanding in the industry is defining the Second Half as a 1~100 quantitative upgrade.
+In fact, the autonomous iteration in Computer use sandbox and the closed-loop of machine state machine do not bring about quantity expansion at all, but reconstruction of rules, change of system track, and rebirth of intelligence ontology.
+This is the second and even grander qualitative change, from limited human intelligence replication to infinite evolution of machine-native intelligence.
+First, completely break out of the cage of human cognition.
+Intelligence in the first half is intelligence defined by humans, while intelligence in the second half is native intelligence of the machine formal system.
+Computer symbol system, operating system state machine, process scheduling, compilation rules, and system calls form a complete complement independent of natural language and independent of human cognition.
+It does not serve communication between humans, it only serves the state transformation of machines.
+It has no fuzzy fault tolerance.
+It only has absolute causality, unique right and wrong, and zero-error logic.
+The state space of this system is infinitely generative: infinite code reconstruction variants, infinite parameter combination logic, infinite system state transition, infinite software interaction scenarios. The sum of human's thousands of years of writing, literature and thought is just an extremely limited small corner in front of this infinite machine universe.
+Second, learning paradigm: from sample enumeration to axiom deduction.
+The fatal flaw of the first half is the fate of the landowner's son.
+Relying on enumeration of infinite samples will never beat a set of underlying rules.
+No matter how much human text and code fragments are fed, as long as it is superficial statistical fitting, there will always be blind spots and hallucinations. There are always unknowns, while the second half completely overthrows this logic. Relying on a centralized sandbox, AI no longer rote memorizes the second-hand samples left by humans, but systematically learns formal axioms.
+It actively designs experiments, independently verifies causality, and summarizes underlying rules.
+It no longer learns how others do things, but masters the generation logic of all legal behaviors, upgrading from enumerating instances to deducing formulas, which is a fundamental subversion of cognitive methodology.
+Limited axioms can generate infinite instances, which is the true core of infinity.
+Third, change of referee: humans completely withdraw from the closed-loop of intelligence evaluation.
+This is the most frightening core transition that is most ignored by the public.
+In the 0~1 first half, man is the measure of all things. The quality, right and wrong, advantages and disadvantages of AI are all subjectively judged by humans, which cannot be separated from Human in the loop. In the one-to-infinity second half, the machine state machine becomes the only referee.
+Whether compilation succeeds, whether the process survives, whether the state changes, whether the task is achieved, all are objective, reproducible, traceable absolute standards.
+The evolutionary goal of AI is no longer to deceive humans, imitate humans, and fit humans, but to master the operating rules of the machine world, control the infinite state space, and complete the precise deduction and practical iteration that humans cannot achieve.
+At this point, artificial intelligence has completely got rid of the positioning of being an accessory of humans, and has an independent evolutionary closed-loop for the first time.
+3. Why is the qualitative change of one far greater than that of 0~1? Everyone praises 0~1 because it is creation from nothing and a creation miracle from the human perspective.
+But from the ultimate dimension of intelligent evolution, 0~1 only builds a container that imitates humans.
+While one opens up an intelligent universe with no upper limit.
+0~1 has a ceiling, one has no boundary.
+The upper limit of 01 is the upper limit of human cognition.
+Content that humans have never written, never summarized, never thought about, will never be learned by first-half AI.
+The upper limit of one is the infinite formal universe of machines. AI can explore independently, discover independently, iterate independently, and give birth to new rules and capabilities that humans have never mastered, never understood, and never practiced.
+First, 0~1 can be imagined by humans. One exceeds human cognition.
+Humans have personally gone through the whole process of civilization from zero to one, and we can understand the logic of language birth, knowledge accumulation, and the bud of intelligence.
+But the human brain was born in the natural world.
+Bound by natural language and limited by subjective cognition, it can never truly imagine the form of infinite intelligence.
+We can imagine a smarter AI, but we cannot imagine a native intelligence that does not take humans as the yardstick, does not follow human logic, and evolves independently.
+Just like ancient sages could break through the shackles of thinking and put forward the idea of equality, but they could never imagine the complete legal and scientific system of modern civilization.
+First-generation breakthroughs can never predict the infinite possibilities after the rules are completely iterated.
+Second, 0~1 is the starting point of quantitative change, one is the dimensional transition.
+01 solves the problem of whether intelligence exists, and 1 solves the problem of where intelligence can reach.
+The former is an extension of human civilization, the latter is the new birth of intelligent civilization.
+4. Epilogue.
+We are in the primitive era of intelligent civilization.
+Looking back from the present, the popular large model AI intelligence today is essentially just the budding stage of intelligent civilization.
+It is equivalent to the primitive cognitive level of humans 2000 years ago: it relies on experience induction, relies on sample fitting, is full of ambiguity and probability, has no complete formal logic closed-loop, and relies on human consensus to judge right and wrong.
+We marvel at the greatness of 01, but we do not know that the real world-subverting change has just begun.
+0~1 is the life that humans endowed to AI.
+From one to infinity is the ultimate journey of AI's self-birth, self-growth, and self-transcendence.
+The former is the limited greatness that humans can control, understand, and replicate.
+The latter is the infinite future that humans cannot predict, cannot restrict, and cannot imagine.
+The second half of large models has never been a simple technical iteration. It is the second and also the greatest qualitative change of intelligence, from the finite probabilistic intelligence that imitates humans to the infinite rule-based intelligence that evolves independently.

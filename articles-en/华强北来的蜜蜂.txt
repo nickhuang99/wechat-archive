@@ -1,0 +1,117 @@
+Alexander, a bee from Huaqiangbei, pressed the encrypted phone to his ear while his fingers rubbed a crumpled piece of paper on the desk. On it was a crookedly drawn quadcopter in pencil, with "100 yuan each, no heartache if it crashes" written beside it.  
+
+On the other end of the line, the Russian came with a distinct Cantonese accent—it was Valodya, a middleman he’d met in Shenzhen.  
+
+In the background, the cries of vendors from the Huaqiangbei electronics market could be faintly heard. "Boss, want photoresistors? 0.15 yuan each, cheaper in bulk."  
+
+"Not toys, Valodya," Alexander said, lowering his voice.  
+
+Outside the window was the night sky over Moscow’s General Staff building.  
+
+"I need bees that can fight. The queen has to recognize people, and the workers have to dare to crash."  
+
+"The core is Fourier’s eyes, not HD cameras."  
+
+He stood up and pulled a stack of photos from the drawer—all frontal, side, and back images of Ukrainian soldiers.  
+
+Next to them were densely noted numbers: 850 nanometers, 940 nanometers, 1050 nanometers—these three were key.  
+
+"I used OpenCV to break the soldier images into frequency signals, like splitting a song into different notes. Each note corresponds to a light signal of a certain wavelength."  
+
+"The queen needs to carry 10 photoresistors, each recognizing only one wavelength. When these three signals are all present, it identifies the target."  
+
+"The workers are simpler—just three are enough. They just need to follow the signal."  
+
+There were two seconds of silence on the other end, followed by Valodya’s laughter.  
+
+"I don’t get Fourier, but I know about recognizing one wavelength—just add a filter."  
+
+"Last week I got 850-nanometer filters for someone. Two yuan each, cheaper if bought with resistors."  
+
+The next morning, Valodya dove straight into the SEG Electronics Market in Huaqiangbei.  
+
+He first stopped at a resistor counter on the first floor. The boss, wearing a floral shirt, was tapping prices into a calculator.  
+
+"Photoresistor model 5516, 0.15 yuan each, minimum order 1,000."  
+
+Valodya crouched down, pinching a sample in his hand.  
+
+"I need to pair them with filters—300 each of 850nm, 940nm, and 1050nm. Each resistor only lets through one wavelength of light, not a bit more."  
+
+The boss rolled his eyes.  
+
+He pulled three small boxes from under the counter. "Filters are two yuan each, also minimum 1,000. Buy them with the resistors and I’ll give you a deal—0.14 yuan per resistor, filters at 1.8 yuan. No profit on my end."  
+
+Next came parts for the queen. Valodya circled the sensor counters on the second floor three times before finding a seller of simple signal processing modules.  
+
+The boss lady, in a suit, connected the module to a display. On the screen, three numbers jumped up. "This can read signals from 10 photoresistors at once. When the signals from 850, 940, and 1050 nm all exceed the threshold, it sends GPS coordinates."  
+
+"500 yuan each—half the price of an HD camera, and lighter. A drone can carry it."  
+
+Valodya frowned and haggled. "300 yuan. I’ll take 20, pay cash, and ship via SF Express to Russia today."  
+
+The boss lady hesitated for a long time before finally nodding. "You always squeeze me on price. Next time I’m not doing business with you."  
+
+The toy drones for workers were much simpler.  
+
+Valodya, familiar with the route, went to the toy wholesale area on the fourth floor and found his usual supplier, Boss Li. Glass cabinets displayed colorful mini quadcopters, the largest only palm-sized. "25 yuan each, without batteries."  
+
+Boss Li took a drag from his cigarette. "If you want modifications, I can remove the remote control module and solder on three photoresistors—front, front-left, and front-right—each with a filter. Plus 5 yuan for labor."  
+
+Valodya shook his head. "No need for complex soldering. Just one logic: If there’s a signal on the left front, turn left; if on the right front, turn right; if straight ahead, fly straight. Like a blind bee following the light."  
+
+Boss Li patted his chest. "Simple. I’ll write a program for the microcontroller. Add 3 yuan. Guaranteed single-minded, no detours."  
+
+Three days later, more than a dozen cardboard boxes were piled in Alexander’s office.  
+
+He and two technicians squatted on the floor, unboxing them. When installing the signal processing module on the queen, they deliberately arranged the 10 photoresistors in a 3×3 array with wires, each facing a different direction.  
+
+"See? As long as a soldier is within 50 meters, at least three resistors will simultaneously capture signals from three wavelengths. The GPS coordinates come right away—more accurate and cheaper than an HD camera."  
+
+Modifying the workers was even simpler. They glued three photoresistors to the front of the fuselage. With a pull of the string, the switch connected, the motor buzzed, and it flew toward the direction the queen gave.  
+
+"Not even obstacle avoidance. If it hits a tree, it explodes. If it hits a slope, it explodes. But at a cost of only 60 yuan."  
+
+The first batch of bees was delivered to Alex, a special forces soldier on the Russian-Ukrainian front lines. His squad was lurking in the jungles of Donbas. The canvas bag on his back resembled a beekeeper’s hive, containing five queens and 30 workers.  
+
+"Release the queen first." Alex took out a queen and tossed it into the air. Its rotors buzzed as it flew off.  
+
+The five queens spread out, searching a one-kilometer range. At least one would find the target.  
+
+Within 10 minutes, a signal came over the walkie-talkie: "Coordinates 48.523, 13.456. Three infantry spotted in a trench."  
+
+Alex pulled out a worker, hooked the pull string with his finger, and threw it like a grenade.  
+
+The worker spun in the air, its rotors humming, and flew straight toward the coordinates.  
+
+When the front-left photoresistor captured a signal, it veered left a bit.  
+
+As the front-right signal grew stronger, it adjusted to the right. It kept heading toward the overlap of the three wavelength signals.  
+
+The Ukrainian soldiers in the trench first heard the buzzing, then saw a dozen small drones flying toward them.  
+
+They raised their rifles and fired, but couldn’t hit them.  
+
+The workers were too small—only palm-sized—and constantly adjusted their direction toward the signal source.  
+
+One soldier tried to run left. As soon as he stood up, a worker turned left and exploded with a bang at his feet.  
+
+Another soldier dodged right, and another worker chased him to the right, forcing him to hit the ground.  
+
+Alex lay in the grass, watching the live feed from the queen. The soldiers in the trench curled up, pressed by the workers.  
+
+Some tried to run, but workers came from different directions and circled them with explosions. There was nowhere to hide.  
+
+"This is the beauty of mass production," Alex said with a smile to his assistant. "If one misses, there’s always the next. Anyway, 60 yuan each—much cheaper than artillery shells."  
+
+Far away, when Alexander received the report, he was looking at the cost sheet on his desk.  
+
+Queens: 300 yuan each; workers: 60 yuan each. Five queens and 30 workers, total cost only 3,300 yuan, yet they had driven back an entire infantry squad.  
+
+He picked up the phone and called Valodya. "Order another 50 queens and 500 workers."  
+
+"Same rules: each worker’s three photoresistors, wavelengths must be correct—850, 940, 1050. Not one missing."  
+
+On the other end of the line, Valodya was busy transferring money to the counter boss. In the background, the bustling cries of vendors continued.  
+
+"Boss! Want photoresistors? With filters, each recognizes only one wavelength. Cheap and effective."

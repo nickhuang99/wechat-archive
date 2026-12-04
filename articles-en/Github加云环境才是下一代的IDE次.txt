@@ -1,0 +1,109 @@
+GitHub plus a cloud environment is the true next-generation IDE.  
+In an era where AI is redefining programming, the vast majority of people are still trapped in an outdated illusion.  
+
+Development equals opening a local IDE, adding code on your own computer, and configuring your own environment.  
+But anyone who has worked on large-scale commercial projects, embedded development, or cloud service projects knows a simple truth:  
+
+Writing code accounts for only one-third of the development process. The real heavy lifting lies in environment setup, compilation, building, testing, and deployment.  
+The most self-deceptive aspect of local IDEs is that they pretend that as long as code editing is done well, development is complete.  
+
+But the reality is that without a standardized environment, code is nothing.  
+And environment management is precisely the Achilles' heel that local IDEs are most powerless to solve.  
+
+The true next-generation IDE has never been a piece of software installed on a computer. It is a complete system that includes cloud-based code hosting, a standardized build environment, automated compilation, isolated execution, testing, and deployment.  
+
+In one sentence: Your local environment is not an environment at all.  
+Modern commercial development, large-scale projects, and embedded development have long since stopped relying on local environments.  
+
+The entire system, starting from the kernel, is built automatically from source code.  
+All dependency libraries, configurations, and compilation rules are defined as scripts. The system can automatically fetch source code, compile it, package it, and generate a unified image.  
+
+The core value of this system is absolute reproducibility of the environment. No matter how many people participate in the build, the final runtime environment is completely identical—no differences whatsoever.  
+This is the fundamental reason the industry is moving toward standardization, containerization, and cloudification.  
+
+There is an eternal nightmare in the development world: "It runs fine on my machine." Inconsistent environments, mismatched library versions, system differences, and configuration deviations can all make a project impossible to run, test, or deploy.  
+
+To completely eliminate this chaos, large companies have gone straight to the most radical solution:  
+Abandon the local environment entirely. Compilation is not done locally but on dedicated build servers.  
+Building is not done locally but on cloud-based build systems.  
+Execution is not done locally but on standardized virtual machines and containers.  
+Testing is not done locally but in isolated simulation environments.  
+Production environment keys and sensitive data are completely isolated from developers throughout the process.  
+
+What can programmers do locally? Only write code, modify code, and commit code.  
+The remaining 90% of engineering work cannot be completed locally.  
+
+This is the harshest truth: that heavy IDE on your computer is just a code typing tool in a real engineering system.  
+
+**1. The biggest lie of local IDEs is that they pretend to manage the entire development process.**  
+Traditional IDEs can only do code highlighting, navigation, autocompletion, search, and basic debugging.  
+But they cannot influence any critical factors that determine a project's success or failure.  
+
+What system kernel is used? What dependency versions and compilation rules are defined? What compilation parameters and linking configurations are set? What is the runtime environment and dependency structure? How is the service deployed, scaled, and simulated in a real production environment? These are the lifelines of a project's success.  
+And an IDE cannot manage any of them.  
+
+No matter how beautiful the interface, how convenient the shortcuts, or how nice the theme, if the build scripts are wrong, the environment is missing, or the configurations are off, the code is just a pile of non-runnable text.  
+
+**2. Even embedded development has fully moved to the cloud.**  
+Even the development of hardware-near embedded and edge devices has long since left the local model.  
+
+In the early days, embedded development was primitive: weak development machines, slow flashing, difficult debugging, expensive emulators, and extremely complex environment configuration.  
+Now there is only one industry-standard answer: cloud simulators plus standardized cloud environments. Development is in the cloud, compilation is in the cloud, execution is in the cloud, simulation is in the cloud, testing is in the cloud, deployment is in the cloud. The local IDE only has one function left: modify a few lines of code and submit them.  
+
+Here is the most gut-wrenching, fatal counter-question: Since development, compilation, execution, simulation, testing, and deployment are all in the cloud, why must code first land on the local machine and then be stuffed into a local IDE?  
+The answer is enough to upend the entire industry: Before AI arrived, the only thing still local was the person writing code.  
+The entire development chain had already been cloudified, except for the last link—the code producer—which remained local.  
+
+That is why people had to be equipped with a local IDE.  
+But now that last reason has disappeared.  
+
+**3. In the AI era, the most critical variable has emerged.**  
+The entity writing code is no longer human, but AI in the cloud.  
+This is the core of the entire era change: AI is not local.  
+
+AI does not rely on a local environment. AI does not need a local interface. AI does not need a local editor. AI does not need to download code to your computer. AI needs only one thing: access code directly in the cloud, modify code, generate code, and commit code.  
+
+Thus, the coldest and most irrefutable conclusion appears:  
+When code is generated by cloud-based AI, humans are no longer part of the coding process. The last pillar supporting the existence of local IDEs collapses completely.  
+
+**4. Local IDE vendors are engaged in a futile effort: dragging cloud AI back to the local environment.**  
+Today, all IDE vendors are doing the same thing—frantically pulling cloud AI into the local editor. They try to turn AI into a plugin, a panel, a dialog box, forcibly stuffing cloud power into the old local shell. But this is a doomed struggle.  
+
+Because AI’s most natural, reasonable, and efficient position is in the cloud, alongside code, environment, compilation, testing, and deployment.  
+Dragging AI back to the local is like removing the engine from a car and forcing it into a carriage.  
+It’s like cutting off a river and forcing it back into a stream.  
+It’s like bringing an already-takeoff plane back to the runway.  
+This is not evolution—it is regression.  
+
+**5. The role of humans has completely changed: from producers to supervisors.**  
+When AI becomes the true producer of code, the position of humans in the development process also changes entirely.  
+
+Humans no longer write code. Humans no longer modify code. Humans no longer deal with syntax. Humans no longer handle dependencies. Humans no longer manage compilation. The new roles for humans are only three:  
+1. Propose goals,  
+2. Review results,  
+3. Give final approval.  
+
+Humans are not in the coding loop. Humans are not in the development process. Humans are merely observers, supervisors, and decision-makers.  
+Humans are the copilot, and AI is the main pilot.  
+
+Since humans no longer write code, why would they need a local IDE designed for people who write code? The answer is: they don’t.  
+
+**6. The true next-generation IDE is not software; it is a cloud-based service system.**  
+We can now give the most accurate, professional, and irrefutable definition:  
+
+A traditional IDE equals a code editor, solving only the writing part.  
+The future IDE equals a cloud-based full-process development platform, solving everything from code to deployment.  
+It must include: code hosting, environment definition and standardized build system, automated compilation and build pipeline, isolated execution and testing environment, automated CI/CD deployment system,  
+Permission, security, production environment isolation mechanisms, and full-process interfaces that AI can directly access.  
+This is the true meaning of IDE—Integrated Development Environment.  
+
+A local editor is not worthy of being called an IDE. It is just an editor.  
+
+**7. GitHub is not incapable of compilation; it is becoming a complete IDE.**  
+GitHub itself is not an all-capable compilation platform, nor can it directly host all complex runtime environments.  
+But this is not a weakness; it is the gradual integration and improvement of cloud IDEs.  
+
+The future direction is already clear: GitHub will deeply integrate CI/CD, embed standardized cloud environments, support virtual machine and container-based builds, provide end-to-end capabilities from source code to system images, and ultimately open up full-chain interfaces to AI.  
+AI will directly complete all work—reading, writing, modifying, compiling, testing, and verifying—entirely in the cloud.  
+
+At that point, you will no longer need any heavy local tools. You will only need a lightweight interface to complete the entire development cycle.

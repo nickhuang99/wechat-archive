@@ -1,0 +1,129 @@
+Subtract from large models, lock in 8B parameters, forbid memorization, and force out true intelligence.
+
+In the years of rapid advancement of large models, the entire industry has been almost obsessed with one belief: the larger the parameters, the higher the intelligence.
+
+From 7B to 32B, from 70B to hundreds of billions or trillions, we have continuously piled up computing power and expanded parameters, training models into digital libraries storing all human books, historical records, papers, and encyclopedias.
+
+Yet few have stopped to ask: Is this really intelligence? The medical model research by Professor Liu Yang's team at Tsinghua University delivered a sobering slap to everyone.
+
+An 8B-parameter small model outperforms 32B, 64B, and even 70B ultra-large models in professional consultation scenarios.
+
+This is no accident; it is a complete disruption of the industry's path.
+
+What we have been pursuing—larger parameters—has never been the core of intelligence; it’s just a shortcut to disguise ability with massive memory.
+
+True breakthroughs in intelligence never come from addition, but from subtraction applied to large models.
+
+The truth about 170B large models is that they are erudite bookworms, not truly intelligent beings.
+
+We marvel at large models' omniscience: they can recite the entire text of *Dream of the Red Chamber*, recount the minutiae of human history, describe plots of tens of thousands of movies, and solve various exercises from textbooks.
+
+But this omnipotence is essentially a memory capability derived from parameter stacking, not intelligence itself.
+
+Humans never judge intelligence by how much one can memorize; what we admire is the ability to infer from one instance, to understand with a hint, to reason without being taught, and to solve unfamiliar problems.
+
+In contrast, even with 70B, large models still make basic common-sense errors.
+
+They can solve complex advanced math problems but cannot handle simple household accounts.
+
+They possess vast medical knowledge but cannot conduct step-by-step accurate diagnosis.
+
+They understand logical rules but are full of flaws in simple causal reasoning.
+
+This is the bookworm dilemma of large models: they cram knowledge into parameters, give answers by memory matching, but never truly learn to think.
+
+From 7B to 70B, the exponential growth in parameters brings linear improvement in knowledge storage and slight optimization in output stability, but no qualitative leap in intelligence.
+
+Beyond 8B, the vast majority of parameters are used to carry redundant memory, not to forge core capabilities.
+
+Second, the threshold of intelligence: 8B parameters are sufficient.
+
+Everything beyond is redundancy. From the perspective of biological intelligence, we can see this truth more clearly.
+
+The human brain has about 14 billion neurons responsible for advanced cognition; chimpanzees and dolphins, highly intelligent animals, have fewer than 100 million; cats and dogs only tens of millions.
+
+An 8B-parameter model already approaches the scale of human core intelligence units.
+
+It crosses the minimum threshold for intelligence emergence.
+
+This threshold is the dividing line between intelligence and tools.
+
+Below 8B, models tend toward template matching and simple memorization, unable to perform coherent multi-turn reasoning or strategic planning.
+
+At 8B, models acquire core abilities such as abstract understanding, logical reasoning, intent recognition, and generalized application—this is true intelligence.
+
+The industry's mistake is assuming that expanding parameters beyond the threshold will infinitely enhance intelligence. The opposite is true: parameter growth after 8B is almost entirely used to fill a digital hard drive.
+
+Cramming more knowledge, more text, more answers into the model—intelligence is already near saturation at 8B. The ceiling of capability is never determined by parameters.
+
+Third, subtractive training: use reverse distillation to find the minimum necessary parameters for intelligence.
+
+Current large model training is a blind alchemy: we feed massive data and continuously expand parameters, watching abilities emerge by chance, without knowing which data or which parameters actually gave rise to true intelligence.
+
+Under the black box, we can only gamble on capabilities by piling parameters and data—inefficient and blind.
+
+Subtracting from large models is the key to breaking the black box: reverse distillation, step-by-step subtraction.
+
+Start with a mature 70B large model, reverse-remove parameters, delete training tasks, and observe changes in the model's abilities step by step.
+
+The moment a core intelligence capability disappears is when we find the minimum necessary parameter set and minimum training task set that supports that ability.
+
+This process thoroughly separates ability from memory: redundant parameters used for rote memorization are eliminated, leaving the core parameters that support reasoning, decision-making, and generalization.
+
+We will find that all core intelligence of a large model is supported by only about 8B core parameters; the remaining dozens of times more parameters are meaningless redundant memory.
+
+Fourth, memory mechanism: can query but cannot memorize—force the model to grow true intelligence.
+
+The core of subtractive training is to block the shortcut where models disguise ability through memory.
+
+We set iron rules for the model: lock parameter limits, forbid rote memorization, externalize all knowledge.
+
+The model can no longer stuff encyclopedias, cases, laws, or answers into its parameters. When faced with unknown problems, it cannot bluff by retrieving memory; it has only two options.
+
+One is to rely on its own reasoning ability to independently break down the problem and deduce the answer.
+
+The other is to retrieve information from external knowledge bases or experience bases, precisely find needed information, and apply it appropriately.
+
+Being able to reason is true intelligence; being able to retrieve is true understanding.
+
+Only by arriving at answers through these two ways does the model truly possess intelligence.
+
+This memory training completely eliminates the possibility of the model becoming a bookworm, forcing its computing power and parameters to be used for forging abilities rather than hoarding knowledge.
+
+It’s like educating a person: not making them memorize all books, but teaching them to think, to look up information, and to solve problems.
+
+Fifth, the next generation of intelligent agents: small models plus external libraries—not bigger, but smarter.
+
+The success of the Tsinghua 8B medical model has already validated the feasibility of this subtractive logic.
+
+Lock in small parameters, strip away knowledge memory, rely on high-quality external experience libraries, forge core decision-making abilities through reinforcement learning, and ultimately surpass ultra-large models.
+
+This is not a special case in a single scenario, but the future direction of the entire large model industry.
+
+Future intelligent agents will not be behemoths with infinitely expanding parameters; they will be lightweight core models of about 8B, plus pluggable external knowledge and experience libraries.
+
+The small model handles core intelligence: reasoning, decision-making, generalization, understanding—this is the intelligent brain.
+
+The external library handles knowledge storage: encyclopedias, cases, data, experience—this is the intelligent library.
+
+This architecture completely abandons the misconception that parameters equal capability, shifting the core of training from piling parameters and stuffing knowledge to practicing methods and strengthening abilities.
+
+It is lower in cost, faster to iterate, more interpretable, closer to real biological intelligence, and closer to the general intelligence we truly pursue.
+
+Today, the development of large models has reached a turning point where we need to return to essentials.
+
+We are obsessed with larger parameters and more comprehensive knowledge.
+
+But we have forgotten that the core of intelligence is never memory, but thinking.
+
+Not memorization, but reasoning.
+
+Not hoarding knowledge, but applying knowledge to solve problems.
+
+Subtract from large models, lock in 8B parameters, forbid memorization, and force out true intelligence.
+
+This is not a weakening of large models, but a return to intelligence.
+
+The future does not belong to larger models, but to smarter models.
+
+Not to hard drives filled with memory, but to brains that know how to think.

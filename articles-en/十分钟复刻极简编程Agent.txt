@@ -1,0 +1,76 @@
+Recreate a Minimalist AI Programming Agent in 10 Minutes: Migrating Go Version Based on Paimon, I Have Personally Got the Agent with Harness Implementation Pipeline Up and Running.
+Preface: Over the past six months, the evolution speed of AI programming capability has completely broken my previous perception of development schedules.
+Not long ago, I came across the rising open-source project Pymono, also known as Pai, a terminal programming CLI Agent that benchmarks against A Cloud Code and adheres to extreme minimalism.
+Its core code is only about 3000 lines, implemented in Node js, and it only exposes four basic tools throughout the process: read, write, edit, bash. All advanced capabilities are implemented by combining tools into skills.
+Its design idea is highly restrained, which is completely different from heavy Agent frameworks that pile up functions.
+I originally planned to manually port this set of Node js core logic to Go language.
+I estimated that it would take at least half a day to debug syntax and adapt file operation and command call logic.
+Finally, with the help of Hermes task scheduling layer and claude's reasoning ability, the whole process only took 10 minutes to complete full code migration, compilation and end-to-end function testing.
+Although this self-developed Go version Agent still has a considerable gap compared with the complete engineering capability of Cloud Code, a fully usable programming Agent Harness has been implemented.
+This result far exceeded my initial expectation.
+This practice not only verified the feasibility of the minimalist Agent architecture, but also made me intuitively feel that the current efficiency of AI code conversion and closed-loop testing has reached a level that human effort can hardly catch up with.
+I. Clarify the Core First
+The minimalist design philosophy of Pai: The core essence of Pai is to reject redundant built-in functions and cover most programming scenarios with the least atomic tools.
+I.
+Complete reading and writing of basic files via Read, write, which is the underlying capability for code reading and writing.
+II. Edit is not an independent new capability, it is an optimized encapsulation of Read plus Write.
+It focuses on precise line-level local replacement, only modifies the specified code snippet, and avoids the risk and overhead caused by full file rewriting.
+III. bash is the universal system entry.
+All system operations in Linux environment such as compilation, file download, script execution, environment query are all implemented through bash commands.
+The operation logic of the entire Agent is extremely clear.
+LLM judges the task, selects the corresponding tool, executes local operations, collects the execution results and sends them back to the model, forming a standard Agent loop.
+It is precisely because of the very small amount of code and highly solidified logic that it has the basic conditions for cross-language migration in a short time.
+II. Go Language Migration in 10 Minutes
+An intuitive demonstration of AI programming efficiency: The collaborative architecture for this migration adopts three-level division of labor.
+Hermes is responsible for decomposing migration tasks, managing session context and long-process planning.
+Claude acts as the core reasoning brain, fully responsible for line-by-line conversion from Node.Js syntax to Go, boundary exception handling, and unit test writing.
+Pai acts as the final local tool execution layer.
+The whole process has no complex architecture transformation, only one-to-one standard library mapping.
+Node.js file module corresponds to Go's IO package, child process call logic corresponds to Go's /exec, and asynchronous process synchronization is adapted to Go's execution paradigm.
+Claude not only completed code translation, but also wrote basic verification logic at the same time. After migration, it compiled directly without additional manual debugging.
+The original core code is only about 3000 lines, and the Go version after migration also maintains a streamlined code size.
+What really takes time is never the number of code lines, but the alignment of tool call rules, compatibility of return formats, and fallback for exception scenarios.
+And all these details were processed by AI in one go.
+III. Full-link Function Verification
+All four tools passed the closed-loop test. After migration was completed, I designed a complete set of end-to-end test cases to connect the four core tools in series.
+It fully simulates the real coding workflow, and the whole process runs smoothly.
+I. Implement file copying with read plus write: write a Python version of Fibonacci sequence code, and generate a copy file through Ray.
+II. Local code rewriting with Editor.
+First use Editor to convert the entire Python code into C language implementation, then call Editor again to fine-tune parameters.
+It intuitively verifies that edit only replaces target lines and retains the precise modification capability of the rest of the code.
+III. Compilation and execution via bash.
+Call bash to execute gcc to compile C source code.
+Run the binary program and print the final calculation result.
+After completing the whole process, file reading and writing, code rewriting, compilation and construction, and result output form a complete closed loop.
+It proves that the decision link of tool call and the local execution link are completely smooth.
+IV. Implementation of Advanced Capabilities
+Skill combination implements document benchmarking analysis. After basic functions passed verification, I further tested Pai's skill expansion logic, and fully figured out the capability expansion paradigm of the minimalist Agent.
+Skill is never adding new built-in functions, but an ordered call combination of the four fixed tools.
+The task I designed is to automatically pull the official Deepseek Agent related HTML documents and conduct benchmarking analysis with the current self-developed Go version Agent implementation.
+The entire Skill execution link is standardized.
+I. Bash calls curl command to download the target HTML document to local.
+II. Read reads the complete content of the local document.
+3. LLM parses the HTML structure and compares the existing code implementation line by line.
+4. Output a detailed gap analysis report.
+The final output report clearly pointed out at least 5 implementation gaps, covering dimensions such as tool boundary, parameter verification, context processing, exception capture, and call specification.
+At this moment, I realized that this lightweight Agent Harness can not only do simple code rewriting, but also has engineering-level capabilities for code audit, requirement sorting, and solution iteration.
+V. Core Gains
+Break through the implementation cognition of Agent with harness.
+The greatest value of this practice is never writing a set of Go version Pai code, but actually implementing the core concept of Agent with harness.
+Large models can only generate text by themselves, Harness is the operating base connecting the model and the local environment, responsible for tool scheduling, execution cycle, and result return. It is the key bridge that turns a language model from a question-and-answer robot into an Agent that can independently complete programming tasks.
+Combined with this practice, two feelings are particularly profound.
+I. Qualitative change of AI code capability: completing cross-language migration and full testing in 10 minutes would have been at least half a day's workload in the past.
+AI has erased the syntax barrier between different programming languages, and developers' focus has completely shifted from writing code to designing task processes, defining rules, and verifying results.
+II. Minimalist architecture is the optimal solution for small and medium-sized teams to develop their own Agent.
+Pai proves that a fully usable programming harness can be built with 3000 lines of code. There is no need for complex sub-Agent MCP protocol and multi-layer permission pop-ups. The combination of four atomic tools can cover most daily development scenarios.
+The combination of Hermes + Claude + Go version Pai not only has strong reasoning capability, but also achieves privatization, lightweight and controllability of the local execution layer.
+VI. Current Status and Follow-up Plan
+At this stage, all four core tool functions are available, and basic programming tasks and custom skills can be implemented normally.
+Only boundary handling for some high-level scenarios is not yet perfect, but it is extremely easy to supplement based on the existing architecture.
+Follow-up optimization directions will focus on three points: first, add command whitelist and working directory sandbox to the bash tool to complete the security capability.
+Second, encapsulate common processes such as document pulling and code review into prefabricated skills. Third, improve the scheduling rule splitting between Hermes and Go version Pai: complex long tasks are planned by Hermes, and code execution is fully delegated to Pai.
+Conclusion: Currently, the AI Agent track generally pursues large and complete function stacking, but the minimalist route represented by Pai gives another answer.
+By grasping the core actions of file reading and writing, code editing, and system execution, you can build a complete programming Agent base.
+The 10-minute migration process seems to be a simple code translation experiment, but it is actually a complete Harness implementation verification.
+For developers, the threshold for building a usable AI programming Agent of their own has now dropped to a very low level.
+What really differentiates performance is no longer coding speed, but the ability to design Agent processes and control tool boundaries.

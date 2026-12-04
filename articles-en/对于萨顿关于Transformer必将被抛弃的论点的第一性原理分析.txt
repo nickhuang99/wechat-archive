@@ -1,0 +1,61 @@
+Architecture iteration does not mean overturning the essence: A first-principles reflection on Sutton's claim that "Transformer will be abandoned."
+
+Richard Sutton, the founder of reinforcement learning, once asserted that the Transformer architecture might be replaced by a new architecture in a few years. This view continues his insistence on the iteration of general methods in *The Bitter Lesson*, yet overlooks the underlying laws of AI processing linguistic intelligence.
+
+From the first principles of information theory and the essence of language, the core mechanism of Transformer is not a design that can be overturned, but an unavoidable constraint of intelligence. The future direction of AI evolution is not to abandon these core constraints, but to optimize within them through more efficient information encoding methods. Among these, the visual token path is currently the most viable breakthrough direction.
+
+I. First Principles: The Irreplaceability of Two Core Bottlenecks
+
+The essential attributes of language and the fundamental laws of information transmission dictate that any general language intelligence model must face two underlying bottlenecks. These are not design flaws of Transformer but inevitable costs of achieving intelligence.
+
+1. Input Side: Global Correlation Is the Minimum Cost for Semantic Understanding
+
+The semantic coherence of language inherently relies on global correlations among all tokens. A pronoun may refer to a noun hundreds of words earlier; a conjunction must connect the logical relationships of preceding and following text. Early architectures like RNN and CNN failed precisely because they could not fully capture this global dependency. RNN's linear propagation causes long-distance information decay; CNN's local receptive fields cannot cover full-sequence correlations. The success of Transformer's self-attention mechanism lies in its ability to capture semantic information without loss by calculating the correlation strength between every pair of tokens at an N² complexity.
+
+This N² complexity is not an optimizable redundancy but a mathematical baseline for semantic understanding. Current mainstream optimization schemes such as sparse attention and linear attention essentially replace full correlation with probabilistic speculation, reducing computation by preselecting token ranges with high probability of relevance, but inevitably at the cost of missing subtle semantic correlations. Like CPU instruction prefetching, it bets that rollback is not needed in most cases, but can never achieve 100% accuracy. No matter what future architectures are called, as long as their goal is precise language understanding, they must implement global correlation in some form; the N² understanding cost cannot be completely eliminated.
+
+2. Output Side: Autoregressive Sequential Generation Is an Inevitable Choice for Logical Coherence
+
+The core of language generation is posterior dependence: the semantics of the next word must be jointly determined by all preceding information, satisfying the conditional probability P(next word | preceding text). This continuous dependency makes generation inherently non-parallelizable. Although non-autoregressive generation can output multiple tokens at once, it requires multiple rounds of correction to fix semantic breaks, essentially hiding sequential logic internally. Google's speculative generation technology uses a small model to pre-generate candidate sequences and then verifies them with a large model; when verification fails, it must roll back and recompute, still not breaking the word-by-word dependency.
+
+From an information theory perspective, using all preceding context to predict a single next token is the optimal path: maximum information input, minimum information output. This ensures high prediction reliability while minimizing computation cost. Forcibly generating multiple tokens at once means using limited information to deduce many unknowns, inevitably leading to semantic confusion and logical breaks. This sequential generation mode is not unique to Transformer but an essential requirement of language as a temporal symbolic system; any generative AI cannot bypass it.
+
+In summary, Transformer's core value lies in its combination of self-attention and autoregression, precisely meeting the two underlying needs of language intelligence. Any future architecture aiming for equivalent semantic understanding and generation capabilities must retain these two core mechanisms. So-called "abandoning Transformer" essentially means changing the implementation form of the mechanisms, not overturning the essence.
+
+II. Optimization Misconceptions and Breakthroughs: From Architecture Replacement to Information Efficiency Enhancement
+
+Sutton's view implicitly assumes that architectural iteration necessarily overturns core mechanisms. However, AI development practice has proven that all architectural innovations detached from underlying constraints are castles in the air. Effective optimization lies in improving information processing efficiency while preserving core mechanisms. The limitations and breakthroughs of current mainstream optimization paths can be clearly presented through comparison.
+
+1. The Dilemma of Traditional Optimization Paths
+
+(a) Bottleneck of Large Concept Models (LCMs)
+
+Combining multiple small tokens into conceptual units increases granularity, reducing sequence length and N² complexity, but inevitably expands the dictionary size. A larger dictionary directly increases computation in the autoregressive stage. Traditional discrete token generation requires Softmax to compute probabilities for all dictionary members; even if most tokens are unrelated to the current context, each must be enumerated. This full scanning wastes computation. When the dictionary scales to 100,000 or even millions, Softmax computation costs increase linearly, creating a vicious cycle: granularity increase → dictionary expansion → compute waste.
+
+(b) Risks of Sparse and Parallel Optimization
+
+Sparse attention reduces complexity to O(N log N) by focusing on local correlations, but sacrifices long-distance semantic capture. Speculative generation increases speed through parallel pre-generation but faces rollback risks and accuracy loss. These schemes are essentially compromises between efficiency and accuracy, fundamentally unable to solve the core mismatch between computation amount and information density.
+
+2. The Viable Path of Visual Tokens to Break Through the Dilemma
+
+The visual token scheme proposed by DeepSeek OCR replaces traditional text tokens. It is currently the optimal solution because it breaks free from the shackles of discrete dictionaries. While retaining the core mechanisms of global correlation + sequential generation, it simultaneously improves information density and computational efficiency.
+
+(a) Eliminate Dictionary, Eradicate Compute Waste
+
+Visual tokens exist as continuous vectors, requiring no discrete dictionary mapping. On the input side, text is converted into visual signals, encoded and compressed into continuous vectors. A single visual token can correspond to 5-10 traditional text tokens. On the output side, visual vectors are directly generated and then converted to text via OCR, or in multimodal scenarios, conversion may not be needed at all. This mode completely avoids Softmax traversal of the entire dictionary; it only needs to match vector similarity to find the optimal result, turning full scanning into precise localization, solving the compute waste caused by dictionary expansion at the source.
+
+(b) Fuzzy Error Tolerance: Balancing Accuracy and Efficiency
+
+The continuous vector nature of visual tokens inherently brings fuzziness. This fuzziness is not a flaw but an adaptation to the flexibility of linguistic semantics. Language expressions inherently have ambiguity and context dependence; the binary mapping of discrete tokens can actually break semantic continuity. The fuzziness of visual vectors naturally accommodates this flexibility, while accuracy loss is compensated by OCR's error tolerance. Experiments show that visual tokens can maintain over 97% semantic fidelity under 10x compression, achieving a virtuous cycle of complexity reduction, efficiency improvement, and lossless accuracy.
+
+(c) Cross-Language Adaptation: Breaking Encoding Limitations
+
+Traditional discrete tokens often use UTF-8 encoding to adapt to multiple languages, causing ideographic languages like Chinese to be split into fragments and lose their specificity. Visual tokens model text directly in visual form, disregarding language differences. They preserve the integrity of Chinese characters while adapting to the expression habits of various languages, solving the pain point of multilingual adaptation at the encoding level.
+
+III. Conclusion: The Form of Transformer Can Change, But Its Essence Endures
+
+Sutton's prediction of architectural iteration confuses implementation form with core essence. As the architecture most aligned with the underlying laws of linguistic intelligence, Transformer's core mechanism of global correlation + sequential generation is not a transitional form to be discarded but a first-principles constraint that any general language intelligence model must follow. The future of AI evolution will not be about abandoning Transformer, but about re-encapsulating its core mechanism. The value of approaches like visual tokens lies in using more efficient information encoding to dramatically reduce the computational cost of the core mechanism.
+
+Insights can also be drawn from the history of CPU development. The linear instruction execution core of the von Neumann architecture has never been overturned, but its efficiency has increased exponentially through techniques like pipelining, prefetching, and parallel optimization. AI development will follow the same logic: underlying core constraints cannot be broken, but information processing efficiency can be infinitely optimized. The emergence of the visual token path has proven that this optimization is not a fantasy but a practical implementation.
+
+Sutton's *The Bitter Lesson* reminds us that general methods will eventually triumph over handcrafted designs. But this does not mean denying the underlying laws validated by practice. Future AI innovation should not obsess over creating new architectures for hype, but focus on how to more efficiently realize the essence of core mechanisms. This may be the most profound practice of *The Bitter Lesson*, and the inevitable path for sustainable AI development.

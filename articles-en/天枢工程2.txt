@@ -1,0 +1,84 @@
+**Chapter 1: Feasibility Study Report: Platform Scale and Energy Accounting**  
+The main platform of the first phase of the Tianshu Project is positioned in a 300-kilometer low Earth orbit.  
+The atmosphere in this region is extremely thin, resulting in a low natural orbital decay rate for satellites.  
+Frequent fuel consumption for attitude maintenance is unnecessary.  
+At the same time, this altitude is moderate, enabling full coverage in conjunction with the 200-kilometer orbit Tianmu satellites and the 11–20 kilometer stratospheric Tiannv units.  
+The design team adheres to the series project principles of reusing mature technology, strictly controlling costs, and pragmatic implementation.  
+The main framework directly inherits the large-span carbon fiber grid structure validated over many years by the Tianpeng Project.  
+Its lightweight nature, resistance to micrometeoroid impacts, and adaptability to the space environment have been proven through long-term in-orbit verification, eliminating the need for R&D costs and testing cycles for a completely new structure.  
+
+**First Core Calculation Report**  
+Starting with the overall platform dimensions and solar photovoltaic system, each parameter is finalized step by step.  
+
+**I. Main Platform and Photovoltaic Array Parameters**  
+The Tianshu Phase I main platform adopts a combined modular structure.  
+The total projected area is 12 square kilometers, divided into four functional zones: photovoltaic power generation, computing cabinet area, energy conversion and wireless power transmission, and attitude control.  
+The photovoltaic array uses flexible thin-film solar panels. The material system is an iterative upgrade based on the Tianpeng sunshield film, with the substrate still being 0.5-micron polyimide film.  
+The surface layer is combined with a high-efficiency photovoltaic absorption layer, while the bottom layer retains the basic ferrite coating formula, providing additional basic electromagnetic shielding capability alongside power generation, achieving multi-functionality from a single material.  
+A single solar panel measures 10 meters by 20 meters, with an area of 200 square meters.  
+The surface density of the photovoltaic film is 2.1 grams per square meter, including the power generation layer, substrate, and protective coating.  
+The weight of a single solar panel is 0.42 kilograms. The total铺设 area of the entire photovoltaic array is 8.4 square kilometers, accounting for 70% of the total platform area.  
+Converted to total photovoltaic array area: 8.4 km² = 8.4 × 10⁶ m².  
+The total weight of the photovoltaic film, M₁ = 8.4 × 10⁶ × (2.1 ÷ 1000) = 17,640 kg = 17.64 tons.  
+Including reinforcement components and accessories for the solar panels, the total weight of the structural add-ons is 2.86 tons. The total weight of the photovoltaic system is 17.64 + 2.86 = 20.5 tons.  
+In a 300-kilometer orbit, there are periodic eclipses, with an effective daily sunlight duration of approximately 15.8 hours.  
+Based on the standard space solar irradiance of 1361 W/m² and a thin-film photovoltaic comprehensive conversion efficiency of 22%, the peak power generation is: 8.4 × 10⁶ × 1361 × 0.22 = 2514.65 MW.  
+The average daily power generation can meet the triple demands of the platform's own load, ground power transmission, and in-orbit energy replenishment.  
+
+**II. Dedicated Thermal Control System Design**  
+In the vacuum environment of space, there is no air convection, so all equipment heat must be dissipated solely through radiation.  
+The high-power photovoltaic array and computing cabinets are the main heat sources. Thermal failure directly leads to equipment shutdown and accelerated material aging.  
+This is a core challenge for large in-orbit platforms.  
+The design adopts separate radiator panels, independent of the photovoltaic area, using aerospace-grade aluminum alloy radiator sheets.  
+The surface is coated with a high-infrared emissivity coating.  
+The total铺设 area of the radiator panels is 3.2 square kilometers, divided into zones corresponding to the three main heat sources: the photovoltaic array, computing cluster, and energy conversion equipment.  
+Heat pipe temperature equalization technology is used to uniformly conduct concentrated heat to the entire radiator panel for outward radiation.  
+Based on in-orbit temperature simulation data, under full-load conditions,  
+the thermal control system can maintain the core equipment module temperature within the range of -10°C to 35°C, fully meeting the operating temperature requirements of photovoltaic components and semiconductor chips.  
+The entire radiator and heat pipe system also follows the space thermal control technical route of the Tianpeng Project, with reliability verified over many years in orbit.  
+
+**III. In-Orbit Computing Cluster Hardware and Energy Consumption**  
+The Tianshu computing cluster is externally positioned as a civilian supercomputing center,  
+undertaking commercial services such as weather simulation, aerospace simulation, and AI large model training.  
+Internally, it supports military auxiliary calculations such as orbital target recognition, signal spectrum analysis, Tiannv unit scheduling, and Tianmu status monitoring.  
+All units domestically use Huawei Ascend training GPUs. A standard single cabinet is configured with 16 computing GPUs, accompanied by memory, storage boards, and local area communication modules.  
+The cabinet is designed as a lightweight aerospace-reinforced version, with capabilities for vibration resistance, space radiation resistance, and power-off protection.  
+To reduce energy consumption and thermal load, intra-module communication abandons wireless RF solutions and instead uses aerospace-grade high-speed optical cable networking throughout.  
+Optical cables have low signal attenuation, strong electromagnetic interference resistance,  
+and far lower power consumption than wireless modules, while also avoiding external satellite signal detection, balancing energy efficiency and stealth.  
+The computing area is divided into physically isolated zones. The civilian computing area provides external computing interfaces,  
+with fully open and auditable data links throughout.  
+The military computing zone has independent power supply, independent networking, and physical isolation, completely shielded externally. The two systems do not interfere with each other.  
+The full-load power consumption of a single cabinet is 18.6 kW. The first phase deploys 1200 standard cabinets, with a total power consumption of approximately 22.32 MW for the computing cluster.  
+This portion of energy consumption accounts for only a very small fraction of the total photovoltaic power generation.  
+The remaining power is partly transmitted to the ground grid via microwave wireless energy transfer, fulfilling the civilian power plant commitment.  
+Another part is directed to the 200-kilometer orbit Tianmu satellites and stratospheric Tiannv units,  
+completing in-orbit energy replenishment.  
+
+**IV. Overall Payload and Launch Plan**  
+All functional modules of the main platform—photovoltaic, thermal control, computing, control, and energy transmission equipment—combined with the carbon fiber frame, attitude propulsion system, and in-orbit docking mechanisms, have a total integrated weight of 96.7 tons.  
+The launch plan still follows a mature route: the large main framework and heavy equipment use high-thrust launch vehicles, sent into orbit in six batches, with in-orbit robotic arm modular assembly. Small computing units, backup energy modules, and miniaturized interference auxiliary units are directly launched using the Tiannv Project's Northwest electromagnetic gun site for batch launches.  
+The cost of launching small payloads via electromagnetic gun is far lower than that of rockets, and the daily launch capacity is enormous.  
+This is suitable for subsequent continuous replenishment of units and expansion of the computing and energy replenishment network, perfectly continuing the previous projects' high-low mix and cost-tiering strategy.  
+
+The scientific report pages turn one by one.  
+Dense parameters, weights, power consumption, and area data are just like the calculation documents of the Tianpeng and Tiannv projects from years ago.  
+In the NDRC office, Zhao Gang’s fingertips glide over the photovoltaic power column.  
+He turns to look at Lin Ye across the table: "All the data on paper checks out. The technology is all ready-made, no need to start from scratch."  
+Zhao Gang puts down his pen: "Publicly promoting space power generation and supercomputing services—  
+they can be practically implemented. Local energy companies and tech firms are willing to pay. The fiscal pressure is controllable."  
+Lin Ye stares at the orbital simulation diagram: the 300-kilometer Tianshu main platform,  
+the 200-kilometer Tianmu barrier, and the 11–20 kilometer Tiannv maneuver layer—three layers of airspace overlay into a three-dimensional large net on the screen.  
+The adversary's constellation is still launching continuously.  
+Orbital slots are decreasing every day.  
+Lin Ye speaks calmly: "Tianpeng was slow, Tianmu was passive, and Tiannv could only serve as an emergency measure.  
+Now that Tianshu fills in the energy and computing power,  
+the entire system truly comes alive."  
+Zhao Gang adds: "The old rules still apply.  
+On the surface, we are following the trend of space energy and space computing, peacefully using space.  
+Behind the scenes, energy goes up, computing runs, and all three old projects are upgraded."  
+Outside the window, the sky darkens, and city lights come on. No one knows that hundreds of kilometers above their heads in space,  
+a net woven from thin films, beams, and data streams is gradually taking shape.  
+Old Zhang and Xiao Li at the Northwest test site have also received new tasks: adjust the electromagnetic gun parameters,  
+add launch gears adapted to the small Tianshu units, and prepare for batch launches.  
+The metal tracks on the desolate plateau have been silent for years, but now they will once again roar into action.

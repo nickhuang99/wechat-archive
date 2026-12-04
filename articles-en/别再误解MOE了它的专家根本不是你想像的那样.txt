@@ -1,0 +1,87 @@
+Stop Misunderstanding MoE: Its Experts Are Nothing Like You Think.
+
+When large language models like ChatGPT and Claude amazed the world, one question has always lingered in engineers’ minds: how to make models more powerful while running faster and cheaper? The Mixture of Experts (MoE) is seen as a secret weapon to resolve this contradiction, but it is also often misunderstood.
+
+Many people simplistically think of MoE as a group of experts each doing their own thing, believing there are experts specialized in math, experts specialized in writing code, and so on.
+
+But is that really the case? If so, why not just train a bunch of small models and stitch them together? In this article, we will thoroughly demystify MoE and clarify six common misconceptions about it.
+
+You will understand how experts emerge spontaneously during training.
+
+How does the gating network intelligently route? And how does MoE, through two core optimizations, multiply computational efficiency several times without sacrificing performance?
+
+If you truly want to grasp this cutting-edge technology in the large model domain, rather than staying at superficial analogies,
+
+then this article will provide you with the clearest and most in-depth interpretation.
+
+**Misconception 1: Experts are divided by knowledge domains.** Many people assume that experts in MoE are like experts in the real world—some handle math, some handle chemistry.
+
+But in reality, the division of labor among MoE experts is far more granular.
+
+During training, experts spontaneously develop preferences for different language patterns.
+
+For example, one expert might be good at handling subject-verb-object grammatical structures, another might be more adept at emotional expression, and yet another might specialize in long-distance dependencies.
+
+They learn the underlying building blocks of language, not specific knowledge domains.
+
+**Misconception 2: Experts are pre-defined.** This is closely related to the first misconception.
+
+Experts in MoE are not pre-programmed by engineers.
+
+We do not tell the model, "You handle verbs, you handle nouns."
+
+Instead, the specialization of experts naturally emerges during training on massive data.
+
+This is a completely data-driven process where the model automatically differentiates experts with different functions through self-learning.
+
+**Misconception 3: Training is done by separately training and then splicing.** This is another common misunderstanding.
+
+Some think MoE trains multiple small models separately, then combines them like building blocks, adding a gating network on top.
+
+This is entirely wrong. MoE is an end-to-end trained holistic system.
+
+The gating network and all experts learn and evolve together throughout the training process.
+
+The gating network learns to decide which expert to activate in a given context, while experts continually optimize themselves based on the selection signals from the gating network.
+
+**Misconception 4: Experts share the same FFN layer.** This is a very critical technical detail.
+
+In MoE, each expert has its own independent and complete FFN (Feed-Forward Network) layer.
+
+If there are 16 experts, there are 16 completely independent sets of FFN parameter matrices, stored and run in parallel.
+
+This contrasts with traditional models that have only one huge FFN layer.
+
+By using the gating network to activate only a few experts, MoE greatly reduces the number of parameters involved in each computation.
+
+**Misconception 5: The reduction in computation is due to fewer layers.** This is the most common misconception.
+
+Some people think MoE speeds up by skipping layers, but that is not the case.
+
+MoE models have exactly the same number of Transformer layers as traditional models—not a single layer can be omitted.
+
+The reduction in computation comes from two major optimizations within a single layer, not from reducing the number of layers.
+
+**Two sources of computation reduction:**
+
+1. The parameter scale of expert FFNs is greatly reduced. In traditional models, each layer has only one huge FFN. Suppose the input/output dimension is 4096, and it is expanded to 16384; the number of parameters is about 134 million. In MoE, multiple smaller expert FFNs are placed in parallel in the same layer. For example, with 16 experts, each expert only expands to 4096, so a single expert has about 33.55 million parameters. The gating network activates only 1–2 experts at a time, reducing the actual computation from 134 million to 33.55 million. This is because the computation of matrix multiplication is directly related to the number of parameters; smaller FFN matrices naturally yield less computation.
+
+2. The dimensionality of vocabulary probability calculation is split. In traditional models, each token must compute probabilities over all tokens in the vocabulary. This typically involves a softmax over tens of thousands of tokens, which is very time-consuming. MoE uses an expert division mechanism, where each expert is responsible for only a part of the vocabulary. For example, with 16 experts, each only computes probabilities over its own subset of a few thousand tokens. This again greatly reduces the dimensionality and workload of the final probability calculation.
+
+MoE’s efficiency improvement is a two-pronged result: the expert FFN parameters are smaller, and each expert’s responsibility for the vocabulary is narrower. These two optimizations work together to significantly improve computational efficiency without sacrificing model capability.
+
+**Misconception 6: Once an expert is activated, it handles all layers.** This is a misconception easily formed.
+
+Many people think that the gating network selects an expert at the entrance of the model, and that expert then handles all layers for that token.
+
+But this is not the case. In MoE models, each layer is an independent MoE unit, with its own gating network and experts.
+
+When a token flows through each layer of the model, the gating network of that layer independently re-selects the most suitable expert based on the current representation of the token.
+
+This means that for the same token, Layer 1 might activate Expert A, Layer 2 might activate Expert B, and Layer 3 might activate Expert A again.
+
+The selection for each layer is dynamic, depending on the specific state of the token at that moment.
+
+This mechanism ensures that the model gets the most appropriate expert support at every step of processing.
+
+**Summary:** The essence of MoE is not simply divide-and-conquer, but through dynamic routing and expert division of labor, it greatly improves computational efficiency while maintaining model capability. Its experts are spontaneously formed language-pattern-processing experts during training, not pre-defined knowledge-domain experts. Each expert has its own independent computational unit, and through the intelligent scheduling of the gating network, they collaborate to complete language generation tasks. Understanding these key points allows us to truly grasp the value of MoE and avoid being misled by superficial analogies. In today's pursuit of efficiency in large models, MoE is undoubtedly a milestone technology. Its core idea—letting professionals do professional work—also provides important inspiration for the future development of AI architectures.

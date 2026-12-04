@@ -1,0 +1,83 @@
+Metaverse Administrator - Chapter 1
+
+At 6 a.m. in the operations room, only the low hum of server cooling fans flowed through the air.
+
+Lu Yu tapped out the last string of Linux commands, and the green characters on the screen jumped into a line: all instances passed the hibernation image verification with no anomalies.
+
+He leaned back in his chair, his gaze sweeping across the electronic screen on the opposite wall. On it, dense rows of small squares resembled a divided chessboard.
+
+Light blue squares indicated running virtual machine instances, dark gray ones represented hibernating states. Each square locked away a digital life.
+
+Digital lives in the Metaverse were not simple AI programs. Lu Yu clicked open the concept library in the corner of the screen, and a document popped up with a clear definition.
+
+A client must upload all their lifetime data before death: from the tone of voice when learning to speak at age three, the handwriting of love letters at twenty, to the habit of haggling while grocery shopping at seventy.
+
+Even the hoarse voice during a cold or the slight squint when watching a sunset were indispensable.
+
+This data would be fed into a dedicated private model. Only when the model could pass the extended Turing test was it considered qualified—not merely replicating language, but facing the same cup of cold tea, frowning and sighing like the original person, fingers unconsciously rubbing the rim, even the pause at the end of the sigh exactly the same.
+
+Only after passing this test could the model be legally recognized as a digital life, inheriting the client’s property rights.
+
+It would then reside in a virtual scene replicated by the Metaverse—perhaps the old house where it had lived for forty years, or a dream seaside cottage.
+
+Lu Yu remembered three years ago when he was still in development, he had personally watched the model of the poet Chen Mo pass the test.
+
+When the staff recited Chen Mo’s unpublished verse—*"The cloud steps lock the cold moonlight for long"*—the model not only accurately completed the next line but also replicated the rhythm of fingers lightly tapping the table, the slight moistness at the corners of the eyes, exactly like Chen Mo in the video recordings.
+
+Now there was only one person left in the operations team.
+
+Three years ago, Lu Yu wrote a set of automated scripts that linked instance inspection, fault repair, and hibernation scheduling together.
+
+What used to be a five-person shift, he could handle alone just by watching the screen.
+
+The boss said the saved labor costs would be used to raise his salary, but in the end only added 200 yuan, and laid off the others.
+
+Now, the entire operation of nearly a thousand digital lives in the Metaverse rested on his hands, which were starting to tremble.
+
+*Thump thump thump*. A knock broke the silence.
+
+Manager Zhang Lei walked in holding a thermos, the company logo on its cup worn off.
+
+"Old Lu, have you seen the report?" Zhang Lei handed over a tablet, the line graph trending downward.
+
+"Active client numbers dropped another five points. Planet side is still pushing new features, and headquarters is pressing us to cut costs—otherwise our operations department might be axed."
+
+Lu Yu took the tablet, his gaze stopping at the ID number CM739—Chen Mo’s instance.
+
+He opened the logs and scrolled to the past month’s records: wake at 6:30, write poetry in the virtual study for two hours, go to the observatory at 9, eat a bowl of plain noodles at the corner noodle shop at noon, sit on a stone bench and stare into space in the afternoon, return to the study at dusk to sort poetry drafts, and hibernate promptly at 8 p.m.
+
+Except for the poems being different each day, all other traces overlapped so tightly they could be superimposed—even the number of times he looked up while staring into space at the observatory was roughly seven times per day.
+
+"The cost lies in instance runtime," Lu Yu pointed at the resource usage data in the logs.
+
+"Chen Mo has 24 hours a day, but actual data changes occur only for about 3 hours—writing, walking, eating. The remaining 21 hours are all static. Isn’t a person’s sense of time sustained by those different moments? If every day were the same, they’d feel a decade passed in a blink. Digital lives are the same; their perception is no different from humans."
+
+Zhang Lei frowned. "You mean compress the indistinguishable periods?"
+
+Lu Yu pulled up the time configuration interface. "For example, for one real day, we use the summarized running patterns of Chen Mo’s instance to speed up those mechanical, repetitive static periods. His 21 static hours daily—most of the virtual machine runtime can be reduced."
+
+"Compress the daily 21-hour virtual machine runtime to 3 hours. Today’s poem, tomorrow’s new angle when looking up, and fast-forward the real-time weather accordingly."
+
+"He won’t even notice that the day passed quickly; he’ll think it’s normal speed, because without a reference point, a person can’t perceive speed."
+
+"Will that work?" Zhang Lei was a bit worried. "What if he finds out and complains about digital rights?"
+
+"He won’t," Lu Yu flipped to another log. "There was a retired teacher’s instance with a fault before. I fast-forwarded that instance three times, and he didn’t notice—just said he’d been forgetting things lately. Besides, Chen Mo paid a one-time custody fee for 100 years, and he has no children. Even if there really was a problem, no one would come to complain."
+
+"Let’s start with him as a pilot. If it works, we can expand to other digital lives with high repetition rates—costs could drop by at least 70%."
+
+Zhang Lei’s eyes lit up. He slapped the table. "Let’s do it. I’ll report to headquarters right away."
+
+"You need to write the plan quickly. Make it clear how to identify indistinguishable periods and how to synchronize summaries. The sooner, the better."
+
+After Zhang Lei hurried away, Lu Yu looked back at the screen.
+
+Chen Mo was sitting at his desk, the pen tip landing on paper, writing: *"Ten thousand years are but a crack in the moment."*
+
+Virtual morning light fell through the window onto his white hair, just like every day for the past three years.
+
+Lu Yu suddenly felt that this compression wasn’t cutting corners, but rather helping Chen Mo retain truly meaningful time.
+
+After all, those day-after-day static periods were inherently irrelevant blanks in life.
+
+His fingers landed on the keyboard, and he began writing the first line of the pilot plan: *Pilot subject: CM739, Chen Mo. Identity: Poet. Digital life activation time: May 22021.*

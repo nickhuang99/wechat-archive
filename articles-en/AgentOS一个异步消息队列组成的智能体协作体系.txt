@@ -1,0 +1,108 @@
+Why is the asynchronous task pool of Agent OS more suitable for multi-agent collaboration than synchronous function calls?
+Abstract:
+Currently, most mainstream AI agent development frameworks on the market
+mostly rely on synchronous function calls and depth-first recursion to manage multi-agent collaboration.
+This execution logic similar to traditional code programming works in scenarios with short task links and a small number of agents running simultaneously. However, when deployed in complex engineering scenarios that require long-term operation, large-scale parallelism and automatic fault recovery, underlying design flaws will be exposed.
+These flaws include lost call links, unobservable running status, no support for out-of-order scheduling, and no automatic recovery mechanism for failed tasks.
+This paper proposes an agent operating system with a brand-new design paradigm.
+It analogizes each AI agent to an independently running process, and uniformly manages its full life cycle based on the asynchronous task pool, priority scheduling and regular heartbeat distribution mechanism.
+This operating system and its design idea strip the task search strategy from business code, leave it to be controlled by data and task priority, and natively support parallel execution, full-link observability and fault self-healing.
+Meanwhile, it can flexibly switch scheduling strategies.
+We have fully implemented and verified this architecture in internal self-developed projects.
+The following will break down the design idea, compare it with the loop scheduling scheme of current mainstream AI programming tools,
+and explain why this architecture is a more general underlying abstraction for multi-agent systems.
+1. Bottlenecks of Existing Solutions: The Upper Limit of Synchronous Recursive Calls
+1.1 Loop scheduling design of mainstream AI programming tools
+Recently, the person in charge of a well-known AI programming tool in the industry shared their brand-new working mode in a public interview.
+Instead of writing code manually and controlling AI through prompts, they have taken a step further at this stage: all work is directly handed over to a top-level AI agent, which uniformly schedules multiple other AIs to complete the entire work.
+The scheduling system of this tool includes four core capabilities.
+First, sub-agents: each unit has an independent context window, equipped with fine-grained tool access permission control.
+Second, nested sub-agents: it supports sub-agents to derive smaller units again, with a default maximum limit of 5 nesting levels.
+Third, background agents: they can run silently for a long time.
+They only actively push reminders when manual review or high-privilege operations are involved.
+Fourth, cyclic execution mechanism: it realizes automatic cyclic triggering of tasks through built-in instructions.
+It processes work through continuous iteration.
+The execution link of the entire architecture is: humans deliver requirements, the top-level main agent performs scheduling, and various special sub-agents are responsible for requirement research, defect repair, unit testing, etc.
+Background loop agents and background units can also continuously derive new sub-agents for cyclic execution.
+1.2 Three inevitable critical flaws of the synchronous recursive architecture
+The loop mechanism of this tool is essentially a depth-first recursive logic implemented by hard coding, and has three core constraints.
+First, the task search strategy is solidified in the code.
+If you need to switch from depth-first execution to breadth-first execution, or customize the scheduling logic, you must modify the underlying loop code and refactor the sub-agent calling logic, so the scheduling strategy cannot be adjusted flexibly.
+Second, after multi-level nesting, the delegation link is completely untraceable.
+When there are many nesting levels of sub-agents, the intermediate execution process will not be passed back to the top-level main agent.
+Many practitioners in the industry have also raised this core concern.
+Compared with AI scheduling each other, the real danger is that the complete task delegation link is completely lost, and the basis for each step of decision-making cannot be traced.
+Third, there are obvious shortcomings in parallel capability and fault recovery capability.
+Loop scheduling is similar to single-threaded recursive execution. If a single sub-task reports an error and interrupts, the entire task link will stagnate.
+Manual intervention for troubleshooting and manual restart are required to recover.
+This is not a unique problem of a single tool. Most agent frameworks on the market are built based on synchronous calling logic.
+In essence, it only replaces traditional code function calls with large model-driven AI unit calls, and the underlying execution model has not changed.
+2. The Brand-New Solution
+The agent operating system uses a scheduler to replace recursive function calls.
+2.1 Core design idea and logic: treat each AI agent as an independent operating system process
+It independently manages the life cycle, execution priority, running status and resource quota of each agent.
+Most pain points of existing synchronous recursive architectures will be easily solved.
+The layered structure of the entire system is as follows.
+The first layer is the global task pool.
+It uniformly carries all tasks, and is internally divided into three storage partitions: pending task area, running task area, and completed task area.
+Each task is marked with an independent priority and task attribution identifier.
+The second layer is the heartbeat scheduler, which triggers scheduling actions according to a customizable time cycle.
+Each round of heartbeat screens and allocates the pending task with the highest current priority.
+It also automatically detects timeout and failed tasks, performs retries or marks them as blocked.
+The third layer is the working agent resource pool, which can start multiple independent AI instances in parallel to undertake tasks issued by the scheduler.
+The context of each instance is completely isolated and does not interfere with each other.
+2.2 Data-driven scheduling strategy, no need to modify underlying code
+In traditional loop scheduling tools, the task execution order is determined by the fixed calling relationship in the code.
+It can only be executed serially in a preset order.
+In the agent operating system, the scheduling logic is completely controlled by the priority value of the task, and the strategy is stored in the task data.
+It is decoupled from the underlying scheduling code.
+If depth-first execution is required, you only need to set higher priorities for sub-tasks derived from the same branch.
+If breadth-first execution is required, set the same priority for all sub-tasks at the same level.
+If you need a custom best-first scheduling, you can access an independent heuristic algorithm to dynamically calculate the priority of each task. Switching any execution logic does not require modifying the underlying code of the scheduler.
+It can be achieved only by adjusting the priority calculation rules.
+2.3 Complete delegation link, permanently traceable: The global task pool persistently stores all task data, supports two storage forms of file and lightweight database, and you can fully view all task information at any time.
+Information including total task volume, creation source, current running status, priority value, and parent task association identifier naturally solves the industry pain point of lost delegation links after multi-level nesting.
+Tasks have a complete blood relationship structure by themselves, no need for additional backtracking and splicing of execution records, and full-link audit and review capability is a native capability of the architecture.
+2.4 Native parallel execution and automatic fault recovery: In each heartbeat cycle, the scheduler takes out multiple pending tasks in batches, starts multiple independent AI instances to process them synchronously, and the running sessions of each instance are completely isolated without interfering with each other.
+If one of the tasks has inference timeout and execution failure, it will only be marked as failed individually, and other parallel tasks will not be interfered with at all.
+The scheduler will automatically identify failed tasks in the next round of heartbeat and retry execution according to configuration rules.
+In comparison, mainstream loop tools are similar to single-threaded event loop coroutines, while this architecture replicates the multi-process scheduling model of modern operating systems, and there is a significant gap in fault tolerance and concurrency capability between the two.
+3. Summary of Core Differences Between the Two Scheduling Architectures
+Trigger method:
+Traditional loop tools rely on built-in instructions to start fixed-cycle loops, while the agent operating system uses timed heartbeat scheduling with freely configurable duration.
+Execution mode:
+The traditional solution adopts depth-first recursion and blocking waiting.
+The agent operating system is driven by task priority and has full-process asynchronous non-blocking parallel processing capability.
+The traditional solution can only manually start multiple loops to achieve limited parallelism.
+The agent operating system natively supports simultaneous parallel computing of multiple agents.
+State persistence capability:
+In the traditional solution, data is only stored in the memory of a single session, and data is lost when the session is destroyed.
+The agent operating system persistently saves tasks relying on local storage, and historical records can be viewed at any time.
+Scheduling strategy flexibility: In the traditional solution, strategies are hard-coded in the underlying logic, resulting in high modification costs.
+In the agent operating system, strategies are controlled by task data, and can be switched without modifying code.
+Fault recovery mechanism: In the traditional solution, manual restart is required after task interruption.
+The agent operating system has a built-in state machine and automatically retries failed tasks.
+Delegation link visualization: In the traditional scheme, links are hidden in the call stack and cannot be traced when there are too many levels.
+The agent operating system explicitly records the complete link through the parent task identifier.
+4. Why Is This Architecture the Development Direction of the Industry in the Next Stage? A person in charge of an industry tool once put forward a view:
+From pure handwritten code to automatic execution by AI agents is a huge leap.
+And from a single agent to loop automation is another upgrade of the same magnitude.
+Our agent operating system completes another abstract upgrade on the basis of loop scheduling, upgrading from loop execution to an operating system-level scheduling kernel.
+Similar to the Linux kernel scheduling various application processes, the scheduler is only responsible for allocating resources and distributing tasks, and does not care at all what business logic each agent specifically needs to implement.
+This layered decoupling design brings four core advantages:
+1. Scheduling strategy is completely decoupled from business logic. Adding new business processing logic does not require modifying the underlying scheduling layer, and replacing with a brand-new scheduling rule also does not require modifying the agent execution code.
+2. Observability is a native attribute of the architecture, no need to additionally develop monitoring panels in the later stage.
+The global task pool itself is a visual data dashboard.
+3. It is compatible with various task search logics: depth-first, breadth-first, custom best-first, all implemented relying on priority rules, no need to add new underlying code branches.
+4. Elastic scaling of computing power is simple and controllable. Only by adjusting the maximum number of parallel agents can it adapt to both sufficient and tight computing power environments, and the overall logic of the system does not need to be changed.
+5. Directions for Improvement of the Existing Architecture
+We can learn from the advantageous capabilities of mature tools:
+1. Fine-grained tool permission control. Currently, all tool access permissions are open to internal working agents by default. In the future, we can refer to mature solutions to divide tool access ranges according to different roles and limit the permissions for high-risk operations.
+2. Manual approval interception nodes. For high-risk tasks such as permission change and data modification, add a pre manual confirmation process to avoid AI independently executing sensitive operations.
+3. Low-code agent definition method. It supports customizing agent roles through configuration files combined with description text, lowering the use threshold, and non-developers can also quickly create exclusive execution units.
+4. Universal model context protocol to connect external systems: connect third-party tools such as project management, collaborative office, monitoring and alarm, so that the task pool is no longer limited to code development scenarios, and covers the whole business collaboration process.
+6. Summary Current mainstream AI programming tools have reached the top level of the industry in terms of single-scenario product implementation, and have extremely high reference value.
+However, the core problem we need to solve, that is, how to build a multi-agent collaboration framework that is asynchronous, high-concurrency, full-link, observable, and has built-in scheduling capability, is an underlying technical proposition that is more fundamental, more general, and has a higher upper limit.
+This architecture is not a new agent development tool, but an agent operating system kernel for multi-AI collaboration scenarios.
+From synchronous blocking execution to asynchronous task pool,
+from implicit call stack to explicit persistent tasks, from code-bound strategy to data-driven scheduling, this is not just an optimization of engineering implementation details, but a paradigm leap of the entire multi-agent scheduling system.

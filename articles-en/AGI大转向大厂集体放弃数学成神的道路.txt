@@ -1,0 +1,72 @@
+AGI Great Shift: Big Tech Collectively Abandons the "Mathematical Ascension" Route, The Underlying Logic of AI Has Changed Completely, A low-key but disruptive strategic transformation is taking place in the AI industry.
+Over the past two years, Google, DeepMind, and leading tech giants at home and abroad have continuously scaled back, and even disbanded specialized teams for AI mathematics and AI basic science.
+A large number of top talents who have long been engaged in mathematical reasoning and scientific proof have left, and the budget for long-term basic scientific research has been significantly cut.
+A few years ago, this was almost unimaginable.
+In the past, the entire industry had an almost sacred consensus.
+Mathematics is the only path to AGI.
+To create real artificial general intelligence, we must first fully work through mathematics and formal logic.
+Today, this underlying belief that once dominated the industry is being completely overturned by Silicon Valley.
+This article thoroughly explains this great route change: why did the once industry-wide bet on "mathematical ascension" lose momentum? Are big tech giving up logic? Or have they seen through the ultimate truth of AGI?
+I. The once iron law of the industry: Why was mathematics positioned as the end point of AGI?
+Before 2022, DeepMind defined the global R&D paradigm of AGI.
+Its core logic is clear and extremely convincing.
+The industry divides AI capabilities into two layers. The first layer is surface language: intelligent chat, writing, translation and summarization are all built on natural language.
+The essence of natural language is vague, polysemous, context-dependent, and has no absolute standard answer.
+The so-called intelligence of a model is essentially probabilistic matching and pattern replication of massive data. It does not require real understanding, let alone rigorous reasoning. It is just advanced imitation of form.
+The second layer is underlying logical intelligence, which corresponds to mathematics, formal proof, and multi-step deductive reasoning.
+Mathematics is the only unambiguous, self-consistent, strictly verifiable, absolutely binary right-wrong symbolic system for human beings, with no exceptions, no ambiguity, no luck.
+Back then, researchers' core judgment was very firm.
+Language can only pile up the shell of AI, while mathematics is the core that tests true thinking.
+An AI that cannot even complete high-level mathematical proof and rigorous logical deduction, no matter how smooth its conversation is, is just a product of statistical fitting.
+It is by no means general intelligence.
+This gave birth to the core route that ruled the industry for many years.
+The essence of AGI is extreme logical self-consistency, and the ultimate form of logic is mathematics.
+Therefore, conquering mathematics means unlocking AGI. This was the underlying belief behind Google's heavy investment in AlphaProof's geometric reasoning and formal verification, and also the fundamental reason why domestic big tech rushed to set up specialized mathematical teams for Olympiad problem solving and mathematical conjecture proof.
+At that time, the whole industry reached a consensus that whoever cracked AI mathematics first would get the admission ticket to AGI.
+II. Belief collapses: Big tech are not unable to keep up, the route has been falsified.
+Today's team disbandment, budget cuts and brain drain,
+are generally interpreted by the outside world as basic research burns too much money and returns too slowly, so big tech can't hold on anymore.
+This is a typical superficial misunderstanding.
+The real reason is that after years of large-scale trial and error, the industry has completely falsified the old AGI axiom.
+Old axiom: Rigorous mathematical reasoning is the prerequisite threshold of AGI. Only after mastering the complete formal mathematical system can general reasoning ability be born.
+New consensus: The current mainstream view in the industry is that mathematics is the capability benchmark and upper limit proof of top-level intelligence, but it is by no means the necessary starting point of AGI.
+A difference in this core concept leads to a completely changed route.
+Plain explanation: It used to be believed that AGI could never be achieved without understanding advanced mathematics. Now it has been proven that AGI can first have general world reasoning ability, and then fill its mathematical ability through tool iteration.
+Google cutting its specialized mathematics team is not giving up logical reasoning, but giving up the inefficient route of forcing through mathematics from scratch to incubate AGI.
+This is a complete paradigm downgrade and a return to engineering realism.
+III. Core Analysis.
+The mathematical ascension route is inherently unworkable. All top big tech changing routes collectively is not an accident, it is determined by three underlying hard rules.
+1. The statistical intelligence of LLMs and deductive mathematical intelligence are essentially mutually exclusive: The core capability of current large models comes from statistical generalization of text data, learning human problem-solving steps, reasoning paradigms and logical structures, and replicating thinking processes.
+The core of pure mathematics is axiomatic deduction and absolute necessity. Every step of derivation can be traced back to the underlying axioms, with 0 probability of error, 0 fault tolerance, and pure endogenous logic.
+This leads to a key truth: AI can get full marks in IMO and complete complex mathematical proofs, but it just replicates human reasoning templates and does not establish cognition of underlying axioms. It consumes massive computing power and manpower to train the model to imitate mathematicians, and can only get simulation ability, cannot generate endogenous general intelligence, with extremely low input-output ratio and no AGI incubation value.
+2. Mathematics is only a subset of intelligence, not the mother of intelligence.
+The biggest cognitive mistake in the past was equating mathematical logic with general intelligence.
+Real AGI needs to adapt to the complex real world: common sense causal judgment, physical world perception, dynamic task planning, fuzzy information decision-making, social logic interaction, error correction in unexpected scenarios. Rigorous mathematical reasoning is just a very small deterministic branch among all these capabilities.
+An AI that can crack top mathematical conjectures may still be unable to handle daily fuzzy scenarios and complete complex real-world planning.
+Conversely, an AGI with complete world modeling and general causal reasoning can make up for its mathematical shortcomings at any time through external tools.
+Focusing solely on the closed mathematical field can never incubate open-world general intelligence, which is a typical case of putting the cart before the horse.
+3. The scientific research cycle and business cycle are completely mismatched.
+Formal proof at the frontier of AI mathematics belongs to long-term basic scientific research of more than ten years, which requires a long-term pure exploration environment without commercial pressure.
+But today's AI industry is a battlefield of quarterly iteration, high-speed involution, and strong commercial orientation. The hard requirements of capital market, corporate revenue and product landing do not allow teams to invest in long-term basic exploration with no short-term returns.
+The disbandment of independent specialized mathematics teams is not a technical failure, but an inevitable choice of engineering cost performance and commercial reality.
+IV. Key Clarification.
+We are not giving up mathematics, we just no longer deify it alone. There is a lot of misreading online: big tech give up mathematics, give up rigorous logic, and AI completely goes to metaphysical statistics.
+This is completely wrong. The logic of the industry's actual adjustment is very clear: eliminate independent specialized teams, retain and internalize core capabilities.
+1. Google has not stopped the iteration of mathematical reasoning. Gemini's symbolic computing, logical deduction and mathematical proof capabilities are continuously upgraded, it just no longer sets up an independent long-term research team.
+2. OpenAI and Anthropic are actually continuing to increase investment in high-order reasoning, and mathematical logic problems are still the core hard indicators for evaluating the launch of top models.
+3. The core competitiveness of all leading models is still reasoning depth, logical self-consistency and conclusion rigor.
+The industry has completed the old-new replacement of two routes: the old route of incubating general AGI by focusing on closed mathematical logic has been eliminated. The new route, the only current mainstream, is to build general world modeling and general reasoning capabilities, and fill in mathematical rigor through external tools and model iteration.
+Simple summary: Mathematics has changed from a prerequisite ticket for AGI to an upper-limit bonus item for top intelligence.
+V. Ultimate Big Picture.
+This shift defines the form of AI for the next decade. This low-key strategic transformation is a milestone for AI from idealistic scientific research fantasy to realistic engineering landing, and directly confirms the three major characteristics of future AGI.
+1. The birth form of AGI is a general decision-maker for the world, not a full-time mathematician.
+The core advantage of future general AI is adapting to the vague, complex and uncertain real physical world, rather than the extremely rigorous abstract mathematical world. Landing capability, decision-making capability and interaction capability have replaced pure mathematical capability as the core evaluation standard.
+2. The rigor of future AI comes from the hybrid architecture of model reasoning plus tool verification, and it no longer pursues the model's innate built-in perfect axiom system.
+Large models are responsible for thinking decomposition, causal reasoning and task planning, while calculators, symbol libraries, provers and code scripts are responsible for accurate error correction, numerical calculation and logical support, balancing intelligent generalization and logical rigor at the lowest computing power cost.
+3. Basic mathematical research returns to academia, and the industry fully focuses on landing: pure theoretical, pure mathematical AI exploration has completely withdrawn from the mainstream of the industry, and is handed over to universities and laboratories for long-term research.
+All resources on the industrial side are fully tilted to Agent, real-world interaction, scenario landing and engineering efficiency optimization.
+Years ago, the whole industry believed that extremely self-consistent mathematical logic was the only divine path for AI to superintelligence.
+After years of trial and error, the truth finally comes: Mathematics is the highest-precision measuring ruler of intelligence, but it is not the soil where general intelligence is born.
+The true meaning of AGI has never been to master formulas and proofs, but to have stable, general, iterable independent thinking and decision-making capabilities in the complicated real world.
+Big tech collectively giving up the fantasy of mathematical ascension is not regression, but sobriety.
+AI is no longer pursuing defining intelligence with extreme theoretical perfection, but starting to truly realize intelligence with capabilities in the real world.

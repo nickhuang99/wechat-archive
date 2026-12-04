@@ -1,0 +1,129 @@
+Paradox and Truth
+In the history of human civilization, practice has always come first, and theory comes after.
+The world has always firmly believed in a deep-rooted cognition: theory guides practice.
+We default that the development logic of science is to first build a complete principle system, then rely on theory to achieve implementation, creation and transform the world.
+But looking at the entire evolution history of human technology and civilization, the real underlying logic is exactly the opposite.
+The vast majority of tools, technologies and civilizational achievements that changed human destiny were created and used on a large scale by humans by chance through trial-and-error experience when the underlying principles were unknown, and the corresponding scientific theories were born later, which formed the core speculative paradox in the history of science.
+If most of humanity's great creations originate from prior practice, and theory always lags behind what happens in reality, then what exactly is the real guiding significance of theory? The answer lies in the closed loop of civilization iteration. Theory is never the pre-blueprint for practice.
+It is the post-summary, correction tool and future prediction guide of practice.
+Humans have never used perfect theory to create the unknown. Instead, countless practical phenomena force the birth of theory, overthrow the old system, reconstruct new cognition, and finally let the theory verified by practice reversely guide subsequent innovation and exploration.
+LLM and Transformer large models are the most extreme and vivid samples of this law of civilization in contemporary times.
+As the most special intelligent tool created by mankind in history, we fully grasp the training process, gradient algorithm, attention mathematical formula and weight update rule of large models.
+We can engineer, replicate, optimize and implement various AI applications, and realize intelligence-like behaviors such as reasoning, creation, problem solving and dialogue.
+But to this day, humans still cannot completely crack its black-box nature.
+We do not know how distributed encoding of massive parameters gives birth to intelligence, we cannot prove why token prediction fitting can give rise to general reasoning ability, and there is no complete set of theories to define the essence of artificial intelligence and general intelligence.
+The development dilemma of large models is not a scientific exception, but a normal state that runs through 10,000 years of human civilization.
+Theory lagging behind practice is the mainstream underlying logic of human scientific development.
+The progress of human civilization has never been theory first and practice later. Instead, it is a spiral upward process of practice first, summing up theory, theory iteration, and then guiding new practice.
+The following text will run through ancient and modern times, with core technological creations of human beings in various eras as evidence, and completely decompose this eternal law of civilization.
+I. Ancient Pre-Scientific Era
+Civilization driven by pure empirical creation without systematic theory.
+(1) The use of fire
+It is the earliest ultimate case of practice first in human history.
+Humans mastered controllable fire technology as early as a million years ago.
+Relying on fire for heating, cooking food, firing pottery, and tempering utensils, the use of fire completely widened the civilization gap between humans and beasts, and ran through the entire process of primitive and ancient human civilization.
+But over the long million years, humans had no understanding of the underlying principle of combustion.
+The ancients long believed in the wrong phlogiston theory to explain combustion, and could never define the essence of fire.
+It was not until the 18th century, when Lavoisier established the oxidation combustion theory, that humans for the first time clarified at the scientific level that combustion is a violent redox reaction, and energy comes from the breaking and recombination of chemical bonds in substances.
+Humans used fire for a million years and studied it for thousands of years: first fully utilized the phenomenon, then deconstructed the underlying scientific mechanism, which perfectly fits the law of practice first, theory later.
+(2) Smelting of bronze and iron
+In 3000 BC, humans had maturely mastered bronze smelting technology.
+In 1000 BC, iron forging technology was fully popularized. All kinds of metal farm tools and weapons completely innovated the production mode and war form of ancient humans, supporting the expansion and prosperity of major ancient civilizations.
+Before the birth of modern chemical materials science, the ancients had a set of mature and complete smelting, quenching and tempering process formulas, all of which came from the experience and trial and error passed down from generation to generation.
+Craftsmen knew exactly what ore matches what fuel and what temperature can smelt high-quality metal, but they had no idea about the core correlation between reduction reaction, metal crystal structure, alloy ratio and mechanical properties.
+The underlying principles of metal smelting, namely austenite, martensite phase transformation, and metal reduction chemical reaction, were not accurately defined and systematically explained by humans until modern metallurgy was formed in the 19th century.
+(3) Compass and Sinan
+During the Warring States Period, Chinese ancestors invented Sinan.
+In the Song Dynasty, compass technology matured and was widely used in navigation, becoming the core tool for global geographical exploration in the Age of Discovery, which completely changed human's geographical cognition and world pattern.
+Humans have used compasses for nearly 2,000 years, and have always only observed the surface phenomenon that magnet points to the south.
+They used simple metaphysical analogy to explain this phenomenon, without any scientific model support.
+It was not until Maxwell unified electromagnetism in the 19th century that humans, through electromagnetic equations, completely explained the existence of the geomagnetic field, the principle of magnetic domain magnetization, and the interaction mechanism of magnetic poles, and cracked the underlying physical logic of compass operation.
+(4) Gunpowder
+In the Tang Dynasty, Taoist alchemists accidentally proportioned sulfur, saltpeter and charcoal through trial and error, and created primitive gunpowder.
+In the Tang and Song dynasties, gunpowder was widely used in fireworks and military firearms. In the Yuan Dynasty, the technology spread all over the world, completely subverting the form of ancient warfare and opening the prelude to the civilization of thermal weapons.
+The birth and popularization of gunpowder is entirely the product of accidental trial and error.
+Before modern chemistry was established, humans had no idea that gunpowder is a rapid self-sustaining redox reaction.
+They did not understand the explosion principle that gas expands sharply to produce shock waves under high temperature and high pressure. They only fixed the formula and optimized the process based on experience to achieve large-scale application.
+II. Early Modern Pre-Industrial Era
+Engineering is fully mature, basic theory has not yet been born.
+(1) Steam engine, the core benchmark of the first industrial revolution
+The steam engine is the most textbook case of practice preceding theory.
+It directly confirms that the great Industrial Revolution was not the result of theoretical guidance, but the product of empirical engineering iteration.
+In 1712, Newcomen's steam engine was put into commercial use. In 1776, Watt improved the steam engine, optimized the cylinder structure, added a separate condenser, greatly improved thermal efficiency, and widely used it in mines, textiles, trains and ships.
+It directly opened the first industrial revolution of mankind and pushed mankind into industrial civilization.
+But the key thermodynamic theory gradually took shape nearly a hundred years after the steam engine was commercialized.
+The first and second laws of thermodynamics were established by Carnot, Joule and Kelvin between 1840~1850.
+Throughout the whole process of Watt improving the steam engine, he had no knowledge of energy conservation, heat-work conversion logic, and thermal efficiency theory. All optimization upgrades came from engineering experience and trial-and-error iteration.
+The famous Carnot cycle theory was summarized and derived by scientists after the steam engine was popularized on a large scale and completely changed the world. It is a typical case of practice taking shape first, theory filling in.
+(2) Lenses, telescopes and microscopes
+In the 16th century, Dutch craftsmen accidentally discovered the magnifying imaging law of curved glass, and polished lenses by hand based on experience.
+In 1609, Galileo made his own astronomical telescope, opening a new era of human astronomical observation.
+In the same period, the microscope came out, allowing humans to see the microbial world for the first time, laying the foundation for modern biology.
+Early craftsmen polished lenses and made optical instruments only relying on hand feel, experience and naked eye observation. They could not calculate the optimal curvature of lenses through mathematical formulas to avoid chromatic aberration and aberration.
+Although the refraction law of geometric optics was initially formed, complete wave optics, the essence of light, and diffraction imaging theory were gradually improved and finalized after research by generations of scientists including Huygens, Newton, and Fresnel.
+The prosperity of optical instruments completely preceded the complete theoretical system of optics.
+(3) Vaccine, a milestone in immunology
+In 1796, Jenner invented the cowpox vaccination method, which successfully prevented smallpox virus.
+After this technology was popularized on a large scale, it saved hundreds of millions of lives, became one of the greatest inventions of mankind against infectious diseases, and completely rewrote the history of human death from infectious diseases.
+But for nearly a hundred years after the birth of the vaccine, humans had no idea of the existence of viruses, pathogens, antibodies and the immune system, and there was no immunological theory to support the vaccination principle.
+It was not until the late 19th century, when Pasteur and Koch established basic immunology and pathogen theory, that humans explained at the scientific level that vaccines prevent diseases by activating the human immune system and producing specific antibodies.
+III. Early Modern Science
+Technology is fully commercialized, the underlying microscopic mechanism is unknown.
+(1) Electrical applications: Voltaic pile, electric light, radio
+In 1800, Volta invented the electric pile, creating the first continuous power supply for mankind and opening the era of electrical applications.
+But the underlying chemical principle of redox electron transfer in primary batteries was not fully explained until decades later.
+In 1879, Edison realized the commercialization of incandescent lamps. His team went through thousands of trials and errors, and screened carbonized bamboo filaments and tungsten filaments as filaments, lighting up the electrical age of mankind.
+But at that time, humans had no understanding of solid thermal radiation, blackbody radiation law, and the underlying quantum physical principle of bulb light emission.
+It was not cracked until Planck proposed the quantum hypothesis in 1900.
+In 1896, Marconi realized the commercialization of radio communication, relying on electromagnetic waves to achieve long-distance information transmission.
+Although the existence of electromagnetic waves was predicted by Maxwell's equations long ago, the complete theory of electromagnetic wave propagation, modulation and reception was gradually implemented and improved after the popularization of radio technology.
+(2) Semiconductor and transistor: The foundation of modern electronic industry
+In 1947, Bell Labs successfully developed the transistor, replacing the traditional vacuum tube.
+In the 1960s, silicon-based integrated circuits were fully commercialized, laying the hardware foundation for computers, the Internet and smart devices, and building modern electronic civilization.
+But the solid energy band theory supporting semiconductor technology was formed based on quantum mechanics. Most engineering developers only mastered the empirical method of changing the conductivity of doped silicon through long-term practice, and could not intuitively understand the quantum physical essence of valence band, conduction band and hole.
+The prosperity of the modern electronic industry is a typical case of engineering practice first, quantum theory explaining later.
+(3) Penicillin
+In 1928, Fleming accidentally discovered the antibacterial effect of penicillium.
+In the 1940s, penicillin achieved large-scale mass production, which greatly reduced the mortality of wound infection in World War II. It became the starting point of modern antibiotic medicine and completely changed the human anti-infection medical system.
+When penicillin was first born, only the surface phenomenon of antibacterial activity was observed, and there was no biochemical theoretical support. The molecular underlying principle that penicillin inhibits bacterial cell wall synthesis and destroys bacterial proliferation mechanism was gradually decomposed and explained by scientists after the drug was widely used and saved countless lives.
+IV. Black-box practice highly isomorphic with information technology age and contemporary AI
+(1) Computer and von Neumann architecture
+In 1936, Turing proposed computability theory, and in 1945 von Neumann established the core architecture of modern computers.
+Subsequently, electronic computers iterated and popularized rapidly, becoming the core carrier of modern science and technology.
+But for decades after the implementation and application of computers, the vast majority of users, even early engineering developers, could not deeply understand the underlying essence of Boolean algebra, logic gate operation and binary coding.
+Humans skillfully use computers to complete all work such as calculation, storage and interaction, but have long been in a state of knowing the what but not the why.
+The popularization and iteration of computers are completely promoted by engineering practice, and theoretical cognition always lags behind the application scale.
+(2) The past and present of neural networks are completely isomorphic with LLMs
+In 1958, the perceptron model was proposed. In the 1980s, the backpropagation algorithm was formally formed, and artificial neural network technology was born.
+But for nearly half a century, the training stability, feature extraction logic and generalization ability of deep neural networks have never had a complete mathematical proof.
+In 2012, AlexNet relied on GPU computing power and engineering parameter adjustment skills, crushed all traditional algorithms in the field of image recognition, and opened the era of deep learning.
+At that time, core problems such as why deep networks can automatically extract abstract features and why massive parameters can achieve super generalization were still mathematical black boxes. To this day, there is still no absolutely rigorous general theory for overfitting control, generalization boundary and emergence mechanism of deep networks, and they only iterate based on empirical laws such as scaling law.
+This dilemma perfectly replicates the black-box state of current LLM large models.
+V. Return to core speculation
+LLM intelligence is the contemporary ultimate epitome of the law of practice first.
+Looking at all the cases of human civilization, we can clearly define the essential positioning of LLM.
+It is not an exception of science and technology, but the contemporary continuation and ultimate embodiment of the 10,000-year law of human technology.
+The current R&D logic of all Transformer large models completely replicates the iteration path of fire, smelting, steam engine, vaccine and transistor:
+1. Practice first: Humans have complete engineering implementation methods, can train, fine-tune, deploy and optimize large models, stably reproduce the effect of intelligent emergence, and achieve commercial implementation.
+2. Theory lags behind: There is no complete mathematical theory to explain the underlying logic of intelligent emergence, and it cannot accurately define weight coding rules, reasoning generation mechanism, and the essence of general intelligence.
+3. Iterative advancement: It continues to upgrade relying on engineering trial and error, scale iteration, and data optimization, and then forces the research and development of interpretable AI, intelligent essence theory, and emergence science.
+At the same time, we can clarify the original core question: fitting curve is not equal to the essence of intelligence.
+The essence of token prediction fitting of large models is high-density distributed compression of the distribution of human language, logic, knowledge and thinking.
+The so-called intelligence is an emergent by-product of extrapolation of statistical laws and combined reuse at massive scale, not the logical intelligence pre-designed by humans.
+And the vague definition of artificial intelligence and general intelligence by humans is essentially the inevitable result of practice ahead of cognition.
+Intelligence is not first defined by theory and then created artificially. Instead, it is first created by engineering practice, and then waiting for humans to define, deconstruct and reconstruct it with a new theoretical system.
+VI. Ultimate closed loop: The real value of theory has never been pre-guidance, but post-prediction and iteration
+Back to the core paradox at the beginning: since almost all core technological breakthroughs of human beings are practice first, theory later.
+Then what is the real meaning of the often said "theory guides practice"? The answer completely subverts the traditional cognition: theory is never the pre-blueprint for practice, but the post-precipitation of practice and the ruler for the future.
+The real iterative closed loop of human civilization is: trial and error in unknown practice, giving birth to new phenomena, new tools and new capabilities; old theories that cannot explain are eliminated, new theories are constructed to explain existing practice; the truth verified by practice reversely guides new future practice and predicts unknown phenomena.
+This is the core value of theory.
+First, explain the past: give a standardized, systematic and reusable scientific explanation to the practical phenomena that have occurred, been implemented and matured, and end empirical, metaphysical and fragmented cognition.
+Second, eliminate fallacy: use the new theoretical system to overthrow the old cognition that cannot adapt to new practice, and continue to approach objective truth.
+Third, predict the future: this is the only guiding significance of theory. Only the theory that has been tested, verified and consolidated by practice can break through the limitations of past experience, predict the practice that has not yet occurred, avoid unknown risks, and guide the direction of future innovation.
+The so-called "practice is the only criterion for testing truth" is the ultimate summary of this law.
+There is no universal pre-existing theory, only the truth that is constantly screened, revised and sublimated by practice.
+The ultimate exploration of LLM and artificial intelligence still continues the 10,000-year civilization trajectory of mankind.
+We do not have to deny practical achievements because of temporary theoretical gaps, nor can we ignore the value of theoretical iteration because of the maturity of engineering implementation.
+The current black box, unknown and unexplainable are not defects of science and technology, but the normal state of civilization progress.
+In the future, when the new intelligent theory, emergence theory and cognitive science system take shape, we will eventually understand that all current AI practices based on engineering trial and error are paving the way for the ultimate truth in the future.
+And this is the eternal truth that practice comes first, theory comes after, and the two jointly achieve human civilization.

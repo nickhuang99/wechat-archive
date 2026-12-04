@@ -1,0 +1,57 @@
+Chapter 3: The Bombshell at the Press Conference.
+
+On November 15, 2027, the Deepseek efficiency revolution press conference was packed to capacity.
+
+Li Ming sat in the last row of the audience, clutching the document Graybird had given him, his palms sweaty.
+
+The CEO stepped onto the stage, and the large screen behind him split into two halves. On the left was Google Cloud's TPU cluster—1,000 graphics cards humming away, generating a low-compute AI architecture based on visual tokens in 2 seconds. On the right was an ordinary laptop, its screen displaying an RTX 4090 logo.
+
+The same sentence took only 0.9 seconds to generate.
+
+"This is not magic," the CEO's voice boomed through the microphone across the venue. "Our dual OCR plus visual token transformer architecture has three core technical points."
+
+"First, we use Deepseek OCR to compress text into visual tokens at a 10x ratio—one token corresponds to ten characters, retaining 97% semantic accuracy."
+
+"Second, the visual transformer reuses traditional autoregressive logic but removes the dictionary. Input is a 256-dimensional continuous vector, output is also a 256-dimensional continuous vector. Without computing the 50,000-token Softmax, we directly save 80% of compute."
+
+"Third, at the output end, we use MSE loss to compare the difference between the generated token and the target token, avoiding OCR recognition errors and making training more stable."
+
+The large screen began playing technical detail animations—how 16×16 pixel patches are fused through attention pooling, how relative position encodings are embedded into vectors, and how the super-resolution module enhances image resolution.
+
+Li Ming noticed that the animation even demonstrated the process of enhancing rare character features. The four "fire" components of the character "燚" were highlighted in red, and the fluctuations of the visual token vector were magnified, clearly showing how the model learns the unique structure of this character.
+
+Most crucially, the CEO held up the laptop in his hand. "This $4,000 device can run a 70-billion-parameter model that previously required a $1 million cluster."
+
+"Now we announce two decisions."
+
+"First, the core code of Visual Token will be fully open-sourced."
+
+"Second, we are launching a personal AI terminal priced at $2,999, supporting offline operation of all mainstream large models."
+
+The press conference erupted instantly. Meanwhile, a flash news alert popped up on Li Ming's phone from a finance app: "The 'Seven Sisters' of Silicon Valley stock prices collectively plummet; NVIDIA H20 graphics cards' second-hand prices halved within half an hour."
+
+He looked up at the stage. The CEO was smiling into the camera, a smile that carried the determination to break the monopoly.
+
+Chapter 4: Aftermath of the Bubble Burst
+
+One week after the press conference, Li Ming received a job offer from Deepseek for the position of Visual Token Architecture Optimization Engineer.
+
+His first task was to solve the long-text layout misalignment issue reported by users. When some users generated a 200-character article, the text after the 150th character showed line overlapping.
+
+"This is a cumulative error in positional encoding," Li Ming thought, recalling Graybird's suggestion about segmented encoding. He immediately added logic into the code: segment every 100 characters, and encode the absolute segment number between segments. After testing, the 200-character article was neatly formatted without even a punctuation error.
+
+Meanwhile, in the open-source community, hundreds of derivative projects emerged. Someone ran a mini model on a Raspberry Pi, someone embedded the visual token architecture into a smartphone, and even an automaker contacted Deepseek, hoping to integrate the model into vehicle systems for offline voice-to-text conversion.
+
+Only one question still lingered in Li Ming's mind.
+
+That evening, he took out the document Graybird had given him and found a crossed-out line on the last page: "Backup plan: release a false report on a security vulnerability in Visual Token."
+
+He immediately messaged Graybird but received an auto-reply: "I've also left Meta and joined the Low-Compute AI Alliance led by Deepseek."
+
+"Those giants won't give up easily, but we have technology, we have users, and above all, we have the courage to break the monopoly."
+
+Li Ming looked out the window. In Beijing's night, the lights of office buildings still shone brightly.
+
+He opened his code editor and began drafting documentation for multilingual Visual Token adaptation. Japanese hiragana, Arabic cursive script, and Russian Cyrillic characters all required targeted adjustments to patch size and feature extraction logic.
+
+He knew that the era of compute-power lies in the AI industry had ended, and a new order—driven by technology, not monopolized by capital—was just beginning.

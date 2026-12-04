@@ -1,0 +1,46 @@
+**Key Resolve, Steel Decision.**  
+**Chapter 1: Strategic Prologue and the Code of Evolution – The General's Obsession with Fog of War Decisions.**  
+
+In the Pentagon's late-night glow, only General Arnold's desk lamp illuminated a spread analysis of the WWII Battle of the Coral Sea. Chuichi Nagumo's command log was densely circled in red:  
+6:12 – Reconnaissance aircraft reports sighting US carrier踪迹, coordinates unconfirmed, attack postponed.  
+8:45 – One US destroyer sunk, judged a partial victory, pursuit halted.  
+11:30 – US carrier position confirmed, but aircraft fuel insufficient, strike aborted.  
+
+Every hesitation was slashed by the general's pen into glaring warnings. His fingers traced Nagumo's name on the page, recalling the Normandy paratrooper manual his grandfather clutched before death.  
+It read: *On the battlefield, there is no complete map. By the time you identify all enemies, bullets will have already pierced your chest.*  
+
+This line eerily echoed a passage from the evolutionary biology book on his shelf:  
+*Over millennia of natural selection, female animals, to protect their young, evolved a high sensitivity to risk, favoring caution and avoidance. Male animals, to compete for territory and food, evolved rapid opportunity-capture, favoring bold aggression. This is not a matter of gender superiority—it is the necessity of survival.*  
+
+Arnold muttered to the empty office. To him, Nagumo's tragedy was losing this evolved male decision instinct: indecisive when intelligence was fuzzy, like a lion afraid to pounce on prey; satisfied with small victories, like a wolf forgetting to expand its territory.  
+
+The next day's Key Resolve wargame review became the outlet for this obsession. On the large screen, the model faced information gaps—uncertain pirate supply point locations and potential overlap with civilian shipping lanes—repeatedly prompting pop-ups: *Continue assault? Consider collateral damage risk? Report and await orders?*  
+
+A three-minute strike window was dragged into ten minutes of hesitation, until the pirates escaped through the Bab el-Mandeb Strait with the intercepted supplies.  
+
+"This model is like a doe afraid to leave its nest," Arnold slammed the table, coffee cups rattling. "Battles are mostly fog. Intelligence is never complete. The enemy won't wait for you to calculate all variables."  
+
+"What we need is a *war brain*—like Patton, who dares to floor the gas even when the road is invisible, not a *love brain* that agonizes over whether the brake pedal will be stepped on wrong."  
+
+After the meeting, he drove straight to Silicon Valley. In Emily's neural mapping lab, he slammed a stack of documents on the table: Nagumo's battle reports, his grandfather's paratrooper manual, Patton's decision records, and the dog-eared evolutionary biology book.  
+
+"Dr. Emily, the Key Resolve I want must have the decision instinct of a male animal." Arnold's finger traced the biology passage. "For millions of years, males evolved the edge to seize opportunities in ambiguous information to repel external threats and compete for resources. Females, for nurturing offspring, lean toward caution. That's an objective fact. I want you to use these male military leaders' bold cases to dominate the training. Scrub out all romance novels and female emotional texts—don't let that hesitation infect the model's decision neural network."  
+
+Emily picked up the biology book, pausing at the dog-eared page, her fingertip resting on the words *survival necessity*.  
+"General, I acknowledge the fact of evolutionary division of labor. But when Xie Daoyun faced a sudden enemy attack, with unclear troop numbers she still quickly deployed defenses. When Qiu Jin launched her uprising, with ambiguous intelligence she still decisively acted. Their decisions also contain the boldness you speak of. Nagumo's male conservatism, Zhao Kuo's male recklessness—they actually lost the evolutionary advantage."  
+
+She walked to the lab's simulation screen and pulled up a recreation of the Battle of Coral Sea.  
+"See? Nagumo's problem wasn't lacking male instinct—it was using the instinct wrong: being conservative when he should have attacked, being reckless when he should have been cautious. What the model needs to learn isn't male personality, but which decision logic is more likely to survive in different fog scenarios."  
+
+Arnold stared at Nagumo's decision trajectory on the simulation screen, silent for a few seconds before finally relenting.  
+"We can keep female cases, but we must heavily reinforce the bold decision logic of male soldiers. Battlefields are mostly high-gap fog, requiring an instinct to actively break the deadlock. I want a *war brain*, not a *universal brain*."  
+
+Emily nodded and wrote in the core principles column of the training plan: *Oriented by survival probability under battlefield fog. Use FFM functional zone positive feedback to reinforce high-win-rate decision logic—including both male and female bold cases. Prioritize adaptability for breaking deadlock in high-information-gap scenarios.*  
+
+The general looked at that line, pulled a silver badge from his pocket engraved with *Key Resolve*, and said, "I hope it remembers: decisions in the fog aren't about choosing the right one—they're about choosing the one that lets you survive. Just like every animal has done for millions of years."  
+
+Emily took the badge, the cool metal pressing against her palm.  
+
+The lab's server suddenly hummed, as if responding to this pact—about evolution, fog, and decision-making.  
+
+Outside the window, Silicon Valley's morning light pierced through the glass, falling on the stack of strategy and evolution books, quietly gilding the word *survival* with a layer of brightness.

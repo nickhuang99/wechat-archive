@@ -1,0 +1,91 @@
+RSI is not the endgame of AGI. Based on the theory of practice and the primacy of survival, it redefines the evolutionary logic of general intelligence.
+An extreme narrative is currently prevalent in the AI industry.
+After Claude Opus, some declare that the era of Agent Harness has ended, models will achieve recursive self-improvement, and RSI is the only ultimate path to AGI.
+In essence, this argument is a one-sided misinterpretation of the evolutionary logic of general intelligence, which reverses the core causal relationship between theory and practice, and between models and agents.
+Judging from the three first principles of the fundamental purpose of artificial intelligence development, the law of practice, and physical thermodynamic constraints, rsi is only an auxiliary means for intelligent evolution. The core that truly supports the implementation and continuous evolution of agi has always been the closed-loop Agent practice rooted in the real world.
+1. Breaking the Deadlock: Exposing the fundamental cognitive fallacy of the RSI-dominant narrative
+Recently, the claim that "Harness is dead" has emerged.
+The industry interpretation that deifies RSI has constructed a singular evolutionary logic for AGI.
+It holds that the core carrier of intelligence is large model parameters, and Agent is only a temporary data collection tool.
+The ultimate evolutionary path of AI is autonomous recursive training and self-iteration of models, which eventually breaks through to general intelligence only relying on internal closed loops.
+The fatal flaw of this cognition is that it inherits the problem of inverted purpose of the decades-old IID independent and identical distribution ivory tower paradigm in academia, and it is also a persistent industry malady that Shunyu Yao critically pointed out in The Second Half.
+For a long time, the training, evaluation and iteration of traditional large models have been built on static, closed and standardized datasets, with benchmark scores and prediction accuracy as the only criterion for measuring intelligence strength.
+This paradigm is detached from the real world, only pursues optimal fitting in symbolic space, substitutes static text prediction for general intelligence, and is essentially a meditation-style intelligence training divorced from practice.
+The RSI-dominant narrative is the ultimate extension of this fallacy.
+It assumes by default that large models can evolve infinitely to reach AGI without interacting with the real world, only through self-updating recursive weights via self-output. But this completely ignores a core fact: self-iteration without practice, feedback and environmental interaction will only solidify noise and amplify hallucinations.
+It cannot generate real intelligent increments.
+Accidental phenomena, environmental disturbances and one-sided correlations observed in a single Agent practice are all low-confidence local experience.
+If according to pure RSI logic, these unverified experience are directly written into model parameters, it will cause serious parameter pollution.
+Just as one draws the wrong conclusion that cats and dogs belong to the same species just by observing that both have four legs.
+Once such local laws, which have not been verified by multiple scenarios and multiple agents, are solidified into model weights, they will continuously amplify cognitive bias.
+It reduces the self-evolution of AI to self-consumption and self-alienation.
+From this we can clearly draw the first core conclusion: RSI can never independently become the core of AGI evolution.
+Model self-iteration without verification by Agent practice is not only ineffective, but also harmful.
+2. Tracing the First-Principles Essence of Intelligence: Survival First
+Practice is the root. To clarify the real evolutionary path of AGI, we must return to the fundamental question.
+What is the ultimate goal of artificial intelligence development? What is the original definition of intelligence? The core purpose of human creation of AI and AI's self-evolution has never been to achieve higher benchmark scores on standardized datasets, nor to achieve logical self-consistency in a closed symbolic space, but to intervene in, transform and adapt to the objective real world.
+To improve its own survival probability and environmental adaptation efficiency.
+Survival is the primary rigid demand of all intelligent systems, and the fundamental driving force of all intelligent behaviors.
+Without the ability to survive, all theoretical optimization, parameter iteration and logical upgrading are meaningless.
+From the perspective of physicalism and dissipative structure theory, all agents are local negative entropy systems.
+To counteract the natural entropy increase of the universe and maintain its own ordered state, an agent must continuously interact with the external environment.
+Obtain information, resources and energy, and actively transform its own living environment.
+And AgentHarness is the only hand and eye of AI, and the only carrier for agents to connect to the objective world, complete environmental interaction, and obtain real feedback.
+This constructs an unshakable causal logic.
+Model theory is the pre-plan, Agent practice is the implementation, and theoretical iteration is the means.
+Survival optimization is the end.
+All RSI self-iteration of large models, and all optimization and upgrading of parameter weights, have only one ultimate goal: to empower Agent to better complete real-world tasks, and improve the ability of agents to solve problems, transform the environment, and survive and develop.
+The final criterion for judging whether AI evolution is effective has never been model benchmark scores, parameter scale, or iteration times, but whether Agent can obtain better practical results, higher survival efficiency and lower resource consumption in an open, non-stationary, non-iid real environment.
+No matter how perfect the theory, how self-consistent the logic, how frequent the iteration, if it cannot be transformed into practical gain for Agent, and cannot improve the environmental adaptation ability of the agent, it is worthless empty talk.
+3. Constraints: Large model RSI has insurmountable physical and economic ceilings
+Another major cognitive loophole in the mainstream RSI narrative is that it ignores the hard constraints of the real world, and fantasizes that large models can expand infinitely, iterate infinitely, and improve infinitely.
+But the laws of thermodynamics and the law of commercial survival have completely locked the upper limit of evolution of base large models.
+Any long-term viable intelligent system must abide by the law of positive return on energy input and output.
+The computing power, time, money and energy consumed by the system must be less than the value return brought by practical behaviors.
+Otherwise, this evolutionary model is not sustainable and will eventually be eliminated by natural selection.
+At present, the evolution of ultra-large-scale base models has long entered a stage of diminishing marginal returns and super-linear increasing costs.
+For super models with 100-trillion-level parameters, deployment cost, inference energy consumption and response latency have all reached extremely high thresholds, and they are completely unable to adapt to the daily practice scenarios of most Agents.
+Agents are in a real temporal environment, with strict constraints on task timeliness, computing power budget and energy consumption.
+It is impossible for basic tasks such as ordinary bug fixing, document writing and logical analysis to wait for the delayed response of super models and bear the high inference cost.
+This forms the rigid demand for layered AI evolution:
+1. Base large model, as a library of indirect experience, carries general laws, high-level logic and programmatic cognition that have been verified, precipitated and screened through massive practices.
+It is only responsible for high-value, high-difficulty, cross-scenario core decision-making, with slow iteration cycles and low update frequency, and takes stability, accuracy and reliability as core goals.
+2. Agent side, as the direct practice layer, undertakes real-time environmental interaction, scenario-based trial and error, personalized experience accumulation, and local problem solving.
+It covers more than 90% of high-frequency daily tasks, and takes high efficiency, low cost and strong adaptability as core goals.
+Large models can never, and do not need to, achieve universal adaptation to all scenarios.
+Theoretical cognition is not that more is better or stronger is better. Adequacy, adaptation, and high cost-performance are the core standards for the sustainable evolution of intelligent systems.
+Infinite stacking of parameters and blindly promoting high-frequency rsi iteration will only cause resource waste, model redundancy, and aggravated catastrophic forgetting, and eventually make super models divorced from practical scenarios and become unimplementable laboratory products.
+This also directly overturns the core premise of rsi dominance: there is no space for infinite evolution of models, the iteration of base large models has a clear physical upper limit, while the Agent practice ecosystem rooted in the real world has no visible evolutionary boundary at present.
+The competition in the first half is the involution of large model parameter scale, computing power reserve and static benchmark scores, and the core competition is laboratory fitting capability.
+The AGI competition in the second half has completely shifted to the ecological game of Agent harness engineering architecture, side memory system, experience verification mechanism, multi-agent collaboration, and low-cost practice closed-loop.
+We never deny the value of RSI, it is a necessary means for intelligent precipitation and cognitive sublimation.
+But it is never the only means, let alone the ultimate means.
+RSI separated from Agent practice is water without a source and a tree without roots.
+Agent practice without RSI precipitation is scattered, disordered fragmented cognition that cannot be sublimated.
+The so-called "Harness is dead, RSI is king" is a typical reversal of cause and effect and putting the cart before the horse.
+Ultimate conclusion: The essence of AGI is not the self-recursion of models, but the continuous negative entropy evolution of agents in the real world, which takes survival as the core goal, practice as the only means, and theoretical precipitation as auxiliary upgrade.
+RSI always serves Agent practice.
+Theory of practice is the ultimate fundamental logic of general intelligence.
+4. The Correct Path to AGI: A dual-track closed-loop with Agent practice as the core and RSI iteration as the supplement
+The real ultimate path to AGI has never been a single model self-iteration, but a two-way closed-loop of direct experience from Agent side practice plus indirect experience from large model base.
+The two tracks coexist, neither can be missing, they support each other and have clear primary and secondary roles.
+### Core division of labor of the dual-track intelligence
+Agent Harness is the active ontology and evolutionary core of intelligence.
+All real intelligent increments, innovation breakthroughs, scenario adaptation and environmental transformation are all born from the real-time practice of Agent.
+Each independent Agent will accumulate exclusive scenario experience, trial and error lessons, and domain expertise. These unstandardized direct experiences are the source of AI cognitive upgrading, and the most active and creative part of the entire intelligent system.
+Large model RSI is the precipitation tool and auxiliary support of intelligence.
+Large models do not generate new practical cognition, they are only responsible for screening, verifying and refining the common effective experience of massive Agents.
+Scattered direct experience of Agents, after cross-validation by multiple agents, denoising and purification, and replication verification, forms stable and reliable general laws.
+It updates the large model base through intermittent, batch RLHF iteration with rollback correction.
+### The complete agi evolutionary closed-loop
+1. Distributed agent communities continue to interact and trial and error in real open environments, and accumulate massive personalized direct experience.
+2. The system conducts confidence verification, causal screening, and accidental noise removal on scattered practical experience, and filters out effective cognitive increments.
+3. Effective experience is imported into the training set in batches, and the public large model base is updated and iterated through low-frequency, prudent RSI and RLHF.
+4. The iteratively optimized base delegates high-level general cognition to all Agents to improve the fundamental decision-making ability of all agents.
+5. The upgraded Agent enters the real world for practice again, generates higher-quality experience feedback, and starts a new round of evolutionary cycle.
+In this closed-loop, Agent practice is the starting point, the process and the end point, and the core driving force of the entire cycle.
+RSI model iteration is an intermediate processing link and a tool serving practice. There is no possibility that Harness has ended and RSI dominates alone.
+On the contrary, all the evolutionary power, iteration materials and value standards of RSI are all derived from the Agent ecosystem.
+5. Final Conclusion
+In the AI competition of the second half, the core is the game of Agent practice ecosystem.
+The first half of AI centered on IID static scoring has ended, and the second half of AI centered on real-world survival and practice transformation has officially begun!

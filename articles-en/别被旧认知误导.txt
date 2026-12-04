@@ -1,0 +1,50 @@
+Don't be misled by outdated cognition. AI Agent has never made software engineering harder; it is the outdated usage method that is dragging down efficiency.
+Recently, an article claiming that Agent makes software engineering more difficult has resonated with many practitioners.
+But after reading the full text and conducting an in-depth review combined with the current status of AI engineering implementation, I can say with certainty that the core argument of this article has long been outdated. All its anxiety, misunderstandings and negative conclusions stem from defining today's mature AI intelligent agent engineering paradigm with the first-generation AI interaction experience from two years ago. It is not only a serious era mismatch, but also misleads a large number of developers' fundamental understanding of AI productivity.
+In the AI field, the speed of technological iteration has long broken the time scale of traditional industries.
+For AI tools for software engineering, one or two years is equivalent to the change of an era.
+Even the model from half a year ago is an outdated paradigm today.
+All the practical experience and argument sources of the author of this article remain stuck in the first-generation AI coding mode from 2023 to the first half of 2024.
+Yet it is used to judge the AI Agent engineering system of 2026, so it is inevitable to draw a one-sided conclusion.
+We might as well restore that long-eliminated old working mode.
+At that time, AI was just an independent web dialog box, relying on pure HTTP for question-and-answer interaction, and it was a text tool completely isolated from the local development environment.
+A programmer's workflow is to manually sort out requirements.
+After copying and pasting to AI and waiting for the model to return code snippets, you manually copy it back to the project file, manually compile, manually troubleshoot errors, and manually merge iterations.
+In this system, AI only has a brain, no hands, no eyes.
+It cannot see the complete project file structure, cannot read the global code context, cannot obtain the complete compilation log and running stack, let alone perform any engineering operations such as building, testing, modification, submission, etc.
+All environment perception, fault troubleshooting, iterative correction, and process closed-loop all need to be undertaken manually.
+It is precisely based on this artificially castrated way of using AI that the author has a deep-rooted misunderstanding, believing that AI can only generate shallow code, cannot debug independently, cannot complete the engineering closed-loop, and can only be used as an auxiliary transcription tool.
+In the end, it反而 increases the workload of programmers.
+But the core of this problem is never that AI capability is insufficient, but that humans have deprived AI of its perception and execution permissions.
+Yet they turn around and blame AI for not having closed-loop capability.
+From the perspective of underlying principles, there has never been a possibility of one-time molding, zero bugs and zero iterations in software engineering.
+This is an essential industry law that transcends AI and manpower.
+It is also a general scientific iteration logic.
+Many people fall into a fatal cognitive trap, defaulting that human coding can avoid problems through experience, and defaulting that AI coding errors are capability defects.
+But the fact is that no human or any intelligent agent can complete an absolutely correct engineering implementation at one time.
+The root cause is that the difficulties of software engineering are never just wrong code, but more are pre-demand defects.
+Requirements described in human natural language always have ambiguity, incompleteness, implicit conditions, even the user's own needs are contradictory, and temporary changes after implementation.
+Many so-called bugs are not coding logic errors at all, but the inevitable result of requirement understanding deviation, expectation mismatch, and missing scenario considerations.
+This logic can be easily interpreted with the closed-loop of traditional Chinese medicine consultation: traditional first-generation AI interaction is like a doctor only doing one inspection and inquiry, only prescribing a prescription based on the patient's single oral description of superficial symptoms, without subsequent efficacy observation, symptom feedback, prescription adjustment, and no return visit or iterative correction link.
+From a scientific logic perspective, the output of a single detection can never adapt to complex problems.
+Difficult and complicated diseases have complications and multiple inducements, and software development also has complex variables such as multi-layer dependencies, boundary scenarios, concurrency conflicts, and environmental compatibility.
+One-time code output is essentially a preliminary attempt, and it is inevitable that it needs to be corrected twice and iterated multiple times according to operation feedback, error logs, and actual measurement effects. This is a general closed-loop for all engineering practices and scientific experiments.
+In the past, we thought that AI cannot debug and cannot iterate by itself. In essence, the old model cut off this closed-loop.
+Humans only let AI complete the single link of writing code, and isolate the complete operation, testing, error reporting, correction, and review from the outside.
+AI cannot see the operation results, cannot touch the engineering environment, and cannot receive feedback signals. Just like a doctor cannot see the patient's recovery after prescribing medicine, it naturally cannot complete correction and iteration.
+Today's modern AI Agent has long made up for all shortcomings, and truly realized the trinity of hand, eye and brain engineering autonomy.
+The so-called eye is environmental perception capability. The intelligent agent integrated in IDE and CLI tools can independently read all project files, traverse code dependencies, capture complete compilation logs, capture running stack information, and have a complete global engineering view. It does not require manual screening, handling, and feeding fragmented information, and completely solves the problem of missing context.
+The so-called hand is autonomous execution capability. Modern Agent can directly read and write source code, execute build commands, run unit tests, complete version submission, debug service processes, and independently operate the entire development link, no longer requiring manual relay.
+The so-called brain is iterative reasoning capability. Relying on the deep logical reasoning of large models, combined with real-time environmental feedback, it completes the fully automatic cycle of requirement decomposition, coding implementation, operation verification, error positioning, code repair, and regression testing, perfectly replicating the development workflow of senior programmers.
+So far, software engineering has truly entered a new paradigm. The iteration closed-loop is automatic, problem correction is continuous, and self-correction is native.
+In contrast, looking at the inefficient status quo of many enterprises and developers today, the problem is no longer that AI is too difficult to use, but that human efficiency has become the biggest bottleneck of AI productivity.
+Many teams still follow the old workflow from two years ago, letting AI undertake core code generation work, but letting humans act as worthless middlemen, doing manual copying, pasting, troubleshooting, debugging, and merging.
+Enterprises pay employee salaries while purchasing AI tool services, paying double costs, but only unlocking 30% of AI's basic capabilities.
+The originally fully automatic closed-loop engineering process becomes cumbersome and inefficient due to manual intervention, information loss, and operation delay.
+Humans are no longer the creators of engineering, but have become the shortest plank in the bucket, forcibly lowering the revolutionary productivity empowered by AI.
+Finally, we get back to the origin and clarify the core cognition.
+1. It is not AI Agent that makes software engineering harder, but the outdated isolated use method that creates extra manual burden.
+2. The fact that AI cannot write correct code at one time is essentially the same as that humans cannot write correct code at one time. It is an engineering law, not a capability defect.
+3. Debug iteration, self-correction and coding are homologous capabilities. What limits AI is not intelligence, but permissions and interaction modes.
+4. The optimal solution for future software engineering has never been that humans do all the work and AI assists, but that AI completes all mechanical iteration and closed-loop engineering work, and humans focus on top-level architecture, requirement decision-making, and risk control. Sticking to old cognition and applying old paradigms will only miss the productivity revolution brought by AI.
+Real AI engineering has never been the superposition of tools, but the reconstruction of workflow, the upgrade of cognition, and the complete iteration of human-AI collaboration relationship.

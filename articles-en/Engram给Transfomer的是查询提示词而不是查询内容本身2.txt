@@ -1,0 +1,75 @@
+I. Re-understanding retrieval-computation separation: it is not decoupling, but synergy.
+
+II. Core correction: N-gram is not a knowledge porter, but a semantic cue.  
+The retrieval-computation separation proposed by N-gram is not, as the media claims, a shift of knowledge from FFN to conditional memory, but a division and synergy between retrieval cues and computational reasoning.  
+FFN is the ultimate carrier of knowledge, responsible for detailed output.  
+During training, the Transformer has already encoded vast amounts of knowledge—from the details of Alexander’s battles to the life story of Diana—into the parameter matrices of the FFN.  
+This is the fundamental reason why large models can generate coherent and detailed text.  
+In the traditional paradigm, to extract this knowledge, the model must simulate the retrieval process through sequential computations across multiple FFN layers.  
+For instance, to identify "Princess Diana of Wales," the model must start from "Wales," infer the meaning of "Princess of Wales" layer by layer, and finally pinpoint the target entity.  
+This process is time-consuming and redundant.  
+
+II. Conditional Memory: the semantic cue of knowledge, responsible for precise activation.  
+What is stored in Conditional Memory is not the detailed knowledge from the FFN, but the trained and optimized N-gram semantic cue vectors, each of 2048 dimensions, where each vector corresponds to a meaningful N-gram combination.  
+For example, "Alexander the Great" or "Princess Diana." It acts like a cryptographic key, condensing the core semantic features of the N-gram without containing specific details.  
+This is precisely the neural science metaphor of the term "N-gram": it is not a complete memory, but only a memory trace engraved into the model parameters.  
+The semantic hashing here requires special clarification: it is fundamentally different from traditional hashing, which maps an input string to a fixed index.  
+N-gram hashing is a learnable semantic mapping. The input N-gram feature vector (2048 dimensions) is transformed via a lightweight linear layer into an index vector (still 2048 dimensions), and then matched to a cue vector in Conditional Memory through multi-head hashing.  
+Throughout the process, the input and output dimensions remain the same, and the core purpose is semantic alignment, not index generation, ensuring that semantically similar N-grams can match similar cue vectors.  
+When the model processes relevant text, the N-gram module, at specific Transformer layers (e.g., layer 2 and layer 15), reorganizes single token vectors into N-gram features, and then matches them to the corresponding cue vectors via the aforementioned semantic hashing.  
+This vector does not directly output knowledge; instead, it acts as a Q (query) signal passed to the FFN, telling the model that the parameter region for the target knowledge is right here, eliminating the need for layer-by-layer exploration.
+
+III. Core synergy logic.  
+For example, when the model needs to generate content about Alexander, without N-gram, the FFN must gradually activate parameters related to his life and battles starting from the word "Alexander" through multiple layers of computation.  
+With N-gram, Conditional Memory directly provides the cue vector for "Alexander the Great."  
+Upon receiving the signal, the FFN directly activates the corresponding parameter region, skipping redundant computational steps.  
+In short, the FFN is responsible for outputting knowledge details, while Conditional Memory is responsible for quickly locating the knowledge position. N-Gram does not reduce the parameter count of the FFN, nor does it strip away any knowledge.  
+From an engineering perspective, it is even a redundant plugin, adding modules such as N-gram reorganization, semantic hashing, and gated screening on top of the original model.  
+But it is precisely this redundant plugin that, through a precise cue mechanism, achieves a qualitative leap in the model's inference efficiency.
+
+II. The mystery of multi-layer insertion: the same memory trace, different awakening postures.  
+N-gram inserts retrieval modules at the second and fifteenth layers of the Transformer, respectively. This design is not a redundant duplication.  
+Rather, it is a precise implementation of the word "conditional" in Conditional Memory.  
+The same cue vector, under different semantic depth conditions, will awaken entirely different knowledge dimensions in the FFN.  
+This process closely resembles human cognitive progression: the same sentence may be understood completely differently by you yesterday and you today.  
+Yesterday you only grasped the surface meaning; today you can perceive the deeper logic behind it.  
+The multi-layer insertion of N-gram is a model reproduction of this human conditional comprehension.
+
+I. Layer 2: shallow insertion—surface conditions awaken foundational identity.  
+At this stage, the model only captures the surface semantics of the text, such as literal word meanings and simple collocations.  
+The cue vector returned by N-gram activates the most basic knowledge dimensions in the FFN.  
+For example: "Alexander is an ancient Greek king," "Diana is the Princess of Wales."  
+The role of this step is to quickly identify entities, preventing the model from falling into meaningless computation at shallow layers.  
+Here, the condition is literal matching; the cue vector is like the table of contents of a dictionary, telling you only the basic definition corresponding to the word.
+
+II. Layer 15: deep insertion—deep conditions awaken contextualized details.  
+At this stage, the model has understood the deeper logic of the context, such as writing a military biography of Alexander or analyzing Diana's social influence.  
+The same cue vector returned by N-gram now guides the FFN to activate more specific knowledge dimensions.  
+For example: Alexander's Battle of the Granicus and Battle of Gaugamela; Diana's charity work and public image.  
+Here, the condition is the contextual scenario. The same cue vector now becomes the table of contents of a thematic book, able to guide you to the detailed content relevant to the current topic.  
+The core point is that the cue vector is fixed, but the gating network, based on the semantic conditions of different layers, filters out different dimensional information from the vector.  
+This is like using the same key to open different drawers under different scenarios, while the key itself does not contain everything inside the drawers.  
+This is the very soul of Conditional Memory.  
+Memory itself is static, but the way it is awakened is dynamic, depending on the present conditions.
+
+III. Prefetching and caching: strokes of engineering genius.  
+Why can a redundant module improve efficiency? The N-gram paper repeatedly emphasizes the prefetching and caching mechanism, which is no accident. It is the key optimization for the engineering implementation of a redundant plugin.  
+The goal is to achieve efficiency gains while avoiding encroaching on precious GPU memory resources.  
+Essentially, the N-gram module is an incremental enhancement component. Without it, the original model can still complete inference, but with lower efficiency.  
+With it, the model reduces computation through the cue mechanism.  
+However, there is a core contradiction: if the cue vectors of Conditional Memory are also stored in GPU memory, they will directly compete for the memory space of the main model.  
+For large models with tens of billions of parameters, GPU memory is already tight. Additional vector storage may prevent the model from being fully loaded, which would be counterproductive.  
+The prefetching and caching mechanism is designed to resolve this contradiction. Its core logic can be broken down into two steps:
+
+I. Reside in CPU memory to avoid GPU memory occupation.  
+The 2048-dimensional cue vectors in Conditional Memory are by default stored in the larger and cheaper CPU memory.  
+The core consideration of this design is that cue vectors are static and do not need to participate in large-scale parallel computations like the FFN; they do not require the high-bandwidth support of GPU memory at all. Storing them in CPU memory effectively frees up more space in GPU memory, ensuring that the main model can be fully loaded.
+
+II. Prefetching plus caching to eliminate cross-device latency.  
+If each retrieval reads vectors from CPU memory, the transmission latency via the PCIe bus will slow down inference speed. This is where the value of the prefetch mechanism lies.  
+When the model processes the N-gram "Alexander" at layer 2, the code actively prefetches all N-gram cue vectors prefixed with "Alexander" and asynchronously transfers them to a buffer in GPU memory via the DMA engine.  
+When retrieval is needed at layer 15, it directly reads from the buffer, avoiding another cross-device transmission.  
+Meanwhile, the buffer uses an LRU (Least Recently Used) eviction policy to ensure that only frequently accessed cue vectors are retained, preventing the buffer from expanding indefinitely and occupying excessive GPU memory.  
+The brilliance of this combination lies in leveraging the large capacity of CPU memory while eliminating cross-device transmission delay through prefetching and caching.  
+Without this optimization, the N-gram module would not only fail to improve efficiency but would actually slow down inference due to frequent CPU-GPU data exchanges.  
+This is the fundamental reason why the paper repeatedly emphasizes the prefetching and caching mechanism.

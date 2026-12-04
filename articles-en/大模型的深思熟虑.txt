@@ -1,0 +1,98 @@
+The Deliberation of Large Models: 83% Output Reservation – Engineering Rule or Task-Specific Adaptation?  
+When discussing large model programming or reasoning, we often fall into a binary black-and-white thinking trap.  
+
+A longer context window is always better, and the more content you can stuff in, the more stable the output.  
+
+It wasn’t until I saw that astonishing 83% output reservation for GPT-5.4 in VS Code – and your brilliant metaphor about Hitler in the movie *The Great Dictator* – that I truly realized the deliberation of large models cannot be generalized. Instead, it is a dynamic input-output trade-off.  
+
+### I. The Spectrum of Two Extremes in Thinking  
+
+A large model’s thought process actually lies on a continuous spectrum.  
+
+Let’s look at the two extremes.  
+
+#### 1. Extreme Input-Oriented: Sherlock Holmes and Theorem Verification  
+Some tasks have input as the absolute core.  
+
+For example, you feed the large model all the volumes, crime scene evidence, and testimonies of Sherlock Holmes’s detective stories and ask it to reconstruct the case.  
+
+Or you give the model an extremely complex theorem, a pile of obscure premises and case data, and ask it to determine whether something holds.  
+
+In such cases, the underlying logical reasoning is a precise one-to-one matching.  
+
+The model only needs to quickly verify the logical closure, almost without a lengthy thought process.  
+
+It’s like a scholar who has read ten thousand books and immediately gives a conclusion – correct or not.  
+
+At this point, forcibly reserving a large output space is a waste of computational resources.  
+
+#### 2. Extreme Output-Oriented: Goldbach’s Conjecture and Intuitive Judgment  
+For some tasks, output is the decisive factor.  
+
+Take the Goldbach’s Conjecture you mentioned: I only need to tell you the definition.  
+
+Every even number greater than 2 can be expressed as the sum of two primes.  
+
+The context might be just a couple hundred tokens, but for the large model to complete the proof, it might need to output days of reasoning.  
+
+Logical deduction, trial and error, induction – every step must be completed via token output.  
+
+Even a simple one-to-one translation requires the model to output tokens to complete logical reasoning and grammar checks.  
+
+Without sufficient output space, it cannot complete even the simplest logical closure.  
+
+### II. The Metaphor of *The Great Dictator*: Output Space as the Canvas of Thought  
+
+The scene from *The Great Dictator* you mentioned is a perfect metaphor for the large model’s thinking mechanism.  
+
+Hitler chattering on for a few minutes represents the massive pile of input information.  
+
+The secretary typing just two or three words represents the model’s instantaneous, shallow response.  
+
+Hitler saying only two or three words represents an extremely concise demand.  
+
+The secretary frantically typing for a minute or two represents the model’s long, high-density thought process – deep reasoning.  
+
+This scene powerfully punctures a cognitive misconception: that the final result we want – a few lines of code, a one-sentence conclusion – comes cheap.  
+
+Behind it is the model’s enormous computation and thinking cost, represented by a large number of tokens.  
+
+### III. The True Essence of Context Engineering: Reserving for Possible Outbursts  
+
+So, back to engineering practice: why does VS Code still insist on 83% output reservation?  
+
+Because programming and reasoning are high-risk, zero-tolerance scenarios.  
+
+Although we can distinguish between input-oriented and output-oriented tasks,  
+
+in actual engineering development, we cannot predict when the model will suddenly have an insight, discover a flaw, or need to self-correct during its thinking process.  
+
+The fail-safe principle: even for the simplest function modification,  
+
+the model needs to output tokens to complete logical checks, boundary tests, and avoid truncation.  
+
+Once the output space is crowded out by input content, once a critical step in thinking is cut off,  
+
+it becomes a catastrophic discontinuity, forcing a restart.  
+
+Dynamic trade-off: The highest wisdom of a context scheduling system is not to cram input to the brim, but to dynamically balance input and output.  
+
+When it detects that the task requires deep reasoning – like mathematical proofs or architecture design – it further trims the input to make room for output.  
+
+When it detects that the task involves summarizing massive data, it allocates resources accordingly.  
+
+### Interpreting Large Model Context Engineering  
+
+Essentially, it is not a competition of capacity, but a new art of resource scheduling.  
+
+What we need to do is not to emphasize “more input” or “more output” as a binary choice.  
+
+Instead, in most general scenarios, we should always reserve a broad canvas for the large model’s deliberation.  
+
+Just like VS Code does: even if you only modify a few lines of code, it reserves 83% of the output space.  
+
+Because we don’t know how many logical steps the model has inferred behind those few lines of code.  
+
+Reserving sufficient output tokens is equivalent to giving the large model enough room to make mistakes, correct itself, and approach the truth.  
+
+That is the true confidence of engineering.

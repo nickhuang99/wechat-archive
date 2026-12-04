@@ -1,0 +1,81 @@
+AI has achieved the second globalization of equal rights, and the regional premium of labor has completely collapsed.
+The internet has erased the regional gap in the right to access information, while AI API has directly eliminated the regional gap in the right to supply intellectual labor.
+The pricing premium formed by European and American intellectual labor over the past decades, which relies on local high living costs, no longer has any legitimacy in the face of unified global computing power services.
+OpenAI was forced to cut prices by 75%.
+This is not simply commercial involution, but the passive disintegration of an old commercial system built on regional labor cost differences.
+I. Internet Equal Rights vs AI Equal Rights.
+The underlying homologous logic of two generations of information revolution.
+The core contradiction of the Internet age is information barriers: African children and New York elites have vastly different educational resources.
+Paper books, offline libraries.
+But Wikipedia and search engines have extremely strong marginal cost attributes.
+After the one-time investment in servers, engineers and bandwidth in the early stage is completed, the cost of adding one more user access approaches zero infinitely.
+After reaching the standard of basic reading and writing skills, anyone can obtain the same amount of knowledge for free, and the information gap brought by region, nationality and income is technically eliminated.
+There is a key detail here.
+Silicon Valley engineers who built the Internet still earn New York-level high salaries, but their labor costs are infinitely diluted by a huge number of users, and ultimately will not be reflected in the terminal price of information.
+The AI era has completed a dimensional upgrade.
+The object of equal rights has changed from static information to dynamic intellectual labor.
+In the past, there was a natural divide in the global labor market: the salaries of New York programmers and algorithm researchers must cover high living costs such as New York rent, daily consumption, child rearing and medical care.
+R&D personnel with the same intellectual level in developing countries.
+Their survival and labor reproduction costs are only 1/3 or even lower, but the gap between the two in terms of intellectual output quality, model architecture design and algorithm optimization ability has been greatly narrowed.
+In the traditional labor outsourcing era, this cost difference can only be reflected in the quotation of customized projects.
+But large model API encapsulates massive intellectual labor into standardized computing power commodities at one time.
+It is sold globally without discrimination.
+At this point, the contradiction completely breaks out: the high labor cost in New York is the sunk cost of OpenAI's early training and R&D, and the company hopes to recover its cost year by year through long-term high-priced API.
+But global buyers only purchase the core commodity of model reasoning ability, and refuse to pay for the premium of housing prices, commodity prices and human living costs in the United States.
+Just like people will not pay for Baidu Search to subsidize the rent of Silicon Valley server engineers.
+Global developers and enterprise customers have no obligation to bear the regional living costs of the OpenAI team.
+II. Deconstruction of the huge price gap between Chinese and American APIs: labor premium is the core of inflated American pricing.
+According to actual measured pricing, the cached input of Deepseek V4 Pro is only 0.25 yuan per million Token, and the output is 6 yuan per million Token, which is equivalent to only 0.87 USD per million output tokens. Before OpenAI cut prices, its flagship model output was 30 USD per million token, and the price gap was as high as 166 times.
+Even after a 75% sharp price cut, there is still a gap of dozens of times.
+Many people mistakenly believe that the gap comes from hardware computing power and GPU purchase prices.
+But the decomposition of operating costs has disproved this: hardware depreciation, electricity and computer rooms account for a very low proportion in large-scale reasoning, and R&D labor salaries and local team operating costs are the core variables of pricing differences.
+1. Regional differentiation of sunk costs in the training stage.
+OpenAI invested hundreds of millions of dollars in training the first-generation GPT series, and all core R&D team members receive high Silicon Valley salaries.
+While domestic models such as Deepseek and Zhipu completed pre-training relying on the same intellectual level and lower labor expenditure, and the overall training cost is only 10%~18% of that of American closed-source giants.
+More crucially, domestic manufacturers choose to internally digest the high sunk training costs, and API pricing is only anchored to the marginal cost of real-time reasoning.
+OpenAI has long used high pricing to amortize years of huge R&D expenditures.
+Its essence is to force global users to pay for the high labor costs of Silicon Valley.
+2. There is a large gap in the labor dilution efficiency of reasoning operation and maintenance. The operation and maintenance of large-scale GPU clusters, model iteration optimization and long-term fine-tuning all require a stable algorithm team.
+China's AI industry has sufficient supply of engineers and a healthier labor cost structure. The operation and maintenance labor cost of a computing cluster of the same scale is only about 40% of that of American enterprises.
+When serving hundreds of millions of calls globally, this labor cost advantage will be exponentially amplified, further reducing the cost per TOKEN.
+3. Technical efficiency is not the whole reason for low prices, and regional premium is the biggest part of inflated pricing.
+It is undeniable that China has done a lot of efficiency optimization in MO sparse architecture, kv cache compression, low-precision reasoning and other aspects.
+But this can only explain about 30% of the price gap, and most of the remaining price gap is the regional labor premium that American AI enterprises have long embedded in their pricing.
+This premium can be maintained for a long time when there is no global competitor. Once Chinese models catch up in capability and price at the real cost without regional premium, the old pricing system loses support instantly.
+III. Reconstruction of marginal cost.
+After AI broke the computing power boundary, the pricing power of regional labor is permanently lost.
+In the traditional industrial age, labor has a very strong regional binding attribute: factories must be located in a certain country, workers must work locally, and commodity pricing naturally includes local living costs.
+In the Internet age, services have been globalized, but the core underlying R&D teams are still concentrated in Silicon Valley, only marginal costs are diluted and premiums are eliminated.
+Large models are extreme non-physical intellectual commodities.
+A set of trained model weights, deployed on a server in Shanghai and a server in San Francisco, has no difference in reasoning ability at all.
+When users call an API, what they consume is computing power and algorithm logic.
+It has nothing to do with which city the R&D team is located in or how much salary they receive.
+The marginal cost logic of the Internet era has been further strengthened in the AI field: serving 100 customers and serving 1 million customers have almost the same incremental reasoning cost.
+Early R&D is a one-time fixed investment, and all subsequent commercialization links are dominated by marginal cost.
+This注定 an irreversible outcome.
+As long as there are two or more suppliers with the same model R&D capability and different labor costs in the world.
+Pricing will definitely move infinitely closer to the end with lower cost.
+OpenAI's so-called 75% price cut is a passive compromise, not an active strategic concession.
+Sam Altman personally admitted that the impact of the cost-performance ratio of Chinese models is the core pressure.
+The essence is that he clearly knows that he can no longer rely on the first-mover advantage to forcibly charge the global Silicon Valley labor premium.
+IV. Derived Corollaries.
+1. Knowledge labor has depreciated across the board, and the pricing rules of global labor have been rewritten.
+The regional pricing bubble of intellectual labor has burst. Over the past decades, high-end knowledge jobs, algorithm research, scientific research and software R&D in Europe and America have enjoyed excess salaries far exceeding productivity itself.
+A large part of this comes from industry monopoly, regional barriers and information gaps.
+After AI large models standardized and commoditized top intellectual labor, intellectual output is no longer limited to local employment, and global homogeneous intellectual resources compete on the same stage.
+In the future, all knowledge-based and creative labor will gradually strip off the regional living cost premium, and only retain the real labor value.
+2. The business logic of sunk cost is invalid.
+The billions of dollars invested by OpenAI in the early stage is a given sunk cost, but the market will not permanently pay for historical investment.
+The ultimate anchor of commodity pricing is always the alternative production cost.
+Not historical investment.
+Chinese manufacturers replicate models of the same level with lower comprehensive costs, which means that OpenAI can only bear part of its high sunk cost by itself, and cannot pass it on to global customers through monopoly pricing.
+This is also the core manifestation of the devaluation of knowledge in the AI industry: the huge R&D investment of first movers no longer has permanent pricing power in the face of latecomers' technological catch-up.
+3. Global AI computing power services have entered the era of borderless pricing. In the future, there will be no regional labels of US AI pricing and Chinese AI pricing, only competition between computing power efficiency and marginal cost.
+When enterprises purchase APIs, they will only compare performance, stability and cost per token.
+Nationality and location of R&D teams are no longer decision-making factors. Just like global unified pricing for bulk commodities and chips, AI computing power will become a new generation of basic globalized commodity, and completely complete equal rights at the labor level in the process of globalization.
+Finally, two critical opinions are objectively supplemented.
+First, labor cost advantage is not a permanent moat.
+With the rise of salaries of high-end talents in China and fluctuations in computing power procurement costs, the cost gap of domestic manufacturers will narrow slightly.
+But the irreversible disappearance of regional premium will not change.
+Second, geopolitical barriers will interfere with market circulation in the short term.
+Some overseas government and enterprise entities cannot adopt domestic chips on a large scale due to security restrictions, but in market-oriented commercial scenarios and developer ecosystems, cost competition is the absolute main line and cannot be forcibly reversed by administrative power.

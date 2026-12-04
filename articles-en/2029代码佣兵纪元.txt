@@ -1,0 +1,131 @@
+Prologue of the 2029 Code Mercenary Era: Global Task Wilderness.
+
+In the year 2029 AD, the global software development system had long been completely rewritten, and traditional office-based software companies gradually dissolved.
+
+Large outsourcing groups no longer hoarded fixed pools of programmers. The entire digital world transformed into a boundless wilderness of code tasks.
+
+All industry-customized demands, industrial logic development, financial risk control scripts, private automation pipelines, and cross-domain complex workflows were broken down into publicly bidable tasks and released onto global collaborative computing platforms.
+
+There were no workstations, no contracts, no geographical boundaries—only two types of participants competing on the same stage.
+
+One type was freelance mercenary teams formed by experienced human developers.
+
+The other type was AI combat units equipped with high-end models and driven by massive computing clusters.
+
+This was the new-era code freelancer ecosystem, whose rules and logic were entirely modeled after the large-scale instance dungeon raid system of online games.
+
+I. Task Hierarchy.
+
+On the platform, from common chores to epic instances, tasks were clearly divided, much like the daily quests and top-tier team dungeons in World of Warcraft.
+
+Low-level standardized tasks, such as simple file scripts, fixed format conversions, and generic interface assembly, were trivial chores that could be completed on the fly.
+
+Low cost, shallow technology.
+
+Nearly all were handled by general AI models, with human developers rarely involved—profits were meager and economically worthless.
+
+What truly carried high rewards, industry weight, and commercial value were always the high-complexity, customized epic tasks.
+
+These demands were rooted in financial risk control, energy industry, confidential data flow, and multi-domain cross-layer collaboration. Their logic chains were lengthy, and exception scenarios were numerous.
+
+Compliance thresholds were stringent. General AI, relying solely on basic generation capabilities, could not deliver stably. Hidden code vulnerabilities, business logic deviations, and long-term runtime crash risks remained high.
+
+Enterprise clients would rather pay a higher price than entrust such tasks to pure AI units.
+
+Only teams with solid strength were qualified to undertake these high-level tasks, much like in online games where only top-tier combat teams dared to challenge hard-mode team dungeons.
+
+II. Mercenary Teams: Fixed Elite Squads, The Cutting Edge of Human Combat Power.
+
+Human developers active in the task wilderness were no longer lone craftsmen fighting alone.
+
+Most had formed long-term, stable code mercenary teams, whose structure was comparable to top-tier mercenary combat groups.
+
+Within a team, roles were clearly defined.
+
+Some delved deep into underlying architecture, others specialized in business logic, some handled security audits, and others focused on debugging and troubleshooting.
+
+Fighting side by side for years, they had honed a high degree of tactical coordination.
+
+They were not supported by enterprises; all were freelancers armed with full combat gear, living off project settlement income.
+
+What they called "gear" was each developer's private technical arsenal.
+
+Locally fine-tuned proprietary programming models, self-built lightweight computing nodes, long-accumulated private code libraries, industry-specific logic templates, and self-developed debugging toolchains.
+
+These gears were like divine weapons and armor in online games, not obtained out of thin air.
+
+Daily operations required electricity, computing power consumption, model iteration maintenance, and tool version updates.
+
+Just like a warrior repairing weapons and buying health and mana potions before going to battle.
+
+Every mission departure came with tangible resource consumption and cost attrition.
+
+Experience and expertise were the most irreplaceable intrinsic assets of human mercenaries.
+
+The tacit rules accumulated over years of industry immersion, on-the-spot judgment in engineering implementation, and emergency handling of complex failures.
+
+These thinking abilities, which could not be replicated by general data training, were the unique talent buffs of mercenary teams and the core confidence to compete against AI clusters.
+
+III. AI Combat Units: Machine Legions Built on Computing Power.
+
+Competing alongside human mercenaries in the same bidding arena were AI bidding legions built by major tech companies and computing power vendors.
+
+These units had no individual consciousness and relied on massive GPU computing clusters.
+
+With enormous model parameters and extremely fast generation speeds, they excelled at rapidly laying out basic code frameworks, much like mass-produced mechanical legions in online games—strong in mass production.
+
+But AI legions were also trapped by cost issues. High-load computing consumption required continuous electricity; models needed regular fine-tuning and optimization; datasets required updates and maintenance; and cluster servers needed operation and upkeep.
+
+Every mission bid consumed huge computing resources, equivalent to the logistical attrition of a machine legion.
+
+Their shortcomings were equally obvious: lack of on-the-spot adaptability.
+
+They did not understand implicit industry details. Faced with multi-layered complex business logic, they easily suffered logic fractures. The code they produced might appear complete on the surface, but in reality, it contained many hard-to-detect deep-seated bugs and could not meet the high stability and high security requirements of core commercial use.
+
+IV. Bidding Battles: The Global Race of Speed, Strength, and Foresight.
+
+Whenever a high-level epic task was released, it triggered a silent global battle.
+
+The first contest was completion speed.
+
+Like a dungeon race, human mercenary teams and AI computing legions across the globe started development simultaneously. Whoever delivered a complete, usable, and preliminary review-passable result first would win the highest reward and platform reputation rating.
+
+The first clearance reward multiplier far exceeded that of subsequent teams.
+
+The second contest was comprehensive combat power. Human teams excelled in experience, coordination, business understanding, and risk control.
+
+AI legions won in speed, scale, uninterrupted operation, and mass production of basic code.
+
+Each had their strengths and weaknesses, mutually checking and squeezing each other's market space.
+
+The third contest was comprehensive cost-effectiveness.
+
+The client platform always adhered to the principle of mere benefit: simple tasks chose low-cost AI; high-risk complex tasks trusted accountable, maintainable human mercenaries.
+
+Whichever side had lower overall cost and more stable delivery quality would attract resources.
+
+There was no eternal winner—only continuously iterating combat power.
+
+Human mercenaries kept optimizing their private models and refining team coordination.
+
+AI clusters constantly iterated training to fill logical gaps.
+
+The entire code wilderness played out an endless human-machine race day after day.
+
+V. The End of an Era: Division of Labor Remains, Order Renewed.
+
+The code freelancing world of 2029 fully confirmed one unchanging law:
+
+AI could never completely replace human developers who were deeply specialized in their fields.
+
+Even a powerful mechanical legion could not replace battle-hardened, well-coordinated elite mercenary teams.
+
+And humans could not take on all the basic labor—repetitive, low-threshold development tasks were destined to be handled by computing power.
+
+The programmers who once depended on enterprises had all transformed into digital mercenaries armed with their own gear and fighting independently.
+
+The outsourcing giants that once operated with heavy assets had transformed into battlefield coordinators for task allocation.
+
+Some individuals stood their ground in the wilderness with their own technical skills; some formed teams to conquer high-level tasks.
+
+With computing power as their blade and code as their armor, they walked the frontier battlefield of the digital age in the name of freedom. This was the new era of code freelancers.

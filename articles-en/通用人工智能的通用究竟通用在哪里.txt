@@ -1,0 +1,39 @@
+The two-layer core of generality in artificial general intelligence.
+The "generality" of artificial general intelligence consists of two indispensable dimensions: domain generality on the data side, and generality of modeling methods on the algorithm side.
+This confusion between the two is precisely the root cause of many AI research efforts going astray.
+The first layer is domain generality: the definition domain of a dataset sets the upper bound of intelligence, and recognition and memory are the very origin of intelligence.
+This proposition holds, but the definition domain of the dataset carrying the recognition task determines whether this recognition capability can qualify as general intelligence.
+If the definition domain itself does not encompass all associations required for intelligent activities,
+even if the model achieves perfect fitting within this domain and maxes out all evaluation metrics, it remains a closed, specialized capability rather than true intelligence.
+Go, chess, and face recognition are typical examples of this.
+The recognition mechanism itself aligns with the underlying form of intelligence, but the domain of board game state space and face image space does not support human reasoning, planning, counterfactual thinking, or abstraction.
+No matter how much we refine and optimize causal deliberation and other full-spectrum intelligent activities on this foundation, all efforts are entirely counterproductive.
+Images can serve as raw material for recognition, but the image space cannot independently support complete intelligence.
+By contrast, the space of natural linguistic symbols is layered with records of all human thinking, argumentation, conditional judgment, continuous deduction, and value tradeoffs.
+It is this domain that holds the potential to cover all intelligent associations.
+In a nutshell: if there is no intelligence embedded in the foundation, no matter how exquisite the castle built on it, it is nothing more than a castle in the sand.
+Pursuing general intelligence in a closed domain void of intelligent associations is as futile as making eyes at a blind person.
+The second layer is generality of modeling methods.
+Pairwise relation modeling rooted in the co-occurrence probability of objects aligns with the first principles of intelligence.
+The origin of intelligence lies in memory and recognition; the key subsequent step after recognition is to extract the relationships between recognizable objects.
+All recognizable units — the symbol — can in a broad sense take the form of text token.
+The relationships between perceptual features and event markers are, at their core, all co-occurrence probability statistics: when the probability approaches 1, A appears, then B necessarily appears.
+Sufficient conditions; probability approaching 0; A and B being mutually exclusive and unable to coexist; intermediate intervals; conditional probability; necessary relations; contingent associations.
+Temporal sequence is also a category of relation.
+Fixed sequential order, pre- and post- constraints are, in essence, co-occurrence statistics with a temporal dimension, and form part of memory.
+Sufficient conditions, necessary conditions, mutual exclusivity, and causality — these logical concepts used in daily life — are not a priori rules independent of statistics.
+They are merely human-made information compression formed after probability distributions reach the two extreme ends.
+When an association is stable enough to approach determinism, we discard floating-point probabilities and describe it with concise logical symbols to reduce the overhead of memory and reasoning.
+The most fundamental form of this modeling is pair wise association.
+Ternary, quaternary, and even higher-order combinatorial relations can all be regarded as composite patterns emerging from the nonlinear superposition of pairwise relations.
+Convolution, recurrent connections, temporal constraints, and local windows are all engineering approaches that artificially introduce priors and reduce the association space, serving as a shortcut to save computational power.
+These are not fundamental origins.
+The value of Transformer self-attention lies in its return to this most general underlying paradigm, without imposing domain biases such as locality or temporal constraints in advance.
+It directly models the co-occurrence strength between any two recognizable units.
+This is an unparalleled general modeling approach.
+To sum up, the "generality" required for artificial general intelligence must simultaneously meet two criteria.
+First, for data generality: the definition domain of training and testing must cover all associations required for intelligent activities.
+If the definition domain itself does not contain intelligent associations,
+no matter how strong the fitting capability, general intelligence cannot be achieved.
+Second, for modeling method generality: the approach must be based on the co-occurrence probability of all recognizable objects, with pairwise association as the underlying skeleton.
+Higher-order logic, causality, and temporal constraints are all compressed products built on top of probability statistics.

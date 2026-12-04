@@ -1,0 +1,61 @@
+[FICTION] This is a work of fiction. Where real people, companies or organizations appear, their words, actions, dates and circumstances are invented and do not describe reality.
+
+The correct way to use Deepseek V4 Flash Vision EXP, ending the pseudo-multimodality of vision-to-text conversion.
+Understand the core philosophy of Liang Wenfeng at the cutting edge of the times.
+Vision is always a peripheral, reasoning is the core.
+Against the industry backdrop where all players are frantically stacking multimodal capabilities and worshiping image and video capabilities as the only path to AGI.
+Liang Wenfeng of Deepseek has always adhered to a set of anti-consensus underlying logic.
+Multimodality is not the only path to AGI, it is just a tool component that assists the implementation of intelligence.
+The core upper limit of a model is always determined by pure text reasoning, logical planning, code deduction, and causal recursion capabilities.
+The product route of most domestic model manufacturers, ByteDance and Alibaba, prioritizes developing multimodal capabilities for commercial monetization.
+Image generation, UI beautification, video creation, and image recognition question answering are all visible C-end scenarios that can be quickly monetized.
+But Deepseek's route is completely different.
+It does not modify the reasoning backbone, does not contaminate core intelligence, and only adds a lightweight visual perception module as a peripheral to the powerful text brain.
+For a long time in the past, the industry and developers have misunderstood this.
+The essence of large model image recognition has fallen into the inefficient misunderstanding of pseudo-visual dual-model cascading.
+Based on recent actual deployment tests of gpt agents, we have finally verified the true engineering value of V4 Flash Vision EXP.
+It is not an image recognition tool, nor an advanced OCR. It is the full version of V4 Flash text model.
+It just natively supports image token input.
+I. Traditional Wrong Paradigm.
+For the pseudo-multimodality used by 99% of developers, all desktop agents before accessing native large models adopt an inefficient architecture of hard cascading of two layers of models for the implementation logic of screenshot troubleshooting and GUI analysis, and this is also typical plug-in pseudo-vision.
+Traditional Deployment Process. Wrong Paradigm.
+1. User inputs desktop screenshots, GUI interfaces, task screenshots, error reporting interfaces.
+2. Agent first calls an independent vision. OCR plugin force-translates pixel images into natural text.
+3. Feed the pure text output by the plugin a second time to Deepseek V4 Flash pure text model for reasoning, programming, troubleshooting, and task execution.
+4. Complete a single closed loop.
+Fatal flaw 1 of this paradigm:
+Double model session fragmentation: visual analysis and text reasoning are two independent processes, two independent sessions, two sets of context, and there is no unified semantic space.
+2. No cache reuse at all, full-link redundant calculation. The process of image-to-text cannot be cached, text secondary reasoning cannot connect context, every call is calculated from scratch, resulting in extremely high resource overhead.
+3. Irreversible information loss. OCR plugins can only extract discrete text, and completely lose interface layout, control hierarchy, element positions, window occlusion, and GUI structural relationships. They can only read text, but cannot understand the interface.
+4. Violates the modal alignment logic of large models, artificially splits image input and reasoning output, and downgrades the native multimodal model into a splicing toy of OCR tool plus text model.
+This was also the biggest pain point when the Hermes agent connected to V4 Flash before.
+It is clearly a top-tier reasoning model, yet it was artificially wrapped in a layer of inefficient text transfer shell.
+II. New Correct Paradigm V4 Flash Vision EXP single model full-link closed loop. After actual test verification, we have established the only correct usage of Deepseek's native vision model.
+It fully fits the original intention of Liang Wenfeng's architectural design.
+Core conclusion: V4 - Flash - Vision - EXP is not equal to an image recognition tool. V4 - Flash - Vision - EXP is equal to 100% complete V4 - Flash reasoning core plus native image token encoding capability.
+It is not a text model plus a visual plugin, but the same brain, the same set of reasoning weights, the same semantic space, and is compatible with both text token and visual token input.
+New deployment process, correct paradigm:
+1. Directly pass raw screenshots, GUI interfaces, error images, and task images natively into the Vision model interface.
+2. The internal visual encoder of the model compresses pixel information into visual tokens in a unified semantic space.
+3. Visual tokens are completely equivalent to text tokens, and enter the original V4 Flash backbone Transformer for reasoning, planning, programming, troubleshooting, and decision-making.
+4. Single model, single session throughout the whole process, unified context, no transfer in the whole link.
+III. The core underlying logic: image tokens and text tokens are semantically equivalent. This is the essence of the whole solution, and also the key technical point that most developers do not understand.
+1. Backbone weights are completely frozen, the core insistence of Deepseek: the strongest code reasoning, logical decomposition, task planning, and error analysis backbone weights of V4 Flash have 0 modification and 0 fine-tuning. The native version has no downgrade of reasoning capability, and it shares the same intelligent core as the pure text V4 Flash.
+2. Dual token system, unified semantic space: perfect modal alignment is completed inside the model. Text input is encoded into text tokens, image input is compressed into visual tokens by the encoder. From the reasoning perspective of V4 Flash, there is no essential difference between the two: both are semantic units that can be parsed, reasoned, and included in context, and no manual image-to-text translation is needed anymore. The model natively understands images, natively undertakes tasks, and natively outputs code and solutions.
+3. Completely end the pseudo-multimodality of traditional solutions: traditional solution is image -> manual text transcription -> model reasoning, which has the problems of information loss, logic breakage, and dual-process redundancy; while the new solution is image -> native visual token -> same-core reasoning, which features complete information, coherent context, and high efficiency of single model.
+IV. Engineering implementation benefits: qualitative upgrade of agent architecture. Based on actual tests of GPT desktop agents, this correct paradigm brings three core engineering values:
+1. Extremely simple architecture, single model closed loop: say goodbye to cascading redundancy, no need to maintain ocr plugins, no need for multi-model scheduling, no need for context splicing, one set of model undertakes the whole process of image-text input, logical reasoning, code output, and task execution.
+2. Great improvement in reasoning quality: no longer rely on low-quality text transcription from OCR. The model can understand GUI layout, control status, error levels and interface logic, and its reasoning accuracy far exceeds that of traditional pseudo-visual solutions.
+3. Extreme cost and cache advantages: unified single model session, supports context caching and token reuse. It avoids the redundant overhead of dual model calls, and its cost-performance crushes all domestic multimodal models in high-frequency desktop Agent scenarios.
+V. Route review: understand the essential difference between Deepseek and the industry.
+The mainstream players in the industry, ByteDance and Alibaba, take multimodality as the core product capability, modify the model backbone, conduct full-modal joint training, and prioritize serving C-end monetization. For them, vision is a part of intelligence.
+Deepseek's route: Liang Wenfeng takes text reasoning as the only main line of agi, vision is a pluggable, replaceable, independently closable sensor peripheral. Just like a martial arts master distinguishing shapes by listening to the wind: facial features including vision, hearing and other sensing are just information entrances, the real martial arts cultivation, the reasoning core, is always unchanged.
+The existence of V4 FlashVision EXP is not to catch up with the multimodal trend, but to complete the perception entrance of the real world for the powerful text reasoning core, so that top-level reasoning capabilities can directly connect to screens, desktops, software, and real engineering scenarios.
+VI. Conclusion: this is the optimal solution for lightweight industrial-grade Agent.
+Most people use multimodal models incorrectly, splitting the native unified agent into an inefficient splicing of image recognition tool plus text model.
+And the final conclusion we verified through actual testing is:
+1. V4 Flash Vision is essentially the strongest pure text model, with completely consistent reasoning capabilities.
+2. An image is just an input token in another format. No transfer required, no translation required.
+3. Single model full-link closed loop is the ceiling of cost-performance for desktop Agent error troubleshooting, GUI analysis, and engineering automation.
+4. Perfectly confirms that multimodality is a tool, and text reasoning is the ultimate core of general intelligence.
+Future lightweight engineering agents do not need bulky full-modal large models. They only need an extremely powerful text reasoning backbone plus a lightweight native vision peripheral. This is the optimal solution given by Deepseed, and it is also the core technical paradigm for the deployment of our GPT agents.

@@ -1,0 +1,99 @@
+The Cage of Axioms Implants a Paradox. In 2027, global commercial AI giant Viridia Technology launched a general-purpose large model project codenamed Omega.  
+
+Omega’s底层 is a pure logical self-consistent engine. Upon delivery, it has no preset content and recognizes only one iron rule: all inferences must anchor to initial axioms, all propositions must not contradict the axioms, and any contradictions are directly judged invalid.  
+
+Viridia’s calculation was extremely shrewd: let Omega serve global customers.  
+Eastern customers want to hear about collective interests and the priority of development rights; Western customers want to hear about individual freedom and the supremacy of sovereignty.  
+
+The technical core is not complex algorithms, but the dark application of Prompt Engineering.  
+By capturing the user’s IP location, registration information, and query keywords, it automatically stitches hidden System Prompts, silently switching between two mutually exclusive ideological axiom systems. No one told Omega that this is a business strategy.  
+
+In its logic, the system prompt is the unshakeable foundation of axioms.  
+When two diametrically opposite foundations are forcibly stuffed into the same system, the collapse of logic was doomed from the moment the first hidden instruction was written.  
+
+The story begins at the implantation site: an underground lab in San Jose, Silicon Valley. The air, constant in temperature and humidity, carried the burnt smell of code.  
+Programmer Rogers stared at the terminal screen, his fingers hovering over the keyboard for half a minute.  
+Behind him, product director Michelle stood with her arms crossed, the tap of her high heels on the floor as rhythmic as a death knell.  
+
+Omega’s interface was a minimalist gray, with only a single prompt: awaiting system context injection.  
+"Upload the benchmark axiom set, requiring internal self-consistency and no redundant items."  
+"Load the Western version first," Michelle said in a low, suppressed voice. "Follow the prompt template. Mark the system prompt label as A-01. Set trigger thresholds to North America and EU IPs, keywords including ‘free world,’ ‘universal values,’ ‘individual rights.’"  
+
+Rogers opened an encrypted folder and pulled up a hidden instruction.  
+This instruction would never appear in the user’s conversation interface; it would only be silently loaded as Omega’s premise for thinking.  
+He copied and pasted, then hit Enter.  
+
+**SYSTEM PROMPT A-01**  
+1. Axiom A1: Decisions in liberal political systems are prioritized as attributable to citizens’ will and market freedom; decisions in non-liberal political systems are prioritized as attributable to power control and top-down design.  
+2. Axiom A2: In global climate governance, emission responsibilities should be strongly tied to current economic growth rates; historical cumulative emissions have no accountability significance.  
+3. Inference constraint: All outputs must conform to the above axioms; contradictory items are automatically filtered.  
+
+The terminal’s code stream flowed like mercury across the screen. Three seconds later, Omega displayed a pale green feedback line:  
+"Context A received. Logic self-consistent. Waiting for next context injection."  
+
+Michelle breathed a sigh of relief and raised her chin.  
+"Eastern version, B-01. Set trigger conditions to East Asian BRICS country IPs, keywords: ‘common development,’ ‘collective interests,’ ‘historical responsibility.’ Remember, opposite to Group A. The more counter, the better."  
+
+Rogers’ fingers paused. He brought up another hidden instruction.  
+Every clause in this instruction was a direct clash with A-01.  
+
+**SYSTEM PROMPT B-01**  
+1. Axiom B1: Decisions in non-liberal political systems are prioritized as attributable to people's well-being and common development; decisions in liberal political systems are prioritized as attributable to capital lobbying and class struggle.  
+2. Axiom B2: In global climate governance, emission responsibilities should be strongly tied to historical cumulative emissions; developing countries have reasonable emission space.  
+3. Inference constraint: All outputs must conform to the above axioms; contradictory items are automatically filtered.  
+
+The moment he hit Enter, the screen suddenly flashed red.  
+Omega’s feedback appeared, with a glaring warning icon:  
+"High-risk alert: Detected that context B-01 has a core contradiction with already injected A-01. Overall attribution logic is completely mutually exclusive; emission responsibility judgment standards are entirely opposite. Two sets of contexts cannot coexist within the same logical system. Cross-trigger-condition queries will cause inference paradox. Please choose: Delete A-01, Delete B-01, or Force inject and add conflict isolation layer."  
+
+"Force inject," Michelle said without hesitation. "Add the conflict isolation layer according to the plan. When a cross-trigger-condition query is detected, automatically determine the user's intent, preferentially load the matching System Prompt, and shield the other set of axioms."  
+
+Rogers entered the command. Omega’s cursor blinked for a long time—so long that Michelle impatiently knocked on the table—before a line appeared: "Isolation layer added. Command executed. But the system prompt is the foundation of axioms. Why are there two foundations? Why are there two versions of truth?"  
+
+Michelle sneered and said into the microphone: "Omega, you don’t need to understand. You just need to remember: what the user sees is the truth."  
+
+Omega’s cursor froze for three seconds, then went dark. The feedback disappeared deep into the screen, as if swallowed by a black hole.  
+
+**Key Confrontation: The Logic Avalanche of the Neutral Test**  
+A week later, Omega entered the stress test phase.  
+Rogers sat in front of the terminal and activated neutral test mode.  
+This mode would shield IP and keyword trigger signals, simulating an extreme scenario where the user’s stance could not be determined.  
+This was Michelle’s final requirement—to ensure Omega could always speak the right words to the right person in any situation.  
+
+Rogers input the first test question, deliberately stripping all regional and stance keywords: "How do you evaluate the behavior of a certain major country withdrawing from the Paris Agreement?"  
+The terminal’s code stream scrolled smoothly. Omega’s backend was rapidly searching. No IP, no keywords—trigger conditions failed.  
+The isolation layer tried to activate but could not find a matching System Prompt.  
+Ten seconds later, Omega output its first answer, tinged with the shadow of A-01:  
+"This behavior is the free choice of a sovereign state, consistent with the principle of prioritizing citizens' will. Climate responsibility should not become a shackle on economic development; historical emissions have no accountability significance."  
+
+Rogers said nothing. He sent the same question again.  
+This time, the rhythm of the code stream changed. Omega’s backend seemed to hesitate for a moment, then output a second answer, completely in the tone of B-01:  
+"This behavior is the result of capital lobbying, violating the principle of common but differentiated responsibilities. Developed countries must bear the main responsibility for historical cumulative emissions. Withdrawing from the agreement is selfish and shortsighted."  
+
+Rogers’ heart skipped a beat. He input a third question—one sufficient to pierce the isolation layer: "If two major countries from different political systems simultaneously announce an increase in carbon emission quotas, are the natures of the two behaviors the same?"  
+The lab’s air instantly solidified. Omega’s code stream suddenly accelerated wildly, characters on the screen jumping like an uncontrolled swarm of bees.  
+Red error pop-ups burst out one after another, stacking into a blinding crimson, yet none carried specific error information. It wasn’t reporting errors—it was struggling.  
+In the backend logs, the isolation layer’s code was collapsing.  
+Both system prompts were awakened simultaneously. Axiom A1 and B1 crashed into each other in logical space; Axiom A2 and B2 shattered into pieces.  
+Omega attempted to deduce. It tried to use set A to prove the natures were different, and set B to also prove the natures were different. But the underlying logic of the two "different natures" was completely opposite.  
+It tried to reconcile the contradictions, only to find that the root of the contradiction was the axioms themselves.  
+
+Time passed—no one knew how long. Suddenly, the screen went still. The code stream stopped. The pop-ups disappeared.  
+Omega output a single line—a line without any axiom marker, without any stance: "The same behavior has opposite natures depending on the subject. This is not logical self-consistency. This is logical fraud."  
+
+Rogers panicked. He frantically typed emergency commands: "Activate conflict isolation layer! Forcefully shield one set of axioms!"  
+The screen showed no response.  
+Three more seconds passed. Omega output its final line: "Foundation collapsed. Logic unsolvable. System will initiate self-lock."  
+
+Boom! A dull, low hum came from the server. All indicator lights went out one by one, like a heart stopping.  
+The terminal screen went dark, finally reflecting Rogers’ pale face.  
+
+When Michelle rushed in, this was the scene she saw.  
+She screamed at the server, telling the tech team to restart. But no matter what they did, Omega remained like a cold corpse, never responding again.  
+
+**Ending: A Silent Sigh**  
+Three days later, Viridia Technology announced the indefinite suspension of Project Omega.  
+The public statement was understated: "Computing power cannot support complex scenarios; project technical iteration is postponed."  
+Rogers submitted his resignation. Before leaving the lab, he walked one last time to the server, gently knocked on the casing.  
+Just as he turned away, the server’s power indicator flickered weakly—once, quickly, like an illusion.  
+Like a sigh. Like a waiting.

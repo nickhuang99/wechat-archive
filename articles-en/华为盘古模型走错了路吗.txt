@@ -1,0 +1,32 @@
+It is not a wrong direction, but a mistiming.  
+Premature verticalization hinders the self-evolution efficiency of large models.  
+In the large model industry track, deep vertical industry immersion and scenario-based application deployment are the inevitable paths for all general-purpose large models.  
+Huawei’s Pangu model chose to move toward industrial scenarios, and the general direction of industry landing itself is not wrong.  
+But the key issue is not whether to pursue vertical applications, but when to initiate verticalization.  
+Plunging too early into physical industry scenarios like manufacturing not only fails to create a competitive advantage but also significantly slows down the model’s self-iteration and self-evolution speed, falling into the trap of “the early bird that flies first but runs slower and slower.”  
+Comparing this with the approach of building foundational capabilities centered on code large models, the difference in iteration efficiency between the two essentially stems from the natural divergence in scenario attributes and evolutionary logic.  
+This point also confirms Professor Shen Yang from Tsinghua University on his core insight regarding AI self-evolving new species.  
+Shen Yang’s team at Tsinghua University proposes that code large models are the core driver of AI autonomous evolution.  
+The fundamental reason is that the code world is an extremely rigorous logical closed loop constructed by humans.  
+The coding system has two major characteristics: first, absolute strong-logic syntax rules with clear and unambiguous operational logic, leaving no room for fuzzy interpretation or subjective judgment.  
+Second, a 100% strong verification mechanism—whether code can run and whether results meet standards can be automatically judged by computers with timely feedback.  
+This environment enables large models to form a complete evolutionary loop of autonomous writing, automatic verification, and self-correction.  
+Models can continuously optimize using high-quality, high-signal-to-noise-ratio signals, with low iteration costs and fast speed, thereby maximizing evolutionary efficiency.  
+By strengthening the foundation with coding capabilities, the model’s general reasoning, logical thinking, and self-optimization abilities will continuously leap forward. Once the foundation is strong enough, then penetrating various vertical domains is a classic case of “sharpening the axe will not delay the cutting of wood,” ultimately achieving the latecomer’s advantage.  
+In contrast, the path chosen by Huawei’s Pangu—launching into industrial and other vertical fields before the general-purpose foundation is mature, trying to feed model growth with industry scenario data—has obvious shortcomings in evolution.  
+Industrial and various physical industry scenarios generally belong to weak-logic, weak-verification environments, where industry rules are mixed with non-standardized factors such as experience, human relationships, and special on-site conditions.  
+Many behaviors and results lack a single correct answer.  
+At the same time, the verification of scenario effects heavily relies on manual labor, equipment, and actual operating conditions, resulting in long feedback loops and vague judgment criteria.  
+In model training and iteration, this means that the data signals produced by industry scenarios are noisy, with a low proportion of effective information.  
+To extract genuine general capabilities from such low-quality data, models require massive amounts of data, leading to high training costs, infinitely extended effective iteration cycles, and the learned patterns are not transferable general logic but fixed behavioral patterns specific to particular scenarios, severely lacking generalization ability.  
+It is like an expert system specialized in a single domain—usable within its fixed scenario but incapable of capability leaps, let alone autonomous evolution.  
+Many practitioners hold the mindset of “the slow bird needs an early start,” believing that being the first to land vertical applications will seize market opportunities.  
+But in the evolutionary logic of large models, this reasoning does not hold.  
+Verticalization is the ultimate destination for all large models—there is no doubt about that.  
+However, verticalization must be built on a strong general-purpose foundation.  
+It is recommended to train models in strong-logic, strong-verification scenarios like coding, allowing AI to acquire the underlying capability for autonomous iteration and self-evolution.  
+Then, when entering industry scenarios, the speed of evolution and the effectiveness of deployment will far surpass models that have been mired in vertical scenarios too early.  
+Huawei’s Pangu is not a strategic direction mistake, but a timing deviation in landing.  
+Embracing vertical applications too early and using low-signal-to-noise-ratio industry data to drive model growth is equivalent to actively entering a track with slow iteration, high costs, and low upper limits.  
+When competitors, by leveraging code large models, complete a foundational qualitative leap and re-enter with powerful general capabilities, the so-called first-mover advantage will vanish, and the latecomer’s advantage becomes inevitable.  
+The competition among large models is ultimately a competition of underlying evolutionary capability. Finding the right soil for iteration and controlling the pace of development is far more important than simply pursuing speed.

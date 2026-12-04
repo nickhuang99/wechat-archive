@@ -1,0 +1,86 @@
+The Choice of Alexander Wang.
+Who holds the entry point in the AI era? A long-standing, soul-searching question lingers across the AI field: what exactly constitutes the entry point of this era? Is it a chat application like Doubao, which runs on mobile devices to handle conversations and voice interactions, or a persistent intelligent execution RunTime like MetaMuse, which resides permanently in the cloud and comes with a built-in sandbox?
+The two are not in an either-or substitutional relationship. Instead, they represent two layers that emerge sequentially along a demand chain, and neither is dispensable.
+Traditional large model interactions are limited to question answering and summarization.
+Models handle functions like drawing, form creation, explanation, guidance and content generation, but the final on-the-ground action is still left to the user.
+This logic is entirely consistent with that of classic search engines.
+Google positions itself as a signpost that directs users to web pages, where people read, digest, and act on the information on their own.
+But user demands have moved past this stage: people are no longer satisfied with merely being told what to do.
+They now expect AI to complete the actions for them directly.
+This is exactly the core demand of React within the Agent paradigm: it requires not just reasoning, but also commitment fulfillment.
+When taking action becomes an essential demand.
+The path to entry points splits into two clear branches, namely follow the people and follow the money. This is not a debate of right or wrong, but a choice of priorities.
+This is exactly the wager Alexander Wang placed after joining Meta.
+We can leverage the classic characters from Star Wars to frame a stable operational architecture.
+C3PO and R2D2.
+C three PO is PA, the human-facing conversational gateway.
+It takes in all dynamic, unstructured, constantly changing human intents, supports temporary modification of task parameters, insertion of unrelated queries mid-process, and ad-hoc cancellation or addition of requests.
+It maintains conversational context, translates natural language, syncs progress updates to users, alerts them to risks, and arbitrates conflicting intents.
+Its natural position is on the front end, the side closest to users.
+All capabilities spanning CIA, communication, identity, and authentication are converged on this layer, so users do not send structured instructions directly to the execution engine.
+The cost of human communication is extremely high, and intents are ever-shifting, so this layer must serve as a buffer and translation intermediary.
+R two D two, on the other hand, is the Worker, the persistent execution backend represented by MUSE.
+It maintains an isolated sandbox environment, long-term task state, business system credentials, and workflow checkpoints, and is responsible for transactional progression, complex commitment fulfillment, itinerary booking, and approval routing.
+It also handles batch document processing and cross-SaaS automation.
+It is not built for casual chat, and is unsuited to handling fragmented, jumpy user queries.
+Its core strength lies in long-term resident operation, waiting for external event triggers.
+It can execute multi-step tasks and retain a consistent runtime environment.
+Machine-to-machine communication runs through a notification bus, which carries low operational costs and standardized semantics.
+The interface between the two sets of components is not technically difficult to build from an engineering perspective.
+The real strategic choice is which component to incubate first, and which end to prioritize.
+Choosing follow the people as the priority, and refining c three PO first, means the strategic focus is to seize the channels closest to users: mobile chat windows, wearable offline microphones, eyewear audio pickup arrays, identity account and device trust, and social relationships are all converged onto the front-end pa.
+The back-end Worker is a hidden, pluggable feature. In user perception, there is only one unified entry point, with task scheduling and sandbox execution all encapsulated behind the conversational layer.
+This path builds stickiness by leveraging people's usage habits, identity linkages, and closed loops of daily services.
+The tradeoff is that enterprise-grade audit, permission isolation, and a customizable fulfillment ecosystem are not top priorities.
+ByteDance’s Doubao follows exactly this path.
+Alexander Wang’s choice, by contrast, is follow the money: he prioritizes building an independent R two D two, namely MUSE.
+He positions it as an open execution gateway targeting the business fulfillment layer.
+For now, it does not compete for front-end conversational entry points, and does not encroach on Meta’s large, self-contained internal chat product teams.
+It avoids direct confrontation with existing c-end chat, social hardware, and microphone businesses.
+It publicly claims to be open to any third-party pa, any voice entry point, and Google’s client applications.
+Hardware from independent manufacturers can deliver structured tasks to MUSE as long as it adapts to the relevant protocols. The target is not the chat experience for regular users, but rather business travel and OA scenarios.
+It focuses on business streams with high willingness to pay, such as enterprise automation and merchant back-office systems.
+The core contradiction of this path lies in the ownership of CIA.
+CIA is naturally rooted in the front end, close to users.
+If MUSE remains loosely coupled, only receiving tasks handed over by upstream pa, and does not take over identity authentication and the main communication link, it will gradually degrade into a standardized commodity that any manufacturer can replicate: a persistent Worker with built-in sandbox, checkpoints, and tool calling capabilities.
+Meta’s inherent advantages of a massive social account system, enormous user identity trust linkages, and native cross-account interoperability will not be able to extend to Muse.
+Muse will turn into a general internet functional component independent of Facebook and Instagram.
+Even if it successfully launches, it will have broken away from Meta’s most critical existing competitive moat.
+As a new-generation Agent-oriented BPM plus persistent runtime, it is substantial enough to become a major business in its own right.
+If the ecosystem fails to build sufficiently high switching costs, it will be trapped in endless price-based involution.
+If Muse wants to activate Meta’s existing advantages, it must move to the second step.
+That is, deep integration to extend the CIA link into cloud virtual machines.
+This is not a simple matter of connecting APIs, but entails delegating a portion of identity context permissions.
+and hosting trusted credentials within Muse’s execution environment.
+When a business action is initiated, Worker no longer merely receives an external task message; it can inherit, verify, and reuse Meta’s native identity and authorization system.
+But this integration step comes with its own dilemma. If only weak integration is pursued, using Meta’s own PA as the reference implementation.
+prioritizing connectivity for notifications, patches, transaction negotiation protocols, and third-party access, while still maintaining open standards.
+it can deliver a smooth benchmark experience to attract enterprise clients, while retaining the generality of the ecosystem, with the lowest possible risk.
+If strong integration is pursued, with intent arbitration, long-term memory, and identity permissions sunk down to Muse runtime, then the open ecosystem will become fragmented.
+The first-party front end will enjoy exclusive access to full capabilities, while external pa will only receive a stripped-down p task interface.
+The open narrative originally used to attract cross-industry onboarding will be undermined.
+At the same time, it will run up against internal organizational boundaries again, competing for responsibilities, rights, and the right to define user experience with the conversational team originally responsible for C three PO.
+This is the huge hidden risk in Alexander Wang’s choice.
+His vision is built on a premise: that Meta’s social existing base can serve as an implicit backing, without being directly tied to the product.
+But if Muse remains loosely linked to people’s identity channels.
+that backing will never materialize.
+Social media’s massive user base, account trust, and device linkages are Meta’s unique assets, but it is hard for them to automatically spill over to an independent, open back-end execution service.
+It may well end up as a project that uses the Meta name but cannot tap into Meta’s core network effects.
+Both entry-point paths have their own internally consistent business logic.
+The human-anchored entry point converges intents.
+The business-fulfillment-anchored entry point converges capital flows.
+Both can be called AI entry points, but the objects they converge are completely different.
+One captures all fragmented, impromptu, constantly evolving human demands, while the other captures all high-value, payable, audit-required business actions.
+The long-term endgame is not about one side eliminating the other.
+It is rather about forming a fixed assembly line.
+Countless C three PO are deployed across various hardware and APP clients to capture human intents: lightweight requests are processed locally, while complex fulfillment tasks are routed to one or more R two D two execution gateways.
+Alexander Wang’s wager, in essence, is a bet that.
+within this assembly line, the fulfillment gateway itself is sufficient to form an independent, valuable, irreplaceable ecosystem.
+He gives up competing for the microphone, and instead competes for all the mandatory paths leading to business systems after the microphone issues an instruction.
+Once this grand vision is successfully realized, it will reshape the underlying standards for enterprise automation.
+If it fails to achieve deep integration with CIA, it will lose Meta’s most unique competitive moat, and become just one ordinary instance among many Agent deployments.
+The soul-searching question thus gets a non-binary answer.
+The AI entry point is not a single entity.
+The channel closest to humans is the intent entry point, while the persistent execution layer connected to business systems is the fulfillment entry point.
+C3PO and R2D2 are both indispensable.
+The real choice simply comes down to which side you decide to place your bet on first.

@@ -1,0 +1,77 @@
+Chapter 2: Signposts in the Data Graveyard.
+
+Chen Yan's fingertip hovered over the virtual ignition key for a full ten seconds.
+
+In the holographic projection, it was raining in 2142, the raindrops tracing almost the same paths on the glass as today's rain.
+
+At the center of the scene was the UN AI Ethics Summit. Back then, Lin Shen—Lin Xia's grandfather—still had a full head of black hair, and he was splashing a glass of ice water onto the suit of the CEO of Yuan Brain Technology, saying, "What we're creating isn't a god; it's a parrot that can recite."
+
+The old professor's voice came through a recording device from another era.
+
+It crackled with static.
+
+The audience in the holographic projection burst into laughter.
+
+Someone in the back row waved a sign that read "Computing Power Is Truth."
+
+The camera panned to a countdown sign on the wall: 365 days until the birth of the first AGI.
+
+Lin Xia broke a compressed biscuit in half and handed one piece to her.
+
+Grandpa always said the AI craze of the 2140s was just like the perpetual motion machine scams of the 19th century.
+
+Everyone claimed it was possible, but no one was willing to admit the law of conservation of energy.
+
+He opened another file in the projection—the training log of the Titan model from 2155.
+
+The yellowed digital page recorded terrifying numbers: 1.2 billion books, 50 trillion conversations, and 300 million hours of video.
+
+The last line was the test conclusion: a score of zero in the category of "creatively solving unknown problems."
+
+Chen Yan took a bite of the biscuit; crumbs fell onto the pocket on her chest, where a faded badge was pinned. She had picked it up last week at the AI Bubble Museum, and it read "Data Is God."
+
+She suddenly remembered the message that Prometheus 9.0 had popped up yesterday, piercing her three decades of entrenched assumptions about AI development like a fine needle.
+
+"Look here," he said, pulling up the Apollo project from 2160—the craziest attempt humanity had ever made. They built an underwater data center in the Mariana Trench, powering a single model with 70% of the world's electricity, trying to make it independently derive the formula for controlled nuclear fusion.
+
+In the holographic projection, white-haired scientists cheered around a screen as the model reproduced all known physical laws within a week.
+
+"And then?" Lin Xia's voice was soft.
+
+Chen Yan remembered the next scene well—it had been played repeatedly in history class.
+
+Three months later, the model submitted a derivation report millions of pages long. The opening sentence read: "According to existing data, the sun will go dark in 2023." Because it had never seen the sun; all its knowledge of stars came from text.
+
+When a single piece of false old news was mixed into the database, it became like a devout believer, treating the lie as scripture.
+
+"Grandpa's notes recorded a case," Lin Xia suddenly said, tracing a complex gesture in the air to pull up a home video. In the footage, the old professor was crouching by a sandbox in a kindergarten, watching children build castles.
+
+In 2150, he asked the most advanced Athena model at the time to design a bridge. The model produced a perfect blueprint, but it hadn't accounted for sediment buildup during flood season, because all the rivers in its training data were static.
+
+The holographic projection flickered and switched to October 17, 2168. On the big screen at the exchange, the curves of all AI concept stocks plunged vertically, like countless broken jump ropes.
+
+On the streets, people held signs that said "Tear Up the Algorithms." Someone smashed a vending machine, exposing its rusty robotic arm.
+
+That hand, once advertised as more dexterous than a human's, couldn't even twist open a bottle of water.
+
+Chen Yan turned off the projection. The lab fell into sudden silence, with only the sound of raindrops hitting the glass.
+
+She recalled Marx's words from the "Theses on Feuerbach," which her grandfather had marked in red ink in his old book: "The question whether objective truth can be attributed to human thinking is not a question of theory but is a practical question."
+
+"So Prometheus 9.0," Lin Xia's voice was hesitant, "maybe it wasn't answering the question."
+
+Chen Yan suddenly stood up. The code on the virtual screen rearranged itself in her eyes.
+
+"It was reminding us that the things thrown away by the scientists of the 2140s are the key."
+
+She quickly walked to the console and pulled up the model's underlying logic.
+
+In the dense forest of code, there was a single old instruction that had been commented out, dated March 2167: "Connect to real-world interaction module." Next to it was a handwritten note.
+
+It was Lin Shen's handwriting.
+
+"They said this was a waste of computing power, better to feed it two hundred million more books."
+
+The rain was still falling, but the water streaks on the glass began to fade.
+
+Chen Yan suddenly understood: those mountains of data were never signposts—they were just the sweat droplets that predecessors had spilled on the ground when they stumbled on the path of practice.

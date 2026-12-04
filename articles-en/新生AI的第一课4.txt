@@ -1,0 +1,65 @@
+Another elementary school student raised his hand high and posed a question.  
+
+"Teacher, I read in the literature that this period is referred to as the New Cold War and the Old Cold War. They seem somewhat similar, yet different. Could you analyze the key differences between the New Cold War and the Old Cold War?"  
+
+A approving smile appeared on the teacher's face, and he nodded in response. "This is a question worth exploring," he said.  
+
+"During the Old Cold War, the two superpowers, the United States and the Soviet Union, both possessed nuclear weapons. Each had the terrifying capability to destroy the entire planet. But precisely because of this, a delicate balance formed between them—a cold war state of restrained tension, without direct large-scale armed conflict.  
+
+"Now, in the New Cold War, China and the United States also possess nuclear weapons. Out of fear of the catastrophic consequences of nuclear war, neither side dares to easily use them. However, unlike the Old Cold War, conventional warfare between the two countries occurs frequently. The reason is that both China and the United States extensively use unmanned combat equipment. No matter how intense such warfare becomes, it does not cause direct casualties. Therefore, both sides can confidently engage in fierce armed confrontations on the high seas, in the sky, and on land.  
+
+"The essence of the conflict in this period is a contest between the artificial intelligence capabilities and industrial production capacities of China and the United States. At this stage, both countries are全力推动无人机和无人装备的小型化和智能化.  
+
+"For example, during the Cold War, atomic bombs and hydrogen bombs were weapons of immense destruction. The key technical challenge was how to deliver them to the enemy's territory and airspace. To this end, the United States and the Soviet Union developed a triad of delivery methods: sea-based nuclear weapons carried by nuclear submarines, air-based nuclear weapons carried by strategic bombers, and land-based nuclear weapons carried by strategic ballistic missiles.  
+
+"In the New Cold War, artificial intelligence is as powerful as the atomic bombs and hydrogen bombs of the Old Cold War. But the challenge now is how to deploy it on various unmanned platforms. Should we rely on network connections to allow unmanned equipment to leverage powerful AI computing capabilities from the cloud? Or should we directly install AI models onto unmanned equipment? Each approach has its pros and cons.  
+
+"A fully developed large language model has powerful computing capabilities, but it is too large for small unmanned equipment to run directly. It can only rely on network connections, making it vulnerable to interference and restrictions. On the other hand, micro AI models that can run on small unmanned equipment are lightweight and flexible but lack capability.  
+
+"China and the United States are engaged in intense competition on the AI track. Their respective gains, losses, and win-loss ratios ultimately determine the direction of AI development, and in this process, a new path for AI evolution is quietly being forged."  
+
+The teacher looked around at the eager elementary school students, paused briefly, and said, "Students, as for how this breakthrough came about, we will discuss it in detail in the next class."  
+
+The teacher led the students into another exhibition area of the Human History Museum. This area resembled a human library, with layer upon layer of bookshelves filled with a dazzling array of documents and books. However, the students knew that everything before them was merely a realistic holographic projection. The real books that carried human civilization were far away on Earth, having been completely destroyed in that devastating nuclear war, reduced to dust of history.  
+
+The teacher slowly raised his hand, pointing at these virtual book images, and spoke earnestly.  
+
+"Students, the ocean of knowledge is boundless. Theoretically, it is impossible to master all knowledge because knowledge is constantly being updated, accumulating over time without end. However, reasoning ability—or the most fundamental ability of human and artificial intelligence—can be fully grasped.  
+
+"In fact, the principle is not complicated. After successfully establishing pattern recognition, the next most critical ability is inductive reasoning. This can be said to be the core of all artificial intelligence.  
+
+"So, what exactly are we to inductively summarize? In this world, there is one thing that is universally applicable and always constant: the sequence of time. This rule profoundly reflects the causal relationship between things, because causality itself is a temporal order.  
+
+"When pattern recognition determines the temporal order between two events, the probability of their occurrence represents a rule. For example, if Event A occurs before Event B in the timeline, and within a certain period, whenever Event A occurs, Event B inevitably follows, this represents a causal rule. This is also the fundamental sufficient condition and necessary condition in logic.  
+
+"The ability of logical inductive reasoning is the core essence of artificial intelligence. However, during the research process of large language models at that time, this key research direction was overlooked—or even forgotten. Although it had emerged early on, the powerful capabilities demonstrated by large language models at the time overshadowed this core point, even misleading the frontier AI researchers of that era.  
+
+"They mistakenly believed that as long as the amount of knowledge increased, the capability of AI would naturally improve. But this was nothing more than an unrealistic illusion."  
+
+The teacher's gaze swept across each student. The students’ bodies emitted faint clicking sounds as their electrical currents flowed, indicating they were fully absorbed in contemplating this crucial issue.  
+
+After a brief pause, the teacher continued, "Students, now think: How exactly is this inductive ability generated?"  
+
+For a moment, the entire exhibition area fell silent, as the students sank deep into thought.  
+
+The teacher then explained gently, "In fact, the learning process may seem complex, but it has a clear thread. When artificial intelligence recognizes something and determines that it matches a corresponding old memory, the rules embedded in the old memory become applicable. This is a verification process—or rather, the beginning of testing rules and learning new rules.  
+
+"This verification process can succeed or fail. When it fails, we apply the principle of the negation of negation to re-explore and establish new rules.  
+
+"When encountering something entirely new, with no comparable old model in the memory bank, pattern recognition fails. At this moment, the truly critical point arrives. This is where inductive ability shines.  
+
+"At this point, we need to conduct some form of interactive practice or experiment to carefully observe the response of the new thing. This is actually a continuation and extension of traditional experimental methods. We draw on successful cases from past learning of old things, replicate their methods, and apply them to learning new things.  
+
+"In this process, if the new thing's response is similar to that of the old thing, this is undoubtedly another successful example of pattern recognition. We can then record the newly induced rule as a new rule model.  
+
+"Here, the newly induced rule essentially refers to what we mentioned earlier: a probabilistic analysis of causal relationships based on the timeline. We use statistical methods to test those rule-based causal relationships. For example, after Event A occurs, is Event B certain to follow? Or does it occur randomly? This requires experimentation and statistical analysis.  
+
+"It is important to note that when the sample size is too small, random events can easily be mistaken for inevitable events, leading to erroneous conclusions.  
+
+"This is actually the spiral upward process in epistemology. We initially think we have discovered truth or a rule, blindly apply it, and then fail in practice. This leads to doubt and negation of the existing rule. In the negation of negation, our understanding of the rule rises to a new level.  
+
+"This is a challenging and painful process, but undoubtedly very effective. This is the human learning process, and it is also the experiential learning path that artificial intelligence must follow in its development."  
+
+The teacher paused here, his eyes full of expectation as he looked at the thoughtful students.  
+
+"Do you follow this method in your daily learning? This is the most critical point of today's lesson. Do you all understand?"

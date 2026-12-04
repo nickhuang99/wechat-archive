@@ -1,0 +1,90 @@
+Digital apprentice Anderson's fingertip hovered over the Enter key, hesitating to press it.  
+In the system tray at the bottom right of the screen lingered an inconspicuous background process, its icon a faint gray.  
+Always active, named Walktrace. When he signed the electronic contract upon joining, HR briefly mentioned it, calling it an enterprise efficiency enhancement tool.  
+But after actually using it, Anderson realized this thing ran 24/7 without rest, like an invisible gaze, fixed on every one of his operations.  
+Git commit logs, code patches.  
+Popup dwell time, VPN online duration, even the gaps when he switched documents or paused to think—every action was fully logged and archived.  
+Last week, he specifically went to HR to complain,  
+questioning whether boundless data collection amounted to surveillance.  
+HR simply pulled up the additional clauses in the onboarding agreement, pointed a finger at a dense line of small print, and spoke in a tone flat and almost icy.  
+"Mr. Anderson, this is a unified capacity assessment system. The criteria for elimination aren't just delivery volume, but also workflow, reuse value. Equipment and the intranet are all company assets."  
+"Collecting work data is a compliant process. There's no room for argument."  
+From that day on, whenever Anderson typed code, he subconsciously glanced out of the corner of his eye at that gray icon in the tray,  
+as if an intangible apprentice was quietly squatting deep inside the laptop, copying down every task he handled without missing a word.  
+The cold air from the office central air conditioning swept across the back of his neck.  
+Anderson stared blankly at the screen, his thoughts uncontrollably drifting back 20 years.  
+That was the era when the wave of globalization surged most fiercely. He worked as a backend engineer at another established tech giant.  
+At the time, the company's publicly promoted blueprint was described as perfectly ideal.  
+They would never bluntly say they wanted to disband the local team and move operations overseas; instead, they used time zone advantages to craft a narrative that sounded reasonable to everyone.  
+The Earth's rotation created perfect staggered time zones—  
+when Silicon Valley fell into night, India just entered its working day. The two teams could seamlessly hand off tasks, achieving 24-hour continuous R&D operations, letting people rest while the business kept running,  
+dramatically shortening project development cycles.  
+Back then, project iteration pressure was immense. Local hiring costs were too high, and even short-term expansion couldn't quickly fill gaps with experienced developers.  
+Setting up overseas collaborative teams seemed like a win-win strategy.  
+The company brought in large numbers of Indian technical personnel to work in Silicon Valley offices, assigning them one-on-one to local veteran employees, officially calling it a mentorship program—cross-regional technical co-building.  
+The goal was simple: to fully transfer the complete business processes, project logic, and debugging experience to overseas colleagues, ensuring they could independently handle all development and maintenance during the night shift handover.  
+The young Anderson back then was open and trusting, fully believing in this narrative of global collaboration.  
+The Indian apprentice assigned to him, Raj, carried a company-issued laptop.  
+He sat next to Anderson's desk every day, sticking close.  
+When Anderson wrote a piece of code, Raj immediately took screenshots.  
+When Anderson sorted out business logic, Raj pulled out his notebook and copied it item by item.  
+Even for the tedious process of repeatedly debugging bugs, Raj would persistently ask about the underlying logic, down to the reason for each parameter setting.  
+Anderson gave his all, holding nothing back, thinking cross-timezone collaboration was a long-term arrangement—if he treated his partner well, the night shift's R&D progress wouldn't fall behind.  
+For a full half year, he hand-held Raj through the entire workflow.  
+After that, Raj returned to the local office in India, and the two teams continued to sync and align back and forth.  
+Another year or so passed, and the entire business chain had long run smoothly.  
+Initially, the operation was indeed as smooth as the company advertised.  
+The Silicon Valley team completed requirement development during the day, organized documentation before leaving, and handed over the code package overseas.  
+The Indian team continued iterations and fixed defects during their day.  
+When the Silicon Valley employees came to work the next day, they received the overnight output.  
+Two sets of manpower staggered their work, with no duplication of labor, and the project progress visibly accelerated.  
+Everyone assumed this was just a supplementary collaboration model—the local team was solidly rooted and wouldn't be easily changed.  
+But the cost calculations hidden behind the perfect timezone synergy would eventually surface when the business cycle slowed.  
+Product iteration entered a stable maintenance phase, new requirements shrank significantly, compounded by a contracting industry market.  
+Headquarters issued hard cost-reduction targets, and the human cost balance immediately tilted.  
+Salaries for Silicon Valley engineers were five to six times those of similar positions in India. On one side were high local labor costs;  
+on the other, an overseas team that had been refined over nearly two years and could fully independently handle all work. Capital's choice was clear.  
+The change came without warning. One Monday morning, Anderson swiped his badge to enter the campus as usual.  
+The access control repeatedly showed permission failure. He stood at the turnstile, baffled, and soon received an urgent all-hands meeting notice.  
+The entire development group, dozens of people, along with their immediate manager, were all gathered in the big conference room.  
+HR executives walked in expressionless, and with a single paper notice, it was done: the entire group was laid off, effective immediately! All workstation permissions and intranet accounts were revoked. No one had failed performance metrics.  
+Everyone had completed their cross-regional handover tasks on time.  
+After the meeting, colleagues gathered in the downstairs café, murmuring, and the truth slowly emerged.  
+The Indian technicians who had returned in batches over the years were already well-integrated and mature.  
+The offshore office could independently shoulder all business.  
+The company directly dissolved the entire local development team. The beautiful blueprint of 24-hour non-stop R&D was just a packaging to make local employees let their guard down and teach everything.  
+The apprentice who once sat nearby, humbly seeking knowledge, ultimately became the blade that replaced them.  
+Twenty years later, the same script played out again.  
+Only the form had completely changed.  
+The flesh-and-blood Raj who once sat next to him had now turned into WalkTrace, a digital intelligence running as a background process,  
+hiding in the bottom layer of the laptop's operating system, silently observing, recording, and replicating all his work patterns.  
+No dedicated workstation needed, no lunch breaks or commuting needed, no salary to pay, absorbing day after day his accumulated business experience.  
+Anderson opened the background process manager,  
+saw Worktrace steadily occupying a small amount of memory, running quietly.  
+Twenty years ago, it was a real human apprentice. After nearly two years of cross-regional alignment, when the market turned down, he replaced the local team.  
+Now it's a digital apprentice lurking in the device, learning day and night, building its own unique work model.  
+When enough data is accumulated and the model can stably replicate the entire standardized workflow,  
+his termination notice would only come even more silently, without even needing years of transition buffer.  
+A new push notification popped up in the desktop email. The sender was the company CEO, Nadella.  
+A public letter to all employees, full of polished, gentle language, urging everyone to actively embrace AI tools, step beyond the role of a mere AI operator,  
+encouraging them to expand work boundaries, increase individual productivity, and leverage multiple agents for超额 output.  
+Warning the industry not to blindly offshore, but to keep data, experience, and talent local,  
+relying on technological upgrades to achieve cost reduction and efficiency gains.  
+Anderson read each word, feeling every line was a chilling death warrant.  
+Twenty years ago, capital used cross-timezone efficient collaboration as a pretext,  
+cultivating overseas real people teams.  
+When the two sides were well-integrated and the market entered a downturn, they fired the high-salaried local engineers.  
+Now, they voluntarily abandon the path of large-scale offshoring, instead using digital apprentices hidden in computers to replicate, using 24/7 background data collection to create invisible survival pressure, while verbally calling on employees to voluntarily improve efficiency—  
+"no need for the whip when the horse runs of its own accord." The underlying calculation has never changed.  
+He is just a beast of burden to be squeezed in the capital system. In the past, he believed in the beautiful narrative of global collaboration,  
+hand-taught overseas workers, and was eventually replaced in the wave of cost reduction.  
+Now, day after day, he works, free of charge feeding training material to the AI agent that will replace him.  
+He looked at the gray Worktrace icon in the bottom right corner of the screen. The process still ran steadily, silently recording every second of his operation as he read the email, paused, and pondered.  
+Anderson took a deep breath and put his hands back on the keyboard.  
+He knew that every keystroke, every logical thought, was perfecting the digital clone that would eventually replace him.  
+There was no overseas apprentice waiting outside the door to take over, but a single laptop contained an entire silent outsourcing team.  
+Outside the window, the endless office buildings of Silicon Valley were brightly lit.  
+In countless office devices, countless Worktrace processes ran simultaneously. Countless engineers were personally cultivating the digital successors who would replace them.  
+The CEO's hollow initiative email still sat at the top of the inbox.  
+Gentle words wrapped unchanging cruel rules.  
+No need to go overseas to find cheap labor—your computer already hides the apprentice that will replace you.

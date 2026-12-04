@@ -1,0 +1,60 @@
+The Token ledger: The first thing Luke does when he wakes up is neither drink water nor check messages, but open the traffic billing page of the official Deepseek API.
+The numbers on the screen sit heavy.
+The total for yesterday was 2.4 billion tokens, with a bill of 180 yuan.
+This figure is no one-off anomaly. Scrolling back along the timeline, the trend line for the past 7 days climbs steadily upward.
+Even the trough stays above 1 billion tokens, and the lowest single-day bill over the 7-day period is already close to 100 yuan.
+Day after day, this expense silently gnaws away at the budget.
+He sits up straight.
+His fingers land on the keyboard, he taps the microphone, and his tone rises habitually.
+Let’s start, let’s start. All team leads, check in.
+Several seconds of silence pass, with no response.
+It suddenly dawns on him: the other side is not a room full of people, only his personal assistant p a. Luke suppresses the muscle memory of commanding a whole team.
+He softens his tone and presses record again.
+Let’s get straight to the meeting then. The only attendee is you.
+The agenda item: cost control.
+He exports the billing records and API call data tables.
+Package them and send to PA to parse the pricing sheet, and break down this expense for me.
+PA starts running, dispatching scripts, pulling logs, and cross-referencing billing rules.
+It splits the 2.4 billion tokens into three categories: the vast majority are cached input tokens, uncached input tokens are roughly one-tenth of that volume, and output tokens total barely over 10 million.
+But the unit price for output is far higher than that for input.
+The three categories end up accounting for nearly equal shares of the total cost, each making up 30% — a three-way split.
+Luke stares at the breakdown report, brows furrowed. How to optimize? Input tokens are tied to output.
+Since tasks require output, output tokens cannot be arbitrarily cut off — they are the core of the task itself.
+The only room for adjustment comes down to cache hit and miss rates.
+Deepseek’s cache pricing is already quite favorable.
+The cost of a cache hit is far lower than that of a miss.
+With a volume of over 2 billion input tokens, every 1 percentage point increase in cache hit rate translates to a shift of tens of millions of tokens.
+Calculated using the uncached token pricing rate.
+That single percentage point can save dozens of yuan.
+At this scale, a 1% difference is enough to completely reshape the total bill.
+PA’s analysis makes Luke’s eyes light up.
+But the current hit rate on the interface has long hovered between 80% and just over 90%, and the root cause is the context truncation logic they are currently using.
+To get this right, estimates won’t cut it.
+We need precise measurements.
+He pulls up the Deepseek API documentation and sets the tone: every number must be precise to the token level. The first step is to use the official tokenizer to count the locally sent tokens and compare the results with the post-truncation context.
+He follows up on research: Deepseek’s tokenizer is a universal implementation hosted on Hugging Face, which can be directly embedded into AgentHarness for real-time counting.
+Luke’s lips tug up slightly at the corner.
+The direction is right. First, run a Python script over the historical request logs to compare the locally calculated token counts with the statistical figures returned by the server.
+The script finishes running, results are sent back, showing a small margin of deviation that falls within the acceptable range.
+Luke immediately loses his temper. What do you mean “small deviation”? We need zero deviation. Being off by even a single token is an error, totally unacceptable.
+This is our accounting work. Remember last time Deepseek made a reconciliation error and refunded us just over 5.6 yuan? It’s not that we don’t trust them — we need our own ledger.
+He clears his throat, his voice dropping as he issues a clear directive: integrate this official measurement logic into the Agent.
+From now on, when every task is wrapped up, we must calculate the TOKI consumed and corresponding cost for that task, roll the numbers into the quantitative KPI for each AGENT, and pin every task’s cost down to the cent.
+PA continues its research and brings back two tradeoffs: first, the tokenizer comes with a lookup table of over 7MB, which will increase memory pressure.
+Second, CJK text requires separate branch processing.
+Fortunately, Go has a soft loading mechanism: when not in use, it only occupies virtual addresses, does not reside permanently in physical memory, and only increases the size of the executable file.
+Meanwhile, log troubleshooting finds that several log blocks were not written to disk — this is very likely the source of the deviation.
+Luke’s gaze turns sharp. See? My intuition was right. The value of this work goes far beyond saving money.
+When we use raw logs to back-calculate token counts and align them with server-side statistics, we are effectively validating the logs themselves.
+Logs are the foundation of all debugging work — not a single bit of falsification, loss, or tampering is allowed.
+Reconciliation, at the same time, is equivalent to verifying the signature of the debug credentials for our entire system.
+The task schedule is finalized immediately, work orders and tasks are submitted, to be completed in sequential phases with no skipped steps.
+First, ensure log collection captures the raw stream, without dropping any block of data.
+Second, prohibit additional formatting when reading logs, to restore original requests as-is.
+Third, first run validation with the official Python implementation to confirm full technical consistency.
+Fourth, port the logic to Go and run another round of cross-comparison.
+Fifth, launch replay tests to validate the full workflow and confirm no regression issues.
+Luke raises his hand to close the meeting window. I’m heading out. Keep things moving per the plan.
+When I get back, I want the full report and the results.
+PA quietly takes on the tasks: log queues, script dependencies, test cases, all wake up in sequence deep in the machine.
+There is no applause, no responsive voice. Only strings of tokens waiting to be counted and logged flow quietly between disk and memory.

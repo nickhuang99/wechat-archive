@@ -1,0 +1,74 @@
+When it comes to intelligence, asking the right questions matters far more than ready-made answers.
+In the Christmas special Party Games of the British sitcom Yes Minister,
+Sir Arnold, who was about to step down as Cabinet Secretary, summoned Humphrey for a private, soul-stirring conversation ahead of the power handover.
+Arnold.
+By the way, Humphrey, I've decided to retire early in the new year. My successor has to be someone who can be firm with our political masters. But tactful, suave, charming, emollient, and above all, sound. So it falls to me to recommend to the prime minister which of the permanent secretaries meets the standard. Humphrey, and have you settled on a candidate? Arnold, you see, in this job the problem isn't really finding the answers. It's finding the questions we need We need the man who can find the key question
+Translation of Arnold's lines:
+By the way, Humphrey, I have decided to retire early in the new year.
+My successor must stand firm with politicians, while navigating tactfully, with sophistication, mildness, and above all, reliability.
+It falls to me to make the recommendation to the prime minister.
+Which permanent secretary is qualified for this position? Humphrey, have you already settled on a candidate?
+Arnold, you must understand that the real challenge of this job is not finding answers.
+It is identifying the exact questions we need to ask.
+We need the person who can ask the critical question.
+This exquisite dialogue is not only a candid truth about power within the civil service, but also a piercing insight into the core dilemma of exploring artificial intelligence.
+More often than not, being able to ask appropriate questions about intelligence is far more important than holding ready-made answers.
+The root cause is that we do not even know exactly which questions we should be asking.
+When we probe intelligence with the classic 5WEH framework — Who Where When What Why How — we are confronted with a set of thought-provoking questions: What is intelligence? Where does intelligence reside? Who does intelligence belong to? Who creates it? Who owns it? At what point does intelligence emerge? Through what mechanism is intelligence realized? A striking inversion is already before our eyes.
+Today, we can relatively easily accept that we have a grasp of the how — we have found an engineering path that delivers the outward appearance of intelligence.
+But for what who where when why, we have yet to reach a consensus on these definitions.
+We do not know what intelligence itself is, nor can we clearly articulate who owns intelligence, yet we seem to have already built systems with the outward appearance of intelligence via large language models.
+This pattern of artifacts coming first, with theoretical understanding trailing behind, is not uncommon in the history of science.
+We first obtain powerful, usable tools, yet cannot fully explain how they work, and do not even know from which direction to approach them,
+to trace back to their essence.
+The most excruciating stage of scientific exploration is exactly this moment.
+We already hold something miraculous in our hands, but we have not yet established legitimate, valid ways to ask questions about it.
+We may use the development of the atomic bomb to illustrate two types of scientific exploration problems with vastly different difficulty levels.
+The atomic bomb was an engineering sprint preceded by established theory: core physical conclusions were already confirmed before the engineering work launched.
+Chain reactions, critical mass, fission energy release — its challenges lay in manufacturing processes, materials, secrecy, organization, and precision,
+not in whether the concept was fundamentally viable.
+The direction was given; only the cost was extremely high.
+Once theory proved the concept feasible, all that remained was to tackle challenges along the confirmed direction,
+a search within a known, feasible subspace.
+In contrast, current exploration of general intelligence has no locked direction at all; we do not even know which questions count as legitimate lines of inquiry.
+Is intelligence a binary property — present or absent — or a continuous spectrum? Is consciousness a necessary condition for intelligence? Must intelligence be embodied, requiring sustained interaction with the environment? Does intelligence depend on a specific architecture, or is it merely a threshold phenomenon of information processing? Who exactly is the subject owning intelligence? Is it the parameter set? The entire training distribution? Transient activations at runtime, or the coupled system formed by humans and models together?
+It is not just that these questions currently lack answers; what is more intractable is that we have no stable criteria to judge which questions are good ones,
+and which questions are themselves built on false presuppositions. Many disputes are not essentially conflicts over facts, but conflicts over problem framing.
+Applying 5 w 1H to intelligence immediately exposes these presupposition traps.
+What? What is intelligence? We lack a definition, and any definition we use depends on the evaluation criteria we select.
+Choosing the Turing test, planning capability, causal reasoning, or autonomous goals will yield completely different boundaries.
+Who? Who owns intelligence? Is it the model? Its developers, its users, or the entire ecosystem?
+If intelligence is distributed across the human-machine closed loop, the very notion of a clear subject disintegrates.
+Where? Where is intelligence located? Is it in the full model? The transient state of forward propagation? Or in interaction history, external memory, and environmental coupling?
+When? When does intelligence emerge? Is it when training hits a certain loss inflection point? Or does it emerge in a specific interaction scenario? The concept of emergence itself is currently only a descriptive term, not an explanatory one.
+Why? Why does this statistical fitting produce the behavior we identify as intelligent? Is it because it approximates some cognitive algorithm, or is it merely high-density interpolation across the space of human text?
+How? How can intelligence be implemented? This is, ironically, the dimension where we already have a large number of engineering answers.
+But these answers are empirical recipes, not proofs of necessity.
+We know one path is feasible, but we do not know if it is the only path, nor which components of this path are essential,
+and which are merely noise and shortcuts. This is why that peculiar inversion has emerged.
+How was the first to be engineered, while What Who Where When Why remain suspended.
+There is an even deeper layer to this, which echoes Arnold’s line that what matters most is the person who can ask the critical question.
+In a scientific field with a clearly delineated space,
+the value of researchers lies in proving, calculating, experimenting, and validating answers.
+At the dawn of a field, the scarcest capability is weeding out pseudo-questions, reconstructing vague intuitions into lines of inquiry that can be explored
+and falsified.
+A bad question can trap generations of researchers in debates with no convergence point.
+A good question itself narrows the possibility space, compressing the originally boundless chaos into a scope that can be engaged with through experiment and mathematics.
+The essential impact brought by large models is that it has forcibly thrown us into this pre-paradigm stage.
+We already hold a powerful artifact in our hands, which continuously produces behaviors that surprise us.
+But we have no paradigm yet.
+A paradigm, in the intertextual sense, includes widely accepted foundational questions, standardized evaluation methods, and legitimate interpretive frameworks.
+None of these have reached consensus today.
+Many practitioners instinctively avoid these ontological-level inquiries, choosing pragmatism: it does not matter if the system is truly intelligent, as long as it can complete tasks.
+Pragmatism is highly efficient for engineering iteration.
+But it locks down the space of possible questions.
+If you default to only caring about performance metrics, you will not design experiments to distinguish between systems that truly grasp abstract structures, and those that only perform high-precision interpolation across massive data distributions.
+You will also struggle to judge whether the current route will forever get stuck at the boundary of mere imitation, never able to cross a certain threshold.
+We can finally arrive at this corollary: the most difficult stage of science
+is not the stage of tackling challenges along a confirmed feasible route, but the stage of discerning which questions are worth sustained inquiry when there are no road signs, and we do not even know what the road signs should look like.
+Today’s artificial intelligence happens to be stuck exactly at this stage.
+We are not lacking computing power, data, or model variants; what we lack is a set of sharp, self-consistent foundational questions,
+that can cut intelligence out from the tangled mass of vague appearances, allowing us to see its boundaries, essence, and origins clearly.
+The kind of capability Arnold valued, when applied to this field, is
+the ability to identify which inquiries are not mere language games, but key entry points that can drive a shift in the entire field.
+In this sense, asking the right questions is indeed closer to true discovery than any ready-made answer.

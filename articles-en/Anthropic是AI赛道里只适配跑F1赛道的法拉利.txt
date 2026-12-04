@@ -1,0 +1,86 @@
+In the Anthropic AI track, it's like a Ferrari designed exclusively for F1 circuits.  
+A former colleague is a member of the Ferrari owners' club. During a casual chat, I couldn't hide my envy and asked him about the driving experience of a sports car.  
+Instead, he half-humble-bragged about the cost of ownership.  
+This track-oriented Ferrari comes with factory racing tires that offer incredible grip but are extremely不耐磨. After just over 40 miles, the wear reaches the point of replacement.  
+Each round trip to downtown San Francisco requires a full set of new tires.  
+A single set of racing tires can cost thousands of dollars, making daily commuting costs unbearable.  
+I was puzzled at the time: why would anyone buy a car that is completely impractical for daily use, with high entry barriers and maintenance costs? He joked that by leveraging club membership, he could even sell the car at a premium, offsetting depreciation, treating it as a hobby.  
+This casual conversation has repeatedly come to mind when I look at Anthropic’s current product roadmap—the logic is highly similar.  
+Claude’s entire programming system is like an F1 race car built specifically for the AI track.  
+It delivers极致 performance but serves a very narrow audience, with high usage costs.  
+It’s hard to scale to the masses.  
+Behind the sky-high pricing, it’s not that the model’s capability crushes competitors, but rather the hard cost of exclusive computing power.  
+Common AI subscription services on the market generally cost between $15 and $20 per month.  
+Anthropic’s premium tier, targeting heavy programming users, ranges from $200 to $1,500.  
+Outsiders might easily assume that a 10x price means 10x profit.  
+In reality, that’s not the case. The high fees mostly cover the hardware amortization of exclusive servers—the apparent profitability is just an illusion.  
+OpenAI and Google Gemini both adopt multi-tenant shared computing architectures with stateless server designs, allowing massive numbers of users to share GPU resources and utilize idle capacity.  
+After a certain idle period, the KV cache is cleared to improve hardware utilization and lower unit costs.  
+This approach is perfectly suited for general scenarios, where most users just chat or ask simple questions.  
+For simple text generation, single requests have short contexts and don’t require sustained exclusive computing resources.  
+But Cloud Code operates on a completely different logic. Its entire tool-use SDK is built on the core premise of exclusive computing resources throughout the session.  
+A complete code refactoring or bug-fixing process automatically triggers dozens of atomic operations: `ls` to list directories,  
+`cat` to read source files, local file edits, log searches, etc.  
+Each step needs to reuse the KV cache from previous operations, without re-uploading all historical context.  
+If the shared multi-tenant model were adopted, the cache would be frequently destroyed, nullifying the advantage of step-by-step file reading.  
+This is like F1 racing tires: they perform perfectly on the track, but on city asphalt they wear out quickly.  
+This exclusive computing architecture significantly improves accuracy in programming scenarios, but if used for simple queries like "What is the capital of France?"  
+Expensive dedicated server resources would be occupied long-term by low-value requests, causing continuous losses for the vendor.  
+Major tech companies are not incapable of replicating this technology; they foresee that this route has low technical barriers but extremely high commercial risk.  
+It can only serve a very small number of heavy developers at the top of the pyramid.  
+
+Second, Tools step-by-step reading aligns with the underlying logic of programming but is a niche vertical optimization.  
+Any developer with debugging experience knows a basic principle: programming without first-hand empirical material is worthless.  
+In the past, when handling faults, if a client only described the problem verbally without providing logs or screenshots,  
+I would directly refuse to debug.  
+Relying solely on someone else’s description to find code bugs is like blind guessing—information gaps, description biases, and subjective omissions all lead to massive wasted effort.  
+Only by personally reading the complete code, runtime logs, and configuration files can you precisely locate the problem.  
+This is the core logic behind Cloud Code’s tool-use design: it doesn’t rely on users batch-uploading files.  
+Instead, the model autonomously reads as needed, filters project content, and breaks down large development tasks into countless micro-operations with short contexts.  
+First, it avoids user input defects. When batch-uploading an entire project, users often include a lot of irrelevant code, redundant configurations, and large text that crowds the context window, or they omit key files or paste incorrect code,  
+misleading the model’s judgment.  
+Second, it mitigates the native shortcomings of large models. Transformer model accuracy drops exponentially as context length increases. Ultra-long text combination spaces are huge,  
+and training data cannot fully cover them, leading to code hallucinations.  
+By reading single files or partial code step by step, each inference retains only a minimal range of effective information, significantly reducing error probability.  
+Third, it includes targeted model-layer optimizations. Anthropic uses a block sparse attention mechanism that distinguishes between user natural language and structured text returned by tools like `ls` and `cat`.  
+The two types of information compute attention independently, so machine-generated output doesn’t interfere with code logic reasoning. This is a lightweight optimization fine-tuned for programming scenarios, not a groundbreaking theoretical breakthrough.  
+It originates from the same core team as OpenAI, but with far fewer human resources, computing power, and trial-and-error resources. The general foundational model does not have an order-of-magnitude performance advantage.  
+The real difference between the two is not in the model base, but in product strategy trade-offs.  
+OpenAI needs to serve hundreds of millions of ordinary users, so its architecture cannot sacrifice general compatibility.  
+Anthropic actively shrinks its track, going all-in on professional programming agents, willing to bear the high cost of exclusive computing power in exchange for precision in vertical scenarios.  
+
+Third, the inherent shortcomings of competitors’ architectures highlight the trade-offs of the dedicated programming architecture.  
+First, Gemini and OpenAI use standard HTTP request-response models—stateless interfaces. Each single Q&A must package the full history of the conversation.  
+All uploaded code files are sent to the server; there is no ability to autonomously read local files step by step.  
+Users can only upload the entire project at once, leading either to information gaps causing hallucinations, or redundant text filling the context window, with the model distracted by irrelevant code, resulting in inefficient debugging.  
+Second, the native Copilot plugin in VS Code.  
+Relying on the IDE, it can directly read local files and directories, which seems like a natural advantage, but actually the two systems conflict.  
+On one hand, the memory and computing power allocated to the editor plugin are limited, file access permissions are strictly restricted, and large multi-file refactoring tasks easily cause process freezes.  
+On the other hand, features like code highlighting, real-time keyboard completion, and function index search—designed for human developers—  
+are completely useless for AI reasoning, only generating large amounts of redundant text that consume context.  
+Microsoft has also recognized this architectural flaw and recently launched a standalone lightweight Copilot CLI.  
+It breaks free from IDE plugin resource constraints and draws on the idea of step-by-step tool use, but still retains a shared computing architecture, resolutely avoiding Anthropic’s exclusive server approach,  
+balancing cost and user experience.  
+
+Fourth, the commercial shortcomings of the F1 route: the market ceiling is extremely low, and scaling is out of the question.  
+Individual developers and enterprise tech teams who can afford hundreds to thousands of dollars per month for AI programming services  
+account for less than 5% of all developers worldwide—an extremely narrow audience.  
+It’s like a car manufacturer that only makes track sports cars, abandoning the massive commuter market.  
+Serving only a few high-end enthusiasts inherently caps growth.  
+Even though Anthropic’s current per-customer revenue is very high, and its reported annual recurring revenue looks impressive—the seemingly 10x pricing corresponds to 10x the per-user computing cost amortization.  
+The premium tier barely covers hardware expenses; there is no imagined high net profit.  
+Also, pre-IPO data may be polished.  
+For example, only counting revenue from paying heavy users, excluding low-consumption light users, and not including fixed assets, long-term computing power, or hardware amortization in short-term loss calculations.  
+Most other vendors choose to wait and see, modifying tool-use logic in a compromise, but avoiding the long-term exclusive computing route.  
+Essentially, they have all made the same business judgment: the technology implementation has no barrier,  
+but it cannot support large-scale commercialization—it’s a niche vertical track where risks far outweigh rewards.  
+
+In my daily work, I use a Claude Code client that follows the Anthropic interaction protocol.  
+The backend connects to Doubao Code model to complete script writing, server system configuration, and other lightweight development tasks. It fully replicates the step-by-step tool-use workflow while avoiding the sky-high cost of overseas exclusive computing.  
+It perfectly matches my personal needs.  
+My current user experience fully satisfies my requirements.  
+This practice has also made clear to me the core truth:  
+Claude’s strength is not a genius breakthrough in the underlying model,  
+but the result of vertical,极致 optimization at any cost.  
+It’s like an F1 race car for the track—precise, powerful, but inherently unsuitable for everyday mass use.  
+For general large model vendors, choosing the affordable shared-computing “family car” route is the solution that fits most users and has long-term scaling potential.

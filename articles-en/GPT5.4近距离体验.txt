@@ -1,0 +1,76 @@
+GPT 5.4, the underlying model of Copilot, hands-on experience up close.  
+It feels like a truly seasoned veteran programmer.  
+This is my reflection from personally testing the large model behind VS Code, GPT 5.4, over the past few days.  
+
+1. It has a roadmap, a todo list, and steps for everything—extremely systematic.  
+   This is the most obvious trait of GPT 5.4.  
+   It doesn't write as it thinks; it thinks like an engineer.  
+   When given a task, it first produces a todo list. For complex tasks, it provides a roadmap and executes step by step according to the plan, without skipping steps.  
+   It never misses logic or makes arbitrary changes.  
+   It's like a veteran who has been doing engineering for over a decade: first plan, then act; first clarify, then code.  
+
+2. As soon as the architecture changes, it immediately writes documentation: Readme, Markdown.  
+   As long as there are architecture changes, configuration modifications, process upgrades, or multi-module interactions, it automatically writes docs.  
+   Why was it changed? What was changed? How to use it? Notes for attention? This is a habit of top-tier programmers: code may be forgotten, but documentation lasts forever.  
+
+3. The chain of thought (CoT) is extremely stable.  
+   It always takes the path of minimal modification and lowest risk.  
+   It is never reckless, never randomly changes code.  
+   Its thinking logic is always: first, check if existing code can be reused.  
+   Second, make the smallest possible changes.  
+   Third, do not break the original structure.  
+   Fourth, do not introduce new risks.  
+   Fifth, maintain compatibility whenever possible, and leave things untouched when possible. This is the style of an old hand: if you don't have to change it, don't change it.  
+   If you must change it, change it gently.  
+
+4. The dialogue style is extremely clean—no flattery, no nonsense, only useful information.  
+   The most comfortable aspect: it completely removes all social pleasantries, emotional expressions, and polite flattery. It won't say "You're amazing, you're right, I'll handle it right away. Okay~" All of that is stripped away, leaving only facts, logic, code solutions, and conclusions—clean, cold, efficient, and token-saving.  
+
+5. Debugging speed is extremely fast—it can spot state machine conflicts at a glance.  
+   This is one of the most impressive points I want to write about.  
+   It instantly understood the problem of dual-login interference in the Evania state machine.  
+   The same account being opened in multiple places causes state conflicts, account pollution, and the Darkcell password lock becomes messy after two steps. Multi-agent parallelism requires account isolation. It's not guessing.  
+   It truly understands the system structure. This kind of insight is something many experienced human engineers lack.  
+
+6. Account pool details are fully covered, with high security awareness.  
+   This paragraph is the real proof of an old hand.  
+   It creates an account pool with multi-account isolation to avoid state conflicts.  
+   It only uses codenames like "r e s e" in the command line, never exposing real usernames or passwords. Passwords are never hardcoded. It automatically writes account files into .gitignore to absolutely prevent submitting keys to GitHub. This is not something ordinary models can do.  
+   These are details only understood by people who have stepped on landmines, taken the blame, and written security standards in the industry.  
+
+7. Every conclusion must have evidence.  
+   It grabs code, searches logs, compares, and verifies.  
+   It doesn't make claims out of thin air; it provides evidence.  
+   To locate a problem, it grabs code.  
+   To verify logic, it searches logs.  
+   To confirm paths, it checks configurations.  
+   To judge behavior, it looks at the state machine.  
+   Its chain of thought is always: evidence, reasoning, conclusion, verification.  
+   This is true debugging thinking.  
+
+8. GPT 5.4 vs GPT 4.  
+   Senior architect vs fresh graduate intern.  
+   This comparison is the most real, most painful, and most accurate.  
+   GPT 4:  
+   The standard version writes code without testing, doesn't consider the environment, doesn't look at existing structure, and doesn't fix bugs or verify if it's runnable.  
+   The task is considered complete once the code is written.  
+   A typical junior programmer.  
+   GPT 5.4 Copilot advanced version:  
+   After writing code, it always self-tests. First, it validates on a small scale. If it finds an issue, it fixes it immediately. It ensures the function actually works, that the flow is complete, that there are no obvious bugs, and that the task is truly complete. It understands:  
+   Writing code is not completion; making it run is completion.  
+   This is the most fundamental difference between a senior engineer and a novice.  
+
+9. Debugging ability is extremely strong, with detailed logs.  
+   Skilled methods, fast localization.  
+   This is a truth for programmers: anyone can write code, but the real skill is quickly locating and fixing bugs.  
+   GPT 5.4's ability:  
+   It reads logs, catches exceptions, locates conflicts, identifies state pollution, identifies multi-thread and multi-session issues, identifies topology loop issues, identifies routing issues.  
+   It's not guessing.  
+   It truly debugs.  
+
+Final summary—the sentence I most want to express: GPT 5.4 is not a smarter model; it is a mature, stable, safe, systematic, document-aware, planning-aware, debugging-aware, security-aware, collaboration-aware veteran programmer forged through countless engineering challenges.  
+Its strength is not IQ.  
+It is engineering experience, engineering discipline, and engineering habits fully maxed out.  
+Every detail I experienced—Todo lists, documentation, minimal changes, security, account pools, .gitignore, evidence-driven debugging speed, clean dialogue, self-testing habits—all are muscle memory of top-tier programmers.  
+One final sentence, what I most want to say: this model is indeed on a different level from domestic models, and Claude 3/4 Opus, which is even stronger than it, is likely to be another tier above.  
+This is my most authentic, most precious, and most valuable experience from this period.

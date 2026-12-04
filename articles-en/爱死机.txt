@@ -1,0 +1,32 @@
+An interesting anecdote has long been circulating among the public about Aisi Ji (Love Death  Robots): Though Donald Trump knows nothing about technology, he proposed changing artificial intelligence to super intelligence out of a businessman's intuition, Super Intelligence, abbreviated as SI. Whether the rumor is true or not, it happens to bring out a fantastic textual coincidence.
+In China, Love, Death and Robots is shortened to the three-character Chinese abbreviation "Aisi Ji". When the three characters are split, the first character "Ai" (meaning love) corresponds to AI Artificial Intelligence, the second character "Si" (meaning death) corresponds to SI, and the third character "Ji" (meaning machine) corresponds to robot.
+SI is exactly Super Intelligence, and "Ji" is Robot. An informal Chinese abbreviation just happens to string together two generations of intelligence concepts: artificial intelligence is evolving towards super intelligence that surpasses humanity. With robot as the physical carrier, it seems like a random far-fetched connection at first glance, but when you think it through, it actually carries the same flavor of mixing Chinese and Western elements and setting off the core theme, just like Cao Yuanlang's patchwork poem in Qian Zhongshu's *Fortress Besieged*.
+The sonnet that Cao Yuanlang, the chubby round-faced scholar written by Qian Zhongshu, composed for Su Wenwan, a Chinese doctorate returning from Paris, has a French note under its title: Mélange à Doutor.
+It translates to improper mixing. The whole verse piles Li Shangyin, T.S. Eliot, Italian and German all into Chinese lines.
+"Stars of last night, rippling tonight, fish drift to the wind of tomorrow night.
+The full, plump white pregnant belly sticks tremblingly to the sky, when has this widowed potter woman recently gotten a new husband? Jog jog, in the mud.
+The nightingale sings the post-rain summer night, washed full and clean, the earth is fertile and new, the tiniest blade of grass joins the silent cry."
+We Are Sinned The so-called pregnant belly is the full moon, and the widowed potter woman is Chang'e, the Chinese moon goddess.
+Cao Yuanlang even proclaimed that it is the misfortune of a poem to carry a fixed meaning.
+Instead of relying on logic or concrete meaning, it only relies on allusions and foreign language imagery to be forcibly spliced, creating an impression of erudition and profundity.
+This is exactly the habit of Republic of China-era overseas students that Qian Zhongshu satirized. Forcibly connecting symbols from different languages to create a textual foil effect, it is complex on the outside and merely far-fetched inside.
+What is interesting is that Cao Yuanlang's work is deliberately pretentious pseudo-scholarship. While the set of correspondences in "Aisi Ji" is just an accidental word game.
+But their underlying methods are the same: crossing language boundaries, forcibly anchoring different symbol systems, and generating synesthesia.
+Synesthesia was originally a dharma of Sakyamuni.
+Wang Wei wrote "When seen from afar, the mountains hold color; when listened closely, the water makes no sound", he connected vision and hearing, shifting senses between each other. When applied to large language models, it is no longer a poet's rhetoric, but something that actually happens in vector space.
+The core of large models is embedding high-dimensional vectors.
+During training, the model reads Chinese, English, German and French, and ultimately does not stick to any single language symbol.
+For the same concept, when the English word corresponding to the Chinese word is projected into vector space, their landing points are close to each other.
+The model is almost language-blind: it does not recognize Chinese characters or Latin letters, it only recognizes the direction of semantic vectors.
+Chinese says "Ai" (love), English says love, they point to the same region in vector space.
+Chinese says "Si" (death), English says death, their semantic coordinates are close to each other.
+Human textual association is scholars forcibly linking on the surface of symbols, while the embedding layer of large models naturally completes cross-language alignment in high-dimensional semantic space.
+Back to the origin of AI and SI: when Turing conceived artificial intelligence, his original intention was to build a machine that can imitate the human mind.
+The goal was to reach human intelligence level, not to surpass humanity. But today, the path of Silicon Valley has long shifted quietly.
+Now, in many fields such as language, retrieval, reasoning and so on, large models have already outperformed the vast majority of humans on Earth, with only a tiny fraction of top humans still able to compete with them.
+People are no longer only talking about replicating human intelligence, but moving all the way towards Super intelligence.
+Many short episodes of Love, Death and Robots just happen to rehearse this path. *Swarm*, *Zima Blue*, *Sonny's Advantage*, episode after episode repeatedly question: after the birth of artificial intelligence, how can love survive? How will death be redefined? Can machines own life? When the series creators conceived the title, they never expected that the three characters casually shortened by Chinese audiences would just string AI SI Robot into a complete narrative line.
+Cao Yuanlang's patchwork is a farce of artificially piled Chinese and Western symbols, and the vanity that Qian Zhongshu coldly saw through. While this coincidence of "Aisi Ji" is half a word game, half a metaphor for the technological age.
+Humans weaving associations between different languages was originally literary rhetoric. Today, the vector space of large models dissolves language barriers, turning cross-language synesthesia from rhetoric into the internal structure of machines.
+The coincidence humans find between symbols may only be our wishful thinking. But when the machine itself can already ignore text carriers and only understand semantics, this kind of textual foil effect is no longer just a joke.
+It becomes a mirror, reflecting our imagination of the evolution of intelligence: from man-made human imitation to transcending humanity, and then to the arrival of the machine body. In just three Chinese characters, AI SI Robot holds the entire prophecy of the intelligent age.

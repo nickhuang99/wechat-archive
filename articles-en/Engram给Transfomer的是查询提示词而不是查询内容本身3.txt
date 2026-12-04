@@ -1,0 +1,62 @@
+III. Engineering Implementation Details: Seamless Collaboration Between Memory and Video Memory  
+The efficiency improvement of Ngram stems not only from its concise and elegant design but also from the synergistic optimization of underlying hardware and software.  
+Among these, unified memory virtualization technology is key to enabling CPU memory for storage and GPU video memory for inference.  
+The lack of this technical detail is also a major reason why many misunderstand Ngram's separation of knowledge.  
+
+1. Not OS Magic, but CUDA Driver and GPU Hardware Synergy  
+Many people mistakenly believe that Anagram's separation of memory and video memory is achieved through OS-level memory pooling technology.  
+In reality, the OS is only responsible for basic allocation of CPU memory, while true cross-device collaboration is accomplished by the CUDA driver and GPU hardware.  
+
+1. GPU's Independent MMU  
+The GPU has its own Memory Management Unit (MMU), supporting a unified virtual address space (UVA) shared with the CPU.  
+This means the CPU and GPU use the same set of virtual address encodings, where one address can point to either CPU memory or GPU video memory.  
+
+2. Page Fault Interrupts and DMA Migration  
+When the model accesses prompt vectors in Conditional Memory, if the data resides in CPU memory, the GPU MMU triggers a page fault interrupt, notifying the CUDA driver.  
+The driver invokes the DMA engine to asynchronously migrate data from CPU memory to GPU video memory via the PCIe/NVLink bus, with the entire process completely transparent to the application.  
+
+3. Memory Attribute Marking  
+Ngram uses the library's API to mark prompt vectors in Conditional Memory as CPU-priority storage, while FFN parameters are marked as GPU-priority storage.  
+The driver automatically allocates memory resources based on these markings, requiring no manual intervention.  
+
+2. Why Use Memory for Storage and Video Memory for Inference? This Is Extreme Utilization of Hardware Resources  
+GPU video memory offers high bandwidth and low latency but is expensive and limited in capacity.  
+CPU memory has large capacity and low cost but lacks the bandwidth and latency of video memory.  
+Prompt vectors in Conditional Memory are static and do not participate in complex parallel computations, so they can be offloaded to CPU memory, saving precious GPU video memory.  
+Transformer FFN and attention layers require high-bandwidth, low-latency computing resources, so they stay in GPU video memory, focusing on inference.  
+The core of this design is on-demand migration: only when the model needs a specific prompt vector does it migrate from CPU memory to GPU video memory, and it can be released after use.  
+This is entirely different from stripping knowledge from FFN.  
+The former is hardware resource optimization; the latter is model architecture restructuring.  
+
+IV. Cognitive Sublimation: The Value of Ingram and the Future of Large Models  
+
+1. Not a Revolutionary Disruption, but a Model of Incremental Optimization  
+Ingram does not overturn the Transformer architecture.  
+Nor does it change the core logic of computer storage.  
+Its value lies in finding a precise path to improve efficiency based on existing architectures.  
+Traditional large model computation and querying are like blindly searching for an exit in a vast maze, requiring many detours.  
+N-gram's prompt vectors act like signposts in the maze, guiding the model to quickly find the exit.  
+The signpost itself is not the exit, but it makes the process of finding the exit more efficient.  
+From an engineering perspective, N-gram is even an incremental plugin: it does not modify any original model parameters but only inserts a retrieval module between layers.  
+This non-intrusive optimization approach has extremely high practical value in industry, enabling efficiency improvements without model reconstruction.  
+
+2. The Memory Dilemma of Large Models: The Eternal Game Between Computation and Storage  
+The emergence of Ngram allows us to see the core contradiction of large models more clearly.  
+Their knowledge is stored in parameters, and accessing knowledge requires computation, which itself consumes significant computing power—a nearly unsolvable contradiction.  
+The training process of large models is essentially adjusting parameters through massive data, encoding knowledge into computable weights.  
+The inference process is decoding the encoded knowledge into human-readable text through matrix operations on parameters.  
+Ngram does not resolve this contradiction, but it reduces redundant computation during decoding through semantic prompting, making computation and retrieval more efficient.  
+Future large model architectures may evolve toward smarter prompting mechanisms and more efficient computational logic.  
+For example, prompt vectors could dynamically adjust based on context, and gated networks could more precisely filter knowledge dimensions.  
+As long as the core logic of Transformer remains unchanged, the essence of computer storage will not change.  
+
+V. To Fellow Technologists: Clearing the Fog, Returning to the Basics  
+As an old-school programmer,  
+I experienced a cognitive journey of misreading, correction, and sublimation while interpreting Ingram.  
+This process has deeply impressed upon me that the truth of technology often lies in the underlying details overlooked by the media.  
+Often, we are attracted by buzzwords like "storage-computation separation" or "architecture disruption,"  
+Yet we neglect to question the underlying logic.  
+How much information can a fixed-dimension vector store? Where is the model's knowledge actually stored? How is memory-video memory collaboration achieved at the hardware level? These questions lack glamorous phrasing but allow us to truly understand the value of a technology.  
+The Ngram paper is not a manifesto of disruption but a guide to optimization.  
+It tells us that on the path of large model development, piling up parameters and computing power is not the only way.  
+Sometimes a precise semantic shortcut can bring unexpected efficiency gains. And perhaps this is the most fascinating part of technological innovation: finding insight in the details and seeing the future in optimization.

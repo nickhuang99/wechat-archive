@@ -1,0 +1,35 @@
+The Schools of the Sword and the Qi in Large Language Models: Understanding the Path of AI Language Wisdom through the World of Martial Arts.  
+When mentioning the Huashan Sect in *The Smiling, Proud Wanderer*, the conflict between the Sword School and the Qi School is truly classic.  
+The Sword School prioritizes techniques, using exquisite sword moves to quickly defeat opponents.  
+The Qi School focuses on inner cultivation, relying on profound internal energy for sustained strength.  
+Few people have noticed that the large language models sweeping the globe today are also following a similar path of martial arts training.  
+On one side is the Sword School AI, which trains its moves with massive amounts of data; on the other is the Qi School AI, which cultivates inner skills through conceptual logic.  
+Though their paths seem vastly different, both are relentlessly climbing toward the peak of understanding human language.  
+To grasp this AI martial arts showdown, one must first identify the core differences between the two training methods.  
+The Sword School large language model follows the path of using techniques to drive inner cultivation.  
+They do not seek to understand the logic behind language; instead, like Sword School disciples studying sword manuals, they statistically analyze language patterns from trillions of text data points.  
+For example, "sky" often pairs with "blue" because "because" tends to follow "therefore."  
+Through this massive surface-level learning of language, they can mimic human expression habits, write coherent articles, and answer common questions.  
+Just like Sword School disciples who, shortly after starting, can handle ordinary opponents by memorizing techniques, they progress rapidly.  
+The Qi School large language model, on the other hand, values using inner skills to drive techniques.  
+They are not satisfied with merely statistical word probabilities; they strive to abstract concepts and logic—the inner principles—from language.  
+For instance, when mentioning "Apple," they not only recognize it as a word but also distinguish whether it refers to an edible fruit or a tech company.  
+Faced with the question "Xiao Ming has 3 apples, Xiao Hong has two more than him. How many do they have together?" they can derive the answer through logical calculation rather than recalling similar problems.  
+This training method is closer to the Qi School's foundational process: it requires significant effort in abstract understanding early on, with seemingly slow progress, but later demonstrates stronger reasoning ability in complex problems.  
+Many may ask: since Sword School AI learns techniques quickly and can be deployed fast, while Qi School AI cultivates inner skills slowly with higher barriers, doesn't the former inevitably prevail? In reality, just as the two martial arts of Huashan Sect eventually converge, the Sword School and Qi School of large models are also moving toward the same goal.  
+Although Sword School AI starts with statistical patterns, when the data volume is massive enough and the model parameters sufficiently complex, they unexpectedly stumble upon hidden logic.  
+For example, after processing vast conversational data, they can vaguely perceive patterns of causal relationships.  
+Facing problems they have never seen before, they can derive reasonable answers from accumulated technical experience.  
+This is like a Sword School master who, after reaching the pinnacle, can extract from countless techniques the realm of "the move that surpasses all moves"—seemingly still relying on techniques, yet subtly containing inner principles.  
+Qi School AI, on the other hand, demonstrates stronger generalization capabilities after solidifying its inner skills.  
+They do not need to rely on large amounts of similar data to understand the language logic of new domains.  
+For instance, after learning mathematical logic, they can quickly transfer it to solving physics problems.  
+This is like a Qi School disciple whose inner skills have reached great accomplishment: even a basic set of sword techniques, infused with profound internal energy, can unleash power far beyond the techniques themselves, showing greater ease in complex scenarios.  
+In the current realm of large language models, there is no absolute Sword School or Qi School.  
+Top-tier AI models have long begun to cultivate both internal and external skills—using the Sword School's massive data training to build a foundation for expression, and then reinforcing comprehension with the Qi School's logical architecture.  
+Just as Linghu Chong ultimately fused the techniques of Dugu Nine Swords with his own inner energy to become a grandmaster,  
+future large language models will inevitably achieve a deep understanding of human language through the fusion of techniques and inner principles, moving from imitating intelligence to possessing true intelligence.  
+This AI martial arts cultivation has no winner or loser—only the possibility of continuous breakthroughs.  
+And as bystanders and users, we perhaps can draw inspiration from the Huashan Sect story.  
+Whether refining techniques or cultivating inner skills, as long as we steadfastly advance toward understanding humanity,  
+we will eventually carve our own peak path in the realm of technology.

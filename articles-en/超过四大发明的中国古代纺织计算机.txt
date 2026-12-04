@@ -1,0 +1,61 @@
+When it comes to ancient Chinese science and technology, the first thing that pops into everyone's mind is the Four Great Inventions.
+But few people know that in the ancient world, the Hualou Jacquard Loom was a textile "computer" that far outperformed the Four Great Inventions.
+The real hard-core high-tech that directly brought in real gold and silver, equivalent to today's lithography machine-level core technology, is China's jacquard loom, which is exactly the Hualou Jacquard Loom that weaves Yun Brocade, Shu Brocade and Song Brocade.
+Many people think that the core advantage of China on the Silk Road is just sericulture and silk reeling. In fact, sericulture only provides raw materials, and ordinary monochrome silk is just an ordinary commodity.
+It is the brocade woven with intricate patterns of dragons, phoenixes, flowers and birds that Europeans and Arabs were willing to trade with gold for.
+As the ancient Chinese saying goes, "Jin (brocade) is gold", an inch of brocade is equal in value to an inch of gold.
+This is not literary exaggeration, but a real economic fact.
+To weave such complex patterns, hand embroidery is extremely inefficient, so a large programmable mechanical device is a must.
+The Hualou Jacquard Loom is a human-powered computer without chips, which shares the same principle as the human computer in *Three-Body*.
+In Liu Cixin's *Three-Body*, 30,000 soldiers hold flags to simulate logic gates.
+They run computing programs with human power.
+And the mature Hualou Jacquard Loom that appeared in China's Tang and Song dynasties is a real-world human-powered programmable machine.
+It has already realized the core idea of stored-program of modern computers.
+We can make a simple analogy: it is not an electronic computer, but its logical architecture is similar.
+1. The pattern base (Huaben) equals ROM, read-only memory. A set of knot combinations woven with silk threads is its program code.
+Each group of knots records instructions: this warp thread needs to be lifted, while that warp thread stays still.
+If you want to switch between dragon-phoenix patterns and flower patterns,
+you do not need to modify the machine hardware, just replace a set of pattern base, which is equivalent to loading a new program into the machine.
+2. The pattern puller, the worker on the upper floor of the loom, equals the CPU controller. He does not weave.
+He is specially responsible for reading the pattern base (the memory), pulling the pattern base in order, translating the instructions of the knots, and controlling the lifting of thousands of silk threads, just like a CPU reads program instructions one by one,
+and sends out control signals.
+3. Warp threads equal the data bus. They only have two states: lifted or lowered. Lifting equals 1 in binary,
+lowering equals 0. The combination of thousands of silk threads and the arrangement of 0s and 1s spell out a complete pattern on the fabric, which is exactly the same as the principle of a pixel screen.
+4. The weaver at the lower part, plus the shuttle and reed, equal the output device.
+After a set of instructions is executed, the shuttle passes through, the reed beats the weft tight, and outputs a row of pixels. The process repeats row by row.
+Finally, a complete beautiful brocade fabric is "printed".
+5. The program counter reads the pattern base in order, row by row, until the entire pattern sequence is completed.
+Of course, it is not a complete modern von Neumann computer.
+It has no conditional judgment, no jump branches, can only execute pre-written fixed programs, and cannot modify the stored content halfway.
+But the revolutionary idea of pre-storing programs on a medium and letting the machine read programs to complete complex output was realized by Chinese people 1,000 years ago.
+Europe did not achieve the same capability until the birth of the Jacquard loom in 1804.
+Essentially, the Jacquard loom replaced the Chinese silk pattern base with punched cardboard, replaced the human CPU on the upper floor with a metal probe mechanical structure, removed manual labor, and automatically read punched cards.
+This punched card technology evolved continuously later.
+Punched paper tape for early programming profoundly affected the development history of modern computers.
+For thousands of years before that, there was no equivalent equipment in Europe. To get gorgeous jacquard brocade, Europeans could only import it from the East at high cost.
+Local weavers in Europe could only weave simple solid-color cloth, and for complex patterns, workers had to pick threads one by one by hand, which was extremely inefficient.
+The textile loom was the lithography machine of ancient times, top-level high technology.
+And strict technological blockade was implemented for it.
+Many people think that technological blockade and strict prevention of technology leakage are things that only existed in modern times.
+In fact, during the Industrial Revolution, textile machinery was the chip and lithography machine of that era.
+It was the lifeblood of a country, and the blockade was extremely harsh.
+After Britain mastered advanced textile technology, it enacted laws to strictly ban the export of textile machinery and drawings, and strictly prohibit skilled technicians from immigrating overseas.
+Captured violators would face imprisonment and fines, and Britain strictly prevented the technology from flowing to other countries.
+After independence, the United States had almost no industry, so it offered huge rewards for talents with textile technology from all over the world.
+Samuel Slater, a British apprentice, memorized the entire structure of the water-powered textile machine, disguised himself as an ordinary farmer, and smuggled to North America without bringing a single drawing, relying entirely on his memory.
+He reproduced the complete set of machinery in the United States and built the first water-powered textile factory in the United States.
+In Britain, he was denounced as a traitor, while in the United States, he was honored as the Father of American Manufacturing.
+This is exactly the same logic as today's great powers blockading high-end semiconductor equipment.
+This kind of machine is not an ordinary tool, it is a productivity weapon that can continuously produce high value-added goods and continuously earn gold.
+An interesting contrast lies here: Britain regarded textile machinery as top secret and guarded it strictly.
+But ancient China, which mastered the top black technology of the Hualou Jacquard Loom, did not impose technological blockade.
+With trade and cultural exchanges, the design concept of this machine spread westward along the Silk Road, the technological idea gradually spread to the Middle East, then to Europe, and finally inspired Jacquard's invention.
+Why is this rarely mentioned by the public? The Four Great Inventions changed the world with more indirect influence, while the Hualou Jacquard Loom is a solid hard-core productivity equipment.
+Mulberry silkworm provides the raw material, but the Hualou Jacquard Loom is the core equipment that turns silk into the "inch-brocade, inch-gold" luxury, and it is the real core weapon of ancient China's foreign trade.
+It is not a small invention, but a complete set of complex mechanical system that integrates mechanical transmission, information coding, and stored-program ideas.
+It also leaves a thought-provoking historical question.
+We had the idea of stored-program machinery very early, and made extremely sophisticated special equipment, but it always relied on human power, served high-end luxury goods, and never further evolved into large-scale industrial machinery.
+After Europe got the inspiration from this idea, it combined it with hydraulic and steam power to complete the leap of modern industry.
+When we look up at modern computers, we rarely look back and see that:
+A thousand years ago, in the weaving workshops of Nanjing and Chengdu, on the wooden loom, two people cooperated up and down, and the pattern base woven with silk threads had already completed the whole process of writing programs, reading programs, and outputting works.
+Behind every gorgeous pattern of Yun Brocade and Shu Brocade, it is essentially a set of ancient coding operations.

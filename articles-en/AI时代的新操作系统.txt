@@ -1,0 +1,133 @@
+New Operating System Scheduling Boundaries in the AI Era and the OS-ification Endgame of Cloud Platforms.
+
+Cloud platforms like Microsoft Azure are by no means mere intermediaries that simply integrate various models.
+
+They are essentially the new operating systems of the AI era, with their core barrier being global computing power scheduling capability, not algorithms.
+
+Model providers, such as OpenAI and Anthropic,
+
+collaborate with cloud platforms through a synergy between the abstraction layer and the hardware layer, with clear and insurmountable boundaries.
+
+This determines that only giants with massive cloud infrastructure can truly control the cost and efficiency of AI inference.
+
+I. Division of Boundaries.
+
+Model providers manage applications; cloud platforms manage the operating system kernel.
+
+The 500,000 lines of code leaked by Anthropic are primarily application-layer scaffolding for attention mechanisms and memory management,
+
+not kernel code for underlying memory scheduling.
+
+Using the analogy of traditional computing architecture, model providers like Anthropic and OpenAI are responsible for application-layer development,
+
+focusing on model inference logic, attention optimization, and memory orchestration—such as Claude's sparse attention and KV cache sharding strategies—but manage resources only at the high abstraction layer,
+
+without touching underlying hardware scheduling.
+
+They package models as K8s images or containers, submit tasks through cloud platform interfaces, and do not need to concern themselves with underlying details like vGPU slicing,
+
+memory pooling, or MIG isolation.
+
+Cloud platforms like Microsoft Azure are responsible for the operating system kernel, providing hardware-level abstraction and scheduling capabilities,
+
+including NVIDIA VGPU, MIG hardware virtualization, global memory pooling, and cross-data-center routing scheduling for KV cache swap-in/out. They are the true managers of memory and computing power.
+
+Through interfaces such as NVIDIA DRA (Dynamic Resource Allocation) and Device Classes, they dynamically slice GPU resources into virtual slices, enabling multi-tenant isolation and resource reuse.
+
+II. Core Mechanisms.
+
+How do cloud platforms achieve OS-level scheduling? The OS-ification of cloud platforms essentially replicates the three major capabilities of traditional OSes but scales them up significantly in terms of size and heterogeneity.
+
+Moreover, the industry mainstream is GPU memory pooling combined with VGPU coordination, rather than simple hybrid memory-memory pooling.
+
+1. Memory Pooling and VGPU Coordination.
+
+The mainstream solution: Cloud platforms integrate global GPU memory into a unified memory pool.
+
+Drawing on VLLM's continuous attention mechanism, each user's KV cache is split into fixed-size cache blocks,
+
+similar to memory paging in an OS, enabling precise allocation to avoid fragmentation waste.
+
+Simultaneously, through vGPU virtualization, a single GPU is divided into multiple independent units.
+
+When User A is idle, their vGPU computing power can be temporarily assigned to User B, while User A's KV cache remains in the memory pool, ready for quick reallocation upon reactivation.
+
+This mode ensures that hot data from all active users resides permanently in memory, making it the core solution for high concurrency and low cost.
+
+2. Memory-Memory Swap as a Fallback: Used only in extreme scenarios.
+
+When the global memory pool is exhausted or a user remains unresponsive for a long time, idle KV caches are swapped from memory to system memory.
+
+After the user reactivates, they are swapped back to memory.
+
+However, this solution relies on PCIe bus transmission, resulting in extremely high latency, and is only a fallback—never mainstream.
+
+3. Routing Model: Analogous to OS process scheduling, this is the heart of the AI operating system.
+
+Analogous to the most difficult process scheduling algorithms in traditional OSes, it accurately assesses the complexity of user needs.
+
+Simple tasks: code completion, basic Q&A → schedule low-cost, lightweight models.
+
+Complex tasks: deep reasoning, long-form generation → schedule high-end models.
+
+It also monitors global computing power availability in real time, assigning tasks to the least-loaded nodes to balance cost and experience.
+
+Optimization of the routing model relies on massive user requests and scheduling data.
+
+Only large-scale cloud platforms can obtain the training samples required.
+
+III. Why Must Model Providers Rely on Cloud Platforms?
+
+1. Hardware Resource Barriers.
+
+Without scale, algorithms are useless. Memory pooling, vGPU/MIG slicing, and cross-data-center scheduling all require massive hardware resources and long-term operational experience.
+
+Even if model providers possess scheduling algorithms, they lack a global data center network and heterogeneous computing clusters, cannot achieve efficient cross-region or cross-device scheduling, and cannot cover diurnal traffic differences.
+
+For example, Anthropic's 500,000 lines of code only address application-layer memory management but cannot support global-scale memory scheduling.
+
+2. Cost Barriers: Scale is the only way out.
+
+The core of AI inference is cost control.
+
+Cost depends on hardware utilization and scheduling efficiency.
+
+Cloud platforms increase single-GPU service capacity by 2–9 times through memory pooling, reduce the number of high-end model invocations via routing models,
+
+and bring inference costs down to an acceptable range for ordinary users (e.g., Microsoft Copilot at $10/month).
+
+If model providers build their own data centers, not only are costs high, but hardware utilization is extremely low due to insufficient scale.
+
+Ultimately, profits are swallowed by cloud platforms.
+
+3. Technical Barriers: Exclusivity of Interfaces and Ecosystems.
+
+Cloud platforms have built a hardware-level scheduling ecosystem through NVIDIA custom drivers, proprietary APIs,
+
+and heterogeneous computing interfaces.
+
+Model providers must call computing power through cloud platform interfaces and cannot directly manipulate underlying hardware, just as traditional OSes forbid applications from directly reading or writing physical memory.
+
+For example, Azure's AKS uses the DRA interface to manage vGPU resources uniformly; model providers can only submit tasks through standard interfaces and cannot bypass the cloud platform to schedule memory directly.
+
+IV. The Endgame.
+
+The OS-ification of cloud platforms is inevitable. Competition in the AI era has shifted from algorithmic contests to engineering scale and resource barriers.
+
+The core competitiveness of model providers is model inference capability,
+
+while the core competitiveness of cloud platforms is global computing power scheduling and resource management capability. The two have a clear division of labor and are interdependent.
+
+Model providers rely on cloud platforms' hardware resources and scheduling capabilities to reduce inference costs and expand service scale.
+
+Cloud platforms, by integrating various models, build a unified AI service entry point,
+
+hold the largest bargaining power, and become the traffic gateway and infrastructure of the AI era.
+
+Domestic platforms, such as the nano intelligent agent platform, attempt to deploy scheduling logic but, lacking a large-scale cloud platform foundation,
+
+ultimately become decorations with algorithms but no resources.
+
+This proves that the core of an AI operating system has never been algorithms but rather large-scale cloud infrastructure, precise routing models, long-accumulated scheduling data, and hardware operations experience.
+
+Only giants that simultaneously control both resources and algorithms can truly build an AI-era operating system and establish barriers that others cannot cross.

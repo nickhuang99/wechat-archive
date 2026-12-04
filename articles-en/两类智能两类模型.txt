@@ -1,0 +1,64 @@
+Two types of intelligence, two types of models, the underlying philosophical divide in the evolution of large models.
+You have often heard of STEM, which is the collective name for science, technology, engineering and mathematics.
+But hidden in this abbreviation is a huge rift that is rarely pointed out.
+S, T, E — science, technology, engineering — and the final M, mathematics, are fundamentally not the same category of things.
+Many people generally lump them together as natural science, but their fundamental criteria for judgment are completely different.
+There has even been a long-standing controversy over mathematics: does it actually count as science?
+The core rule of S is falsifiability.
+All theories, no matter how elegant and concise they are, must be tested by the objective world.
+Once reliable experimental observations conflict with it, the theory must be modified or even discarded.
+Technology and engineering, T and E, follow this logic. Their goal is to transform the real world, and the only measure of success or failure is practical effect.
+Mathematics is completely different: it does not need objective reality to endorse it.
+The only criterion for judgment is logical self-consistency within the system.
+As long as a set of basic axioms is selected, and all subsequent derivations have no contradictions, this system is valid.
+It can completely construct a set of abstract rules that have no correspondence with the real world.
+Even if we reverse the underlying settings of the axioms, as long as we maintain a closed logical loop throughout, we can still evolve a complete self-consistent system.
+This is very similar to the construction logic of fictional mythological worldviews.
+The immortal system and the magic weapon restraint mechanism in *Journey to the West* can be strictly self-consistent within the story.
+But the premise for the validity of this system is a set of fictional basic settings, and the underlying entities do not exist at all.
+No matter how smooth the logic is, it does not need to be verified by the real world.
+Mathematics can also build a grand edifice of deduction on the foundation of fictional axioms, without requiring real-world experiments to falsify it.
+Of course, mathematics is not mythology.
+Mathematics is a rigorous rational construction, while mythology is narrative imagination.
+But the two share the same key trait.
+Whether the system is valid or not does not depend on the verification of external objective facts.
+This is exactly the most essential watershed between mathematics and science & engineering.
+This watershed directly maps to the two paradigms in today's large model industry.
+One is mathematical theoretical intelligence, the other is scientific practice interactive intelligence, which are the two types of models.
+Mathematics is a typical closed axiom system, and it is also the native home of long thought chain models.
+Humans selecting axioms is equivalent to setting a set of game rules.
+Within this set of rules, all derived theorem conclusions can be discovered through logical deduction.
+High-dimensional space, infinite sets, abstract algebra.
+These concepts do not need to have entities in the physical world; as long as there is no internal contradiction, this mathematical system is permanently valid and will not be overturned by real-world experiments.
+The model adapted to this type of scenario is the ultra-long thought chain model.
+It is suitable for completing complete long-chain reasoning, complex mathematical proof, symbolic calculus, and logical derivation under fixed rules in a space with fixed closed rules. It requires no tool calling and no environmental interaction.
+The model only needs to complete rigorous deduction internally to output reliable conclusions.
+This is the type of intelligence where a master in a movie sits in meditation and completes all move deduction in his mind.
+The rules of the whole world and all possible states are all given in advance, and no real confrontation verification is needed.
+While science, technology and engineering belong to an open, falsifiable practical system.
+Any theory is just an approximate conjecture of the objective world.
+No matter how perfect a mathematical model is, when put into the real world, once the observation results do not match the prediction, this theory becomes invalid at the practical level.
+Many financial mathematical models have impeccable logic on paper, but fail miserably when entering the real market.
+It is not that mathematics itself is wrong, but that this mathematical structure does not match the complex open system of the real market.
+This type of open-world task is exactly the domain of Agent high-speed interactive models.
+This is also the core logic behind the iteration of the new generation low-cost models from Deepseek Flash  OpenAI.
+The open world is full of hidden states and unknown disturbances, and there is no way to deduce all possibilities in one go.
+Long-chain closed reasoning will continuously accumulate errors.
+Small deviations are amplified layer by layer along the thinking process, and eventually form a hallucination that is logically self-consistent but detached from reality.
+The core of Agent intelligence is the cycle of hypothesis building, action, observation, falsification, and correction.
+It does not attempt to calculate all answers at once. It relies on moderate thinking to put forward conjectures, then calls tools to interact with the environment, and verifies the conjectures one by one with objective observations.
+Its working method is exactly the same as that of experimental scientists: first put forward a hypothesis, then conduct experiments, revise according to the experimental results, and even overthrow the hypothesis.
+We do not deny the value of long thought chains.
+Within a closed axiom system, deep long-chain reasoning is irreplaceable.
+But its boundary is very clear.
+It is good at deducing within a set of fixed rules, but it cannot read the real state of the open world out of thin air.
+For a long time, there has been a huge misunderstanding in the industry: all capabilities are generally collectively referred to as artificial intelligence.
+Practitioners try to use one model and one reasoning paradigm to handle two completely different cognitive tasks, blindly stack thinking length, and fantasize that a single round of long thinking can solve complex problems in the real world.
+Now the industry's shift to high-speed, lightweight, high-throughput Agent models essentially means that the industry has recognized this underlying divide: there are two completely different sets of intelligence here.
+The first is mathematical theoretical intelligence, rooted in axioms, with logical self-consistency as the standard, closed deduction, no empirical verification required, adapted to ultra-long thought chains.
+The second is natural science practical intelligence.
+It takes objective reality as the yardstick, is always ready to be falsified, relies on continuous interaction and iteration to seek truth, and is adapted to the working cycle of Agent.
+General intelligence is not infinitely lengthening the chain of thought.
+True general intelligence recognizes scenario boundaries, deduces diligently in the closed axiom world, and verifies earnestly in the open real world.
+It puts forward conjectures with theory, and judges truth and falsity with practice.
+This is the most fundamental underlying logic of AI paradigm shift.

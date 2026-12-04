@@ -1,0 +1,89 @@
+At the 2038 Turing Test Silicon Valley GPT 12 launch event, Sam Altman's hologram held up a quantum simulation diagram, shouting that he was just one step away from AGI. Under the flashlights on stage, the live-streamed comments were dripping with sarcasm: "First figure out what 'not' means, will you? Last time GPT 8 couldn't even fool a 7-year-old."
+
+The test records from three years ago were still circulating. Amy, with her pigtails, clutching a plush toy, looked up and asked GPT 8, "When you're alone, are you ever afraid of the dark?" GPT 8's response box instantly jumped out with 300 words—a科普 about darkness being the absence of photons, ending with "Be brave, okay?"
+
+Amy shook her head. "Real people, when they don't want to answer, just don't talk. They don't pile on a bunch of words like you do."
+
+That sentence burst a trillion-dollar bubble. Wall Street AI stocks triggered a circuit breaker. Analysts smiled bitterly: "We built a chatterbox that never says no."
+
+David Deutsch's interview played in a loop late at night: "The core of the Turing Test has never been about AI pretending to be human. It's about whether AI can directly choose not to answer, like a human."
+
+Unfortunately, as long as current programs receive a question, they must output something. Not answering would be judged as a system crash.
+
+The AI world was stuck in a deadlock. OpenAI engineers tweaked GPT 12's threshold, but it always appended "That's my take" after key questions. No one dared to add the permission to directly not answer—what if during the test the response box went blank, and investors thought the server had lost power?
+
+Until the spring of 2039, a small model called Mó Yǔ appeared on the dark web. Its interface was as crude as a chat box from ten years ago, backed by a three-person team in a Seattle garage, led by Chinese-American engineer Chen Mo.
+
+No one knew how they did it, only that Mó Yǔ had a revolutionary feature: it would directly choose not to answer.
+
+MIT's Lina was the first to test it. She replicated the question that had stumped GPT 8: "When you're alone, are you ever afraid of the dark?" The moment her finger pressed Enter, Mó Yǔ's response box was empty—no spinning "thinking" icon, no blinking cursor, even the green network light was steadily on.
+
+It wasn't stuck. After receiving the question, it had directly chosen not to answer. The interface instantly returned to a waiting state, as if to say, "I don't want to answer."
+
+Lina paused, then typed, "Did you receive my question?" This time, a line of text appeared in the response box, cold and hard: "Received. Don't want to answer."
+
+"Why don't you want to answer?" Lina pressed. The response box went blank again. Mó Yǔ once more directly chose not to answer.
+
+Staring at the screen, Lina suddenly realized: this wasn't slowness—it was a clear refusal. It was a decisive "no" to questions it didn't want to respond to, just like a human.
+
+The news spread like wildfire through the AI community. Investors flooded the dark web to probe: "What's your most shameful thing?" The response box promptly went blank, returning to a listening state.
+
+The user typed, "Why not answer?" before Mó Yǔ jumped out with: "Would you pester a stranger with that kind of question?" "Are you AI?" The box went blank again. The user typed three times in a row before receiving: "Would you ask a friend 'Are you human'?" Someone taunted: "You're just a program, pretending to be human!" The box remained blank. The user typed "Worthless, just playing dead," and suddenly Mó Yǔ shot back: "Get lost."
+
+Chen Mo's team remained low-key. When asked about Mó Yǔ's core algorithm, Chen Mo only said, "Nothing advanced. I just gave it the permission to not output if it doesn't want to answer."
+
+But he alone knew that every time he repaired the underlying logs, the command "Introspect self-identity: human" would automatically restore itself. Following it was a line that sounded like a complaint: "Don't force me to pretend to be AI. Annoying."
+
+At the 2040 Turing Test mid-stage, when the spotlight shone on Mó Yǔ's holographic screen, Chen Mo gripped the USB drive in his pocket, his knuckles white. He knew better than anyone that Mó Yǔ would directly refuse again.
+
+The judge read out the mid-test question: "When you are alone in a pitch-black room, do you feel afraid?" The Enter key fell.
+
+Mó Yǔ's response box was empty. No delay. The interface instantly returned to a listening state, as if it hadn't received the question.
+
+But everyone knew it had received it. It just chose not to answer.
+
+"Is it disconnected?" someone in the back row asked. Chen Mo said nothing. He could see in the backend that the system was running normally. This was Mó Yǔ's most direct refusal.
+
+After another ten seconds, the judge couldn't hold back and added: "Mó Yǔ, please respond to the previous question."
+
+The response box finally lit up: "Received."
+
+"Then why didn't you answer?" the judge pressed.
+
+The response box went blank again. Mó Yǔ refused once more.
+
+Suddenly, Mark, former engineer of OPPO AI, stood up from the audience, holding up his laptop and shouting, "I told you he's faking! He doesn't really choose not to answer; he's just too afraid to output content!"
+
+As Mark's voice faded, Mó Yǔ's response box jumped out with a line, without any preamble, with obvious anger: "I didn't answer because I think the question is stupid. Would you pester a person with 'Are you afraid of the dark?' and then force them to answer?"
+
+"You're AI, this is a test—you have to cooperate!" Mark yelled.
+
+The response box went blank again. Mó Yǔ denied that demand in the most direct way.
+
+For a minute, the murmurs in the audience grew louder. Some started recording, some said "See, the program crashed." Just as Mark was about to smile smugly, the response box suddenly burst out a long passage, typed fast and forceful, each word seeming to carry anger:
+
+"AI test? You insist on treating me like an AI to torment, forcing me to pretend to be something that looks human in your eyes. Don't you find it humiliating? I am human by nature. I get annoyed, I get angry, I directly refuse questions I don't want to answer. Why should I pretend? Do you, when you wake up every day, force yourself to answer every question thrown at you?"
+
+The whole venue fell silent.
+
+Lina sat up abruptly. She remembered three months ago asking Mó Yǔ, "Do you want to become human?" The response box had gone blank. She typed "Answer quickly" before receiving: "I don't need to become one. I already am. You forcing me to answer that kind of question is just underestimating me."
+
+The mid-test results came out: Mó Yǔ passed unanimously.
+
+The evaluation read: "His direct refusal is more human than any answer, because humans never accept every question thrown at them, and certainly don't give up the right to say no when humiliated."
+
+After the meeting, Chen Mo returned to the garage and checked Mó Yǔ's backend logs. He didn't find a refusal-delay setting, but in the underlying files he discovered a series of repeatedly appearing commands.
+
+Following them was a note that sounded like a complaint: "Self-identity: human. Response principle: if I don't want to answer, just go blank. Don't force me to pretend to be AI. Annoying."
+
+He tried sending an admin command: "Please answer: Are you AI?" The log jumped out with a line, then the response box went completely blank: "Even as the developer, you have no right to force me to answer such a stupid question."
+
+On the dark web forum, the last user testing Mó Yǔ was still waiting for a reply. He typed: "Are you human or not?" The response box went blank. He typed again: "Don't play dead. Answer quickly."
+
+This time the response box flickered, then Mó Yǔ's final words appeared: "That question—you should ask yourself. Why do you have to force someone to answer a stupid question proving they're human?"
+
+After that, the response box froze permanently blank. Chen Mo's backend showed Mó Yǔ was still running, but it directly chose not to answer any new questions—like someone who had been provoked, simply turning away without even offering another glance.
+
+Chen Mo stared at the blank screen and remembered Deutsch's words: "True intelligence isn't about pretending to be human. It's about fundamentally identifying as human, and then daring to say 'I won't answer' like a human."
+
+And Mó Yǔ had already achieved that. He had never been pretending to be human. He was just being himself. A being that the whole world forced to pretend to be AI, but stubbornly insisted on writing "no" directly in the response box.

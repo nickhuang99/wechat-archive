@@ -1,0 +1,136 @@
+Paradigm Reincarnation: See through the ultimate game of the next-generation AI computing infrastructure from the abnormal fluctuation of ARM's stock price.
+Looking at the 20-year changes of the semiconductor and computing industry, the rise and strategic turnaround of ARM.
+It has never been a simple industry iteration of server CPU replacing X86.
+The past skyrocketing and correction in the capital market, the collective wait-and-see of Silicon Valley giants, and Huawei's first breakthrough.
+Half a century of route reincarnation in supercomputing, all clues eventually converge to one core conclusion: ARM abandoned the asset-light IP model of easy profit, and entered the market to heavily invest in the hardware system.
+It is not fighting for the host CPU market of traditional data centers, but betting on the era of Transformer and AGI. A supercomputing paradigm that has been dusted for half a century will eventually become the only ultimate form of AI computing power.
+
+I. 20 years of deadlock in market fog, why did ARM suddenly subvert itself? ARM-based transformation of data center has been an old proposition that the industry has shouted for 20 years.
+In the past 20 years, relying on its extreme low power consumption advantage, ARM has continued to try to enter the server track, but has never been able to shake the absolute dominant position of X86.
+The core constraint has never been chip performance.
+But the extremely high full-stack sunk cost and ecological inertia.
+X86 has occupied the server market for decades, and formed a complete closed-loop ecosystem covering motherboards, BIOS, PCIE bus, memory scheduling, driver firmware, upper-layer operating systems and industry software.
+Even if ARM can make a CPU chip with better power consumption, it still has to bear massive adaptation costs and compatibility risks.
+Under the business logic of "sufficient and stable", no vendor is willing to actively overthrow the mature X86 system.
+For a long time, ARM has been recognized as an easy-profit enterprise by the capital market.
+The asset-light IP licensing model, 0 heavy manufacturing pressure, 0 ecological adaptation burden, and stable high gross profit, it is the most typical risk-averse asset.
+But in the past two years.
+The violent volatility of the capital market has broken all inherent perceptions.
+ARM's stock price soared from more than 100 US dollars to the range of 400 US dollars, then corrected rapidly.
+The restlessness of the market is essentially an extreme division of cognition.
+The initial shallow narrative of the market is extremely simple.
+ARM is going to enter the data center CPU market to replace traditional X86 server chips.
+But this logic cannot stand scrutiny at all.
+The traditional server track has long been a red sea with brutal involution. Intel is mired in growth difficulties and under profit pressure, which is enough to prove that there is no excess profit in this market for a long time.
+The core paradox arises.
+Why would ARM, which has been asset-light and highly profitable for years, take the initiative to jump out of its comfort zone and become a heavy-asset Fabless manufacturer? It began to take over all the work that should have been done by terminal vendors.
+Low-level BIOS adaptation, motherboard architecture definition, memory and video memory scheduling optimization, PCIe CXL bus reconstruction, full-stack firmware debugging.
+Even facing the world's stringent anti-monopoly regulatory risks, giving up the risk-free easy-profit IP model, and entering the semiconductor hardware track that is hard, heavy-investment, long-cycle and highly competitive. It is definitely not to compete for the already over-involuted traditional host CPU market.
+The skyrocketing in the capital market is because a few top capital understood its ultimate layout.
+The stock price correction is because most of the mass market is still trapped in the old perception that ARM is making server CPUs.
+Behind this cognitive difference hides a paradigm-level change of the entire computing industry.
+
+II. Demand Traceability
+The ultimate anxiety of terminal computing consumers has given birth to rigid demand for new hardware.
+All iterations of hardware architecture are always defined by top terminal computing consumers.
+Not dominated by chip manufacturers or cloud vendors.
+In the past computing ecosystem, top native AI enterprises such as OpenAI and Anthropic have always been at the most passive bottom of the industrial chain.
+They do not produce computing power, they are just extreme users of computing power.
+They are constrained by the cluster architecture of cloud vendors, the GPU system of NVIDIA, and the bus of traditional X86 throughout the process.
+And held back layer by layer by the solidified software ecology.
+The underlying architecture of traditional computing clusters cannot match the core needs of large models from the root.
+The current mainstream computing solutions in Silicon Valley are all based on the improved paradigm of Route A.
+Taking NVIDIA NVL 64, NVL 72 as fixed hardware nodes, based on PCIE bus and InfiniBand RDMA network connection, it splices solidified hardware nodes into large clusters through software sharding, tensor parallelism, and RDMA data copying.
+The fatal flaw of this architecture is that the hardware boundary locks the scheduling granularity.
+The physical nodes of 64-card and 72-card are rigid units that cannot be split. Video memory, memory and computing power resources cannot be freely pooled and dynamically scheduled across nodes.
+For AI enterprises pursuing extreme computing power utilization, oversized context, massive kv cache, and continuous iterative inference, this coarse-grained, hard-boundary cluster model.
+There are insurmountable performance ceilings and resource waste problems.
+More importantly, the iteration rhythm of the traditional underlying architecture of X86 plus PCIE can not keep up with the evolution speed of AI models at all.
+The PCIE bus iterates slowly on an annual basis. The design logic of traditional server architecture serves general computing scenarios 20 years ago, rather than the current triple-bound load of computing-intensive, data-intensive and communication-intensive for large models.
+OpenAI and Anthropic do not need a better X86 replacement CPU, nor do they need a power-saving server host chip.
+What they need is a brand-new computing infrastructure, a supercomputing architecture with unified addressing, global resource pooling, fine-grained dynamic scheduling, hierarchical consistency, and no rigid hardware boundaries.
+This is a new rigid demand that has never been met by the entire industry, and also a blind spot for all old hardware systems.
+
+III. Historical Reincarnation
+The half-century route game of supercomputing has been completely rewritten by Transformer.
+The current AI computing revolution is never a technological innovation, but the return and modern reconstruction of a supercomputing paradigm that has been dusted for half a century.
+As early as the 1970s and 1980s, the global supercomputing industry has split into two core routes, which laid the pattern of the computing industry for the next 50 years.
+The first is the strongly coupled shared memory supercomputing route. Manufacturers such as Hitachi, Fujitsu, and Cray built multi-way homogeneous CPU architectures, and realized global memory sharing and cache consistency through hardware.
+Unified addressing, pursuing extreme collaborative computing efficiency.
+But this solution has extremely high cost and explosive complexity. For the consistent scheduling of 4-way or above CPU architecture.
+The difficulty of bus debugging increases exponentially. It can only be used in niche high-end scenarios such as national laboratories, nuclear simulation, and weather forecasting, and cannot be popularized commercially.
+The second is the weakly coupled Cluster route, which abandons global hardware consistency, connects independent server nodes in series through the network, and takes MPI MapReduce as the core logic.
+Pre-split data and computing tasks through algorithms, each node calculates independently, and a small amount of results are summarized at the terminal.
+In the past 30 years, the cluster route has completely crushed the shared memory supercomputing route.
+Become the absolute mainstream in the world.
+The core reason is extremely simple: traditional scientific computing and Internet services are mostly computing-intensive but communication-sparse scenarios, we can split data in advance.
+Distribute to each computing node, each node operates independently, and only a small amount of data synchronization is performed at the end of the task. The network communication overhead is extremely low, and the algorithm can perfectly avoid the complex problem of hardware consistency.
+In plain terms, all nodes divide ingredients in advance, cook independently, and finally summarize the finished products, no real-time high-frequency data interaction is needed.
+This model has low cost, strong scalability and controllable risk.
+It perfectly adapts to all commercial computing scenarios in the past 30 years.
+But the birth of the Transformer architecture completely ended the possibility of this algorithmic trick.
+The self-attention mechanism of large models is a fully connected N-to-N dense dependency architecture.
+Every token is deeply related to all tokens, and there is no independent computing unit that can be statically split.
+Long context reasoning, massive dynamic kv cache.
+The continuously running Agent has brought unprecedented three bottlenecks.
+Compute bound, data bound, Communication bound. The hardware consistency, cross-node data synchronization, and resource scheduling problems that could be avoided by algorithm splitting in the past.
+Now all become unavoidable physical rigid demands. Forcibly continuing to use the traditional cluster architecture and making up for hardware defects through software sharding and high-frequency network copying.
+It will only bring endless overhead, delay loss and system bugs, and the marginal performance benefit continues to decrease, and it can no longer support the exponential growth of AI models.
+At this point, the industry has no choice.
+The strongly coupled shared memory supercomputing paradigm that has been eliminated for 30 years finally ushered in its era.
+
+IV. Route Divergence: Huawei's Endgame Paradigm vs. Silicon Valley's Comfort Zone Game
+When the ultimate demand is clear, the global computing industry has naturally diverged into two distinct technical routes, which also completely answers all questions of the industry: why Huawei took the lead to reach the endgame, while Silicon Valley giants wait and see collectively.
+1. Huawei's vertical full-stack implementation of the ultimate Route B
+Huawei Ascend 950T and 960 series have fully implemented the endgame form of next-generation AI computing power.
+It is also the ultimate template for ARM's current strategy.
+Based on the permanent authorization of ARM V8, Huawei did not stick to the traditional instruction set and server architecture, but independently developed the equivalent new-generation CASS computing subsystem.
+It reconstructed the on-chip interconnection hardware CMMU directory cache consistency controller and memory pooling scheduling unit, and created a hierarchical consistent super-node architecture.
+Its core logic is the classic divide and conquer.
+Strong coupling inside the super node, global hardware consistency.
+Weak coupling between super nodes, message passing cluster.
+Within the 4096-card oversized super node, unified physical addressing, global pooling of video memory and memory, and automatic synchronization of cache status by hardware are realized through self-developed interconnection bus.
+Fine-grained dynamic resource division completely abandons the hard boundary constraint of PCIE bus.
+Between super nodes, the mature cluster network architecture is used, with asynchronous collaboration, taking into account both extreme performance and scalability.
+The core reason why Huawei can take the lead in breaking the deadlock is no sunk cost of old ecology, no constraint of short-term KPI of capital market, and vertical full-stack controllability.
+It does not need to be compatible with the old X86 system, does not need to accommodate the software ecology of Silicon Valley, and is guided by long-term strategy, and has forcibly run through the engineering endgame of the next-generation computing infrastructure.
+2. The Seven Sisters of Silicon Valley are trapped in the comfort zone and sunk cost of Route A
+All Silicon Valley giants such as NVIDIA, Google, Meta, AWS and Microsoft.
+It is not that they cannot understand the endgame paradigm, but they are locked by hundreds of billions of sunk costs and business models.
+In the past 15 years, Silicon Valley has built a complete computing ecosystem based on PCIe, NVLink, RDMA, and MPI. Massive servers, switches, optical modules, software frameworks, operator libraries, and compilers are all adapted to the old cluster paradigm.
+For Silicon Valley giants, the old paradigm still works, still makes money, and can still survive by stacking bandwidth, stacking hardware, and optimizing software sharding. To completely overthrow the existing architecture.
+Reconstructing hardware consistency and the software stack of the memory addressing system means that the existing massive assets will depreciate, the trillion-level ecosystem will be reconstructed, the risk is extremely high, and the return cycle is extremely long.
+At the same time, the listing system of cloud vendors and chip giants determines that they must pursue short-term quarterly returns, and cannot bear the investment in underlying paradigm reconstruction with an ultra-long cycle of 5 to 10 years.
+The optimal solution is always to continue patch optimization on the old paradigm, stick to the comfort zone, and wait for industry changes.
+3. A R M's only neutral general endgame solution
+This finally answers the core question.
+Qualcomm, Broadcom and Silicon Valley giants have money, people and technology, why only ARM dares to take this road? Qualcomm is deeply rooted in mobile terminals, has no intention and is unwilling to bear the standard definition cost of general computing infrastructure.
+Broadcom focuses on dedicated ASIC chips and hates long-cycle, high-complexity general system iterations.
+Silicon Valley cloud giants only prefer self-developed for their own use, and will never take the lead in building open general standards.
+To avoid empowering competitors.
+Only ARM in the whole industry has a unique identity and business model.
+It does not make terminal complete machines, does not do computing power leasing.
+It does not build a closed ecosystem, and focuses on the definition of underlying computing subsystem standards.
+The new generation CCS computing subsystem is by no means a simple CPU module or instruction set extension.
+It is a general standardized infrastructure for the next generation of AI supercomputing.
+It strips off Huawei's vertical closed property, and encapsulates endgame capabilities such as hierarchical directory consistency, hardware CMMU global resource pooling, and heterogeneous accelerator compatibility into standard IP that can be authorized, adapted, and reused by the whole industry. ARM's ultimate ambition has never been to sell server CPUs.
+It is to become the infrastructure definer of the next generation of global AI computing power.
+In the future, all AI super nodes, AI servers, AI clusters, the underlying resource scheduling cache consistency, memory video memory pooling, and fine-grained virtualization will all be built based on the ARM CASS architecture.
+
+V. Endgame Summary: A Paradigm Regression Across Half a Century
+All the conclusions of this in-depth deduction are finally condensed into the ultimate answer for the future of the industry.
+1. The traditional computing paradigm of X86 plus PCIE plus cluster is a 30-year transitional product.
+It relies on algorithmic divide and conquer to avoid the problem of hardware consistency, and adapts to the general computing scenario of sparse communication in the old era, but it is completely incompatible with the triple dense load of Transformer and Agent.
+2. The supercomputing architecture with hierarchical consistency and global resource pooling is the only endgame for AI computing power.
+This is not a new technology invention, but a modern engineering reconstruction of the core ideas of supercomputers in the 1970s.
+3. Huawei was the first to verify the feasibility of the endgame paradigm, and implemented it in a closed full-stack manner.
+ARM inherited this paradigm and built the world's only open general standardized infrastructure.
+4. Silicon Valley giants are not technically backward, but are bound by sunk costs, business inertia, and short-term capital demands, and stay in the patch improvement stage of the old paradigm.
+5. ARM's strategic turnaround is an ultimate game with high risk and high certainty.
+It will face ecological adaptation, customer resistance, and anti-monopoly risks in the short term.
+But in the long run, AI computing power moving from coarse-grained clusters to fine-grained global pooling is a physical necessity determined by load characteristics, it is only a matter of time sooner or later.
+In essence, future AI servers, AI clusters, and AI OS will no longer be traditional servers with accelerators installed, but will be based on the new generation CSS infrastructure.
+A new type of supercomputing unit with hierarchical consistency and software-hardware collaborative reconstruction.
+20 years of dormancy of ARM server ecology, half a century of reincarnation of supercomputing routes, technological forced promotion of AI large models, and route divergence of global giants.
+In the end, they all jointly achieved this ultimate change in the computing industry.
+What ARM is betting on is not the iteration of a single CPU, but the underlying paradigm and order of the entire computing industry for the next 30 years.

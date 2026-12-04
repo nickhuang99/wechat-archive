@@ -1,0 +1,54 @@
+HUD Resonance: An Unexpected Link That Changed the Civil-Military Technology Path.  
+Chapter 5: Minor Hiccups in Dual-Track Progress.  
+
+In July in Shenzhen, the afternoon sun baked the road until it was scorching hot. An engineer from SuTong Electronics arrived at the Futian food delivery station with an updated plug-in visor. This time, the visor was coated with an anti-fog layer, and the lens angle could be freely adjusted.  
+
+Delivery rider Xiao Wang tried it out for two orders. When he came back, he gave a thumbs-up. "This anti-fog feature is amazing. I just went through a tunnel, and the lens didn't fog up at all. Much better than the last version."  
+
+At the same time, at a pilot station in Hangzhou, ZhiXian Technology's second-generation integrated helmet had also arrived. The weight was reduced by 80 grams, and the number of ventilation holes increased from 3 to 5.  
+
+Rider Lao Chen wore it for half a day, then touched the back of his head. "Now I can wear it for two hours without feeling stuffy. But can you lower the price a bit? We delivery riders work hard for every penny."  
+
+Good news kept coming from the pilot sites, but during a preparatory meeting for nationwide rollout, a new problem surfaced.  
+
+The platform manager from a third-tier city frowned and said, "Director Zhao, the plug-in visors are cheap, but our logistics partner says these contain electronic components and are considered fragile items, requiring an extra 20% shipping fee. If we order 10,000 units, that’s an extra 30,000 yuan just for shipping. We can't afford that cost."  
+
+Zhao Gang immediately made a note. After the meeting, he called the Logistics Association.  
+
+"Hello, I’m Zhao Gang from the National Development and Reform Commission. I’d like to coordinate something with you. The HUD visors used by food delivery riders are safety equipment for public welfare. Could you provide a green logistics channel and waive the extra fragile-item shipping fee?" He paused and added, "Currently, the accident rate for delivery riders nationwide remains high. This equipment can reduce accidents by nearly 40%. It’s about ensuring public safety, so I hope you can support us."  
+
+After two days of discussions, the Logistics Association finally agreed to include HUD equipment under the category of public welfare supplies, waiving the extra shipping fees nationwide.  
+
+When the news reached the third-tier city platform, the manager breathed a sigh of relief. "No problem now. We’re willing to make an initial order of 5,000 plug-in visors."  
+
+Meanwhile, on the military side, a moderate problem had emerged.  
+
+After SuTong Electronics’ first military prototype was delivered to the armored vehicle R&D center, it failed the low-temperature test. At minus 40 degrees Celsius, the visor’s display screen lagged severely and even went black.  
+
+Engineer Zhang brought the test report to Lin Ye. "In low temperatures, the driver chip for civilian-grade displays can’t handle it. We need to switch to military-grade chips." But military-grade chips cost three times as much as civilian ones, meaning the prototype cost would exceed the budget.  
+
+Lin Ye immediately called Chen, the general manager of Northern Heavy Industries, and Wang, the general manager of SuTong Electronics, for a meeting.  
+
+Chen looked at the test report and pondered. "Actually, we don’t need to replace all the chips. There’s a compromise: add a constant-temperature protective shell around the civilian chip, using micro heating pads to maintain the chip’s temperature. That increases the cost by only 15% and meets the low-temperature requirements."  
+
+Wang’s eyes lit up. "That plan works. We’ll adjust the prototype immediately and send it back for testing within a week."  
+
+Lin Ye clapped his hands. "That’s perfect. General Chen, thank you for the technical support. This is what civil-military integration should look like—filling each other’s gaps instead of undermining each other."  
+
+Chen smiled. "Director Lin is right. I was overly cautious before. Now I see that civilian manufacturers’ innovative thinking can really help us reduce costs. We should collaborate more on technical challenges going forward."  
+
+A week later, SuTong Electronics’ second military prototype passed the low-temperature test, and ZhiXian Technology’s military-grade integrated helmet passed the electromagnetic interference test, with the screen remaining clear and stable even in strong electromagnetic environments.  
+
+Engineer Zhang excitedly brought the test report to Lin Ye. "Director Lin, the prototypes basically meet the standards. Now, if we optimize the display precision a bit, it will meet the requirements for use in armored vehicles. According to this plan, the display equipment cost for the vehicles can be reduced by 35%, well within the budget."  
+
+Lin Ye immediately shared the good news with Zhao Gang.  
+
+"Director Zhao, thanks to your delivery rider initiative, the cost problem for our armored vehicles finally has a solution. Once the prototype is finalized, I’ll treat you to a meal."  
+
+Zhao Gang chuckled. "There’s no rush for the meal. First, make sure the nationwide rollout of the rider project goes smoothly. By the way, can your optimized display technology be fed back to civilian devices? For example, make the visors show clearer images under strong sunlight."  
+
+"No problem," Lin Ye agreed immediately. "We’ll share the strong-light compensation technology with the manufacturers so civilian devices can be upgraded too. Consider it a small payback from the military to the civilian sector."  
+
+After hanging up, Zhao Gang looked at the nationwide rollout schedule on his desk. Platforms in 15 cities had already confirmed their purchases. Among them, 10 cities chose plug-in visors, and 5 cities chose integrated helmets. Full deployment was expected next month.  
+
+He picked up his pen and drew a checkmark on the schedule, feeling much more assured. Whether for civilian or military use, as long as we keep moving toward solving problems, there’s no hurdle we can’t overcome.

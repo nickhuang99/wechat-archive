@@ -1,0 +1,31 @@
+Heavenly Maiden Project Chapter 3: Higher Nets and More Accurate Trajectories
+
+Xiao Li spread the stratospheric cross-section map on the table, his fingers tracing across the 20-kilometer mark. "Old Zhang, the wind speed in the mid-stratosphere is indeed lower, averaging only 5 to 10 kilometers per hour, with a maximum drift of 240 kilometers in 24 hours. If we can fire the net to this height, the pressure to repair the net could be halved."
+
+Old Zhang stared at the density curve on the map. "But the atmospheric density at 20 kilometers is only 1/14 of that at ground level, so the buoyancy force will drop significantly. For the membrane to float at this altitude, we need to solve two problems: first, whether it can reach that height, and second, whether it can stay suspended."
+
+1. Launch Height and Initial Velocity: Target altitude 20 km. Regarding initial velocity calculation, ignoring air resistance, V = √(2×9.8×20,000) ≈ 626 m/s. Considering the drag in thin atmosphere, the actual muzzle velocity needed is 700 m/s. Acceleration: track length 50 m, A = V²/(2s) = 700²/(2×50) = 4,900 m/s² ≈ 500 G.
+
+2. Floatation Feasibility: Membrane design uses aluminum foil combined with polyimide composite film, thickness 0.005 mm. When deployed, area is 5,000 m², total weight per unit is 20 kg, and the volume after folding is compressed to 2 m³. Buoyancy balance: air density at 20 km is approximately 0.08 kg/m³, total membrane weight 20 kg, required buoyancy F = ρgV displaced ≈ 0.08 × 9.8 × 5,000 ≈ 3,920 N, far greater than the weight 20×9.8 = 196 N. Stable floatation for over 72 hours.
+
+3. Railgun Compatibility: Magnetic field intensity 3.2 Tesla, launch current 50,000 amperes. Cost: 280,000 yuan per projectile; after increasing membrane area and strength, the cost rises by 20,000 yuan compared to the original 20 km plan.
+
+4. Coverage Efficiency: Each projectile covers 0.5 km². Three units per day cover 800 × 3 × 0.5 = 1,200 km². Accounting for a 20 km drift compensation, 200 supplemental projectiles are fired every 12 hours, covering 100 km². The entire target area can be covered in 3 days. The advantages at 20 km are obvious.
+
+Old Zhang circled "72-hour floatation" and "1,200 km² per day" on the map, but noted: "The initial velocity is raised to 700 m/s. Can the capacitors handle it? The northwest team just tested 10 groups."
+
+"Regarding the capacitor issue," Xiao Li called up the test data. "At 15,000 amperes, each group requires 50 minutes of cooling. A cycle of 10 groups fills exactly 24 hours, and 800 projectiles per day is completely feasible."
+
+More critically, the floatation issue. Xiao Li opened the wind tunnel experiment video. In a simulated 20 km altitude environment, the newly designed membrane drifted slowly like a giant silver jellyfish in the airflow. After 12 hours, it had only descended 2 kilometers, still within the stratosphere—much more stable than the 11 km plan. And with the enlarged membrane area, the coverage per projectile had increased nearly 17-fold.
+
+But Old Zhang pointed to the 0.005 mm thickness. "At such thinness, won't it tear under 500 G overload? We added carbon fiber warp and weft threads." Xiao Li pulled up material tests, showing that the membrane was reinforced like adding a skeleton. Under 500 G impact, tear strength increased by 300%, and parachute deployment success rate reached 100%.
+
+He suddenly remembered something: "By the way, the Tianpeng Project recently claimed a breakthrough in 20 km orbit membrane technology, but their launch plan still uses rockets—only 3 projectiles per launch. We can fire 2,400 projectiles a day. That comparison is more convincing than any propaganda."
+
+Old Zhang stood up and marked the coverage circle at 20 km on the map. "Notify the northwest team: mass production according to the 20 km parameters. Also, have the meteorological team pull out the mid-stratospheric wind field data from the past 10 years to optimize the net repair algorithm."
+
+As Xiao Li packed up the report, he noticed Old Zhang had scribbled on the edge of the parameter table: "The higher the net, the more grounded it must be. Don't follow the Tianmu Project's hype of unpowered stationary. We rely on data."
+
+Outside the window, sunlight pierced through the clouds, mimicking the light at 20 km altitude. Xiao Li suddenly felt that every parameter adjustment in the Heavenly Maiden Project was a negotiation with the laws of physics. Acknowledge that the atmosphere flows, so make the net larger. Know that the initial velocity must be higher, so strengthen the capacitors. Understand that costs must be controlled, so use scale to amortize.
+
+As he walked out of the office, his phone popped up with news from the Tianpeng Project: "20 km orbital membrane test successful, small-scale deployment expected within the year." Xiao Li smiled and sent a message to the northwest team: "Prioritize testing carbon fiber membrane tolerance under 500 G; I want results by tomorrow morning. The winds in the mid-stratosphere are steadier than at 11 km, but they also test our resilience. And what the Heavenly Maiden Project must do is ensure this net can withstand 500 G impacts while quietly covering what needs to be covered at 20 km altitude."

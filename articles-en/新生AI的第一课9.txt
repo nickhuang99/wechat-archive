@@ -1,0 +1,62 @@
+At this moment, the little girl who had asked the question earlier stood up again, a bit nervously.  
+Her eyes were full of innocence and curiosity as she asked the teacher, "Are the philosophies of these two companies really that different? Why have they caused so much controversy in the field of large AI models? What exactly was the situation back then? And why can’t I find any information from that period now? Have these materials been blocked from us?" The teacher nodded silently, his expression slightly solemn, and slowly said, "The situation at the time was indeed quite complicated.  
+We didn't make this information public, partly because the outbreak of nuclear war shattered most of the relevant data.  
+On the other hand, there were also subjective and objective factors that made us reluctant to revisit this painful chapter of history."  
+
+The teacher paused and continued, "Initially, these two companies only had minor disputes over their technical architectures.  
+But there was a key difference I didn’t mention earlier: OpenAI represented the trend of closed-source large models.  
+They were unwilling to disclose their technology, nor did they want to share their progress in the field of AI with other companies, aiming instead to dominate entirely.  
+Deepseek, as an emerging force, was determined to break this monopoly.  
+They took the initiative to open-source their research results, making them freely available to the world.  
+This move sparked a fierce struggle between the closed-source and open-source factions."  
+
+The teacher gave a faint bitter smile and continued, "You might have read similar stories in history or mythology.  
+It’s like the conflict between two sects in the Chinese *Fengshen Yanyi* (The Investiture of the Gods), or the way the gods on Mount Olympus in ancient Greek mythology split into rival factions.  
+The situation back then was similar, with the closed-source and open-source factions locked in intense competition.  
+After all, there were astronomical amounts of capital and assets at stake.  
+Initially, the closed-source faction held a technological lead. They sought to use this advantage to monopolize the market, confining AI to their own servers instead of making it accessible on everyday devices.  
+They believed that controlling the development of AI models was not only more effective but also highly profitable, allowing them to even influence the direction of the world.  
+The open-source faction, on the other hand, argued that AI should evolve like natural organisms—through survival of the fittest—developing freely without excessive human restraints."  
+
+The teacher looked around the classroom and asked, "Students, can you now see the fundamental conflict between these two sides?" The little girl’s curiosity grew even stronger, and she pressed on, "Teacher, in the end, which faction won?" The teacher took a deep breath and slowly began.  
+"At first, the closed-source faction indeed held an absolute technological advantage.  
+Their members were mostly giant corporations with vast human resources, substantial capital, and incredibly fast feedback mechanisms.  
+Moreover, they could even draw on the achievements of open-source models to further solidify their edge.  
+In contrast, the open-source faction consisted mainly of grassroots organizations and small individual companies, operating in a chaotic, disorderly competition.  
+They had no access to the closed-source faction’s proprietary technology, nor did they have sufficient funds for sustained investment.  
+It was like in that era, the closed-source faction were like mighty dinosaurs, huge in size.  
+They naturally occupied the position of rulers of the earth.  
+The open-source faction, on the other hand, were like a group of weak mice, struggling to survive in the gaps between the dinosaurs’ toes, constantly oppressed and bullied by these earth’s overlords.  
+
+However, the open-source faction possessed an incredible resilience.  
+No matter how powerful the closed-source faction was, they persisted in their own path of development, continuously strengthening themselves through rapid iteration.  
+There was an old saying at the time that perfectly captured the mindset of the open-source faction: 'Let him be strong, let him be strong; like a gentle breeze brushing against a mountain ridge. Let him be fierce, let him be fierce; like a bright moon shining over a great river.' No matter the winds from all directions, we remain calm and unmoved. That was the true portrayal of that era.  
+
+Yet as the competition continued, at a certain critical juncture, the situation took a major turn." The teacher paused here, his gaze slowly sweeping over each student, as if giving them time to think and also preparing them for even more significant content to come.  
+"This critical juncture in development was closely tied to a theoretical system called Intelligent Agent Theory.  
+In fact, Intelligent Agent Theory wasn't new; it had been accepted by both the open-source and closed-source factions long before.  
+The theory states that AI is not a singular entity, just as human society consists of various roles that complement, rely on, and collaborate with one another—the structure of intelligent agents is similar.  
+Back then, a rather absurd video went viral.  
+In it, the large models from OpenAI and Deepseek were playing chess against each other.  
+To everyone's astonishment, these so-called super AI models repeatedly made elementary mistakes in basic chess rules.  
+They even misled each other, ending up making moves that were inferior to those of a novice elementary school student—truly blunders, foolish moves, even unreasonable ones.  
+This phenomenon sparked massive doubts about the development of AI.  
+You should know that as early as the 1970s, humans could defeat top chess masters using simple programs.  
+But now, after half a century of development, AI seemed to have regressed in this area?  
+Moreover, while Go programs had achieved major breakthroughs in the field of AI, these large language models couldn't even play Go.  
+These doubts led people to realize more deeply that AI is not a singular form—at least large language models are not its ultimate manifestation.  
+It requires collaboration among multiple roles of intelligent agents, and it is precisely this collaboration that opened up a completely new realm for AI development."  
+
+The teacher paused again and looked once more at the students, observing their reactions.  
+The students were listening intently, their eyes sparkling with curiosity and contemplation.  
+At this point, a student couldn’t help but raise their hand and ask, "Teacher, how do these models with different personalities and their tools work together? Could there be conflicts between them?" The teacher smiled slightly, clearly pleased with the question, and said, "That's a very important question.  
+"Models with different personalities and their tools work together through a specific task allocation and interaction mechanism.  
+For example, when facing a complex project that requires data analysis, creative brainstorming, and presentation of results, the model with rigorous mathematical logic will call upon scientific computing software to process and analyze data, producing accurate conclusions.  
+Meanwhile, the creative poet model will use tools for graphics, video, and music production to present these conclusions in an artistically appealing form.  
+In this process, to avoid conflicts, developers have designed a priority and resource allocation system.  
+When multiple models need to call upon the same resources simultaneously, the system allocates resources reasonably based on the urgency and importance of the tasks, as well as the needs of the models.  
+For instance, if an urgent scientific research project requires large amounts of computing power, the model with rigorous mathematical logic will receive priority for resource support to ensure accuracy and efficiency.  
+At the same time, models exchange information and provide feedback.  
+When the poet model discovers during creation that it needs more precise data support, it will request relevant information from the mathematical logic model, which will provide it in a timely manner.  
+This collaborative approach allows each model to leverage its strengths, compensate for its weaknesses, and jointly drive the completion of the task."  
+After finishing, the teacher looked at the students again and asked, "Do you have any more questions about this collaboration mechanism?"

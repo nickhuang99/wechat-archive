@@ -1,0 +1,103 @@
+From retrieving CapCut subtitles to tackling Chinese speech transcription, an exploration of tool boundaries and the essence of language.  
+
+Summarizing this period of tinkering, it seems like a trivial matter of recovering a piece of text, but in reality, it weaves together multiple reflections on tool selection, technical boundaries, and the characteristics of the Chinese language.  
+
+Every trial and error was not in vain; instead, it helped us see the underlying logic of speech transcription and accumulate reusable solutions.  
+
+Organizing these insights serves both as a record of this experience and as a guide for others with similar needs to avoid pitfalls.  
+
+**1. Origin of the Need: CapCut’s Business Closed Loop and the Forced Technical Exploration**  
+
+The initial core requirement was very simple: retrieve the text from AI-generated videos in CapCut.  
+
+CapCut’s AI Story feature can generate videos with subtitles from text.  
+
+However, its business logic is a closed loop. Subtitles are burned directly into the video as OSD screen overlays, with no SRT source file export available.  
+
+Although I had the original text drafts, the video generation process involved AI-driven adjustments to details. To fully reconstruct the final displayed text, I had to find another way.  
+
+The available paths were actually very limited:  
+
+1. Extracting subtitles directly from the video required OCR recognition of on-screen text, which could be attempted later, but at the time, more mature speech transcription was prioritized.  
+
+2. Converting the video to audio and then transcribing speech to text. This was the most straightforward alternative. The audio in the video is an exact copy of the original voiceover; as long as the transcription is accurate, the text can be recovered.  
+
+Thus, our exploration shifted from finding subtitles to figuring out how to achieve precise Chinese speech transcription.  
+
+**2. Technical Trial and Error: From Local Models to Cloud Services — Understanding Tool Capabilities**  
+
+We tried two core paths, and each misstep made us clearer about which tool suits which scenario.  
+
+**1. Local Model: Whisper.cpp — Flexible but Limited by Chinese Characteristics**  
+
+Initially, we chose Whisper.cpp for its advantage of running locally without an internet connection. However, practical usage revealed insurmountable hurdles.  
+
+- **Bottleneck in Chinese transcription accuracy**: The problem wasn’t the model itself, but the characteristics of Chinese. Many homophones and high ambiguity—e.g., "硅基" vs. "硅基裸模型," or even classical Chinese expressions—can be confusing even to the human ear. Local models lack the big-data calibration of cloud services, making it hard to distinguish precisely.  
+
+- **Trade-off between model size and performance**: Large models (e.g., large-v3) offer slightly higher accuracy but consume significant resources. Quantized small models (e.g., Q50), while suited for local hardware, further sacrifice detail accuracy.  
+
+- **Poor adaptation to specialized scenarios**: Our text had a mix of tech and literary styles, including terms like Agent, RAG, and silicon substrate. Local models are trained more on everyday spoken language and lack sufficient coverage for such niche contexts.  
+
+**Conclusion**: Local models are suitable for everyday spoken transcription (e.g., meeting notes, casual conversations). However, they fall short when high-precision reconstruction of Chinese text is required, especially in scenarios involving specialized vocabulary and literary expressions.  
+
+**2. Cloud Service: Volcengine ASR — The Optimal Solution for Accuracy**  
+
+When the local model couldn’t meet the requirements, turning to a cloud service was inevitable. It’s not that local models are bad; rather, the core advantages of cloud services exactly hit our pain points.  
+
+- **More optimized for Chinese**: Cloud models are trained on massive Chinese corpora. Especially for speech in text-based scenarios—clear, well-structured, no background noise—their transcription accuracy far exceeds local models.  
+
+- **Better handling of specialized terms and ambiguity**: They can more effectively distinguish Chinese homophones and recognize professional terms (e.g., RAG, Agent), which local models cannot achieve in the short term.  
+
+- **No need to worry about underlying maintenance**: No need to bother with model downloads, quantization, or hardware compatibility. Just call the API and focus on text reconstruction.  
+
+**Conclusion**: For high-precision Chinese text transcription, mature cloud ASR services are currently the most reliable choice. They are not perfect—occasional ambiguities still require manual correction—but they represent the best solution under existing technology.  
+
+**3. Script Development: From Single File to Batch Processing — Making the Tool Usable and Reliable**  
+
+After confirming the cloud service as the core path, we shifted our focus to adapting the tool for real-world usage: from single-file transcription to batch processing, and from there to error protection. Every optimization revolved around stability and convenience.  
+
+Two core scripts were finally developed, fully meeting the needs of both the experimental phase and practical application:  
+
+1. **Core transcription script**: `doubao_save.py` — responsible for single-file audio transcription. It integrates features like inserting line breaks after Chinese periods and logging control, ensuring readability of results and traceability of the process.  
+
+2. **Batch processing script**: `Batch_ASR_MP3.py` — traverses all MP3 files in a directory, outputs text files with the same name, skips if the output already exists, and stops on failure. This conservative strategy was used during the experimental phase to preserve all on-site traces for debugging, avoiding unnecessary operations.  
+
+**Design principles of the scripts**: Minimalist, reliable, non‑intrusive, and not disrupting original logic. They only solve the need for batch invocation and result normalization, preventing new issues from complex features.  
+
+**4. Core Insights**  
+
+**The essence of Chinese transcription is a language characteristic, not a technical problem.**  
+
+The most important takeaway from this exploration is not finding a perfect tool, but recognizing a truth: the bottleneck of Chinese speech transcription is fundamentally a language feature, not a technical capability.  
+
+For phonetic languages like English, what is spoken is what is written. The mapping between speech and text is unique, making it naturally easy to achieve high transcription accuracy.  
+
+But Chinese is a logographic language. The same pronunciation can correspond to multiple Chinese characters, and disambiguation depends on context. For example, "模型" (model) vs. "魔术" (magic). Even the most advanced model cannot be 100% error-free.  
+
+This is not because the technology is weak, but because of the inherent nature of the language.  
+
+We spent a lot of effort tinkering with models and optimizing scripts. It may seem like we were paying tuition, but in reality, we were figuring out which tool to use for which scenario:  
+
+- For flexibility and offline use, choose Whisper.cpp — sufficient for everyday spoken scenarios.  
+- For high-precision professional scenarios, choose cloud ASR services — the optimal solution for Chinese text reconstruction.  
+- The ultimate solution: combine speech transcription with video OCR. Speech ensures content completeness, while OCR corrects ambiguous characters.  
+
+**5. Future Directions: Closing the Loop for More Efficient Text Reconstruction**  
+
+This exploration is not over. Two directions can be added to form a complete loop:  
+
+1. **Add video OCR functionality**: Use OCR to recognize on-screen subtitles in the video, then compare and calibrate them with the speech transcription results to further reduce ambiguity errors.  
+
+2. **Optimize failure handling in batch scripts**: After the experimental phase, add failure thresholds and automatic retries to handle temporary network issues, making the tool more suitable for long-term use.  
+
+**Summary**  
+
+**The value behind small matters: Seeing the essence and accumulating methods.**  
+
+This exploration, which started with finding subtitles, may seem trivial, but it wove together deep reflections on tool selection, technical boundaries, and language characteristics.  
+
+We did not invent new technology, but through trial and error, we found the most suitable solution for our needs and accumulated reusable scripts and ideas.  
+
+The so-called "effort not wasted" does not mean one must achieve earth-shattering results. Rather, every exploration helps us become clearer about what works and what doesn’t.  
+
+Every trial and error becomes experience for solving the next problem. That is the greatest value of this journey.

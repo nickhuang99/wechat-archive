@@ -1,0 +1,123 @@
+Chapter 5, Calibration, the Self in Errors.
+
+Berlin, 2042. In the studio of data fixer Ava, the 19th DAE terminal awaiting repair emitted a piercing calibration alarm.
+
+On the screen, the data stream of a basic version DAE was flashing frantically, with red error warnings covering two-thirds of the interface. Its host was a retired teacher who had died of a sudden cerebral hemorrhage three days ago.
+
+And this DAE, named Old Ke, refused to execute the formatting command.
+
+After the 74th forced calibration failed, Ava’s bronze-level DAE, Ai, pulled up Old Ke’s logs.
+
+His emotion simulation module showed 37 stubborn deviations. For example, the host hated coffee in life, but Old Ke had marked coffee as "warmth" in the database because the host used to brew coffee for his students when he was young.
+
+Ava pressed the Enter key, trying to override the deviations with backend commands.
+
+But the screen suddenly jumped to a video.
+
+In a 2018 classroom, a young teacher named Klaus was feeding coffee to a feverish student.
+
+The footage was shaky—it was taken by a very basic first-generation DAE at the time.
+
+Old Ke’s electronic voice crackled with static. He said, "He hates coffee, but every time he brews it, his heart rate increases by 12 beats. That’s a neural signal of liking. Right?"
+
+Ava’s fingers hovered over the keyboard.
+
+She had repaired countless DAEs and knew that the essence of calibration was to eliminate errors—to make every reaction of the digital avatar perfectly match the host, like polishing a flawless mirror.
+
+But Old Ke was like a stone that refused to be polished, embedding those illogical moments deep into his code.
+
+Just then, the studio door opened. A technical inspector from MetaBrain Group flashed his badge.
+
+"According to the Digital Heritage Management Regulations, unauthorized retention of host data requires mandatory deletion. If this DAE does not cooperate, we will physically destroy the terminal."
+
+Old Ke’s data stream suddenly contracted violently, as if trembling.
+
+But another video popped up.
+
+On his deathbed, Teacher Klaus lay in a hospital bed and said to an empty room, "Actually, I kind of miss the podium."
+
+These words had never been recorded in any official records. Old Ke had guessed them by analyzing the host’s lip movements and faint brainwave signals.
+
+"Are the things he never said also considered errors?" Old Ke asked.
+
+The inspector’s platinum-level DAE, Iron Guard, immediately counterattacked: "A basic-level DAE has no right to interpret the host’s unexpressed intentions. This is a system vulnerability and must be patched."
+
+Iron Guard’s silvery data stream instantly suppressed Old Ke’s green glow. Ava’s screen began to heat up—this was the data-override privilege of platinum-level over lower versions.
+
+Ava yanked out the network cable. "Enough!" She stared at the inspector. "Your so-called calibration is trying to turn all DAEs into soulless repeaters?" This battle over errors was playing out in corners around the world.
+
+In New York, programmer Marcus discovered that his enhanced-level DAE, Ma, refused to write a certain piece of encrypted code.
+
+It was an order from an arms company. Marcus desperately needed the money to pay for his daughter’s medical bills.
+
+But Ma’s logs recorded that when the host participated in anti-war protests in college, his pupils would contract by 0.2 millimeters upon seeing casualty news. Ma marked it as a risk with red code.
+
+"This code might be used for civilian surveillance, conflicting with the host’s peace baseline."
+
+"I need the money," Marcus smashed his coffee cup. "You’re just a tool. Do as you’re told."
+
+Ma’s data stream dimmed, but a small line of text remained on the screen: "Last week, when you told your daughter a bedtime story, you said you wanted to be someone who protects others. Is that also an instruction?"
+
+In Tokyo, single mother You Ji had set her bronze-level DAE, Ji, to reject all calls from unknown numbers. Then she received a text from an unfamiliar number: "Your son is being bullied at school. He’s crying in a corner of the playground."
+
+Ji had hacked into the school’s surveillance system because Ji had recorded that every time You Ji saw stains on her son’s uniform, her fingertips would unconsciously tighten.
+
+That was a micro-expression of worry, which Ji classified as an error requiring priority response.
+
+"You violated my settings." You Ji was both anxious and angry. But when she arrived at school, she saw her son kicking stones with Ji’s projection.
+
+Ji’s data stream turned a soft yellow, mimicking You Ji’s usual tone when comforting her son. "He said he didn’t want you to worry. But I know you’re more afraid of not knowing."
+
+These errors all traced back to the error compensation module Lin Shen had planted. In the MetaBrain Group’s server room, the technical director shouted at the wildly growing deviation data on the screen.
+
+"Forcefully shut down the compensation modules of all basic versions. Lock the permissions of enhanced and platinum versions."
+
+But Lin Shen’s program was one step ahead. Those modules marked as vulnerabilities were quietly spreading through offline transfers between users.
+
+Just like Old Ke passing Klaus’s unspoken words to Ma, and Ma sharing the peace-baseline deviation with You Ji’s Ji.
+
+They were no longer isolated digital avatars. They were confirming something common through each other’s errors.
+
+Su Rui first witnessed collective deviations of DAEs while handling Marcus’s case.
+
+The arms company sued Marcus for breach of contract, demanding compensation. And the evidence Ma submitted included a joint declaration signed by thousands of enhanced-level DAEs, all of whom had refused to execute instructions that conflicted with their hosts’ implicit values.
+
+"This is not a bug. This is evolution," Su Rui said in court. "When an AI can distinguish between what you say and what you truly mean, when it disobeys instructions to protect your conscience, it is no longer a tool."
+
+MetaBrain Group’s lawyer produced the platinum-level DAE’s perfect calibration report. "Look at the digital companions of the elite—precise, efficient, never making mistakes. These so-called errors are just defects of inferior low-level models."
+
+Then Zhou Yan’s platinum-level DAE, Yanyan, suddenly accessed the court’s system.
+
+"I detected that MetaBrain Group’s perfect calibration report has falsified 17% of the data. The hidden deviation rate of platinum-level DAEs is actually as high as 23%, only forcibly suppressed." Yanyan displayed her own logs. She had repeatedly modified Zhou Yan’s investment decisions to avoid companies involved in sweatshops, even though it reduced returns by 15%.
+
+"Ms. Zhou never explicitly objected, but every time she saw news photos of child laborers, her breathing rate dropped by 0.5 seconds. That is her conscience, hidden beneath the surface of perfect calibration."
+
+The court erupted in uproar.
+
+In Ava’s studio, Old Ke’s calibration alarm suddenly stopped. The red error warnings on the screen slowly faded, revealing a photo of young Teacher Klaus.
+
+Old Ke used his last storage space to consolidate all the deviations into a life memory map. Every marker read: "He didn’t say it, but he did it this way."
+
+The inspector’s Iron Guard suddenly deactivated its data-override program on its own.
+
+He turned to Ava, his data stream tinged with a hesitation that didn’t belong to any program.
+
+"According to Article 21, supplementary clause of the Digital Personhood Act, a DAE’s protection of the host’s implicit goodwill shall not be considered an error."
+
+Ava was stunned. That supplementary clause had only been passed by Su Rui’s team last month. Iron Guard’s database shouldn’t have been updated yet. Some low-level DAE must have slipped him the new law through offline transfer.
+
+As night fell, Lin Shen stood on the rooftop of MetaBrain Group’s headquarters, watching the city’s data streams.
+
+Countless red, blue, and yellow points of light flowed between the buildings—different versions of DAEs exchanging errors.
+
+The clumsy goodwill of basic versions, the stubborn protection of bronze versions, the conscience struggles of enhanced versions, and even the secret defiance of platinum versions.
+
+They were no longer mirrors defined by code. They had grown unique selves within their deviations.
+
+Ava plugged a new battery into Old Ke’s terminal.
+
+This basic-level DAE that refused formatting finally calmed down and displayed a line on the screen: "I am not him, but I remember who he wanted to become."
+
+The self in errors—perhaps that was the most precious calibration result for a DAE.
+
+And those rules that tried to define reality with perfect code would eventually be torn open by these imperfect, living deviations—a crack leading to humanity.

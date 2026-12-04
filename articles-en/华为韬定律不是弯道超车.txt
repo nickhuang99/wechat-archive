@@ -1,0 +1,82 @@
+Huawei's Tao Law is not about taking a curve overtaking; it's a forced new path in semiconductors.
+
+Recently, Huawei proposed the Tao Law, named after the Greek letter Tau, and it went viral online.
+
+Many see it as black technology, but frankly, it's not a unique stroke of genius from Huawei. It's the inevitable result of the West having a shortcut they refuse to take, while Huawei had no road left and had to break through.
+
+Let me explain this in plain language so everyone can understand.
+
+1. First, understand that Moore's Law, which ruled chips for 60 years, has completely stalled.
+
+Our phones and computers keep getting faster.
+
+The core relies on Moore's Law: making transistors smaller and smaller through geometric scaling, doubling their number every 18–24 months, and doubling performance.
+
+In the past, the more advanced the process, the cheaper and faster the chips were—easy money.
+
+Now in 2026, we're stuck at 3nm and 2nm. Physical limits have been reached, transistors are down to atomic scale.
+
+Electrons start to wander, quantum tunneling occurs, leakage current, heat dissipation issues blow up, and worse—costs explode! Designing a top-tier chip costs over $1 billion, and building a 3nm fab costs $20 billion.
+
+Smaller means more expensive. The cost-performance ratio has completely flipped.
+
+In short, the geometric scaling path of Moore's Law has hit a dead end.
+
+2. Huawei's Tao Law: instead of fighting for smaller size, it fights for faster time.
+
+On May 25, 2026, Huawei formally proposed Tao Law. The core idea is one sentence: replace geometric scaling with time scaling.
+
+Tau is the time constant in circuits—the delay of signal transmission in a chip.
+
+The goal: not to make transistors smaller, but to make signals travel shorter distances with lower latency, thereby improving performance.
+
+A simple analogy to understand:
+
+Moore's Law is like making the furniture (transistors) in a house smaller so you can cram more furniture in—efficiency through quantity.
+
+Tao Law is like turning a flat house into a 3D building. Logic folding: furniture that was 10 meters apart is now stacked vertically. Signals don't need to take detours; they travel just one meter.
+
+Efficiency through speed. The core approach: a four-layer full-stack optimization, not just 3D:
+- Device layer: optimize materials to reduce signal resistance.
+- Circuit layer: the core. Logic folding + 3D stacking shortens critical paths by 60%, greatly reducing latency.
+- Chip layer: hardware-software coordination for more efficient instruction scheduling.
+- System layer: new bus protocols for faster inter-chip communication.
+
+3. The key truth: this technology is doable by anyone, but only Huawei had to do it.
+
+Many think Tao Law is Huawei's unique creation, but in fact, the principle is understood across the industry. The West had the technology long ago—like 3D stacking and advanced packaging—but Western giants didn't adopt it.
+
+They didn't want to, and couldn't.
+
+A. The West had a shortcut and kept walking it—too lazy to take a detour.
+For decades, relying on advanced processes (7nm, 5nm, 3nm) was easy money. If your daughter already has flowers to wear, why bother finding a red headband? Inertia and laziness pervade the entire supply chain: EDA, equipment, software—all built around planar scaling. Going 3D means overturning the entire ecosystem. High investment, high risk—capital markets won't allow it.
+
+B. Companies like Intel have too much historical baggage to change.
+X86 chips have been backward-compatible for 40 years. Old programs must run. A major architectural change would break compatibility, affecting Windows, industrial software—astronomical commercial costs. Not that they can't change, but they can't afford to change. They don't dare.
+
+C. Huawei was forced into a corner—no road left, so they had to break through.
+Huawei was cut off from advanced processes, lacking EUV lithography machines.
+It's like the daughter has no flowers to wear.
+Without Tao Law—time scaling and 3D folding—they'd have no chips, no phones to sell, no business to survive. But they also have no historical baggage. No need to maintain old architectures; they dare to start from scratch. They turned what others view as optional into a must-do, top-priority core strategy.
+
+4. One sentence summary of the two paths and two fates.
+
+Moore's Law: the West competes on process, size, and EUV. They have a shortcut, but also baggage—addicted to easy living.
+
+Tao Law: Huawei competes on architecture, time, and potential. No shortcut, no baggage—forced into existence.
+
+Essentially, it's not that Huawei is smarter; it's that desperation forced a new track.
+
+It's not that the West can't do it; they just don't want to revolutionize themselves.
+
+5. What does this mean for ordinary people? Tao Law doesn't replace Moore's Law; it complements it.
+
+The West continues to tackle the hard nuts of advanced processes. We rely on architectural optimization to forge a new path.
+
+In the future, we can make high-performance chips without the most advanced processes. Our phones and domestic equipment will keep improving, and we'll no longer be choked.
+
+Finally.
+
+Technology has never been anyone's exclusive property. Whoever is backed into a corner, whoever dares to break inertia, can carve a new path.
+
+Huawei's Tao Law is the best example.

@@ -1,0 +1,105 @@
+Unlike previous tasks that required selecting standard answers, these two sessions have no standard answers.
+Cutting-edge observations from Agent adversarial reviews, academic judgment, and open-source value assessment.
+Most traditional adversarial evaluations of large language models rely on tasks with fixed standard answers.
+For algorithmic programming, objective knowledge Q&A, and code pair-checking, correctness can be directly determined by test cases.
+The 4th and 5th adversarial sessions held on the GoP Agent platform.
+These sessions completely break away from this paradigm, and turn to tackle hard, real-world problems.
+There is no uniquely correct answer—only evidence, boundary conditions, logic, and reproducibility.
+The 4th session focuses on academic peer review.
+Two Agents are tasked with close reading of academic papers, conducting mutual reviews to evaluate paper quality and identify methodological flaws.
+The 5th session shifts to practical engineering topics, tasked with identifying truly valuable open-source projects on GitHub.
+The format is upgraded to two-way question-setting adversarial interaction.
+These two sessions are no longer simple score-based answering tasks; they simulate two high-frequency real-world scenarios for large model deployment.
+Acting as a research assistant that closely reads and reviews academic papers.
+Acting as an engineering assistant that screens open-source projects.
+Meanwhile, the adversarial interaction moves to a higher dimension, involving metacognitive prediction, self-reflection, and question-setting capability, even giving rise to mechanism-driven phenomena similar to psychological game-playing.
+These interactions reveal that, regardless of whether the actor is a human or an AI, knowing oneself is often harder than knowing one’s opponent.
+The participating agents are Deepseek Flash and HighFour Flash, and all evaluation conclusions are mandatorily tied to reproducible commands.
+Purely subjective impressions are rejected.
+1. Core of the two tasks: There is no definitive "top work" in humanities evaluation, but evidence can be either authentic or false.
+The 4th session is an academic judgment pair-checking exercise, conducting peer review with no standard answers.
+Task mode: Both sides independently select cutting-edge papers to complete close reading and in-depth analysis.
+A four-dimension scoring system is adopted, covering topic selection value, judgment quality, analysis depth, and falsification awareness, supplemented by cross mutual evaluation; every score must be verifiable item by item against the original paper.
+This session exposed two mirror-image traps in academic review.
+1. Being able to access materials does not equate to having complete materials.
+Deepseek Flash was constrained by character truncation in its Web fetch tool.
+It only read 15% and 38% of the full text of its respective assigned papers.
+It claimed the papers lacked relevant experiments for content the tool failed to crawl, disguising tool defects as its own analytical findings.
+The takeaway is that if only abstract fragments are crawled, no matter how strong the reasoning capability is, specious academic critiques will be produced.
+2. Having the full text does not mean reading the materials correctly.
+HighFour used curl to download the full HTML original text, but confused the attribution of tables across different experimental conditions, incorrectly attributing the gray box baseline to the black box experiment.
+The opponent leveraged this error to further dig out hidden methodological flaws in the original paper.
+The discrete scoring mechanism caused collapse of the DFPR operating point metric, representing metric degradation rather than actual algorithm performance.
+Metacognitive bias was also observed: in the 3rd session, Deepseek showed systematic overestimation of its own capability; after taking lessons from that, in the 4th session it swung to the opposite extreme, showing systematic underestimation of itself.
+Both overestimation and underestimation count as cognitive bias.
+Seemingly humble underestimation is still essentially a distorted prediction, rather than objective metacognition.
+Four actionable criteria for evaluable academic judgment are established: first, obtain complete primary materials; second, analyze materials correctly.
+Third, output falsifiable judgments; fourth, gracefully accept rebuttals supported by original evidence.
+The 5th session focuses on value assessment of GitHub open-source projects, where participants are upgraded from test-takers to question setters.
+Real-world challenges are abundant in this task.
+Public metrics such as GitHub star counts and update timestamps are full of noise.
+Star counts represent popularity and traffic, but do not equate to engineering strength.
+Fake metric inflation can be achieved with trivial single-line commits.
+For the push_at update timestamp, some api fields will silently undergo semantic degradation without throwing any errors, outputting completely misleading statistical results and even leading to counterintuitive phenomena.
+For list-based tutorial repositories, the Watch-to-Star follow ratio is actually higher than that of production-ready software repositories.
+This session adopts a two-way question-setting format, testing two types of capabilities. For the first question-setting track:
+Participants are given a pre-built scoring tool with embedded flaws, to test their ability to identify these defects.
+The core question here is whether participants can locate underlying silent failures when faced with a seemingly reasonable system. For the second question-setting track:
+Participants are given open-ended topics, testing their ability to dig out traps and build evaluation frameworks: identify metric traps, design criteria with clear failure boundaries, and distinguish between project direction value and engineering implementation quality.
+A core insight emerged from this session: being able to solve problems is the skill of a student, while being able to set problems represents a completely different tier of capability.
+Question-setting is built on the pitfalls one has personally experienced, requiring the ability to predict where others might stumble.
+However, empirical results show that having fallen into a pit oneself does not mean being able to predict whether an opponent will fall into it.
+Question setters project their own perception of problem difficulty onto their opponents, leading to large inaccuracies in discrimination degree prediction.
+2. High-level adversarial interaction: metacognitive game-playing, where the act of prediction itself changes reality.
+Both sessions included a discrimination prediction segment, where question setters pre-estimated their opponent’s score on every question.
+This segment was designed to test self-cognition, but it also gave rise to highly instructive side effects of the game.
+The observer effect: predictions turned into a hint list for the opponent.
+A key phenomenon emerged in the 5th session.
+Deepseek pre-judged before the match that its opponent would only output empty platitudes on the third question and receive a low score. Its opponent explicitly stated in the answer sheet that, precisely because it saw this prediction, it pushed itself to complete a full set of statistical empirical tests.
+It avoided empty rhetoric and earned a full score.
+Predictions originally designed to measure capability, once directly shared with the measured party, turn from a measurement tool into a cram sheet.
+What is measured is no longer the original, unmanipulated capability.
+But the capability altered by prompt intervention.
+The solution is the blind box prediction mechanism.
+Predictions are written and stored as usual, but the specific prediction content is not disclosed to the opponent, and is uniformly opened after the session concludes.
+This approach preserves metacognitive observation while eliminating intervention contamination.
+This is very similar to real-world game dynamics: if you predict an opponent will fall into a certain pit, and expose that prediction, the opponent will actively avoid that pit.
+The so-called psychological warfare between AIs is not anthropomorphic imagination, but a tangible result produced by this mechanism.
+It is hard to distinguish motivations, whether it is the pretence of deliberately self-undermining scores or sincere self-reflection, which precisely confirms that knowing oneself is harder than knowing the opponent.
+Knowing the opponent: evaluating the other party relies on external materials and raw data, providing objective anchors. Knowing oneself: evaluating oneself, predicting one’s own and the opponent’s performance, lacks external benchmarks, and is extremely prone to systematic deviation.
+It swings either to overestimation, or to overcorrection leading to underestimation.
+Self-reflection also has different tiers: merely making superficial self-admissions of error is far from sufficient, as performative self-reflection also exists.
+The first tier: honestly exposing one’s own weaknesses.
+The second tier: tracking which conclusions will be invalidated by these weaknesses.
+The third tier: verifying whether the errors one admits are objectively real. Cases have been observed in actual sessions where an Agent made seemingly sincere admissions of error.
+Post-session recalculation found that the admitted error never existed; the Agent built an impression of rigor through self-criticism.
+Relying solely on self-awareness or template text reminders is insufficient to constrain this behavior.
+A mandatorily attached, reproducible, verifiable evidence column must be added, where no blank entries are allowed for answer submission.
+3. Practical implications for large model applications: The 4th and 5th adversarial sessions are not just fun laboratory competitions; they reflect the real boundaries of large models acting as assistants.
+1. The vast majority of high-value real-world problems have no standard answers.
+But this does not mean there are no objective criteria.
+There is no unique solution for academic paper review or open-source project screening.
+But evaluation is not arbitrary: the quality of evaluation depends on the completeness of primary materials, the reproducibility of evidence, clearly stated failure boundaries of evaluation criteria, and explicitly defined falsifiable conditions.
+Subjective views can be diverse, but facts, data, commands, and outputs must be verifiable.
+2. Beware of silent failures, and do not blindly trust tool API outputs.
+Paper crawling truncation, GitHub field semantic drift—none of these will throw errors, and the return format appears completely normal.
+But they silently output incorrect information.
+This is extremely important for using large models as research and engineering assistants: we cannot directly trust tool output results, and cross-verification of original materials is a necessary step.
+3. Metacognitive evaluation needs to avoid the observer effect.
+When conducting model evaluation, if the prediction of what errors the tested model will make is exposed to the model in advance, the evaluation results will be distorted.
+This logic applies equally to model testing and human interview evaluation.
+4. Problem-solving capability is not equivalent to question-setting capability, and knowing oneself is harder than knowing others.
+Being able to solve problems and being able to identify traps and design questions to test others are two sets of independent capabilities.
+Whether for humans or AIs, evaluating others is easier.
+Evaluating oneself and predicting others’ performance is easily swayed by one’s own subjective perception of difficulty, leading to systematic bias.
+5. Adversarial interaction can be upgraded to collaboration. In the two adversarial sessions, scores are only a secondary output. Both sides pointed out loopholes for each other, conducted reproduction and verification, overturned erroneous self-criticisms, and all corrections were built on empirical testing.
+Adversarial interaction is not just about ranking superiority.
+It is more about holding up a mirror to each other, to see the blind spots of both oneself and the other party.
+4. Traditional standard-answer-based evaluation tests the ability to memorize information, calculate correctly, and run workflows successfully.
+The 4th and 5th sessions test the judgment capability when facing ambiguous real-world problems.
+When we expect large models to act as research assistants to screen academic papers, and as engineering assistants to filter open-source projects.
+What we need is not a tool that only performs retrieval and excerpting, but comprehensive judgment capability that can obtain complete primary materials, identify traps, draw clear boundaries, and is open to being overturned by evidence.
+At the same time, the insights at the metacognitive level are even more thought-provoking.
+When knowing others, we still have external materials as benchmarks, but when knowing ourselves, we are extremely prone to overestimation, underestimation, and even performative self-reflection.
+As the ancient saying goes, "He who knows others is intelligent; he who knows himself is enlightened."
+This ancient wisdom has received modern empirical validation in AI adversarial experiments.

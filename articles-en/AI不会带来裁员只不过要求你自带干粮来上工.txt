@@ -1,0 +1,98 @@
+AI will not lead to layoffs. Silicon Valley software engineers are undergoing an identity revolution—from full-time employees to one-person companies (OPT, single member LLC).
+
+If you want to write code, bring your own device to work.  
+If you want to keep your job, become your own capitalist.  
+If you want to be exploited, first invest in your own shackles.  
+
+And this is no longer a prediction of the future; it is an unfolding reality, and it will soon be fully replicated in China's internet industry.  
+
+### I. Silicon Valley Confirmed  
+From pilot to widespread adoption, the OPT model’s data bears witness to a labor revolution.  
+
+Silicon Valley giants have never been so eager to shed their employer identity.  
+Oracle, Microsoft, Meta, Google—these companies are no longer simply laying people off. They are pushing a more covert, more thorough labor cleansing—converting full-time employees into independent service providers, forcing them to register as one-person companies.  
+
+Real data confirms the explosive trend:  
+The share of full-time employees in the U.S. tech industry plummeted from 76.5% in 2023 to 58.9% in early 2026.  
+The share of independent contractors and service providers surged from 15% to 29%, a growth rate 2.3 times the national industry average.  
+
+Google now has 121,000 temporary workers and contractors, surpassing its 102,000 full-time employees for the first time. Among them, a large number of technical positions are filled by former regular employees operating under the OPT model.  
+
+From 2025 to 2026, over 30% of AI software projects in Silicon Valley will no longer provide computing power, servers, or office equipment. Contracts explicitly require service providers to bring their own GPU cloud servers and development environments.  
+
+In Oracle’s 10,000-person layoff at the end of 2025, about 40% of the laid-off engineers did not leave completely. Instead, they registered as single-member LLCs and took on projects from their original departments as service providers, maintaining the company’s data centers with their own equipment.  
+
+**Typical case:**  
+From full-time engineer to self-funded service provider—former Meta engineer Wu Peiwen’s transformation is highly representative. After being laid off in 2025, he registered a one-person company and took on Meta’s cross-border AI marketing projects as a service provider. He personally leased four high-performance GPU servers, costing about $3,000 per month. He pays for his own social insurance, taxes, and maintenance costs, receives no fixed salary, and is paid only according to service contracts. Today, his one-person company generates monthly revenue of over 2 million yuan, with a net profit margin of 65%. However, all computing equipment is deployed in Meta’s server rooms; core data and models belong entirely to the company. He acts only as an investor in equipment, responsible for operations and maintenance.  
+
+The core of this model: the company offloads heavy assets at zero cost, and employees pay to buy the right to work.  
+Small and medium-sized companies in Silicon Valley have begun piloting full OPT conversion without layoffs—but they require employees to register companies and pay in installments to purchase the company’s idle servers and GPUs; otherwise, they terminate the cooperation directly.  
+
+For companies, this is a better deal than layoffs: no need to pay N+1 severance, evade labor law responsibilities, recover capital through leasing and selling equipment, and firmly retain core assets.  
+
+### II. The Underlying Logic: AI Eliminates Trust Barriers  
+Companies offload all risks onto individuals.  
+
+In the past, tech companies dared not massively convert full-time employees into contractors due to one core concern: fear that employees would take away core code, data, and trade secrets, and that high turnover would cause business collapse.  
+
+But the emergence of AI has completely destroyed this defense line, allowing the OPT model to be promoted without obstacles.  
+
+**1. AI becomes the core productivity; humans become appendages of machines.**  
+Today, 80% of entry-level coding tasks, 60% of operations work, and 40% of architecture design are already completed by AI. The engineer’s role has shifted from code creator to AI operator—debugging AI-generated code, maintaining computing servers, and monitoring model operation.  
+
+Core code, data, and models are all locked in the company’s private data center. Employees simply cannot access core secrets, let alone take assets away.  
+
+Companies now trust AI rather than human employees. AI does not leak secrets, does not strike, does not quit, works 24/7, and all operations are traceable and controllable. Humans, on the other hand, have become unreliable variables—emotional, limited in energy, and posing leakage risks.  
+
+This cognitive reversal gives companies complete confidence: people can be replaced at any time, but core assets remain always under control.  
+
+**2. Cost optimization to the extreme: companies lighten the load, employees take on debt.**  
+
+For tech companies, full-time employees are high-cost burdens: salaries, social insurance, stock options, benefits, management costs, and layoff compensation—combined costs are 1.5 to 2 times the base salary.  
+
+Under the OPT model, employees become service providers. Companies only pay for results and bear no hidden costs: no social insurance, medical insurance, or unemployment insurance; no labor law obligations; no procurement or maintenance of heavy assets like servers and GPUs—they are all sold to employees; no need to manage or train employees; no risk of burnout or turnover; contracts can be terminated at any time with no compensation obligation—maximum flexibility.  
+
+For employees, on the surface they become bosses with higher income, but in reality they are using their pensions and savings to invest in their own shackles. They pay to lease or purchase servers and GPUs, take on fixed-asset debt, pay for social insurance, taxes, and maintenance costs. The apparent increase in income is devoured by various expenses. Equipment is deployed in the company’s server room—can’t be taken away, can’t be sold. If the contract is terminated, the investment is lost.  
+
+They lose labor law protection: no paid leave, no stock options, no layoff compensation, and complete loss of bargaining power.  
+
+Oracle’s logic is the most typical: not blunt layoffs, but leveraging the atmosphere of insecurity to push OPT conversion. Employees who want to keep their jobs take out their pensions to lease servers in the company’s data center, paying in installments to become “equipment shareholders.” The company recovers capital, binds employees, and sheds all risks—a perfect harvest.  
+
+### III. China’s Copycat: Internet Giants Are Already on the Way, Full Outbreak in 1–2 Years  
+The Silicon Valley OPT model is by no means a Western anomaly; it is an inevitable choice for capital seeking profit.  
+
+The wave of de-formalization in China’s internet industry has long been brewing under the surface—from the proliferation of outsourcing, to the widespread adoption of flexible employment, to pilot OPT models. Every step replicates Silicon Valley’s path, and the speed will only be faster.  
+
+All precursors are already present in the Chinese market:  
+- The proportion of outsourcing in major internet companies continues to rise: tests, operations, and junior development positions now exceed 70% outsourcing. Salaries are only 60–70% of regular employees, with no benefits whatsoever.  
+- In 2024–2025, Baidu, Alibaba, ByteDance and others gradually converted some technical positions into project-based service providers, requiring developers to bring their own development equipment and no longer providing office computers or computing support.  
+- Domestic AI companies have begun piloting computing power leasing: developers who want to take on AI training projects must first lease the company’s GPU servers, pay rent per project cycle, and the core model data belongs to the company.  
+
+Why will China rapidly replicate this?  
+1. **Cost pressure:** China’s internet industry growth is slowing; reducing costs and increasing efficiency are core goals. The comprehensive cost of regular employees is high; the OPT model can directly reduce labor costs by over 40%, highly attractive to giants.  
+2. **AI technology maturity:** Domestic large models (ERNIE Bot, Tongyi Qianwen, Spark Cognitive, etc.) can already replace a large amount of basic development work. Engineers are likewise reduced to AI operators, and core assets are safe.  
+3. **Legal and policy space:** China’s flexible employment policies are gradually loosening; the registration process for one-person companies, individual business households, and sole proprietorships has been simplified, providing legal soil for the OPT model. Legal departments at major companies have already mastered the rules, designing compliant service contracts to avoid employment risks.  
+
+**Timeline forecast: 2026–2027 becomes mainstream.**  
+- In 2026, leading internet companies (Alibaba, Tencent, ByteDance) begin piloting OPT for technical positions, first promoting the conversion of AI operations and testing roles, requiring employees to register as individual business households and bring their own computing equipment.  
+- In 2027, mid-sized internet companies fully follow suit. One-person companies for software engineers become the industry norm.  
+
+By then, bringing your own device to work will not be a choice but the only threshold for writing code.  
+
+### IV. The Endgame: Machines Are Masters, Humans Are Consumables Who Pay  
+Back to the opening metaphor: at the Yizhuang Marathon, machines run more like humans than humans do. In the internet world, everyone lives more like machines than machines do.  
+
+The end point of this reversal is capital’s ultimate exploitation model:  
+- Companies become lightweight platforms, only responsible for issuing contracts and controlling data.  
+- AI becomes the core productivity, creating value 24/7.  
+- Engineers become one-person companies, self-funding equipment, bearing risks, and begging the platform for work.  
+
+So-called “being a boss” is nothing more than paying a hefty down payment on your own shackles.  
+
+Silicon Valley’s legal and strategy departments have already calculated this chess game precisely. They know that AI has eliminated human irreplaceability, so capital can without hesitation strip away all responsibilities and offload all risks and costs onto individuals.  
+
+Chinese internet giants only need to quietly wait for Silicon Valley to validate the model, then quickly copy it. After all, when it comes to profit, capital has no borders.  
+
+The future is already here. The question is not whether it will happen, but when it will be your turn.  
+
+One day, when HR asks you, “Do you still want to write code? First register a company and buy a server!” Remember: you are not starting a business; you are paying for your own exploitation.

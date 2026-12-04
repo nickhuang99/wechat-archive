@@ -1,0 +1,78 @@
+A 5 billion financing but no delivery in sight: from first principles, it's clear that eVTOL electric aircraft are essentially a PPT scam.
+
+Core phenomenon of the news:  
+A large number of eVTOL companies have raised over 5 billion yuan but have yet to produce commercially viable, operationally valuable manned aircraft. The entire industry relies on storytelling with concepts.  
+The core flaw can be exposed using basic physics—an income-expenditure calculation that even a primary school student could handle.  
+Billions of capital pouring into this sector completely defies fundamental logic.
+
+**I. First Principles, Layer One: Energy Density Hard Threshold — Physics Directly Locks the Range Ceiling.**  
+Publicly available baseline data: the energy density of aviation kerosene is approximately 12,000 Wh/kg, while current top-tier aviation power batteries are only 300 Wh/kg.  
+For the same energy demand, battery weight is 40 times that of kerosene.  
+A standard fuel helicopter carries one ton of kerosene to complete a typical 200 km range.  
+To make an electric aircraft fly the same distance, it would need 40 tons of batteries.  
+Yet the maximum takeoff weight of mainstream manned helicopters is only 2 to 5 tons. The weight of the energy storage batteries alone far exceeds the aircraft's load limit.  
+This is physically impossible.  
+The only compromise for companies is to drastically reduce battery capacity, causing a cliff-like drop in range.  
+Even by shrinking the fuselage and cutting passenger capacity, they can at most carry batteries weighing only twice as much as the fuel weight.  
+The range is thus only 1/20 of a fuel-powered model.  
+A fuel aircraft that could originally fly 200 km can only fly 10 km on a single full charge.  
+Additionally, there are two inherent drawbacks:  
+1. Batteries take up far more volume than kerosene, crowding out space for passengers and equipment, further reducing capacity.  
+2. Kerosene is a consumable—its weight decreases during flight, making energy consumption lower as the flight progresses. Batteries, however, are a constant dead weight throughout the flight, consuming more than 20% extra power for the same distance, thus further reducing actual range.
+
+**II. First Principles, Layer Two: Rough Income-Expenditure Calculation.**  
+Even with full-load high-frequency operation all day, the savings from cheaper electricity cannot cover the huge amortization cost of batteries.  
+Many investors only grasp one-sided concepts: electricity is cheaper than kerosene, so electric flight must save money.  
+This calculation only accounts for the energy savings while deliberately ignoring the biggest fixed expense—battery consumables.  
+A complete income-expenditure calculation makes the loss obvious.  
+
+1. **Daily savings:** The energy cost difference with maximum full-day operation. For a unified benchmark:  
+   A fuel helicopter running the full 200 km daily burns kerosene at a baseline cost.  
+   Switching to electric: each flight covers only 10 km, requiring 10 takeoffs and landings round trips.  
+   Over the same total distance of 200 km per day, the total energy cost of electricity is indeed lower than kerosene—this is the only benefit of the electric plan.  
+   However, this savings has an upper limit and does not increase arbitrarily with more flights.  
+
+2. **Daily mandatory expense: battery depreciation and wear.**  
+   Core source of loss: manned eVTOL takeoffs and landings require extremely high discharge currents, compounded by low-temperature losses at altitude. The complete charge-discharge cycle life of aviation batteries is only 300–800 cycles—1/3 to 1/5 of household EV batteries.  
+   They are high-frequency consumables. Once the cycle limit is reached, the entire set must be replaced.  
+   Using the same example: flying 200 km per day requires 10 full charge-discharge cycles.  
+   Assume a battery life midpoint of 500 cycles.  
+   Total usable days = total cycles ÷ daily charge-discharge cycles = 500 ÷ 10 = 50 days.  
+   The procurement cost of a set of manned aviation batteries can easily exceed one million yuan.  
+   Assuming a total battery cost of 1 million yuan, the daily amortization = battery cost ÷ total usable days = 1 million ÷ 50 = 20,000 yuan per day.  
+   Compare this to the energy savings: even if flying the full 200 km daily, the electricity cost could at most save a few thousand yuan a day compared to kerosene.  
+   The daily battery amortization loss of 20,000 yuan cannot even be half-covered by the energy cost difference.  
+
+   Moreover, the purchase price of an electric aircraft is two to three times higher than a fuel helicopter.  
+   Annual depreciation of the airframe also adds a major expense.  
+   While electric motor maintenance is cheaper than internal combustion engines, the savings are negligible compared to the daily 20,000 yuan battery loss.  
+
+   A full comparison of income and expenditure: under full-load operation all day, the saved kerosene money plus minimal maintenance savings are far lower than the daily battery amortization plus airframe depreciation.  
+   As long as operations continue, losses are stable. There is no possibility of long-term profitability.  
+   There is no solution by increasing flight frequency—more flights per day increase the number of daily charge-discharge cycles, speeding up battery replacement, and thus the daily battery cost rises.  
+   The more frequently you fly, the more battery money you lose each day.
+
+**III. Core Question:**  
+With such obvious logic and arithmetic, why did 5 billion in capital enter this sector? There is no professional threshold in the entire analysis—just two basic calculations:  
+1. Converting energy density to determine range limits.  
+2. Dividing battery cost by daily charge-discharge cycles to get daily amortization.  
+Professional investment institutions controlling billions of yuan cannot be blind to these fatal flaws.  
+Knowing that physical constraints cannot be overcome and long-term operations will inevitably lose money, they still pour in large sums.  
+In essence, it's mutual hype between companies and capital:  
+Companies use the "low-altitude trillion-dollar market" PPT to attract financing; capital inflates the track, pushes up valuations, and waits for the next batch of buyers to cash out.  
+No one is truly committed to sustainable commercial operations.  
+All project profit models deliberately conceal two core facts:  
+- They avoid the 40x weight difference that halves range.  
+- When calculating revenue, they directly exclude the huge amortization of battery replacements, only highlighting the cheap electricity as a one-sided benefit, creating a false industry boom.
+
+**IV. Final Conclusion:**  
+Under current lithium battery technology, manned eVTOL electric aircraft are a dead end.  
+
+1. **Physics:** The energy density gap is insurmountable. Either the batteries are too heavy to take off, or the range is extremely limited. They can only serve short-distance sightseeing, completely failing to meet commercial needs for urban commuting or short-haul transport.  
+
+2. **Economics:** High discharge rates drastically shorten battery life. High-frequency operations accelerate battery wear, leading to extremely high daily battery amortization. The minuscule electricity savings cannot cover this, resulting in permanent losses if operated long-term.  
+
+3. **Industry:** All the billions in financing are based on a story that deliberately simplifies and conceals key constraints. There is no sustainable, profitable business model. It is purely a capital-driven speculative bubble.  
+
+Until battery energy density achieves a radical breakthrough (order-of-magnitude improvement), manned electric vertical takeoff and landing aircraft have no feasibility for commercial deployment.  
+The current hot track boom is nothing but a false bubble hiding the hard flaws in underlying logic.

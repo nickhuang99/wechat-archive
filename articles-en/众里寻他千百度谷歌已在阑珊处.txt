@@ -1,0 +1,47 @@
+Among a thousand times I search for him, Google stands where the lights are dim.  
+Baidu's AI transformation: the dilemma of imitation and the elegy of an era.  
+"Among a thousand times I search for him, I suddenly turn around, and there he is, in the waning lights."  
+The quest and epiphany described by Xin Qiji have become an apt metaphor for Baidu's transformation journey.  
+When the layoff storm hit this internet giant in the winter of 2025, a staggering 16.2 billion yuan in obsolete equipment write-offs, coupled with indiscriminate cuts ranging from fresh graduates to ten-year veterans, painted a poignant picture of a company in transition.  
+We are not deliberately being pessimistic, but under the relentless tide of the times, we are witnessing a cruel industry shift—where falling flowers drift with intent, yet the flowing water remains indifferent. Baidu has strained every muscle to chase after Google, but ultimately cannot overcome the dual crushing forces of inherent disadvantages and the trends of the era, leaving behind only the helpless melancholy of "falling flowers and flowing water, spring has gone."  
+
+Baidu's rise was itself a product of China's unique internet ecosystem.  
+As a Chinese-language mirror of Google, it became synonymous with Chinese information retrieval in the PC era by crawling the entire web.  
+Behind this success lay the urgent need of countless Chinese netizens for an information gateway.  
+But when the mobile internet wave arrived, China's distinctive market environment accelerated the transformation.  
+Just as those peasant workers once looked down upon by some for using thousand-yuan smartphones to go online, this precisely reflected China's reality.  
+Mobile phones integrated communication, internet access, and entertainment, offering high cost-performance and portability, quickly becoming a necessity for everyone.  
+Moreover, some had multiple phones, replaced them annually, and maintained a multitude of social media accounts.  
+Chinese internet content shifted entirely from public web pages to closed app ecosystems—platforms like Xiaohongshu, Douyin, and WeChat built high data walls.  
+This wave was more rapid and thorough than overseas. Baidu's lifeline—its data sources—was abruptly cut off, turning it from a data entry point into a data bystander.  
+While Google faced similar challenges, it leveraged the global coverage and ecosystem advantages of Android to easily bypass these walls and continue harvesting high-quality data.  
+
+The arrival of the AI era should have been an opportunity for Baidu to overtake on the curve, but instead became the climax of its imitation dilemma.  
+Robin Li shouted "All in AI" earlier than the industry, investing over 100 billion yuan in layout—from large models to autonomous driving, following every step Google took.  
+Yet like a diligent but inherently deficient learner, Baidu only had the determination to imitate, lacking Google's innate talent and favorable circumstances.  
+As the proposer of the Transformer architecture, Google holds a full-stack technology system spanning Gemini large models, self-developed TPU chips, and computing centers.  
+Even if Google hesitated early on due to AI query costs being ten times higher, it eventually reduced costs to twice the norm, achieving seamless integration of AI and search.  
+Meanwhile, although Baidu has built a tech stack of Kunlun chips, PaddlePaddle framework, and Ernie Bot, it lacks breakthroughs in fundamental theory.  
+Kunlun chips have yet to achieve large-scale deployment; Ernie Bot, starved of fresh data, has monthly active users far below comparable products and even suffered technical failures during demos.  
+Google's success comes from decades of technical accumulation, global talent reserves, and a diversified business ecosystem.  
+However, Baidu's efforts are ultimately constrained by a single domestic market, weak fundamental R&D, and an impatient strategic mindset.  
+Just like someone who has stolen martial arts techniques and only learned the moves without understanding the inner strength, the gap at the commercialization level feels almost destined.  
+
+Google forms a risk-resistant closed loop through diverse global markets.  
+AI-driven cloud services and TPU computing subscriptions continue to grow.  
+Even if search advertising is impacted, the increase in volume and price from global advertisers can offset the loss.  
+Baidu, on the other hand, relies excessively on the domestic government and enterprise market, with core search ad revenue plummeting.  
+Its autonomous driving service, Luobo Kuaipao, sees order growth but struggles to turn a profit, lacking effective support from other businesses.  
+The lack of strategic patience further amplifies the gap.  
+Google has persisted for over a decade in long-cycle projects like Waymo autonomous driving and TPU chips, unwaveringly deepening its efforts even without short-term profits.  
+In contrast, Baidu's AI investments are more oriented toward short-term returns, its globalization is slow, and it underinvests in foundational fields like quantum computing, ultimately struggling to make a mark.  
+
+Today, Baidu's market value is only 1/18 of Tencent's, its stock price nearly halved from its peak, and the glory days of Chinese search engines are fading.  
+We fully understand that Baidu has tried hard enough—it has paid real costs in its imitation of Google and was once a hope for China's internet to compete with international giants.  
+But the tide of the times is irreversible, inherent gaps are hard to bridge. Baidu's predicament is the fate of a follower,  
+and also the necessary pain that China's internet industry must endure as it transitions from imitation to innovation.  
+"Among a thousand times I search for him, Google stands where the lights are dim."  
+Baidu has desperately chased after Google's shadow, but the fate of blindly imitating others is to be left behind by the times.  
+This transformation elegy is not just one company's confusion—it reflects the inevitable path of industry development.  
+When the road of imitation comes to an end, only by settling down to cultivate inner strength and forging an innovative path can one stand firm in the tide of the era.  
+And Baidu's today may well serve as a mirror for those who follow.

@@ -1,0 +1,60 @@
+Chapter 5: Divergent Paths of Global Players: Full-Stack Self-Development vs. Ecosystem Dependence  
+I. Google’s Platform-Based Full Stack: Built for Ultra-Large-Scale Models  
+Google’s AI computing system is a model of a platform-based full stack, with its core logic centered on building vertical integration capabilities from chips to software around its own AI research and cloud platform ecosystem.  
+From the first-generation TPU in 2016 to the seventh-generation Airwood TPU cluster in 2024, Google took eight years to complete a full-chain closed loop of chips, interconnects, and software models.  
+The ultimate goal of all this is to support the efficient training of ultra-large-scale models.  
+At the hardware level, Google’s TPU chips were designed from the outset for AI tensor operations, using a systolic array architecture that delivers far higher computing density than general-purpose GPUs.  
+The latest R5 TPU offers 4.6 FLOPS per chip, and a cluster of 9,216 chips achieves a total computing power of 42.5 ExaFLOPS, with low-latency inter-rack connectivity via OCS optical switching and a 3D Torus topology.  
+This means Google can perform efficient parallel computing on trillion-parameter models as if scheduling a single chip.  
+At the software level, the Pathways framework works in deep coordination with TPUs to solve scheduling challenges for ultra-large-scale models.  
+It automatically splits a model into multiple tasks, assigns them to different TPU nodes, and dynamically adjusts the activation strategy of expert modules to ensure efficient use of computing resources.  
+For example, when training Gemini 30, Pathways flexibly switches between data parallelism, model parallelism, and expert parallelism according to different task scenarios, achieving an optimal balance of performance and efficiency.  
+More critically, Google’s full-stack system forms a flywheel effect: the TPU cluster supports Gemini model iterations, hardware optimization needs identified during training feed back into TPU chip development, and the TensorFlow framework continuously evolves with model requirements.  
+This closed loop of R&D and application iterations keeps Google’s computing system at the forefront of the industry and gives it an absolute advantage in implementing the MoE architecture.  
+
+II. Huawei: Product-Based Full Stack, Localization and Multi-Scenario Adaptation – Different from Google’s Platform-Based Full Stack  
+Huawei’s AI computing system follows a product-based full-stack approach.  
+Its core is to leverage its technological accumulation in communications, servers, and chips to create computing solutions that balance localization substitution with multi-scenario adaptation.  
+Huawei’s full-stack capabilities are rooted in decades of hardware product experience, from the Ascend chip and Atlas cluster to the MindSpore framework. Every link serves diverse scenario needs in government, enterprise, industry, and consumer markets.  
+At the hardware level, Huawei’s Ascend 910B chip uses the Da Vinci architecture, adapting to both AI training and inference scenarios.  
+The Atlas cluster, building on Huawei’s advantages in communications, uses self-developed intelligent distributed storage and high-speed optical interconnect technology. A single cluster can support efficient parallel computing with 384 Ascend chips.  
+Unlike Google’s TPU cluster, which focuses on ultra-large-scale models, Huawei’s Atlas cluster emphasizes versatility, supporting not only AI training but also terminal scenarios such as industrial internet and intelligent driving.  
+At the software level, the MindSpore framework adopts an end-edge-cloud unified design, adapting to different hardware environments from mobile phones to the cloud.  
+This contrasts sharply with Google’s Pathways framework, which focuses on ultra-large-scale cloud scheduling.  
+Huawei’s design aims to meet the needs of localization substitution. In areas like government and enterprise, users often require end-to-end computing solutions rather than a single cloud training platform.  
+Constrained by external sanctions, Huawei’s full-stack system still faces challenges in chip manufacturing and EDA tools.  
+Therefore, it adopts a steady iterative strategy for scaling clusters, currently focusing on deploying clusters of 384 chips rather than Google’s expansion to over 9,000 chips.  
+Nevertheless, leveraging its deep expertise in communications and servers, Huawei’s computing system holds unique advantages in the localization market, especially in scenarios like industry and government affairs that demand high autonomy and controllability, where it has achieved large-scale application.  
+
+III. The US Camp: Compromise and Breakout – Passive Responses Under Ecosystem Dependence  
+Apart from OpenAI, other leading US AI companies such as Anthropic and Cohere are also trapped in ecosystem dependence.  
+They similarly rely on NVIDIA GPU clusters and struggle to break through the Scaling Law ceiling, sustaining growth only through compromise solutions.  
+Anthropic, as a sibling of OpenAI, initially used a dense architecture to advance the Claude series, relying on Microsoft Azure’s GPU clusters for rapid iteration.  
+However, after the Claude 3 series, the failure of Scaling Law became increasingly apparent; further expanding GPU scale could no longer significantly improve performance.  
+As a result, Anthropic abandoned the large-and-comprehensive model approach and instead launched customized versions for legal documents and scientific papers.  
+Essentially, this substitutes product-level scenario segmentation for model-level expert division under the MoE architecture, avoiding the cost of architectural refactoring.  
+Cohere more directly acknowledges industry bottlenecks. Its co-founder publicly stated that LLM development has entered a plateau, and simply increasing model scale yields diminishing marginal benefits.  
+Cohere’s response is to strengthen reasoning capabilities by increasing the model’s thinking time and extending computational steps during inference, replacing sheer computational power stacking to improve task accuracy.  
+At the same time, it offers customized R&D services, deeply optimizing for specific enterprise customer scenarios, compensating for sluggish model performance growth through service value addition.  
+Even OpenAI is attempting to diversify its computing resources.  
+Besides its deep binding with Microsoft, it also purchases computing power from AWS and Oracle, trying to alleviate resource pressure through multi-vendor computing integration.  
+Additionally, news suggests OpenAI is advancing the StarGate project, exploring the possibility of self-developed chips.  
+However, constrained by hardware R&D experience, a breakthrough is unlikely in the short term, underscoring the difficulty of full-stack self-development—it cannot be quickly compensated by funding alone.  
+
+IV. The Domestic Camp: Open-Source Promotion and Adaptation Challenges – Differentiated Exploration of MoE Transformation  
+The path choices of domestic AI players show a differentiated feature of open-source promotion combined with adaptation by major companies.  
+DeepSeek, as an open-source pioneer, first released the MoE model DeepSeek V2 and open-sourced core technologies including the DPP communication library, training framework, and model weights, providing the industry with a reference implementation.  
+In contrast, major companies like Alibaba and Baidu, building on existing ecosystems, cautiously experiment with MoE transformation to avoid radical refactoring.  
+Alibaba’s Qwen is a representative of MoE transformation among domestic giants. Its Qwen 3 series adopts the MoE architecture, with a total parameter count of 235B and only 22B activated parameters, rivaling GPT-4o in some benchmarks.  
+Alibaba’s transformation strategy involves soft-hardware coordinated adaptation: at the hardware level, upgrading the RDMA network of GPU clusters to improve cross-device communication efficiency; at the software level, secondary development based on TensorFlow to optimize gating networks and expert load balancing logic.  
+However, since existing GPU clusters still rely on NVIDIA solutions, Alibaba’s MoE model scale is temporarily limited to the 200B level, unable to break through Google’s trillion-parameter scale in Gemini 3.  
+Baidu’s ERNIE adopts a hybrid architecture strategy, introducing lightweight MoE modules on top of the existing dense model to enhance scenarios like mathematical computation and code generation.  
+This gradual transformation avoids the risks of full-scale refactoring but also results in limited performance improvement.  
+Essentially, it seeks a balance between ecosystem dependence and technological breakthroughs.  
+Tencent and ByteDance’s Volcano Engine focus more on engineering optimization.  
+Drawing on DeepSeek’s DPP communication library approach, they develop underlying communication tools in-house to adapt to MoE training needs on NVIDIA GPU clusters.  
+ByteDance’s Comet communication library already achieves deep optimization for the MoE architecture.  
+In internal tests, the training efficiency of its MoE models is more than three times that of dense models.  
+Overall, the domestic camp’s MoE transformation benefits from DeepSeek’s open-source promotion, lowering the technical threshold.  
+However, major companies still face scalability limitations of NVIDIA GPU clusters and cost pressures from software ecosystem reconstruction, similar to the predicament of the US camp.  
+The difference is that domestic players rely more on open-source solutions to accelerate transformation, while US players lean toward product-level compromises.

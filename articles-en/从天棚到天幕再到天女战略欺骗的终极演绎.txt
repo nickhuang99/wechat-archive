@@ -1,0 +1,42 @@
+From sunshades to electromagnetic nets, the strategic evolution behind three projects.  
+When Shanghai's summer temperature exceeded 40 degrees Celsius, no one expected that a whimsical idea of providing sunshades for the city would lead to three engineering competitions spanning military and civilian fields.  
+
+First, the Canopy Project, from civilian imagination to military springboard.  
+The starting point of the Canopy Project was an internal memorandum from the Environmental Engineering Department of the National Development and Reform Commission.  
+During an inspection of East China, a high-ranking leader casually suggested adding sunshades to the core areas of Shanghai and Hangzhou to cool them down in summer.  
+This seemingly offhand idea eventually landed on Zhao Gang, a newly hired college graduate.  
+Zhao Gang's feasibility report was initially full of idealism, proposing the use of lightweight films to form a canopy over the city, reflecting sunlight to reduce temperatures.  
+But the calculations quickly poured cold water on the idea: covering 6.8 square kilometers of Shanghai's Lujiazui area would require 9.8 tons of film, costing 120 million yuan for rocket launches, while the cooling effect might only be 1 degree Celsius, less than the impact of a thunderstorm.  
+More realistically, the financial departments of Shanghai and Hangzhou explicitly rejected the plan, as the input-output ratio was completely disproportionate.  
+The project seemed doomed to fail, but it found a turning point under the guise of civil-military integration.  
+The Multi-Domain Operations Division of the General Staff noticed the description of large-area physical shielding in the report.  
+At that time, Starlink satellites had begun providing real-time navigation for unmanned equipment in the Taiwan Strait, and traditional electromagnetic interference was easily bypassed, making physical shielding a potential new approach.  
+The military intervened under the pretext of technological reserves, promoting an upgrade to the project by using electromagnetic ejection to assist rocket launches, reducing the single launch cost from 120 million to 80 million yuan.  
+Although still expensive, this allowed the project to survive. Zhao Gang later admitted in an internal meeting that the civilian value of the Canopy was negligible, but it validated the radiation resistance of film materials and the basic logic of rocket delivery, which might be its true significance.  
+
+Second, the Curtain Project, a smoke screen feigning one move while hiding another.  
+Before the Canopy Project had fully faded, the Multi-Domain Operations Division of the General Staff pushed forward the Curtain Project, ostensibly aimed at optimizing airspace and electromagnetic environments, but in reality, it sought to block Starlink by using orbital films to shield the airspace over the Taiwan Strait, cutting off communication links for unmanned equipment.  
+However, this project was theatrical from the start.  
+Covering just 10% of Taiwan Island's 36,000 square kilometers would require 5,220 tons of film.  
+With a single rocket capable of delivering 20 tons, 261 launches would be needed, costing over 30 billion yuan. More critically, Starlink satellites pass by at 7.8 kilometers per second, meaning the film would be left behind almost as soon as it was deployed, making the so-called shielding merely a momentary effect.  
+Observers could clearly see the absurdity, yet the project was promoted with great fanfare.  
+A participant privately revealed that the core of the Curtain was not its utility.  
+Like the ghost army before the Normandy landings, it used a massive budget and frequent launches to firmly focus external attention on the technological route of orbital film shielding, buying time for the real killer move.  
+
+Third, the Apsara Project, a covert dagger hidden under decoys.  
+As the Curtain Project's rockets lifted off from the Xichang Satellite Launch Center, a low-key test was underway at the strategic support force's electromagnetic railgun test site.  
+The Apsara Project's approach was straightforward: no satellites, no reliance on orbits, simply using electromagnetic railguns to launch interference films into the stratosphere, like spreading a net to shield specific airspace.  
+The breakthrough of this project lay in low cost and rapid response.  
+A single electromagnetic railgun round costs 28,000 yuan, just one-thousandth of a rocket launch.  
+A 50-meter-long rail can accelerate a 58-kilogram projectile to 700 meters per second.  
+Aiming for the middle stratosphere at an altitude of 20 kilometers, where wind speeds are stable at 5–10 kilometers per hour, the films can float for 72 hours. A single round can cover 0.5 square kilometers after deployment. With three launchers, 1,200 square kilometers of electromagnetic net can be laid in a single day.  
+Its tactical logic is completely opposite to the Curtain Project: instead of seeking permanent global shielding, it focuses on covering wherever urban warfare occurs. If conflict breaks out on the streets of Taipei, the electromagnetic railguns can cover the core area within an hour, increasing the positioning error of drones from 0.5 meters to 15 meters, rendering them tactically useless.  
+
+Fourth, the ultimate logic of strategic deception.  
+From Zhao Gang's first feasibility report to the live-fire tests of the Apsara Project, the three projects formed a complete strategic deception.  
+The Canopy Project used the guise of civilian sunshades to verify core technologies, the Curtain Project used high-cost orbital shielding to attract attention, and the Apsara Project delivered the fatal blow with low-cost electromagnetic railgun deployment. Just as in the Normandy landings, where the Allies used fake tanks and fake airfields to deceive the Germans before breaking through at the Normandy beaches,  
+the real value of these three projects lies not in their technical parameters, but in the strategic fog that leads opponents to guess the wrong direction.  
+When Starlink focuses on how to avoid orbital films, the electromagnetic net suddenly unfurled in the stratosphere becomes the most unexpected killer move.  
+Today, the Canopy Project continues to release progress on urban cooling, the Curtain Project's rockets occasionally launch, and the Apsara Project's electromagnetic railguns are on standby at coastal positions.  
+The three seem unrelated, but through the interplay of shadow and light, they weave a protective net for modern warfare.  
+This may be the deeper logic of civil-military integration: using the most public investments to shield the most covert breakthroughs.

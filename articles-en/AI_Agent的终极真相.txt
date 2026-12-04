@@ -1,0 +1,13 @@
+The Ultimate Truth About AI Agents: What Can Be Planned Is Software; What Cannot Be Planned Is True Intelligence.
+
+Stop getting confused by the concept of AI agents. Let me make it crystal clear in one sentence: If you can predefine the workflow, no matter how complex, it’s just software. If you cannot write out the workflow and every step requires re-evaluation, that’s a true AI agent.
+
+All the complex tasks we encounter fall into only three categories.
+
+First, precisely definable tasks: clear boundaries, deterministic inputs and outputs, can be turned into algorithms. Traditional software can handle these perfectly. Large language models just help write code faster—they’re not truly intelligent.
+
+Second, fuzzy tasks that can be planned: 99% of agents belong here. Tools like speech-to-text, RPA automation, and Open Cloud have clear goals and fixed workflows, only calling on AI for fuzzy judgments at specific nodes. Essentially, they are traditional software with AI acting as a plugin function. Useful, but just an upgrade of software, not a true agent—a transitional form.
+
+Third, fuzzy tasks that cannot be planned: the only true agent category. Examples include open-ended exploration, long-term autonomous decision-making, and continuous thinking like a human. The goal may be fixed, but the path is completely unpredictable. Every step requires re-evaluation and dynamic adjustment—you cannot hardcode the workflow. Traditional software is completely useless here. The model must become the brain, making decisions from start to finish.
+
+In a nutshell: what can write workflows is software; what can plan is AI-enhanced software; what cannot plan but must dynamically decide is the true AI agent. The industry says “agent is not a track”—that’s only half right. What can be planned is arbitrage and transition; what cannot be planned is the real future of AI.

@@ -1,0 +1,54 @@
+The origin of intelligence: survival comes first, and theory is only a tool for adapting to the environment.
+To this day, there is still no widely recognized and strictly quantifiable definition of intelligence in academia.
+This is not an accident. The root cause is that for a long time, we have packed two cognitive paradigms with completely different evaluation criteria into the same noun "intelligence".
+Many concepts of agi researchers in the past were deeply imprinted with the romantic fantasy of Laplace's Demon.
+As long as enough information and computing power are mastered, the entire world can be completely deduced within four dimensions.
+There is no need to touch reality, and everything can be predicted only by pure logical deduction.
+But if we go back to the origin of intelligence, we will get a completely different judgment.
+The first mission of intelligence is not to deduce truth, but to sustain survival.
+Borrowing the underlying axiom from *The Three-Body Problem*, survival is the first need of civilization.
+Life and intelligence are essentially local negative feedback structures that emerge spontaneously in the torrent of cosmic entropy increase.
+The primary purpose of the birth of intelligence is not to build a perfectly self-consistent world model, but to adapt to the environment.
+It is not to make the objective world obey one's own imagination, but the entity itself must accept the judgment of the objective environment.
+Once the judgment of the environment continues to deviate from reality, this set of life and this set of intelligence will be eliminated and cease to exist.
+Adaptation to the environment is divided into two levels. The first level is Darwinian passive adaptation.
+Organisms rely on gene mutations over long generations to passively follow environmental changes to complete selection.
+The whole process has no prediction, no thinking, only trial and error and elimination.
+This is the survival strategy of lower life.
+Intelligence is a high-order ability evolved on top of passive adaptation: predictability.
+It so happens that the universe we live in has stable, observable objective laws.
+Living organisms can extract laws through observation, induction, summarization and refinement, form theories, and use them to predict future changes of the environment.
+Adjust their own behavior in advance to improve survival probability.
+This explains the two sides of intelligence: it can extract closed and self-consistent theoretical systems like mathematics, and complete deduction within the axiom framework.
+But this set of theory is always just a tool serving survival prediction, not the ontology of intelligence.
+A theory can be logically perfect, but once it cannot match objective reality, it loses its guiding value for survival.
+The objective world has the final right of judgment, which is the inherent background of intelligence.
+Therefore, intelligence naturally has dual attributes: it has both the theoretical deduction ability similar to mathematics and the practical verification ability similar to experimental science.
+But the status of the two is not equal.
+Practical environmental feedback comes first, and theoretical deduction comes second.
+This also responds to the two types of cognitive paradigms we divided earlier.
+One is mathematical reasoning in a closed axiom space, which only requires logical self-consistency.
+The other is practical exploration in an open world that continuously accepts falsification.
+In the past, we tried to find a single, unified mathematical definition to summarize intelligence.
+In essence, it is an attempt to forcibly compress these two things into the same thing, and the contradiction arises from this.
+Laplace's Demon represents the AGI route that has exactly reversed the primary and secondary order.
+It regards theoretical deduction as the foundation of intelligence, and fantasizes about building a perfect internal world model first, then compare it with reality.
+But from the perspective of evolutionary origin, this is putting the cart before the horse.
+Theoretical deduction is just a by-product, a tool evolved to better predict the environment.
+Pure deduction separated from reality verification, even if it is logically self-consistent.
+It has no survival value at all in the open world.
+This is not to deny theory, nor to deny long thinking chains.
+Long thinking and logical deduction are extremely valuable, they help intelligence put forward conjectures and plan paths in advance.
+Reduce the expensive and dangerous trial and error costs in the real world.
+But it can never replace the observation feedback provided by the environment.
+Theory is responsible for putting forward conjectures, and the objective environment is responsible for falsifying conjectures.
+When applied to the current changes of the large model industry, this underlying logic is clearly visible.
+A few years ago, the industry frantically pursued long thinking chains and mathematical proof capabilities, which is essentially chasing the dream of Laplace's Demon.
+It regards powerful internal deduction as the core leading to AGI.
+Nowadays, manufacturers have turned to high-speed cyclic models adapted for Agent, which is essentially a return of cognition.
+The primary task of real intelligence is to continuously interact with the environment, continuously receive real feedback, and revise conjectures.
+Deduction is only auxiliary, reality is the final judgment.
+Intelligence itself is a unity of contradictions.
+Pure theoretical deduction, separated from reality verification, is easy to build a self-consistent but false illusory world.
+Simple blind trial and error, lacking theoretical planning, will fall into inefficient and disorderly exploration.
+Real intelligence is a combination of theory and practice, and always abides by an underlying order: practice comes first, theory is auxiliary.

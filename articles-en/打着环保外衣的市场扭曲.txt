@@ -1,0 +1,63 @@
+A market distortion wrapped in the cloak of environmental protection. Behind the advertisement of Volkswagen TDI diesel vehicles, lies a huge fraud of political-business collusion, and a bizarre sequence of advertising footage.
+At a gas station, a woman is refueling a sedan with diesel.
+A passer-by nearby widens his eyes and keeps exclaiming, that's diesel, that's diesel! In the cognition of the vast majority of people around the world, diesel is for trucks, freight vehicles and construction machinery, and passenger cars are inherently supposed to run on gasoline.
+Only in Europe were diesel family passenger cars once everywhere.
+The TDI diesel passenger vehicles that Volkswagen mainly promoted back then was the product of this abnormal market.
+Many people simply interpret this history as a pure environmental exploration, but the truth is far from that simple.
+This set of policies, named after carbon dioxide emission reduction, is essentially an operation where administrative forces forcibly distort the market to serve the interests of local automakers.
+Many environmental advocates who shout loudly for climate protection,
+lack basic knowledge of engineering and quantitative concepts, and only have a smattering of understanding of the real hazards of pollutants.
+And the automotive giants standing behind accurately grasped this single-dimensional environmental rule,
+built an invisible non-tariff barrier, keeping overseas competitors out of the European market.
+The underlying logic of oil refining is very simple: after crude oil refining, the production cost of diesel itself is higher than that of gasoline.
+Under a normal free market environment, the retail price of diesel should naturally be higher.
+The fact that diesel was cheaper than gasoline in Europe back then was never the result of refining technology, but of the government's active cut in diesel consumption tax.
+They forcibly pushed down the end-user fuel price.
+The yardstick of this policy set only focuses on carbon dioxide.
+Policymakers deliberately took greenhouse gas as the only assessment indicator, but selectively ignored nitrogen oxides, particulate matter and other pollutants that directly damage human health.
+As early as the 1980s and 1990s, the pollution lesson of Los Angeles was already laid out in front of the whole world.
+NOx and particulate matter can trigger photochemical smog, and PM2.5 soot envelops cities.
+It continuously damages residents' respiratory system.
+The perennial hazy gray haze in Silicon Valley, its root cause was exactly this type of pollutant.
+It was not that there were no other environmental technology routes, but the lobbying power of local automakers,
+pushed Europe to actively choose the diesel track.
+Diesel engines have high thermal efficiency and lower CO₂ per unit mileage, which perfectly fits the emission reduction slogan at that time.
+It seems like a lofty environmental ideal.
+Behind it is clear commercial calculation.
+German and French automakers have invested continuously for decades, refined small passenger vehicle diesel engines, and accumulated a complete set of technology, supply chain and calibration experience.
+For American and Japanese automakers, it is completely unprofitable to invest huge capital separately to develop small diesel engines that meet European regulations.
+Local automakers built an exclusive track through environmental regulations.
+It is very difficult for foreign competitors to follow up, which is a market barrier wrapped in a cloak of environmental protection.
+It is very similar to Japan's bet on hydrogen energy back then: seize the opportunity to select a track first,
+invest huge R&D funds, use supporting rules to lock the track, and block the competition path of other opponents.
+To make diesel vehicles meet emission standards, the hardware cost is extremely high.
+Diesel engines inherently have greater vibration and rougher noise, and their comfort is naturally inferior to gasoline engines.
+To control nitrogen oxides, vehicles must be equipped with SCR urea injection system and DPF particulate filter.
+Car owners need to refill urea regularly. Once urea supply is interrupted, the vehicle will directly limit power output, or even lock down.
+The nearly total paralysis of heavy-duty diesel trucks across South Korea due to the cut-off of urea raw materials is the most intuitive example.
+The entire set of after-treatment equipment directly increases the purchase cost of the diesel variant of the same model by thousands of dollars, and car owners also have to bear continuous additional maintenance costs.
+High hardware cost and strict usage restrictions,
+put automakers in a dilemma.
+Volkswagen's choice was the Dieselgate cheating scheme that shocked the world.
+Engineers wrote a special program into the vehicle ECU, which can identify whether the vehicle is under laboratory drum emission test conditions.
+Once it detects that the vehicle is being tested, the vehicle fully activates the emission purification device, and all indicators are compliant and look ideal.
+Once the vehicle returns to real road driving, the program weakens the pollutant treatment system.
+Nitrogen oxide emissions can be up to more than ten times over the standard.
+This is not the common industry practice of optimizing test data within the scope of regulations, but a systematically elaborate fraud at the corporate level.
+The German rigor once praised by the world completely collapsed in front of commercial interests.
+In the end, Volkswagen faced more than 30 billion US dollars in fines, buybacks and compensation in the United States.
+It is one of the largest scandals in automotive history.
+This market born of administrative intervention eventually ushered in a fierce backlash.
+After Dieselgate was exposed, the public finally saw the truth.
+Diesel private cars promoted through policy subsidies emit a large amount of harmful pollutants on urban roads.
+European policies quickly reversed: countries have successively raised diesel taxes, and major cities have designated low-emission zones.
+Old diesel vehicles are subject to traffic restrictions, and the once booming diesel passenger vehicle market collapsed cliff-side in just a few years.
+In contrast, the United States rejected this logic from the very beginning.
+At the federal level, the diesel fuel tax in the United States is higher than that of gasoline. The regulatory system prioritizes the control of pollutants that directly harm public health such as nitrogen oxides and particulate matter, and never sacrifices urban air quality just to reduce carbon dioxide.
+There is no tax preference for household diesel vehicles in the US market, and the retail price of diesel has long been higher than gasoline, so diesel engines are only retained in the field of heavy-duty pickups and large freight vehicles.
+Ordinary family passenger cars almost never choose diesel power. Administrative forces forcibly interfere with prices and reshape the market with a simplistic environmental slogan, which will eventually violate basic business laws.
+Many environmental advocates only stare at the distant carbon emission figures, but ignore the health costs of ordinary people around them.
+The slogan sounds sanctimonious, but at its core is automaker lobbying and interest exchange.
+There can be many technological options for environmental protection goals, but when policies are captured by commercial interests, noble ideals degenerate into tools for building market barriers.
+The rise and fall of Volkswagen TDI is an excellent warning case.
+When policies deviate from engineering reality, use administrative means to distort market incentives, short-term dividends will eventually end at the cost of huge social losses.

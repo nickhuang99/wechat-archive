@@ -1,0 +1,77 @@
+Chapter 4 of The Metaverse Administrator
+
+When Zhang Lei returned from headquarters, his expression was noticeably darker than when he left.  
+
+He tossed his briefcase onto the desk as soon as he walked in, grabbed Lu Yu’s enamel cup, and gulped down some cold boiled water.  
+
+Zhang Lei said the board was about to explode—StarVault’s real-time interaction feature had already poached five of their major clients in the past two weeks.  
+
+Lu Yu paused the time compression test he was running and looked up at him.  
+
+“How exactly does that feature work?”  
+
+Zhang Lei replied, “It basically lets digital beings from different virtual worlds meet and chat face-to-face.”  
+
+He rubbed his forehead, his voice thick with anxiety.  
+
+“For example, Client A’s digital being can run into Client B’s digital being in StarVault’s virtual plaza, and they can play chess or take a walk together.”  
+
+“And they’ve solved the NPC consistency problem.”  
+
+“If both digital beings know Old Zhang, then no matter which world they’re in, Old Zhang’s state is unified. There’s no contradiction like A saying Old Zhang is in the hospital while B says he’s out for a stroll.”  
+
+Lu Yu frowned. He knew all too well the technical difficulty behind this. To achieve real-time interaction, you’d need to build a multi-world synchronization cluster—  
+
+—to make timeline data from different virtual machines communicate in real time, plus a unified character database that integrates all the NPC data of relatives and friends for every digital being.  
+
+That would require at least a five-person development team working three months just to set up the basic framework.  
+
+“What did the board say?” Lu Yu asked.  
+
+“What could they say? Either we roll out a similar feature within a month, or we get crushed by StarVault.”  
+
+Zhang Lei sighed, pulled a document from his briefcase, and added, “But I submitted your time compression proposal.”  
+
+“The chairman was actually interested. He said if we can cut costs by 70%, even if we can’t catch up to the interaction feature for now, it would buy us some time.”  
+
+“He wants us to first implement Chen Mo’s pilot project, deliver a results report within a week, and then decide whether to expand.”  
+
+Lu Yu picked up the document. A red circle marked “Cost optimization priority over interaction feature.” He felt a slight relief inside.  
+
+“I’ve already configured Chen Mo’s time compression settings. Tonight, while he’s in hibernation, I’ll embed the compression module into his world. We should see operational data by tomorrow.”  
+
+“Good.” Zhang Lei’s expression softened a bit. Then, as if remembering something, he added, “Oh, by the way.”  
+
+“Legal specifically reminded me: even if the pilot succeeds, we can’t roll it out on a large scale to clients whose family members pay monthly renewals.”  
+
+“Those families video-call their digital beings every week. If they notice the digital being’s virtual world time has sped up—that it’s still noon on their end but already evening for the digital being—they’ll definitely complain to the regulatory agency.”  
+
+Lu Yu nodded. “I understand. When we screen the list, I’ll exclude anyone with a family connection coefficient greater than zero.”  
+
+He paused but didn’t mention the time machine he’d been developing privately. It was too early to bring that up. If the board really insisted on real-time interaction, that tool might serve as a backup plan.  
+
+But for now, the priority was to make the time compression pilot work and stabilize costs.  
+
+Zhang Lei stayed a while longer, chatting about trivialities from headquarters. As he got up to leave, he suddenly turned back.  
+
+“Old Lu, if—and I mean if—the board really pushes us to build real-time interaction, can you handle it alone?”  
+
+Lu Yu stared at Chen Mo’s world log on the screen, silent for a few seconds.  
+
+“Hard. Multi-world synchronization and a unified database can’t be done by one person. I’d need at least two more people, and give me at least two months.”  
+
+Zhang Lei said nothing, just patted him on the shoulder and walked away.  
+
+The operations room fell quiet again, save for the low hum of the mainframe floating in the air.  
+
+Lu Yu opened StarVault’s official website. A prominent banner popped up: “Real-Time Social for Digital Beings.”  
+
+Two digital beings were strolling through a virtual park. Next to the image, the caption read: “Make immortality no longer lonely.”  
+
+He closed the webpage and turned back to Chen Mo’s world interface.  
+
+The elderly man had already entered hibernation. The virtual study on screen was pitch black, except for the faint glow of a desk lamp.  
+
+Lu Yu took a deep breath, opened the deployment script for time compression, and hit run.  
+
+The progress bar on the screen began to creep forward, as if pressing the start button on a countdown for the Metaverse’s uncertain response.

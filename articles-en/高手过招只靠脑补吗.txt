@@ -1,0 +1,65 @@
+When masters clash, all confrontation happens purely in their minds. Help us understand the ultimate boundary of long thinking in large models.
+In many martial arts and samurai movies, there is always a famous scene that is highly Zen-like and almost absurd.
+Two top masters stand facing each other, not moving an inch. They throw no punches and draw no swords, eyes half-closed, focusing their mind and steadying their breath.
+To outsiders, everything seems perfectly calm.
+Yet the two have already rehearsed the entire duel in their heads: from opening moves, attack and defense breakdown, gap exploitation to the final outcome, thousands of moves have all completed their full cycle in the virtual space of the mind.
+When the deduction ends, no real-life fight is needed to know who has won.
+In some more extreme plotlines, the defeated will calmly accept defeat and accept their end.
+This setting of deciding victory in the mind without physical practice is the freehand romance of film and television art, symbolizing the ultimate mutual understanding and clarity of peak martial arts.
+But step off the screen and into the real world, and we can see its absurdity at a glance.
+Real-world contests never have a 100% pre-written script. People's minds can change, moves can adapt, the environment is never fixed. Deduction done purely in the mind can never stand up to one real exchange of blows.
+And the currently popular long thinking chain, long COT paradigm in the large model industry is essentially this same kind of mind-only master confrontation in the world of AI.
+For a long time, the industry has fallen into an inherent misconception.
+It believes that the longer a model's thinking chain, the more reasoning tokens it uses, the more detailed its logical breakdown, the stronger its ability, and the more accurate its answer.
+As a result, countless models frantically stack on long thinking capabilities, trying to deduce all problems and cover all possibilities in one go within the closed parameter space of the model.
+No external verification, no environmental interaction, just output the final conclusion directly.
+This is exactly the same as the master in the movie who never makes a move, and only decides victory through mind-only deduction.
+The core advantage of the long thinking chain is beyond doubt: it excels at top-level logic planning and global hypothetical deduction.
+For closed, fixed, variable-free problems such as mathematical axiom proof, fixed logic deduction, and established theoretical argumentation, long thinking chains are perfect.
+These scenarios have fixed rules and solidified facts.
+With no external disturbances, the model can rely on massive training data to sort out a complete logical closed loop and output accurate answers, without repeated trial and error or verification.
+But the vast majority of real-world deployment scenarios
+are never closed exam halls, but open realities full of unknown variables.
+System operation and maintenance troubleshooting, complex task implementation, real-world problem solving.
+There are no fixed routines, no absolutely standard answers.
+Just like when a server suddenly lags, a long thinking model can rely on its knowledge base to work out a complete set of reasoning entirely in its "mind".
+The lag could come from CPU overload, disk IO blocking, memory overflow or network fluctuation.
+It breaks down principles one by one, analyzes probabilities, lists all possible causes, and writes a complete, logically consistent analysis report.
+But this seemingly perfect long thinking deduction has a fatal flaw: the entire process has no basis in fact, it is all virtual conjecture based on historical data.
+The model does not know the actual current operating status of the server, does not know which process is hogging resources, which piece of hardware is faulty, which parameter has shifted.
+No matter how smooth the whole logic is, how rigorous the reasoning.
+As long as the core premise assumption does not match the real environment, the entire thinking chain is completely invalid, and it can even mislead judgment and exacerbate the problem.
+This is the inherent flaw of non-interactive deduction in long thinking models.
+The more core problem is that the hallucination bias of large models comes precisely from this infinite stacking of closed long thinking.
+The model's training data itself has accuracy errors:
+information lag, sample bias and data noise.
+In the reasoning process across massive parameters, tiny errors will accumulate layer by layer and amplify step by step along the long thinking chain.
+One wrong assumption, and all subsequent deduction goes off track, eventually forming a logically consistent but completely reality-detached hallucinated conclusion.
+To root out this cumulative hallucination, lengthening the thinking chain and refining reasoning steps are completely ineffective.
+The only antidote to eliminate AI hallucination has never been internal imagination, but objective environmental feedback.
+This is also a hidden, disruptive paradigm shift currently underway in the AI industry.
+From OpenAI and Anthropic intensively releasing low-cost high-speed models, to Deepseek V4 Flash exploding in the market, leading manufacturers have one after another abandoned the involution of blindly stacking ultra-long thinking chains.
+They are collectively shifting to lightweight, high-throughput, fast-response models adapted to the high-speed iteration of Agent.
+The underlying logic of this shift fully aligns with React interactive thinking and pragmatic engineering productivity logic.
+True intelligence is not working through every problem in one go, but exploring, verifying, and correcting as you go.
+The core value of the Agent is breaking the closed imagination trap of large models.
+Instead of trying to complete all deduction in virtual space like long thinking models, it builds a closed loop cycle of hypothesis, action, verification, correction.
+It relies on medium-length thinking capacity to complete top-level planning and list problem hypotheses.
+Then through tool calling, environmental interaction, and practical trial and error, it uses real, objective environmental feedback
+to falsify or confirm each imagined hypothesis one by one.
+This perfectly confirms the pragmatic logic that no investigation means no right to speak, and is the most powerful subversion of the martial arts mind-only duel trope.
+Long thinking is responsible for mapping directions, proposing hypotheses, and making plans; environmental interaction is responsible for verifying truth, correcting bias, and confirming results.
+We never deny the value of long thinking chains — it is the foundation for AI to solve complex problems.
+Without the top-level deduction of long thinking, Agent will fall into blind trial and error and disordered exploration, losing the global direction to solve problems.
+But we must recognize its ultimate boundary.
+Long thinking can only provide possibilities, it can never provide certainty.
+All ultra-long reasoning detached from environmental verification is a tree without roots, water without a source, just like a master's exquisite in-mind deduction.
+It can never beat a last-minute change of move from an opponent.
+No matter how rigorous a model's closed thinking is, it can never beat one real tool check and environmental interaction.
+The current trend of model iteration in the industry is essentially a de-fantasy, pragmatic, engineering transformation of AI.
+The ultra-long thinking chain is no longer a one-size-fits-all standard answer generator.
+It is just a pre-planning tool for Agent tasks. High-frequency, high-speed, low-cost short iterative reasoning paired with continuous environmental feedback and trial-and-error verification has become the core support for AI to deliver real-world productivity.
+Future AI intelligence is no longer a reclusive master who sits still, deduces in his head and decides victory with a single thought, but a doer who unites knowledge and action, thinks while acting, and iterates for truth.
+True intelligent evolution has never been about filling the mind more, but about seeing more clearly, acting more often, and interacting more closely with the real world.
+After all, all reliable answers never lie in a virtual thinking chain.
+They lie in the real, verifiable, deployable objective world.

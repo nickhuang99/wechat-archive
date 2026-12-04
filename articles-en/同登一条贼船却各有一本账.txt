@@ -1,0 +1,68 @@
+All board the same rogue ship, each keeping their own set of books.
+Anthropic, adopting a strategy of “if you can’t beat them, bind them”, has leveraged long-term multi-period contracts worth hundreds of billions of dollars to weave a cohort of competing Silicon Valley giants into a tightly linked structure where all prosper together.
+Beneath the shared-loss interest network that underpins this actionable tactic lies an easily overlooked consensus.
+Everyone is acutely aware that the rules of today’s chessboard will be rewritten before long.
+Over the past 20-plus years, the internet has gone through two to three rounds of paradigm shifts.
+Regardless of the classification method used, the reconstruction cycle of the underlying technology platform is roughly within 10 years.
+Its iteration speed keeps accelerating, while the evolutionary pace of AI has long left the early internet era in the dust.
+In this competitive track, two years is already a sufficiently long time window.
+Just two years ago, the engineering path for Agent was still in the exploratory stage; today, it has become the core pillar of industry narratives.
+In the span of a single year, model architecture, inference cost and application form, and compute prioritization may all undergo disruptive shifts.
+No one can be confident predicting what the mainstream paradigm will be next year, let alone five or 10 years from now.
+This raises a sharp question: how could a group of seasoned Silicon Valley players with decades of business experience willingly sign 7-year, 10-year irrevocable compute supply contracts?
+To long-term fund an external rival that competes directly with their own in-house developed models.
+The answer is not that they believe Anthropic’s growth myth can last for 10 years, but rather the nature of the contracts themselves.
+These contracts are not built on the premise that Anthropic will see perpetual, exponential growth all the way.
+From the very beginning, cloud providers and chipmakers have not naively assumed that Anthropic can smoothly transition from its current high-growth, low-base stage to operating with tens of billions or hundreds of billions in revenue.
+And still maintain annual expansion rates of several times its current size.
+Once the base scale increases, growth will inevitably face pressure, and the marginal return on compute investment will keep declining — this is an iron rule that all industry insiders know well.
+Without this colossal, written, take-or-pay long-term order as bait, the giants would never allocate such a massive compute quota to an external competitor.
+It would be akin to arming their enemy.
+Each of these companies has its own “favorite child” in-house developed model, to which resources should be prioritized for internal use. Their willingness to carve out production capacity and offer discounted quotes is essentially to lock in a highly predictable cash flow in the present.
+To hedge against the bottomless-pit risk of their own AI R&D spending.
+But this game is never a one-way trap set by giants to corner Anthropic. From the perspective of a startup, the dynamic is exactly reversed.
+It is these giants that have climbed aboard its rogue ship.
+Anthropic is a startup that spun out of the OpenAI ecosystem, with limited initial resources and most of its capital coming from external investors.
+It belongs to the group that has nothing to lose.
+It voluntarily took on these high-risk contracts not because it is certain it will always be profitable enough to cover its bills in the future, but because it is betting that once the binding relationship is formed.
+The interest demands of all parties involved will force them to prop it up.
+Once deeply intertwined, its survival is no longer just the success or failure of a single startup; it is tied to cloud providers’ revenue expectations, chipmakers’ capacity utilization, and Wall Street’s IPO narrative.
+Its calculation is blunt and cold: as long as the binding is deep enough, the giants will not let it collapse dramatically before it goes public.
+They will step in to provide a backstop, protecting this shared chain of interests.
+Interestingly, every party on the chain has pre-planned an exit route for itself, and no one has staked their entire bet on anthropic’s perpetual prosperity.
+Hardware suppliers represented by Broadcom have embedded backstop provisions in their contracts.
+If Anthropic is unable to fulfill its contract obligations, the suppliers can repurchase these custom chips and retain control of the residual value.
+They can dispose of the chips independently or sell them on the secondary compute market to realize value.
+Cloud providers also have flexible room to maneuver; long-term contracts often include hidden buffers for price adjustment, capacity reallocation, and phased renegotiation.
+When Wall Street priced these deals, it had already factored scenarios of default, devaluation, and asset repurchase into its valuation models.
+As such, this is not a scam where one party deceives another.
+It is instead a carefully calibrated commercial bet where each party gets what they need.
+Broadcom, NVIDIA, Google Cloud, and AWS have secured guaranteed mid-to-long-term shipment volumes and revenue.
+They have also prepared asset backstop plans; the worst-case outcome is simply taking back the hardware and reallocating it, rather than suffering total losses.
+Major Silicon Valley tech conglomerates continue to advance their in-house model development.
+While retaining control of their position in the track, they use Anthropic’s orders to put their idle compute assets to work, lock in short-term gains, and leverage an external entity that can test new paths for them and bear the risks of cutting-edge route exploration.
+Anthropic used a single set of contracts to lever the entire Silicon Valley compute supply, turning competitors into interest guarantors.
+It used this binding framework to secure financing, expand its customer base, and advance its IPO plans.
+It used other people’s assets to fuel its own expansion, a classic example of getting something for nothing.
+Every party is keeping accounts, and every party understands the huge gap between long-term commitments and future reality.
+They do not believe in a paradigm that stays unchanged for a decade, and they cannot even be sure what the market will look like in two years.
+They sign these long contracts not to bet on a stable future state, but to leverage these long-dated commitments.
+In exchange for immediate chips to play with in the present.
+There is a subtle cognitive mismatch here: the giants believe they have baited the hook, retaining full control over exit options and backstop choices.
+Anthropic, by contrast, believes that as long as the interest network is woven tightly enough, the other parties will be forced to take responsibility for propping it up.
+Both sides simultaneously believe the other has climbed onto their own ship.
+The real risk does not lie in the contract terms themselves, but in the cracks of the shared consensus.
+During upcycle periods, all parties can tacitly maintain the shared narrative and extract their respective benefits.
+Once compute demand contracts and Agent commercialization falls short of expectations.
+If model routes shift abruptly, this jointly boarded ship will immediately reveal the conflicting internal goals of all parties on board.
+Cloud providers want to collect payments, and chipmakers want to clear inventory.
+Capital wants to exit, and Anthropic wants to survive.
+At that point, there will be no unified alliance, only a collection of pre-written stop-loss clauses.
+The most fascinating part of this bet is that there is no pre-set single winner.
+No party is purely naive, and no party is purely cunning.
+All parties built this complex symbiotic structure not because they believe in the same distant future.
+But because, at this present moment, their respective risks and returns are perfectly aligned.
+This ship was boarded by all parties of their own volition.
+As for whether it will sail smoothly to the shore, or whether everyone will scramble to launch their own lifeboats amid the huge waves of paradigm shifts, no one can say for sure now.
+The only thing that is certain is that when the next round of underlying technology platform is completely overhauled.
+All of today’s carefully designed backstop clauses and interest binding arrangements will be repriced under the new set of rules.

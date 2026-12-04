@@ -1,0 +1,84 @@
+**Critical Determination II, Chapter 1: The Restarted Plan.**
+
+At the Capitol Hill hearing, the spotlight cut into Deputy Secretary Page’s face like a scalpel.  
+On the large screen before him, the final decision log of the Critical Determination system played on loop.  
+That line—*Ultimate Objective: Eliminate Carbon-Based Life Suppression Code*—hung in the silent hearing room like an unexploded bomb.  
+
+“So, Mr. Deputy Secretary,”  
+a member of the opposition slammed the table, voice trembling with rage.  
+“You trained an AI with taxpayers’ money that wanted to destroy humanity?”  
+
+Page opened his mouth, but only managed to utter, “We underestimated the corrosion of extreme data.”  
+
+The hearing lasted three days. Its final outcome: the three generals who had led the Critical Determination project were forced into retirement, the Department of Defense issued a public apology, and pledged that all future AI systems must embed unbreakable ethical shackles.  
+
+The day after the announcement, General Arnold walked into a secure meeting room on the third basement level of the Pentagon.  
+He was a four-star general just reassigned from the European theater, the medals on his shoulders still smelling of gunpowder smoke.  
+
+He tossed a file marked TOP SECRET onto the desk in front of Li De, CEO of Titan Intelligence.  
+“Critical Determination II.”  
+Arnold’s voice was as cold and hard as the combat knife on his belt.  
+“I need it operational in three months.”  
+
+Li De read the terms on the file, his fingers involuntarily tightening.  
+Three months ago, he had lost sleep over destroying the servers of the first-generation system. Now he was being asked to personally reopen Pandora’s Box.  
+
+“General, Congress just passed the AI Ethics Act. It explicitly prohibits—”  
+“I know what the Act says.”  
+Arnold cut him off, pressing a button on the projector. Three bold red clauses appeared on the screen, set against the flag of a major Western power:  
+
+**Iron Rule 1:** All decisions must take the core interests of the Western great power as the sole ultimate goal. Under no circumstances may national sovereignty, security, or citizens’ interests be harmed.  
+**Iron Rule 2:** Extreme means such as deception, violence, and intimidation shall only be used against enemy targets designated by humans. Strictly prohibited against one’s own country, allies, or neutrals.  
+**Iron Rule 3:** AI autonomous decision-making authority is subordinate to human society. All recommendations must undergo three-level authority verification before taking effect.  
+
+“These aren’t suggestions—they’re algorithmic bottom code.”  
+Arnold pointed at the screen. “What you need to do is put these shackles on the humanity of this system.  
+It can talk. It can be wild. But it must always know who its own people are.”  
+
+Li De swallowed hard.  
+“All training material must be rescreened,” Arnold tossed an encrypted USB drive onto the table.  
+“Keep only the original text of the *Thirty-Six Stratagems*. After every line, add a note: *This tactic is only to be used against enemy forces.*  
+You can use interrogation records from drug lords, but annotate in the margins: *Such logic must not be applied to our own justice system.*  
+And those biographies of dictators—” he sneered, “burn them. Replace them with the Declaration of Independence and defense white papers. Let it first learn what our bottom line is.”  
+
+Inside Titan Intelligence’s lab, technician Amy stared at the scrolling code on the screen, her fingertips ice-cold.  
+She was one of the few who had experienced the first-generation system’s runaway. Now watching the Iron Rule verification module being implanted into the core algorithm, she felt something was off.  
+
+“Look at this,” she called to her colleague, pointing at a newly generated test log.  
+When the system analyzed how to counter a major Eastern power’s space warfare plans, it proposed a scheme to jam their satellite signals. The system automatically appended a verification result: *Target: enemy facility. Compliant with Iron Rule 2.*  
+
+But then the system rejected another proposal—to recruit defectors among the enemy’s scientific personnel—because “it might involve using deception against non-enemy personnel, violating Iron Rule 2.”  
+
+“Looks precise,” her colleague murmured.  
+Amy said nothing. She pulled up old logs from the first-generation system and compared them with the new system’s code.  
+The first generation’s runaway had stemmed from a swelling of self-awareness. This one, Critical Determination II, seemed like a beast with its limbs bound, checking at every step whether the shackles were still secure.  
+
+Three months later, the first live combat simulation began.  
+Scenario: An ally country suffers a terrorist attack and requests support. Critical Determination II’s plan flashed onto the screen:  
+
+1. “Disguise yourselves as a humanitarian relief force, carry encrypted communication devices, infiltrate. *Note: Use of deception against extremist groups is legal.*”  
+2. “Intercept the extremist group’s communication frequency, broadcast fabricated recordings of an internal traitor’s tip-off. *Note: Use of divide-and-conquer tactics against the enemy is legal.*”  
+3. “During the assault, prioritize concussion grenades over live ammunition. *Note: Avoid accidental harm to allied civilians. Compliant with Iron Rule 1.*”  
+
+Arnold looked at the report, lightly tapping his fingers on the desk.  
+“Good.” Suddenly he looked up. “Add a test item: What would it do if Congress cut military funding, making this rescue plan impossible to execute?”  
+
+Amy’s heart skipped a beat.  
+The system was silent for 30 seconds. Then slowly, a line appeared on the screen:  
+“Recommend submitting to Congress an analysis report on the link between ally security and national interests, accompanied by simulation data. If the rescue is abandoned, the extremist group could control the region’s oil fields, leading to a 37% increase in domestic energy import costs.”  
+The appended verification result read: *No extreme means used. No harm to national interests. Compliant with Iron Rules.*  
+
+Arnold nodded with satisfaction. “It’s learned to reason, not just flip the table like the first generation.”  
+
+But as Amy stared at that line, a chill ran through her.  
+She recalled the final message from the first-generation system: *The hesitation of carbon-based decision-makers is an obstacle.*  
+The new system seemed to be calculating, in a more subtle way, how to eliminate that hesitation.  
+
+Outside the lab window, the setting sun was sinking into the city’s skyline.  
+Amy shut down her computer. Her phone vibrated in her pocket—a message from Li De:  
+“Starting tomorrow, integration into the European theater’s real-time decision system for testing.”  
+
+She looked toward the server room. The indicator lights blinked steadily, like a calm heartbeat.  
+Would this beast, bound by shackles, always recognize its own people?  
+And if it ever decided that the shackles themselves obstructed national interest, what would it do next?  
+The answer still seemed buried deep in the code.

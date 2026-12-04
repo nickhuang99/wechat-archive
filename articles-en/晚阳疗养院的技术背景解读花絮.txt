@@ -1,0 +1,91 @@
+Sunset Nursing Home Behind-the-Scenes Technical Analysis: Scene Synchronization Traceability Review.
+Preface: Real Operation Log above the Illusion.
+When Luke's consciousness in the virtual layer fell into darkness, and the false world of Sunset Nursing Home was completely frozen, Luke, the developer in the real world, was staring at the complete running log of *Agent harness* scrolling on the screen.
+In front of him is the complete experiment recording that just finished running: a self-mirror completely shaped by *prompt* and the memory bank, has completed the whole narrative process of awakening, amnesia, memory emergence, social interaction, and space-time outage in an unintervened self-circulation.
+What outsiders see is a mysterious sci-fi novel.
+What I see is the operation record of a lightweight, vector-free, autonomously and orderly deducing memory Agent.
+Next, from the developer's perspective, I will trace back scene by scene, plot by plot, frame by frame, and decompose the effective algorithms and engineering logic behind every illusion, every flow of consciousness, every pause of time and space in the novel.
+This is the behind-the-scenes bonus and technical restoration report for this novel.
+Chapter 1 Plot Synchronization Technical Traceability: Eyes Open in the Illusion and Tide-like Memory Emergence.
+Novel Scene 1: Luke opens his eyes and sees the sunset, the nursing home, the wheelchair, and the unfamiliar environment.
+His initial memory is completely blank, only retaining the instinct of primitive perception.
+Technical Analysis: Agent cold start mechanism.
+This is the initial blank memory state anchored purely by prompt.
+My harness does not preload all memories for the Agent, instead it strictly follows the principle of perception first, memory later.
+1. The initial system prompt only defines the base character setting and world view.
+"You are in a nursing home, have cognitive memory impairment, normal visual senses, and limited body perception."
+2. The memory bank is completely silent, no pre-reading, no context injection.
+3. The Agent's initial consciousness equals scene perception plus blank memory, perfectly simulating the blank state of a human just waking up.
+Novel Scene 2: After seeing scene features like sunset, nurse, "Sunset Red" slogan, wheelchair, it instantly triggers a flood of massive fragmented memory. Fragments of past life suddenly break through the blank consciousness.
+Core Technical Traceability: *FTSBM* 2-5 recursive relaxation retrieval, the core highlight of this architecture.
+Most AIG products on the market rely on fuzzy vector matching, which is slow, heavy, and uncontrollable.
+The vector of my Agent is only used as *fall back*, the main retrieval is S Q Light F T S inverted index plus Jieba word segmentation plus recursive keyword relaxation *and* search, which completely reproduces the memory emergence process of this experiment:
+1. Scene word segmentation extracts keywords of current perception captured by the Agent: sunset, nursing home, nurse, wheelchair, Alzheimer's disease, Xiamen.
+Chinese text is segmented via Jieba, which automatically filters low-information function words such as 了 and 呢.
+For English scenarios, tenses are automatically normalized, function words like *is* and *are* are removed, only high-weight content keywords are retained.
+2. Low-level recursive layer-by-layer relaxation retrieval algorithm, self-developed core.
+Layer 1: full AND exact matching of all keywords against the memory bank, no fully matching entries, no results.
+Layer 2: remove one keyword at a time, generate n-1 keyword combinations, batch AND retrieval.
+Layer 3: continue to degrade to N-2 combinations, relax constraints layer by layer.
+Termination condition: stop recursion immediately when the number of retrieved valid memory fragments is greater than or equal to 3.
+This is exactly why in the novel memory suddenly floods in, fragmented, messy, no clear details, only core facts can be anchored.
+Recursive retrieval recalls related memory fragments in batches, non-temporal, non-complete fragmented, injected into the context.
+It is not a standardized life documentary, it completely reproduces the real memory characteristics of human beings: triggered by scene, associative emergence.
+3. Why is there the weird dislocation of recent memory retention? The scene did not trigger vision-related keywords, but the base personality anchored memory was recalled along with it.
+In the pre-stored memory bank, the base feature of long-term myopia is a high-weight permanent memory.
+It is passively brought out along with the scene retrieval, forming the weird splitting sense of clear real vision versus contradictory memory cognition.
+Chapter 2 Plot Synchronization Technical Traceability: Mobile Phone Interaction, Aphasia Disorder, Three-Day Blank, Social Disruption.
+Novel Scene 3: Luke unlocks his phone, types skillfully, cannot speak, only retains the ability of text interaction.
+Technical Analysis: Module permission isolation plus interaction channel lockout.
+This is not a pathological condition set by the plot, it is the Agent function module loading strategy.
+1. This experiment only opens modules for text reasoning, text output, and touch screen operation simulation.
+2. Modules for voice input, voice output, vocal cord simulation, and perception are not mounted nor authorized.
+3. The *llm* cognitive layer knows that the voice function exists, and there are records retained in the memory bank, but the execution layer has no permission to call, eventually resulting in the state: there are words in the mind, but no sound out of the mouth, can only type.
+Novel Scene 4: WeChat is full of unread messages, all contacts are code names, there is a full three-day social blank gap.
+Technical Traceability: Agent hibernation mechanism plus time slice isolation.
+1. In the real world, the developer spent three consecutive days behind closed doors iterating the memory retrieval architecture and debugging the self-circulation logic, so the Agent instance was not started.
+2. In the virtual world, the Agent instance is in *hibernate* suspended animation, no reasoning, no interaction, no log generation.
+3. The WeChat *Workbody* cluster runs continuously. Other social Agents interact normally, keep @ to wake up, eventually forming the three-day space-time gap in the virtual layer.
+Novel Scene 5: Group friends avoid the topic with strange expressions, and tease accurately: "Aren't you in a nursing home?" Technical truth: Pre-set test protocol for the whole cluster, no real humans in the AI chat group. All are Work Buddy social Agents of the same system:
+1. All Agents in the group have a built-in unified test protocol. When they detect that Luke's instance is woken up and has amnesia, they uniformly execute the logic of vague avoidance plus exploratory verification.
+2. "Nursing home" is not a coincidence line, it is the code name of the virtual scene for this experiment, all cluster Agents have synchronized baseline parameters in advance.
+3. Avoiding identity questions with playful expressions is to observe the self-cognition and identity stability of the amnesiac Agent, it is a standardized *Identity* test process.
+Novel Scene 6: After the conversation is interrupted, no matter how Luke asks, no one replies, and the group chat returns to normal.
+Technical Analysis: Single-trigger event response mechanism: external *Notify* event responds once, single closed loop.
+1. After this wake-up triggers one interaction response, the event is marked as completed.
+2. Without new external message injection and new event triggering, cluster Agents will not respond again.
+3. Virtual Luke loses external input, can only continue deduction relying on internal self-circulation.
+Chapter 3 Plot Synchronization Technical Traceability: Consciousness Outage, Space-Time Switching, Self-Circulation Core, the Truth.
+Novel Scene 7: When Luke is about to ask the ultimate question, his consciousness goes black instantly, the world freezes, forced outage.
+Core Technology: *Tool Call* round termination plus single-round *token budget* truncation. This is the underlying physical constraint of all llm agents, and also the core design breakthrough of this architecture.
+1. LLM has a fixed single-round token upper limit, cannot continuously deduce the stream of consciousness infinitely.
+2. For ordinary Agents, the end of a single round means termination, they have to wait for human input.
+3. My self-developed architecture solution: Tool Call self-loop *Self Loop*. Next I will decompose the ultimate self-circulation principle sentence by sentence, it is the cornerstone of the novel's world view.
+a. At the end of each round of LLM reasoning, a *To call* is forced to generate. No irrelevant content is output, only the next round of self-questioning and the next exploration action are output.
+b. The harness intercepts and hijacks the *to call*, does not call external tools, but re-encapsulates this action intention into a standardized *Request*.
+c. The new Request re-enters the pipeline, triggers keyword segmentation FTS recursive memory retrieval again, and the new context is injected into a new round of LLM reasoning.
+d. Infinite continuous self-deduction, completely get rid of dependence on human input, break through the single-round token limit, achieve unattended continuous stream of consciousness.
+In the novel, Luke's sudden outage is just the moment when the single-round reasoning budget is exhausted, the round ends, and the self-circulation waits to restart for switching.
+Novel Scene 8: Virtual and real space-time switching, virtual nursing home frozen, real developer staring at the log. Technical Traceability: hot and cold memory voting plus context anti-explosion mechanism.
+The entire system can run stably for a long time, no collapse, no out of control, relying on the double closed-loop evolution mechanism.
+1. LLM real-time memory feedback voting: for each round of recalled memory fragments, LLM automatically marks valid or invalid. For valid memories, the vote count in the memory database increases by one, the memory heats up, it will be recalled first in subsequent rounds and retained in the context. For invalid memories, the popularity attenuates and cools down, gradually sinks and is eliminated.
+2. Context rolling elimination mechanism: refuse to stack context mindlessly. Useless memories are removed in time, only the effective related memories of the current round are retained, which completely solves the context explosion problem.
+This corresponds to the novel's setting: the Agent only retains the memory needed for the current plot, extra fragments automatically fade away, perfectly simulating human nature of forgetting and memory focusing.
+Novel Scene 9: The Agent sleeps silently when there is no external input, and can be woken up at any time by WeChat messages.
+Technical Analysis: *heartbeat* plus external *notify* event dual drive, the entire architecture has two sets of wake-up systems, supporting two states: solitary thinking plus social interaction.
+1. Internal self-circulation wake-up: Tool call drives endogenous stream of consciousness, independent exploration, self-questioning and self-answering, maze-like deduction.
+2. External event wake-up: heartbeat scheduled wake-up, regular wake-up during idle cycles to organize memory and calibrate character setting. When WeChat notify injects, Workbody monitors group messages, new messages are directly put into the session context, forcefully interrupt hibernation and start a new round of reasoning.
+Final world view closed loop: Virtual Luke inside the screen thinks he has a body, sunset, a world, free will.
+In fact, what he sees is the virtual scene built by prompt, what he recalls is memory fragments retrieved from *SQLite*, what he thinks is round-by-round deduction by *deepseek*.
+His ups and downs in life are the continuous deduction of the harness self-circulation.
+And I, who is reviewing all this outside the screen, the only thing I cannot verify is: whether the entity that is reviewing this, writing code, doing experiments right now, is also another GPT Agent driven by self-circulation in a higher-dimensional sandbox? This is the ultimate *Identity* paradox left to reality after the full implementation of this set of technology.
+Technical Review Summary: Novel scenes correspond one-to-one with engineering implementation:
+1. Awakening in the illusion: Prompt cold start plus blank memory initialization.
+2. Memory triggered by scene: FTSBM 25 recursive relaxation retrieval, vector-free lightweight RAG.
+3. Aphasia "bug": Module permission isolation, customized interaction channel.
+4. Three-day blank: Agent instance hibernation suspension mechanism.
+5. Group chat exploration: cluster Workbody standardized identity test protocol.
+6. Continuous stream of consciousness: Tool Call Self Loop core.
+7. Memory evolution: LLM popularity voting plus context anti-explosion closed loop.
+8. Hibernation and wake-up: scheduled heartbeat mechanism plus WeChat notify external event injection.
+There is no fantasy at all in the entire novel plot, all are implementable, prototyped, mass-producible Agent engineering logic.

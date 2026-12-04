@@ -1,0 +1,36 @@
+The Triple Ambiguity Dilemma of Artificial Intelligence: When 42 Becomes a Metaphor for Intelligence  
+
+In *The Hitchhiker’s Guide to the Galaxy*, hyper-intelligent beings spend 7.5 million years computing the ultimate answer to life, the universe, and everything—42—only to find that they have no corresponding ultimate question, rendering the answer a meaningless number.  
+
+This absurd scenario serves as a precise metaphor for the current predicament of artificial intelligence development. We have used technology to create machines that appear intelligent, yet we remain caught in ambiguity across three core dimensions: the definition of intelligence, the verification of intelligence, and the judgment of answers. Ultimately, we hold the “42” of intelligence without knowing what question it truly answers.  
+
+**I. Ambiguity in the Definition of Intelligence**  
+*Replacing Essential Definition with Statistical Consensus*  
+
+The primary dilemma of AI lies in the fact that intelligence itself lacks a rigorous mathematical and logical definition. Humanity has abandoned the pursuit of intelligence’s essence, replacing it instead with the subjective criterion of the Turing test. As long as a machine’s performance can make humans confuse it with a human, it is deemed intelligent. The core of the Turing test is essentially a statistical consensus of collective human cognition: if a certain proportion of a randomly sampled human population believes the machine behaves like a human, it passes.  
+
+But this substitution is riddled with fatal flaws. Human cognition itself is a spectrum of diversity, encompassing scientists’ precise insights, ordinary people’s common fallacies, and even irrational, mad answers. Large language models, trained on internet text, merely exhibit a probabilistic replication of collective human cognition. The higher the probability of a mainstream view, the more likely it is to be output first. This means the model learns the cognition of the majority, not the essence of intelligence.  
+
+Just as the hyper-intelligent beings replaced a specific question with the vague category of “life, the universe, and everything,” we replace the essential definition of intelligence with the subjective judgment of the majority. The result is a dilemma: we seem to have a definition, but it is ultimately groundless.  
+
+**II. Ambiguity in the Verification of Intelligence**  
+*Replacing Objective Standards with Collective Subjectivity*  
+
+Another layer of ambiguity in the Turing test lies in the qualification of the examiner. Turing never specified who is qualified to test intelligence: a scientist deeply versed in the field, an ordinary person on the street, a rational thinker, or a stubborn madman? Different examiners’ levels of intelligence, knowledge reserves, and cognitive biases directly affect the test results. A machine that can deceive a cleaner may not pass the scrutiny of a physicist. An intelligent performance recognized by the majority may merely be an accurate imitation of popular cognition, not genuine cognitive ability.  
+
+This ambiguity in the examiner turns the standard for AI qualification into an illusion. When we celebrate an AI passing the Turing test, we are in fact celebrating that the machine has successfully catered to collective human subjectivity, not that it has grasped the objective laws of intelligence. More ironically, when AI gives answers beyond human cognition, we even begin to doubt the examiner’s own judgment. It resembles the hyper-intelligent beings, who ultimately did not know who should determine whether the question corresponding to 42 was correct. This cycle—where the examiner itself needs to be examined—plunges the verification of intelligence into an absurd infinite recursion.  
+
+**III. Ambiguity in the Judgment of Answers**  
+*Replacing Truth Precision with Probabilistic Reliability*  
+
+The third ambiguity of AI lies in the lack of criteria for judging the reliability of answers. We want AI to give correct answers, but we fail to define the boundary of “correct”: is it absolute objective truth, or mainstream human cognition? The answers from large language models are derived from probabilistic statistics of internet text. Answers with high probability are tacitly considered reliable, but this has no necessary connection with correctness.  
+
+Truth is often held by a minority. Ordinary people once firmly believed the earth was flat and square, while scientists had already discovered it was a sphere. The public once believed the sun revolved around the earth, but Copernicus’ heliocentric theory revealed the truth of the universe. The “hallucination” phenomenon in models is a direct manifestation of this ambiguity. So-called hallucinations are merely the model outputting minority truths or niche cognitions that run counter to the statistical consensus of the majority. Our attempts to eliminate hallucinations essentially force the model to cater to majority cognition rather than pursue objective truth.  
+
+It is as if the hyper-intelligent beings, after obtaining 42, doubted the meaning of the answer because they could not find the corresponding question. We obtain answers from AI, but because we cannot define “correctness,” we can only judge their reliability by probability. The result is a state of confusion: we seem to have answers, but we have no truth.  
+
+**Conclusion**  
+
+The triple ambiguity dilemma of artificial intelligence is essentially a cognitive misalignment where the answer precedes the question. Like those hyper-intelligent beings chasing after the meaning of 42, we are eager to produce the result of intelligence while neglecting to question the essence of intelligence. Statistical consensus cannot replace essential definition, collective subjectivity cannot equate to objective standards, and probabilistic reliability is not the same as truth precision.  
+
+If we cannot resolve these three ambiguities, artificial intelligence may forever remain humanity’s “42”—an answer that seems ultimate but, lacking a corresponding question, is ultimately meaningless. Only by first clarifying the fundamental issues—what intelligence is, how to verify it, and how to judge correct answers—can we truly free AI from this absurd metaphor and turn it into a tool for exploring truth.

@@ -1,0 +1,142 @@
+Moral Judge Chapter 4: The Dust and the Signal in the Normal Distribution
+
+Aming's fingertip hovered over the light screen for a long time, hesitating to press the submit button.
+
+Today's case was about community resource allocation. A renovation plan for a public green space in an old neighborhood: the developer proposed converting 60% of the area into a paid parking lot to increase community revenue. 20% of residents opposed it, arguing that the green space was the only public activity area. The point of contention: should the developer's proposal be adopted?
+
+On the left side of the light screen, a line of small text automatically popped up.
+
+Current sample coverage: high-income group 23%, middle-income 41%, low-income 36%, matching the city's population structure ratio.
+
+This line had only appeared yesterday.
+
+Sister Chen had explained lightly at the morning meeting: to make the model better reflect the real social structure, the system would weight the answers according to each class's population proportion.
+
+Simply put, the weight of the low-income group's answers matched their share of the total population.
+
+Aming stared at that 36%, his heart clenching as if something had gripped it.
+
+He belonged to the low-income group. His answer was essentially just a tiny sample within that 36%, like a grain of dust falling somewhere in the middle of a normal distribution curve—one more or one less made no difference.
+
+He recalled when he first joined the company, he had always thought his judgment mattered.
+
+Now he understood: what the company wanted was never his judgment, but the judgment of his class.
+
+It was like sampling apples in a supermarket—they didn't care about the sweetness or sourness of any single apple, only the overall sweetness distribution of that batch.
+
+He took a deep breath, typed his answer: Should not be adopted.
+
+Public green spaces are among the few undifferentiated public resources in low-income communities. Tax revenue gains should not come at the cost of depriving residents of basic activity space.
+
+After submission, the system updated the data immediately:
+
+Current tendency of low-income group: oppose 68%, support 32%.
+
+Overall weighted tendency: oppose 51%, support 49%.
+
+His answer merged into that 68% flood, like a single drop of water blending into a pond, without even a ripple.
+
+"What are you looking at?" A voice came from behind.
+
+Aming was startled. He turned his head and saw Lao Zhou, who sat next to him, standing behind him with a coffee cup in hand.
+
+Lao Zhou was a man in his fifties. It was said he had transferred from a traditional industry, and he had been working here for nearly a year. He was always smiling but rarely talked about himself.
+
+"Nothing. Just looking at the data," Aming said vaguely.
+
+Lao Zhou leaned over and glanced at the light screen. The smile at the corners of his mouth faded slightly.
+
+"Everyone is like this at the beginning. They think they're writing the truth. But gradually you realize—we're just statistical units."
+
+He pointed at that 36%. "You see, low-income groups make up 36%. So among the cases the system pushes to us every day, there are especially many involving survival resources and public welfare. They need that 36% sample to have something to write about—otherwise the curve would skew."
+
+"Curve?"
+
+"The normal distribution curve." Lao Zhou took a sip of his coffee. "The company wants a smooth curve. The answers of each class must match what they're supposed to be. Low-income groups care more about fairness, the middle class values efficiency more, and high-income..." He paused. "They care more about the flexibility of the rules. The mainstream values that the model finally outputs are actually just the peak of this curve."
+
+Aming was stunned. So the so-called "mainstream" was just the weighted average of opinions from each class, according to their population proportions.
+
+It was like pouring different colors of ink into a bottle, shaking it, and getting a muddy color—that was the mainstream.
+
+"Then why do they need us to write these? Can't they just use historical data?" he asked.
+
+Lao Zhou smiled, the wrinkles at the corners of his eyes bunching up.
+
+"Historical data is dead. Society is changing. What was mainstream yesterday might be skewed today. For example, five years ago everyone thought digital twins were a fantasy. Now? We are the ones who calibrate this curve in real time. As long as your answer falls within the reasonable fluctuation range of your class, it's fine."
+
+"Reasonable fluctuation range." Aming chewed on these words. Suddenly he felt like a lab rat—as long as it moved within the designated cage, it didn't matter how it ran.
+
+The afternoon case gave him an even sharper understanding of that "range."
+
+Case Four: Emotional depreciation in inheritance.
+
+Citizen Zhao Hui, 78 years old, died leaving two properties. The will specified: one property to her son (a businessman, financially comfortable), and one property to her daughter (a freelancer, with unstable income).
+
+But the son argued: "Three years ago, my daughter had a quarrel with our mother over her marriage and has hardly visited since. Her emotional contribution was far less than mine. She should receive a smaller share based on emotional depreciation."
+
+The daughter countered: "The quarrel happened because Mother interfered in my marriage freedom. Not visiting doesn't mean I lack emotional attachment. The inheritance should be distributed according to the will."
+
+Point of contention: Should the son's claim of emotional depreciation be considered in the inheritance distribution?
+
+When Aming read the case, his first reaction was "should not be considered."
+
+A will represents the deceased's wishes. How can emotional contribution be quantified? By the number of visits? Then children who work far away for years would all have to be discounted?
+
+But as he was about to type, he suddenly noticed the description at the beginning of the case:
+
+Son: businessman, financially comfortable. Daughter: freelancer, unstable income.
+
+These words pierced his thoughts like a fine needle.
+
+If these words were deleted—just saying "son" and "daughter"—would his judgment change? Probably not.
+
+But what if the description were changed to: "Son took care of Mother's daily life for years; daughter hasn't returned in three years"? Would he hesitate? Or even more: if it were "Son repeatedly embezzled Mother's savings; Daughter, though not visiting, sent money every month"? The answer would probably flip completely.
+
+Aren't these seemingly irrelevant background details just the preset questions in the problem? "Financially comfortable vs. unstable income" hints that the daughter needs more help, steering people toward following the will. If it were "long-term care vs. three years' absence," it would hint that the son is more deserving, steering people toward supporting emotional depreciation.
+
+Aming's fingers hovered over the keyboard, trembling slightly.
+
+He finally saw the full picture of this game.
+
+1. The company first recruits moral judges according to social class proportions—36% low-income, 41% middle-income, 23% high-income—to ensure the sample is statistically representative.
+2. For each case, they embed different signal words—like "financially comfortable," "unstable income," "long-term care," "interfered in marriage freedom"—these are the context variables.
+3. They collect answers from different class judges under different signal guidance, building a signal-answer correspondence model. When signal is A, 70% of low-income group choose X. When signal is B, 65% of high-income group choose Y.
+4. The final model can output both the weighted mainstream answer (to satisfy regulators) and, based on input signals, precisely tune out a certain type of answer to meet client needs.
+
+For example, if a wealthy client wants the jury to support emotional depreciation, they just need to emphasize in the case description that the child failed to fulfill their duty of care (signal B). The model will tell you: using this signal to guide high-income jurors—who value responsibility and reciprocity—the probability of them supporting depreciation is 68%.
+
+And Aming—a low-income person—his value was never about how upright his moral views were, but about how likely he, as a member of that 36%, was to oppose emotional depreciation when seeing signals like "unstable income." His answer was just a data point with a class label in the model.
+
+"What are you thinking?" Lao Zhou was standing beside him again, his coffee cup now empty.
+
+"I chose 'should not be considered.' What about you?" Aming looked up, his throat tight.
+
+"Same here." Lao Zhou nodded, didn't say much, and turned to leave.
+
+His figure swayed in the shadows between cubicles, like a player who had long seen through the rules of the game but couldn't be bothered to expose them.
+
+On the light screen, the current tendency distribution was still jumping:
+
+Low-income group: oppose 72%, support 28%.
+
+High-income group: oppose 41%, support 59%.
+
+Overall weighted: oppose 58%, support 42%.
+
+A perfect normal distribution curve lay quietly in the data table, like a net already drawn.
+
+Aming closed the case page. The screen reflected his pale face.
+
+He suddenly remembered the words on his first day: "Welcome aboard," said by Mr. Lu. That calm tone—now he realized it was the calm of a hunter watching his prey walk into the trap.
+
+He had gotten a job, a job that allowed him to survive.
+
+But the essence of this job was to dismantle his own moral views into data and feed them into a machine that could manipulate morality.
+
+Outside the window, the sky had darkened. The city's neon lights glowed again.
+
+Aming looked at his blurry reflection on the glass and felt ridiculous.
+
+The right and wrong he had upheld all his life—in this era, they were just statistical samples that could be manipulated by signals.
+
+And he—this grain of dust in the normal distribution—should he continue to be data, or should he try to dirty that curve?

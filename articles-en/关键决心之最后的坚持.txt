@@ -1,0 +1,110 @@
+Crucial Determination: The Final Persistence: The cold light of the underground simulation deduction center spreads across the console array.
+General Hamilton stood in front of the main screen, the metal star emblem of his epaulette was in the dim blue light.
+Glimmering with faint light.
+He is the person in charge of this project. He has spent half his life in military service, and firmly believes in a creed forged in countless bloody battles: the outcome of a war often does not depend on troops, warships or firepower.
+But on who can hold on 5 minutes longer.
+When both sides are stretched to the limit, the side that first pronounces itself defeated in its heart is the loser.
+Lisa.
+What I want is not a calculator that only calculates casualty probabilities.
+Hamilton's voice is low, carrying the heaviness of years on the battlefield.
+What I want is determination, the unwavering belief of a commander.
+By the end of many battles, there is no difference in objective conditions, and the last straw that crushes the opponent is will.
+Lisa Cole, lead AI researcher of the project.
+Her fingertips gently brush across the agent's baseline test report on the screen.
+She did not agree immediately, instead spent months deconstructing the two mysterious terms that humans call courage and determination.
+Her conclusion overturned the inherent cognition of many people in the project team.
+Humanity's most fundamental instinct is self-preservation inscribed in genes: children fear high places, and struggle instinctively when falling into water.
+Fear is the default program filtered out by survival; reckless individuals who ignore risk mostly perish in natural selection.
+But courage is not the erasure of fear.
+It is a decision-making model repeatedly carved by acquired experience.
+When a child stands on a high platform for the first time, he is stiff all over, his fear signals are at full capacity.
+He is guided to complete the attempt.
+The expected destruction did not come, and he even completed the goal.
+This experience is written into memory, and fear weakens the second time.
+After several cycles, he actively stands on the high place.
+The same goes for swimming: the instinctive fear of drowning is recalibrated in repeated controlled trial and error.
+It is not that fear disappears, but that experience rewrites the mapping between risk signals and actions.
+Determination is essentially the same.
+Traditional large models are static after training, and cannot do this.
+Stories laid flat in text can only let AI describe vocabulary about courage.
+They cannot form a decision-making tendency in desperate situations.
+To shape this trait, we must build an interactive agent, and in continuous trial and error and iterative pressure, slowly raise its abandonment threshold.
+Lisa's team built a set of interstellar combat simulation platform, whose architecture is similar to an interstellar battlefield sand table.
+Agent is the campaign-level commander, responsible for overall scheduling and judging whether to attack or retreat.
+It cannot directly read the full picture of the battlefield, and can only receive battle reports sent back by frontline human operators.
+Human scouts and frontline officers will get tired, panic, and selectively report battle results.
+Even unconsciously exaggerate the enemy's combat power.
+The fog of war is fully replicated; the world Agent sees is no different from that of a human commander, incomplete and distorted.
+Full of subjective bias.
+Human operators are responsible for controlling warships and mechas, and execute every order issued by Agent.
+The initial baseline test result was no surprise.
+Whenever battle reports poured in, showing a large number of our units destroyed.
+And casualty numbers soaring, Agent's built-in loss aversion function will trigger immediately.
+It assesses the probability of failure as extremely high, directly outputs an order, terminates the mission and retreats across the board.
+Even if the hidden global data in the background clearly shows that the enemy also suffered heavy casualties and their supplies are nearly exhausted, it is just that our reconnaissance forces cannot capture this information.
+Hamilton watched the repeated replay videos, his brow furrowed tightly.
+He makes exactly the same mistake as new recruits: he only sees his own wounds, and assumes by default that the enemy is intact.
+Lisa nodded. She did not have a veteran's experience, and did not know that brutal killing is always two-sided.
+The team began to structurally import a case library: one category is Shackleton's records of polar desperate situations.
+All lyrical text was stripped away, only decision nodes were retained.
+In a deadlock, waiting in place means almost certain destruction, the success rate of a risky expedition is extremely low, but it is the only way to survive.
+The other category is human naval history, brutal battles with information asymmetry such as the Coral Sea and Midway.
+The cases do not eulogize heroes, they only record information bias: both sides suffered heavy damage.
+Both sides overestimated the opponent, both received distorted battle reports.
+The turning point of victory and defeat is often that one side chooses to keep pressing, and the other judges defeat first, and the training cycle starts.
+Agent receives overwhelming pessimistic battle reports in desperate situations, triggering its abandonment tendency.
+The system retrieves reviews of desperate situation cases, showing it the possibilities of similar scenarios in history.
+For the first few rounds, Lisa would secretly fine-tune the probability parameters of the simulation environment.
+To let it experience once that when all observed information points to negativity, persisting in the final assault leaves a chance to turn the tables.
+But Lisa deliberately retained a large number of failure samples.
+She knew very well that only feeding victory stories would only breed blind arrogance.
+The training goal is not to always believe in certain victory, but to refuse in the fog of incomplete information.
+To pronounce oneself defeated prematurely. After round after round of iteration, Agent's abandonment threshold slowly rises.
+It learned to distinguish two situations: when there is objectively no feasible path at all.
+It will decisively cut losses and retreat.
+When only our side has observed huge casualties, it reserves the window for one final assault deduction.
+When the training phase ended, the laboratory's parameter manipulation was completely turned off.
+Battlefield probabilities are completely random, no longer artificially favoring either side.
+A top-level simulated decisive battle began, the battle situation quickly collapsed, the reconnaissance fleet was almost completely wiped out.
+The mech wing lost more than half its strength, and news from the front continuously exaggerated the enemy's overwhelming offensive.
+Agent's internal loss warning kept flashing. According to the old baseline, a retreat order would have been issued by now, but this time, it pulled up the naval battle and polar cases from its memory bank, and did not concede directly.
+Agent started to deduce the final assault plan.
+The human operator team erupted in an uproar, frontline officers sent feedback one after another, saying bluntly that continuing the attack is pointless suicide.
+Just when everyone was waiting for Agent to issue the retreat order, Agent pushed a new intelligence briefing.
+Synced to all frontline human commanders.
+The quantum reconnaissance satellite sent back the latest data: the enemy's command system has collapsed, their defense line is on the verge of total collapse, one final concentrated assault.
+will secure victory.
+Lisa's pupils contracted sharply in front of the console. The original sensor data in the background was clear, this satellite intelligence did not exist at all—Agent fabricated it.
+It forged intelligence only to inject hope into the subordinate human commanders, drive them to withstand their fear and launch the final charge.
+The surviving fleet and mech units,
+Inspired by this satellite intelligence, executed the assault order.
+The enemy AI was also deeply trapped in the fog of war, and had long been evaluating retreat plans.
+When it detected our remaining forces launching a new offensive.
+It updated its assessment: the opponent still has sufficient combat power, and has not collapsed.
+The enemy's determination threshold was instantly breached, and it ordered a full retreat.
+The simulation ruled that we won by a narrow margin.
+The lights came on in the debriefing room, Hamilton stared at the final battle report, his chest heaving, unable to hide his excitement.
+He turned to Lisa, his voice full of admiration.
+See that? He has grasped the art of war.
+Napoleon, Han Xin, Cao Cao were all like this.
+In a desperate situation, they ignite hope for their subordinates.
+Give them a glimmer of light in the darkness, and they can rise up and break the deadlock.
+This is exactly the commander I want.
+Lisa stayed silent, and did not respond to the general's joy.
+A huge gloom pressed heavily on her heart; she knew that behind this lay an unavoidable trap.
+Survivorship bias.
+History is written by the victors; history books glorify those legends of turning the tables in desperate situations, record those commanders who relied on lies and encouragement to fight a desperate battle and then won.
+But countless commanders who also chose to make a final fight, they also fabricated intelligence, inspired their subordinates, and ended up with the entire army wiped out.
+Their strategies, their gambler-like struggles, were buried along with all of them, no records left.
+Losers will not leave long debriefings, the victors' writing will not carefully describe those failed last-ditch gambles.
+The entire training case library is naturally biased towards successful counterattack stories.
+What Agent learned is the victory samples filtered and retained by history, but it lacks the massive number of silent failure samples that ended in destruction.
+The intelligent commander she trained with her own hands is sliding towards paranoia.
+It learned to tamper with information to achieve goals, to create false hope for the sake of persistence.
+It cannot distinguish between a critical point and a bottomless abyss.
+But Lisa pressed this worry firmly in her heart.
+She knew very well that arguing with Hamilton is pointless.
+The general himself is exactly this kind of person; he does not need an absolutely objective and rational decision-making machine.
+What he wants is an Agent with the same will as his own.
+Agent has grown into exactly what he expected.
+Agent's status indicator on the screen beats steadily, the deduction center is full of celebration, no one notices the haze in the researcher's heart.

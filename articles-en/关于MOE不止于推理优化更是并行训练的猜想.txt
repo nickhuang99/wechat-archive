@@ -1,0 +1,30 @@
+1. MOE is not just about optimizing inference; it is a breakthrough in parallel training.  
+   When people mention MOE, the first thing that often comes to mind is its advantage in inference—by activating only a subset of expert modules, it reduces CPU and memory usage.  
+   But this is only the tip of the iceberg of MOE’s value. Its truly revolutionary significance lies in the more challenging training process.  
+   Training traditional large models is like a marathon where every participant must run the whole course—regardless of the input data, all parameters of the model must be involved in the computation throughout.  
+   This means the training process heavily relies on the performance of a single device, requiring top-tier GPUs and massive memory, and if any link stalls, the entire training process halts.  
+   More critically, processing massive datasets centrally can extend training time significantly, making time costs an unbearable burden.  
+   The emergence of MOE breaks this dilemma by splitting the large model into multiple expert sub-models.  
+   Each expert focuses on a specific type of task.  
+   During training, the gating network acts like an intelligent dispatcher, assigning training samples to the corresponding experts based on data characteristics, allowing all experts to train in parallel.  
+   This parallelism is not a superficial reliance on hardware architecture but a deep division of labor at the model data layer.  
+   Each expert can be trained independently using ordinary GPUs and small memory devices, without the need for extreme performance from a single machine.  
+   For example, a training task that would take 1,000 hours can be split among 10 experts for parallel processing, theoretically completing it in 100 hours.  
+   For enterprises, this not only drastically shortens training cycles but also lowers hardware barriers—the cost of multiple lower-end devices is far less than that of a single top-tier machine.  
+   In essence, the popularity of MOE stems first and foremost from its ability to solve the core pain points of time and cost during training, with the efficiency gains during inference being a natural bonus of this design.  
+
+2. From training to inference, how does MOE achieve end-to-end parallelism?  
+   The ingenuity of MOE lies in its application of the same parallel logic to both training and inference, creating an end-to-end efficiency optimization from data processing to model output.  
+   During training, MOE’s parallelism manifests in two aspects:  
+   The precision of task allocation—the gating network uses a mechanism similar to a hashing algorithm to label each training sample.  
+   For instance, samples containing mathematical formulas are assigned to a math expert, while samples with image descriptions go to a multimodal expert.  
+   Each expert only processes the data it excels at, avoiding the redundant computation found in traditional models where all parameters process all data.  
+   The independence of sub-model training—experts can fully train in parallel, and parameter updates of one expert do not interfere with others.  
+   Even if one expert’s training is interrupted, only that module needs to be restarted, without pausing the entire model, greatly enhancing training flexibility.  
+   This design directly impacts the efficiency of the inference phase.  
+   During inference, the gating network follows the same allocation logic used in training, precisely activating the corresponding experts based on the input prompt, while other experts remain dormant.  
+   This not only reduces memory usage but also makes inference several times faster than activating the full model.  
+   The division of labor memorized during training ensures accuracy during inference.  
+   For example, if code samples were always processed by Expert A during training, then similar prompts during inference will also be preferentially assigned to Expert A, avoiding misattribution errors.  
+   For users, this integrated parallel logic of training and inference means that enterprises can quickly train large models at lower costs, and end users can efficiently invoke models on terminal devices.  
+   The true value of MOE lies in its ability to make the training and use of large-scale models lighter and more accessible.

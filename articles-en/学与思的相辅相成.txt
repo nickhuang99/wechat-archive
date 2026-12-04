@@ -1,0 +1,33 @@
+Learning and thinking complement each other, anchoring every step firmly.  
+The ultimate reasoning logic of large models.  
+The ancients said, "I once spent whole days thinking, but it was not as good as a moment of learning.  
+I once spent whole days learning, but it was not as good as a moment of thinking.  
+Thinking without learning leads to confusion; learning without thinking leads to peril."  
+This dialectical philosophy from a thousand years ago,  
+when applied to the current development logic of large language models, is precisely a fundamental truth that hits the nail on the head.  
+The essence of large language models is a probability function formed through training on massive data,  
+relying on context to infer, extend, and predict generated content.  
+A common misconception today is to endlessly lengthen the model's chain of thought, infinitely extend the context, and let the model engage in unbounded autonomous reasoning.  
+But once reasoning has no boundaries, it becomes rootless fantasy.  
+Training data will eventually be exhausted; ultra-long dialogues and infinite reasoning are bound to exceed the coverage of the training data.  
+Without established samples for calibration, only blind extrapolation of the function remains, leading to rampant hallucinations, broken logic, and cognitive drift—this is "thinking without learning leads to confusion."  
+Mere empty reasoning, without validation against reality, no matter how prolonged, remains a castle in the air.  
+On the other hand, another misconception is to simply pile up data and mechanically absorb information,  
+merely replicating and搬运 knowledge without deconstructing, thinking, summarizing, or reasoning.  
+Such models only replicate existing content, cannot derive logic, cannot flexibly generalize, and become rigid and stagnant,  
+unable to generate new cognition—this is "learning without thinking leads to peril."  
+Accumulation without reflection turns vast information into meaningless clutter.  
+True intelligent reasoning is neither boundless fantasy nor mechanical收纳.  
+It should follow a balance between learning and thinking, controlling the length of the single chain of thought, confining reasoning within the model's reliable cognitive range, and never allowing unbounded extrapolation.  
+Just as a person crossing a river dares not take a big leap across the water but must spot the stones in the river, stepping firmly on each solid foothold before moving to the next,  
+each step lands, each point anchors, leaping forward yet never leaving solid ground.  
+The evolution logic of large models is the same: after each short-distance reasoning step,  
+it must immediately connect to the real world for verification and alignment, pulling the generated logic and deduced conclusions back into objective facts for validation.  
+If the reasoning is correct, use this correct conclusion as a new foothold to continue to the next segment of thought;  
+if deviation occurs, stop immediately, roll back to the last correct node, and start anew.  
+Do not engage in prolonged thinking without ground.  
+Do not blindly extend; think in segments, calibrate in real time, and root every step in reality.  
+Let thought grow on the basis of facts; let absorption assist the refinement of thought.  
+Boundless long thinking is a lost journey without shore; accumulation without thinking is standing still.  
+True advancement is always the symbiosis of thinking and learning, stepping solidly, using reality as the stone,  
+and thought as the step—moving steadily forward to reach far.

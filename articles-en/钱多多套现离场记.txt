@@ -1,0 +1,52 @@
+Alternative Ways to Exit in Hong Kong Stocks: Zero Share Reduction, Cashing Out at Highs, Misled by Mainland Retail Investors' Fixed Mindset - Advanced Edition.
+
+Qian Fenglei did not sell a single share throughout the entire process, instead relying on share pledges to realize cash in advance. By pairing with over-the-counter TRS swaps to hedge risks, a decline in stock prices not only failed to harm him but actually increased his gains. Leveraging his holding cost far below market prices, he executed a covert exit using Hong Kong stock rules, starkly contrasting with A-share public share reduction methods and leading a large number of southbound investors into cognitive pitfalls.
+
+I. Core Prerequisite: Extremely Low Holding Cost, Strong Willingness to Exit at Highs.
+
+Combining public share increase records and multiple stock split calculations, Qian Fenglei's overall weighted average holding cost per share was only HK$0.66. When the stock price rose to the HK$4.5 range, his paper gains were already substantial, creating a strong desire to exit. In the A-share market, major shareholders seeking large-scale cash-outs can only do so through concentrated or phased reductions on the secondary market. Such transactions leave clear trading traces, allowing ordinary retail investors to detect them immediately through volume announcements, and following the selling pressure would directly crash the stock price. Major shareholders often find it difficult to exit smoothly, which is why mainland investors hold this fixed mindset: a major shareholder wanting to exit must sell shares, and if you keep an eye on trading data, you can avoid risks.
+
+However, this logic completely fails in Hong Kong stocks. As the largest shareholder holding nearly 30% of the shares, Qian Fenglei knew that once he publicly reduced his holdings, a large amount of shares would directly trigger a stock price collapse, making a full cash-out impossible. Therefore, he chose a path rarely accessed by mainland retail investors: full share pledge, bypassing the share reduction channel to achieve a silent exit.
+
+II. Operational Process: Full Pledge Plus TRS Hedge, No Longer Affected by Stock Price Fluctuations.
+
+This operation selected a pledge price of HK$4.5, which could be normally approved by bank risk control, with total holdings calculated at 1.2 billion shares.
+
+1. Pledge Cash-Out: Lock in Huge Profits.
+Total pledge market value = 1.2 billion shares × HK$4.5 = HK$5.4 billion. The standard loan-to-value ratio for major shareholders in Hong Kong stocks is 50%, so the actual loan received is HK$2.7 billion. Deducting the original cost of HK$0.66 per share, the total cost for the pledged portion is 1.2 billion shares × HK$0.66 = HK$792 million. After deducting costs, the funds obtained from the pledge alone yielded a profit of HK$1.908 billion. This transaction requires no share reduction announcement and leaves no trace in the secondary market. Externally, he remains the nominal major shareholder, creating the illusion of holding shares.
+
+2. TRS Swap Safeguard: Completely Strip Stock Price Risk.
+Simultaneously, he established an over-the-counter TRS swap position equivalent to the pledged market value, adding conventional institutional leverage. At this point, stock price fluctuations are completely decoupled from his holding gains and losses. Minor price movements only generate small handling fees, while a deep decline in stock prices produces high returns from the swap position. For him, a stock price crash is not a risk but a way to amplify derivative gains. Subsequently, the stock price fell to HK$0.83, a total decline of 81.56%. The gross profit from the TRS swap was HK$4.404 billion. After deducting half-year comprehensive costs of HK$125 million, the net profit was HK$4.2825 billion.
+
+3. Proactively Abandon Margin Calls, Use Forced Liquidation to Conclude.
+The pledge contract set clear warning and liquidation lines. As the stock price continued to fall and triggered margin calls, Qian Fenglei chose to fully "lie flat," refusing to add collateral. This operational logic is coherent and justified: with the stock price significantly shrinking, continuing to inject funds to save the collateral is meaningless, fully in line with normal business logic. Ultimately, the bank initiated forced liquidation, selling off the 1.2 billion pledged shares in bulk. Due to the poor liquidity of such small-cap Hong Kong stocks, the massive sell-off directly caused a cliff-like drop in the stock price. The entire selling process was executed by the bank, with no further connection to Qian Fenglei. He faced no public opinion or compliance pressure.
+
+III. Full Scope Real Profit and Loss Accounting (Including Original Holding Cost)
+
+1. Pledge Sector:
+Funds received: HK$2.7 billion; total holding cost: HK$792 million; half-year pledge interest: HK$54 million; profit: HK$1.854 billion.
+
+2. TRS Swap Sector:
+Net profit: HK$4.2825 billion.
+
+3. Final Equity Disposal:
+The pledged shares were liquidated by the bank at an average price of HK$0.7, recovering HK$840 million. This portion of funds went to the bank to offset the loan, and the corresponding holdings were completely stripped, no longer included in his own profit/loss.
+
+Total final net profit: HK$1.854 billion + HK$4.2825 billion = HK$6.1365 billion.
+
+From start to finish, he did not sell a single share. By leveraging the unique combination of Hong Kong stock financial tools, he converted tens of billions of paper gains into actual cash.
+
+IV. Gains and Losses of Various Parties and Cognitive Misunderstandings
+
+1. Mainland Southbound Retail Investors:
+The main losers due to cognitive bias. Mainland investors default to believing that if a major shareholder does not reduce holdings, they continue to hold shares, sharing the risk. Seeing that the public shareholding data remained unchanged, they let down their guard and entered to take over. On that day, the southbound Stock Connect net bought HK$1.241 billion, with an average transaction price of HK$3. The closing price fell to HK$0.83, resulting in an overall loss of 72.33%, with actual hard losses of HK$898 million. They are accustomed to using the A-share method of judging exits by trading volume, unaware that in Hong Kong stocks, there is a way to exit without selling shares. This is the core reason for their losses.
+
+2. Pledging Bank:
+High book bad debts but actual controllable losses. Total loan principal and interest: HK$2.754 billion; liquidation recovery: HK$840 million; book bad debts: HK$1.914 billion. Relying on multiple buffers such as a pre-existing 50% provision for bad debts, 25% tax deduction, and bundled non-performing asset transfer, the final actual cash loss was only HK$191.5 million, within the bank's risk tolerance, with only internal performance accountability.
+
+3. Cooperative Investment Bank:
+Zero risk, steady profit. They fully hedged price risk through reverse hedging throughout the process, earning only channel fees and interest spreads, totaling HK$135 million in profit, with no participation in risk gambling.
+
+V. Summary: In the A-share market, the cash-out logic is highly transparent, and share reduction behavior cannot be hidden. This is a norm formed by regulatory rules and trading environment. However, Hong Kong stocks have built a completely new exit model through share pledges and over-the-counter derivatives: nominal shareholding remains unchanged, but actual cash is secured early, with the bank handling the share sell-off, allowing the shareholder to exit unharmed. For major shareholders with extremely low holding costs, the funds obtained from the pledge are essentially pure profit. The TRS tool completely hedges the downside risk, making a stock price crash both a source of derivative profits and a reasonable excuse to abandon margin calls and complete debt performance. The entire process is compliant and hidden.
+
+The most dangerous aspect for mainland investors trading overseas is not stock price fluctuations, but adhering to their fixed local market experience. Without understanding tools such as pledges and over-the-counter derivatives, they cannot identify this stealth exit tactic and are easily misled by superficial shareholding data, becoming the ones left holding the bag.

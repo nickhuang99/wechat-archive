@@ -1,0 +1,99 @@
+AI Operating System High-Level Architecture White Paper Summary.
+
+In the era of large model commercialization, the core bottleneck of AI services has shifted from computing power to video memory.
+
+The KV cache corresponding to million-token-level long conversations requires terabytes of video memory, far exceeding the physical capacity of a single GPU.
+
+This paper proposes an AI operating system architecture, centered on GPU video memory management, drawing on traditional virtual memory design.
+
+Through paging cycle elimination and hot-cold layered memory, users are provided with logically unlimited virtual context, and an intelligent Agent is used to uniformly manage external files, history, knowledge bases, and other memory.
+
+It resolves the core contradiction between video memory and long context.
+
+I. Introduction.
+
+Computing power anxiety, video memory anxiety—after the model scale surpasses 70B, video memory bandwidth and capacity have become the greatest constraints on inference.
+
+Under FP16 precision, a single token of LLaMA 2~70B occupies 2.5MB, and a million-token conversation requires 2.5TB of video memory, far exceeding the 80GB video memory limit of H100 and H800.
+
+Multi-user concurrency easily triggers OOM crashes.
+
+Traditional hardware virtualization cannot solve the linear growth problem of KV cache; the underlying logic of AI services must be reconstructed from the system level.
+
+II. Core Contradiction.
+
+Physical video memory is extremely small vs. user demand is extremely large.
+
+This dilemma is highly similar to the early PC memory bottleneck.
+
+Physical video memory is only tens of GB.
+
+Yet it must meet the needs of single-user million-token context, thousands of concurrent users, and multimodal permanent memory.
+
+The solution follows the same lineage: virtual memory plus paging plus data swapping.
+
+The core mission of the AI operating system is to build a virtual video memory system on the GPU, strictly controlling physical usage.
+
+While giving users the perception of unlimited context.
+
+III. Overall Architecture.
+
+The AI operating system adopts a four-layer architecture.
+
+1. Scheduling Layer.
+
+Intelligent Retrieval Agent.
+
+Responsible for intent parsing and memory scheduling.
+
+2. Memory Layer: External cold storage, analogous to a file system, managing ultra-long history and multimodal data.
+
+3. Kernel Layer: The core of video memory virtualization.
+
+Implements paging elimination and concurrent scheduling.
+
+4. Hardware Layer: GPU cluster support, Mac only as optional hardware isolation.
+
+IV. Kernel Layer: Video Memory Virtualization Manager.
+
+1. Page Detection: Split KV cache into fixed pages, allocate on demand, eliminate video memory fragmentation, achieve nearly 100% utilization, and share prefix pages.
+
+Equivalent to the memory management unit of an AI system.
+
+2. Sliding window plus round-robin elimination: Set a video memory quota for each session, and automatically reclaim the oldest pages when exceeded.
+
+Implement O(1) ring buffer, whether the model natively supports windows or not, strictly control video memory usage, and prevent OOM.
+
+3. Continuous batch processing scheduling: Dynamically merge multi-user requests, feed them into the GPU in batches, replacing inefficient time-division serial processing, fully utilizing parallel computing power, balancing latency and throughput.
+
+V. Memory Layer: External Cold Storage File System. History beyond the sliding window, uploaded files, images, knowledge bases, etc., are stored in external cold memory with unlimited capacity and persistence.
+
+Retrieval via: Text documents split into segments plus vector indexing; images store OCR text or visual representations; retrieve knowledge bases via vectorized retrieval units. Hot memory is recent dialogue in video memory; cold memory requires retrieval and recall to re-enter the prompt, achieving a seamless complete memory experience.
+
+VI. Scheduling Layer.
+
+The Intelligent Retrieval Agent serves as the system I/O core, completing intent parsing before inference, determining whether to recall history, retrieve files, search the web, and splice relevant content into the main model.
+
+At the same time, it asynchronously updates external memory, enabling automatic switching between hot and cold memory.
+
+VII. Core Mapping with Traditional Operating Systems.
+
+CPU physical memory → GPU HBM video memory; virtual memory paging → page attention; process address space → user virtual KV space; memory quota → sliding window; video memory ceiling.
+
+Disk file system → RAG external vector database; I/O scheduling → pre-reading; Intelligent Retrieval Agent; multi-process scheduling → continuous batch processing.
+
+Summary and Outlook: Core Conclusions.
+
+The essence of the AI operating system is video memory virtualization.
+
+Three core pillars: 1. Page Table: Eliminate fragmentation, build virtual video memory.
+
+2. Sliding window plus circular elimination: Bind video memory upper limit, never crash.
+
+3. RAG cold storage: Provide unlimited capacity external memory, intelligent agent automates hot-cold memory scheduling. The architecture is hardware-independent and is the underlying core of commercial AI services.
+
+Future directions: Optimize intelligent KV elimination strategies, deepen KV cache compression, explore cross-device video memory swapping, and popularize native sliding window models. This white paper has been compiled through technical argumentation and engineering verification.
+
+As an early conceptual framework for AI operating systems, it provides a foundation for practical implementation.
+
+In the future, the AI operating system kernel will become the core infrastructure for large model services.

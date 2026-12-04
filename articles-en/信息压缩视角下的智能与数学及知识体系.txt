@@ -1,0 +1,123 @@
+General Outline of Intelligent Mathematics and Knowledge System from the Perspective of Information Compression. All the following discussions are built on a fundamental underlying assumption: there is no innately independent logical faculty in basic intelligence.
+All phenomena that we call logic, reasoning, causality and judgment all originate from recognition, differentiation, temporal sequence memory and statistical classification.
+Logic is not a native hardware module of the brain.
+Logic is an external symbolic tool created by human civilization.
+Axioms, mathematics and physical theories are essentially information compression schemes oriented to the environment.
+This framework can uniformly explain biological intelligence.
+It can also explain the creation of human advanced theories, the boundaries of formal systems, and at the same time distinguish the essence of internal consistency within formal systems, cross-system conflicts, and Gödel's incompleteness theorem.
+1. Bottom-level basic intelligence only has recognition and differentiation, no innate logic.
+Basic intelligence is the only bottom-level capability of uneducated ordinary people, orangutans, and monkeys.
+Recognition, recognition  the essence of recognition is differentiation, which is to distinguish current perceptual signals from events stored in memory, and recognize the recurrence of events.
+occurrence 1. Classification naturally emerges on the basis of recognition. Recognizing similar signals and grouping them into one category is a high-order variant of recognition.
+2. Superimpose temporal sequence, i.e. time marking.
+Biological clocks form temporal sequence recognition, which records the order of events, and counts that A often occurs before B, while B does not necessarily accompany A, which is what we call sufficient conditions and necessary conditions.
+This is just a linguistic generalization of a large number of temporal sequence statistical patterns.
+3. In traditional cognitive experiments, infants show surprise when they see an object disappear. This is not performing contradiction reasoning, but just a mismatch between the current perceptual signal and the object representation stored in memory.
+That's all.
+There is no propositional negation or logical deduction in the whole process.
+Core conclusion: there is no innate reasoning engine, and all sense of logic is an emergent appearance after temporal sequence recognition plus memory statistics.
+2. For advanced intelligent agents, symbolic tools are cognitive external plug-ins, not innate capabilities.
+There is no hardware mutation in individual human beings. Geniuses like Newton and Einstein also have the same basic intelligence of recognition plus memory at the bottom of their brains.
+The difference between them and ordinary people does not lie in the built-in logic of the brain.
+It lies in their ability to master, create and control external symbolic tools.
+Truth tables, formal logic, algebra, axiomatic systems.
+1. Truth table symbol conversion rules.
+This itself is also memory.
+Learning to convert natural language to formal logic is essentially memorizing a set of symbol mapping templates.
+Table lookup deduction is retrieving the symbol transformation rules in memory.
+2. Analogy.
+Abacus beads cannot count by themselves, diodes and silicon-based circuits do not have logic by themselves, but their physical state changes can just be mapped by humans to Boolean operation rules, becoming external tools.
+They are used to assist the human brain to complete long-chain deduction.
+3. The value of symbolic tools is to make up for the shortcomings of native basic intelligence.
+Native temporal sequence recognition can only do case-by-case comparison.
+It is easy to confuse correlation and causality.
+Formal symbolic tools can impose consistency constraints and correct errors caused by intuition.
+3. Mathematics is a formal symbolic system composed of axiom island silo.
+Mathematics is composed of multiple isolated axiom system islands silo.
+1. A single silo requires strict logical consistency internally.
+Once the axiom set is selected, within this system, no deduction can allow both A and not A to hold at the same time.
+Internal consistency of the system is an inherent static property of the system.
+2. Axioms themselves are the starting point and cannot be tested or proved within the system.
+Axioms are artificially selected hypotheses. Axioms plus deduction rules constitute a generative symbolic space.
+Theorems are already contained in this system, but have not yet been reached by the deduction path. This is a discovery within the system and the creation of a new branch of mathematics.
+Actively modifying, setting up new axioms, and building a completely new independent silo, this is the invention of mathematics.
+3. Cross-silo conflict: two sets of systems are each internally consistent.
+But their underlying axiomatic assumptions may be naturally mutually exclusive. The contradiction is hidden when calculated separately, and only when the two sets of axiom sets are forcibly merged and normalized will the conflict of underlying assumptions be exposed.
+4. Cross-silo mapping.
+For example, Descartes' analytic geometry is a high-order innovation, which establishes a two-way translation mapping between two independent axiom islands of algebra and geometry.
+Connecting the two systems to realize mutual migration of conclusions may also expose potential conflicts.
+The selection of axioms has realistic bias. Humans will not randomly create meaningless axiom systems out of thin air.
+The extraction of axioms comes from the summary of repeated and stable observations of the objective world.
+Its motivation is to pursue realistic mapping, so as to obtain strong vitality and practicality.
+This symbolic system can be used to simplify, calculate, predict and transform the real world.
+Compared with myth and religious narrative, for example, the creation description in *Journey to the West* can also construct an internally consistent narrative system, but it has no realistic mapping constraint, and does not undertake the task of information compression and realistic prediction.
+It only serves imagination.
+4. The essence of knowledge, lossy information compression, the underlying purpose of the DQ system: knowledge, axioms, physical models.
+It is essentially information compression.
+The fundamental goal of the entire system of Data, information, knowledge, understanding, wisdom is to compress information.
+1. Data: raw massive observation signals, no compression, extremely high storage cost.
+2. information: information performs recognition and temporal marking on data, and completes preliminary differentiation and classification.
+3. knowledge: knowledge.
+Refine stable laws and construct axioms and models, which is equivalent to a very small compression dictionary.
+Using a small number of axioms plus deduction rules to generate massive derived conclusions, greatly reducing storage overhead.
+4. understanding: understanding is mastering the symbol transformation and deduction rules of this compression dictionary, and knowing the applicable boundary of the model.
+5. Wisdom: wisdom.
+Judge when to choose which axiom silo, identify conflicts caused by cross-system mapping, and evaluate the controllable range of compression distortion.
+The inherent cost of compression.
+All reality-oriented compression is lossy compression, which will inevitably lose information.
+The model only retains core laws, and discards secondary details, noise and individual cases.
+The comparison of accuracy between physics and mathematics is a classic question from tutors: which is more accurate, physics or mathematics? 1. Mathematical accuracy only exists inside closed symbolic silo.
+There is no error in the deduction process, but for the sake of compression, it actively cuts out real details.
+Once mapped back to the real world, it is only an approximation.
+Mathematics only cares about the consistency of symbolic deduction.
+It does not evaluate the distortion between the model and reality.
+2. Physics.
+It takes real observation as the external verification interface.
+Physics also borrows mathematics for compression, but physics continuously tests distortion through experiments.
+Physics accepts approximation and continuously evaluates the error range.
+When the distortion exceeds the limit, the compression model is replaced.
+To sum up in one sentence: mathematics ensures no mistakes in deduction within the simplified world.
+Physics pursues the smallest possible deviation between the model and the real world.
+5. The underlying optimization goal of intelligence: the trade-off between compression rate and distortion under energy constraints.
+From the perspective of energy, intelligence is an optimizer constrained by energy budget.
+1. Storage, memory and recognition all consume energy. The more original cases stored, the greater the energy consumption.
+Compression is a means to reduce storage energy consumption.
+2. Trade-off relationship.
+The higher the compression rate, the lower the storage energy consumption, but the higher the error rate of distortion, recognition and prediction.
+3. External punishment mechanism.
+Errors in recognition and prediction will incur survival penalties in the environment, and natural selection will screen out the local equilibrium under the current environment.
+Within a limited energy budget, control distortion within a range that does not trigger fatal penalties.
+4. The ultimate goal of intelligence is not to pursue lossless reproduction of reality.
+It is not to pursue absolute truth, but to maintain acceptable distortion under the constraint of energy budget and complete environmental adaptation.
+The evaluation criterion for the quality of a theory is compression rate.
+Storage energy cost plus the controllable range of distortion: using the least rules to maintain acceptable error in the target scenario is a better knowledge.
+6. Boundaries of formal systems.
+Gödel's incompleteness theorem is a hierarchical cross-silo effect, not a product of compression, so we need to distinguish it emphatically.
+Gödel's incompleteness is not a problem caused by information compression losing details.
+1. A formal system is divided into two layers, two independent silo: the syntactic layer, which handles legal transformation of symbols.
+The semantic layer, which assigns the meaning of true and false.
+The two systems are each internally consistent.
+2. The liar paradox.
+Contradiction only arises when the semantic layer is forcibly embedded into the syntactic layer, and the two systems are interpreted in parallel.
+Pure formal symbolic calculus itself will not make mistakes.
+3. The premise of Gödel's incompleteness theorem is that the system itself maintains internal consistency.
+It describes a hierarchical barrier: the system can only perform symbolic deduction internally.
+The global evaluation of the provability of truth must rely on an external source system.
+A system cannot prove its own consistency within itself.
+Undecidable propositions are not contradictions derived within the system.
+It is only from the perspective of the meta-system that we can find the proof capability boundary of this system.
+4. The meta-system itself is also a formal axiom system, and it is also constrained by Gödel's theorem.
+It requires a higher-level meta-system for evaluation, forming an infinitely upward meta-hierarchy tower, and there is no highest ultimate meta-system.
+7. Mapping to large language models.
+LLM LLM is isomorphic to the biological intelligence framework, but its loss function closed loop is completely different.
+1. LLM is also a lossy compressor.
+But the object it compresses is the sequence of human text token, not the original observation of the physical world.
+2. Its optimization goal is to reduce text prediction error, rather than the survival energy penalty from physical environment interaction.
+3. It can learn symbolic deduction templates and imitate the writing of mathematical derivation, but it has no closed loop of real experiment verification.
+It cannot independently judge the degree of distortion and failure boundary when the model maps to reality.
+4. Large model hallucination and long-chain logic break are essentially compression distortion.
+Among parameter size, storage energy consumption and distortion, there is also a trade-off between compression rate and distortion.
+Closing overview: the entire logical chain is completely connected: at the bottom, there are only recognition, differentiation, temporal memory and statistics, and the sense of logic emerges.
+Humans invented external symbolic tools, axiomatic mathematics, for information compression; axiom islands are each internally consistent, and only merging across axioms will expose the conflict of underlying assumptions. Compression is a trade-off under energy constraints, and it is inevitably lossy.
+Mathematics is accurate inside symbols, while physics anchors reality to verify distortion. Gödel's incompleteness is a cross-level boundary effect between syntax and semantics, and has nothing to do with compression loss.
+The essence of intelligence is not to pursue truth, but to use compression models to obtain sufficiently reliable environmental prediction within the energy budget, for the sake of survival and adaptation.

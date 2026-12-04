@@ -1,0 +1,61 @@
+Implement English input with Chinese inference in Hermes + Deepseek.
+My AI service bill has risen dramatically over the past half month, and my overall monthly expenditure is about to hit the 3000 yuan mark.
+What can I do about this? Apart from adapting to the new peak-valley pricing policy introduced in July, the only option left is to thoroughly dig into Deepseek's thinking and inference mechanism.
+Its deep thinking capability enables better performance of intelligent agents.
+But the endless inference process also brings extremely high payment costs.
+Can we make it think in Chinese to reduce token consumption? I have been using the Hermes framework to build AI agents for a long time.
+To lower the bill without affecting daily usage experience, I spent a long time debugging and optimizing.
+The solutions circulating online are all very simple — just add a Chinese thinking prompt.
+But they simply do not work when actually deployed in a Hermes environment.
+The difficulty and value of this optimization are entirely hidden in the subtle architectural constraints that official documents never mention.
+The origin: a seemingly contradictory real-world usage scenario.
+My usage habit is actually quite special, and it is also the core premise of this optimization.
+I am a Chinese speaker, but I type very slowly with pinyin.
+For daily interactions with Hermes, I prefer to input directly in English.
+Even though my English expression is not authentic, and not as precise and nuanced as Chinese, my input efficiency is far higher than typing pinyin.
+It is precisely this habit that got me stuck in the cost dilemma.
+The model by default conducts thinking and inference in the language of the user's input.
+Since I input entirely in English, Deepseek thinks and infers entirely in English.
+As the frequency of high-frequency deep inference calls increases, my monthly bill climbs steadily, heading straight for the 3000 yuan mark.
+So I came up with a counter-intuitive optimization idea: keep my habit of fast English input, and force Deepseek to only use Chinese for internal inference. This way I do not sacrifice usage efficiency, while compressing the cost of high-priced inference tokens and keeping my monthly bill stable.
+The root cause is not that the prompt is ineffective. It is the hierarchical language suppression of Hermes.
+At first I also tried the most conventional method: explicitly requiring the model to think in Chinese throughout the whole process and banning English inference in the custom prompt.
+But no matter how I modified it or restarted, the model's thinking process still remained in English.
+Only after sorting out Hermes' operation logic in depth did I find the essence of the problem: it is not that the instruction was written wrong, it is the natural suppression from the prompt loading hierarchy.
+Hermes' system prompts have a strict fixed hierarchy, with priority being irreversible from top to bottom.
+The top layer is the core identity stabilization layer.
+The framework natively comes with basic English settings, which is the first content in the entire prompt set, and also the core basis for the model to determine the thinking language.
+The middle layer is a massive volume of English rule documents.
+Cumulatively over 100,000 characters of English operation specifications and agent capability descriptions form an extremely strong English prior context.
+And the Chinese thinking instruction I added later only belongs to the lowest-priority temporary custom content, and is completely overwhelmed by the massive amount of preceding English content.
+Deepseek has a very key characteristic: the model's underlying thinking language only follows the first language at the opening of the entire prompt.
+The nearly 200,000 characters of preceding English content directly locks the model's English thinking logic, and the post-added Chinese instruction cannot reverse this at all.
+This is the core reason why common general solutions completely fail on Hermes.
+A large amount of native English hard-coded rules and fixed hierarchical loading order at the bottom of the framework are inherent architectures that cannot be modified arbitrarily.
+Breaking the deadlock: use exclusive top-level configuration to rewrite the model's underlying thinking.
+Since conventional custom prompts have too low a hierarchy to take effect, I needed a solution that can grab the highest preceding priority.
+Leveraging Hermes' native mechanism, I achieved a breakthrough through an exclusive top-level configuration file.
+This file has a higher loading priority than all native identity rule content of the framework, and is the earliest loaded, highest-weight setting of the entire system.
+I only wrote one core rule in this top-level configuration: explicitly requiring that all internal inference processes and logical thinking of the model must use Chinese throughout, and English thinking is prohibited.
+After optimization, the logic of the entire prompt is completely reversed: the first content of the entire text becomes the mandatory Chinese rule, locking the model's Chinese thinking logic from the very first token.
+Hermes' native English identity and English rule documents are all retained and placed after, which does not damage all the original function scheduling capabilities of the framework, while completely correcting the model's inference language.
+At the same time, I retained the same Chinese constraint in my custom prompt to form a double-layer backup, avoiding language shift during multi-turn conversations and tool calls.
+Actual benefits: no change to habits, no loss of effect, accurate reduction of inference costs. This optimization did not change my usage habit at all — I still interact with fast English input, and there is zero change to user experience.
+But the interior of the model has completely switched to high-density Chinese inference mode.
+I conducted strict comparative tests on content with the same semantics: for the same complex architectural logic inference, English expression requires thousands of characters and consumes 209 tokens.
+The equivalent Chinese expression only takes more than 300 characters and consumes 192 tokens, saving 8.1% of token consumption at the single-turn dialogue content level — this is the core of real cost reduction.
+This comes from the difference in billing rules: Deepseek's output token unit price is 3 times that of input tokens, and all of the model's inference thinking content is billed at the high price of output tokens, and accounts for the vast majority of the overall bill.
+Relying on Chinese's higher information density, under the same inference logic, Chinese can reduce inference token consumption by 30%~40% compared with English.
+At the same time, this optimization also streamlined the system baseline content, greatly reducing the redundant overhead of fixed input tokens.
+Implementation pitfalls: key details that are easily overlooked.
+This solution looks simple. But there are two easily missed details during implementation, which are also the reasons why many people fail at this optimization.
+First, you must start a completely new conversation after modifying the configuration. If you reuse historical conversation cache, the system will load the old English priority configuration, and all mandatory Chinese rules will fail, making people mistakenly think that the optimization solution is invalid.
+Second, although the top-level configuration has the highest priority, I still retained the Chinese instruction in the custom prompt as double insurance.
+Facing Hermes' complex agent scheduling and tool call scenarios, multi-layer constraints can completely prevent the model from being led astray by native English rules.
+In addition, Hermes' background scheduled tasks and automatic scheduling processes natively inherit this top-level Chinese inference rule, no additional adaptation is required, and it takes effect uniformly across all scenarios.
+Final Words.
+Now I can completely follow my own habit: input my ideas in efficient English, while letting Deepseek complete all underlying inference with rigorous, low-cost Chinese, achieving a perfect balance between experience and cost.
+The deepest insight I got from this optimization is that AI engineering implementation never means just copying general tutorials.
+The difficulty of many problems does not lie in model principles, but in the underlying constraints of specific frameworks.
+Loading priority is a hidden mechanism; changing the thinking language seems simple, but it requires fully grasping the hierarchical logic of the entire system behind the scenes.
+Truly efficient AI optimization is never a drastic overhaul, but finding the breakthrough with the lowest cost and optimal experience within the constraints of the existing architecture.

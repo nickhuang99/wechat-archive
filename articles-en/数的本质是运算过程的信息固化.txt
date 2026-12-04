@@ -1,0 +1,56 @@
+A number is the solidified form of information from computational processes.
+In the conventional narrative of mathematics textbooks, numbers are often regarded as inherently existing objects, natural numbers, rational numbers. Algebraic numbers, irrational numbers, transcendental numbers are like items displayed in a container called the real number line, quietly waiting for us to discover them.
+When we switch to an information-theoretic perspective.
+Numbers are not the primary priority; computational processes are.
+Numbers are symbolic anchors we invented to compress, solidify, and transmit computational results.
+A single result can correspond to countless distinct computational paths.
+The number 2 can be 1 plus 1, 3 minus 1, the square root of 4, or the convergent limit of an infinite series.
+Multiple entirely distinct computational chains.
+All eventually converge to the same endpoint.
+When we name this endpoint as a number, we are essentially performing an information fold, so that we no longer need to repeatedly recount the entire lengthy computational process.
+We can directly use this concise marker for comparison and sorting, and substitute it into the next round of operations.
+This is the core function of numbers: solidifying processes, simplifying subsequent deductive reasoning.
+Following this line of thought, the real number hierarchy can be understood as a stratification of information compression capabilities.
+Rational numbers are the most easily compressible category, as they can be written as the ratio of two integers.
+A finite-length description is sufficient to fully define them.
+Their decimal form may be infinite, but the repeating pattern itself is a short set of rules, so we do not need to write out every infinite digit.
+Relying on this repeating rule, we can generate any digit of the number at will.
+But for irrational numbers, such as S Q R T 2, their decimal expansion is infinite and non-repeating.
+They may appear completely disordered, but they still satisfy a finite constraint.
+They are the root of a polynomial equation with integer coefficients: the positive root that satisfies X2 equals 2. This short sentence is their compression scheme.
+We do not need to memorize their infinite decimal digits; relying on this algebraic rule, we can continuously approximate, calculate, and verify the value of the number.
+Its complexity is locked within a finite algebraic expression.
+Transcendental numbers mark the divergence point here.
+Familiar transcendental numbers such as π and e escape the constraints of finite polynomial equations and do not belong to the category of algebraic numbers.
+But they still have finite-length descriptions: defined by infinite series, infinite products, or integral definitions, these descriptions themselves are finite symbols representing an algorithm that can continuously generate every digit of the number.
+They are still compressible; with these rules, we can calculate their value to any required precision.
+But the vast majority of transcendental numbers do not belong to this category. The overwhelming majority of real numbers have no finite algorithm, no finite set of symbolic rules that can generate them.
+To fully describe such a number, the only approach is to transcribe its endless sequence of decimal digits verbatim.
+No description of it exists that is shorter than the number itself, so its information cannot be compressed.
+In the sense of algorithmic information theory, it is an algorithmically random object.
+Its next digit cannot be derived or predicted from the digits already provided.
+It has no hidden periodicity, no hidden equation, no hidden series that can condense it into a short expression.
+Here we need to distinguish between two layers of judgment that are easily confused.
+This does not mean the number does not exist. In the framework of set theory, it is still a definite point on the real number line.
+Its ungraspability lies at the level of information and cognition.
+We have no way to capture it with finite-length symbolic language controllable by humans.
+If we want to fully transmit this number, we can only deliver all its information verbatim, with no shortcuts available.
+Its description length is equal to its own length, and its information entropy cannot be reduced.
+From this perspective, mathematics is essentially a language that continuously seeks information compression schemes.
+Algebraic equations are a form of compression, infinite series are a form of compression, Euler products, Zeta functions, continued fractions—all are compression tools.
+We constantly construct new symbols, new operations, new functions.
+The goal is to condense those originally lengthy, scattered, infinite processes into a short, reusable rule.
+We invent numbers to solidify the compressed results.
+When we find a concise computational rule, we give its convergent result a name, turn it into a number, and place it into subsequent deductive processes.
+Conversely, if no finite rule exists that can capture a real number.
+We have no way to truly grasp it.
+We can say it exists on the real number line, but we have no way to point to it via a set of controllable computational processes.
+This also explains why we pay special attention to π and e, why we care about the distribution of prime numbers, and why we focus on the Riemann zeta function.
+We have been searching for new compression paradigms.
+We step beyond the boundaries of polynomials, using analytic functions, spectral structures, and automorphic representations to capture those objects that originally appeared scattered and unpredictable.
+We are not simply discovering numbers.
+We are seeking a more advanced compression syntax that can accommodate infinite processes.
+Numbers are not static objects pre-placed on the real number line; they are markers settled from computational processes.
+What can be compressed is what we can understand and master.
+What cannot be compressed is the vast, silent, random wilderness among the real numbers, which cannot be captured by finite symbolic language.
+In a certain sense, the boundary of mathematics is the boundary of our information compression capabilities.

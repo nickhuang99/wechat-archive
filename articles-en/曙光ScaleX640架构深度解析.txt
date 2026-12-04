@@ -1,0 +1,59 @@
+In-depth Analysis of Dawning ScaleX 640 Architecture: An Architectural Revolution Breaking the Three Major Pain Points of Computing Clusters  
+The emergence of Dawning ScaleX 640 marks a critical milestone in breaking through foreign technology monopolies for domestic computing clusters.  
+It addresses the three core pain points of large-scale computing clusters at the hardware level in one fell swoop, providing a new paradigm for the clustering breakthrough of AI large model training.  
+
+The current challenges faced by computing clusters can be described as triple shackles.  
+First, the difficulty of heterogeneous computing compatibility: although different manufacturers and types of computing cards—such as GPUs, NPUs, and TPUs—all support the PCIe protocol, achieving efficient cluster collaboration remains challenging.  
+Second, low inter-card interconnection efficiency: traditional architectures rely on CPUs for data relay, lacking direct GPU-to-GPU channels, making bandwidth bottlenecks a major constraint for large model training.  
+Third, the prominent contradiction of high-density deployment: PCIe copper cable transmission distance is limited to about 1 meter, and cross-cabinet interconnection must compromise with high-latency system-level protocols.  
+Meanwhile, high-density deployment within a single cabinet faces extreme challenges in heat dissipation and power supply.  
+While foreign solutions can accommodate at most 72 computing cards per cabinet due to copper cable transmission and heat dissipation bottlenecks,  
+Dawning ScaleX 640 achieves disruptive breakthroughs through architectural innovation.  
+It discards non-core components such as local CPUs and memory, reducing the entire cabinet to a pure PCIe device cluster.  
+80 blade modules carry 640 computing cards, achieving high-speed direct inter-card connections via an orthogonal backplane, and solving heat dissipation with silent liquid cooling.  
+Finally, fiber optics extend the PCIe bus, enabling remote control and unified addressing.  
+This design not only allows heterogeneous computing cards to be connected without special adaptation but also reduces inter-card latency to the microsecond level, completely bypassing single-card process limitations and traditional interconnection bottlenecks, setting an architectural innovation benchmark for domestic computing autonomy.  
+
+The "one-to-two" computing and heat dissipation combination solves the core pain point of high-density operation.  
+Dawning ScaleX 640 adopts a configuration of one liquid-cooled cabinet plus two computing cabinets.  
+Each computing cabinet integrates 640 computing cards, and the two cabinets together can support an ultra-large computing scale of 1,280 cards.  
+The reason for this combination is primarily to solve the heat dissipation challenge of high-density computing.  
+With 640 computing cards densely deployed in a single cabinet, the heat generation power far exceeds the limits of traditional air cooling and ordinary water cooling.  
+To address this, ScaleX 640 is equipped with silent liquid cooling technology, fully immersing all computing devices in a specially formulated volatile, insulating, thermally conductive liquid.  
+This liquid not only efficiently absorbs heat but also has insulating properties to prevent short circuits.  
+At the same time, the volatilization process requires no moving parts such as fans or pumps, achieving zero-noise heat dissipation.  
+This solution makes the high-density deployment of 640 cards a reality, turning the impossible into possible.  
+
+Second, Blade modules rather than blade servers: ultra-simplified pure computing units. Many people may confuse them with blade servers.  
+But the core of ScaleX 640 is 80 blade modules, not blade servers.  
+The essential difference is that blade modules are pure computing carriers, containing no local CPU, memory, or independent storage, and only integrating 8 computing cards with video memory, designed entirely for high-density plug-in computing.  
+Each blade module has its own independent small backplane, with three core functions:  
+First, providing 8 computing card slots to integrate 8 cards per module.  
+Second, managing power distribution within the module to ensure stable power supply for each card.  
+Third, establishing the basic PCIe interconnection link within the module, paving the way for initial inter-card communication.  
+More critically, each blade module has independent fault isolation capability.  
+If a power supply or link issue occurs, it automatically disconnects, affecting only the 8 cards within that module without impacting the other 79 modules, greatly improving the overall cabinet reliability.  
+
+Third, Two-level backplane architecture with orthogonal interconnection: a bottleneck-free bus communication design.  
+The 80 blade modules are not simply stacked but interconnected through a two-level structure: module small backplane plus cabinet main backplane.  
+All blade modules first connect to the cabinet's main backplane, whose core is the orthogonal interconnection architecture—this is also the key difference from star topology.  
+Star topology relies on a central device for data forwarding, prone to bandwidth bottlenecks and single points of failure.  
+In contrast, ScaleX 640's main backplane uses preset dedicated orthogonal bus wiring, allowing computing cards in any two blade modules to communicate via direct links without intermediate forwarding devices.  
+This design not only reduces inter-card latency to the microsecond level but also ensures independent bandwidth for each link.  
+Even if a single module fails, it does not affect the communication efficiency of other modules, perfectly balancing low latency, high bandwidth, and high reliability.  
+
+Fourth, Remote PCIe interconnection: essentially a super remote PCIe device cluster.  
+The ScaleX 640 cabinet has no local CPU and operates entirely as a remote PCIe device cluster.  
+It connects the cabinet to the PCIe root complex of a remote control node via PCIe optical interconnect cards and fiber optics, extending the PCIe bus over long distances.  
+Fiber optics are chosen over copper cables because PCIe 5.0 and above copper transmission distances are only about 1 meter, insufficient for cross-cabinet or even cross-data center remote connections.  
+Fiber optics allow long-distance, low-loss transmission while maintaining the native PCIe protocol.  
+The remote CPU's root complex assigns unique PCIe addresses—Bus, Device, Function—to each of the 640 computing cards, ensuring each card can be accurately identified and controlled by the remote system.  
+To the remote operating system, the entire ScaleX 640 cabinet appears as a set of standard PCIe devices, requiring no special adaptation for compatibility.  
+Since PCIe is a universal hardware interface already standard for computing devices like graphics cards, this fundamentally ensures ScaleX 640's ecosystem compatibility.  
+Any computing card supporting the PCIe protocol can be integrated into this architecture.  
+
+Summary: The core value of ScaleX 640 lies in its extreme adaptation to AI computing needs.  
+Dawning ScaleX 640's design logic revolves around the core pain points of large-scale AI training:  
+using blade modules for high-density computing integration, silent liquid cooling to solve heat dissipation bottlenecks, orthogonal interconnection to eliminate bus communication barriers, and remote PCIe for flexible control and broad compatibility.  
+It is essentially a super remote PCIe expansion chassis, breaking the computing boundaries of traditional servers and proving that through bus architecture optimization and thermal technology innovation, the universal PCIe protocol can be adapted to ultra-large-scale computing cluster demands.  
+It provides an efficient and stable hardware foundation for AI large model training and sets a benchmark for architectural innovation overcoming hardware limitations in the journey toward domestic computing autonomy.

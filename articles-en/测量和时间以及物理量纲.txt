@@ -1,0 +1,64 @@
+The Nature of Measurement, Time and Physical Dimensions, Cognitive Boundaries
+1. The First Axiom of Measurement: All physical measurements are essentially comparisons between like-dimensional benchmarks.
+There is no method to directly read the absolute true value.
+1. First, select the most stable type of physical process in nature as the benchmark ruler. Currently, atomic transition is used as the time benchmark.
+The definition of a meter relies on the speed of light and the time benchmark.
+2. A physical quantity to be measured equals the ratio between the measured process and the benchmark ruler.
+3. The most primitive binary judgment: equal.
+Or unequal.
+Counting, multiples, and real numbers evolved on this basis.
+Numbers originated from the act of comparison.
+Inference: All physical dimensions are entirely relational relative values,
+rather than independent absolute entities.
+2. The Particularity of Time Measurement
+Measurement itself consumes time, which is the most critical difference between time and other dimensions such as length.
+Measuring time itself is a physical process, and this process inevitably requires time.
+1. Any benchmark oscillator or atomic clock used for timekeeping must complete at least one full periodic oscillation
+before it can output a comparison marker.
+2. This naturally gives rise to a minimum measurement granularity, which is the shortest physical process necessary to complete a benchmark comparison.
+Below this granularity, the observation system cannot distinguish between equal and unequal,
+and comparison becomes invalid.
+3. Chain inferences:
+In the modern metrology system, the accuracy of many other physical quantities is ultimately traceable to the time benchmark.
+The upper accuracy limit of a large number of physical measurements is constrained by the minimum resolvable granularity of time.
+The distinction between two levels of granularity is very easily confused:
+Limits of engineering instruments and equipment accuracy
+can be continuously improved with technological iteration.
+For the theoretical cognitive boundary, the Planck scale, it is not that the instruments are not good enough. At this scale, the spacetime relationship of the benchmark oscillator we use for comparison is destroyed by quantum fluctuations, making the act of comparison physically impossible. This is a common hard boundary shared by observers of any civilization.
+3. Ontology of Spacetime
+Perspective of Relationism 1. By analogy, a table and an apple are first-order entities, while "the apple is on the table" is a second-order relation.
+Relation is not a material entity,
+but it is an objective measurable reality.
+2. Leibniz's relational theory of spacetime:
+Spacetime is not an independent existing medium entity like ether.
+Spacetime is a relational network of temporal sequence and position between material events. One cannot talk about spacetime separately from material events and the comparison between events.
+3. The decisive difference from the old ether view:
+Ether is a hypothetical material medium that presupposes a preferred absolute rest reference frame.
+Relational spacetime does not presuppose absolute rest, and there is no such thing as velocity relative to spacetime itself.
+4. Reinterpretation of Relativistic Effects 1. Proper time: It is the time reading accumulated along the observer's own worldline by a benchmark clock or atomic clock carried by the observer.
+It is an intrinsic geometric quantity of a worldline, which does not change with the artificially selected coordinate system.
+2. Worldline: In four-dimensional spacetime, it is the complete event trajectory that an observer experiences from the starting event to the ending event.
+The worldline of inertial motion is a straight line. Acceleration, turning, non-inertial motion, and spacetime curvature caused by gravitational fields will bend the worldline.
+3. The twin paradox: For the correct interpretation of the satellite atomic clock experiment, the intrinsic oscillation period of the atomic clock inside the satellite and the spacecraft in local observation remains unchanged. Local physical experiments inside the capsule will not detect that the atomic transition itself slows down.
+The final difference in readings is not that gravity or thrust directly modifies the oscillation period inside the atom, but that the worldlines of the two observers traversed different paths of spacetime relations, resulting in different total accumulated proper time.
+This is a common misconception in popular science fiction that high-speed motion directly slows down the operation rate of living atoms inside the spacecraft.
+An important supplement: Orbital satellites move along geodesics in curved spacetime.
+Free fall and artificial acceleration brought by rocket engine ignition belong to completely different physical scenarios.
+The clock hypothesis holds that pure acceleration itself does not directly cause a change in the intrinsic period of a clock.
+5. The Nature of Physical Theory
+Self-consistency and falsifiability of the axiomatic system:
+1. Physical theory is a logically self-consistent deduction system constructed starting from a small number of basic axioms.
+Its goal is to predict observed phenomena, and axioms cannot prove themselves within the system.
+2. Occam's razor: Among multiple hypotheses that fit experimental results equally well,
+we prefer the model with fewer assumptions and the lowest cost of prediction and deduction, to reduce energy consumption at the cognitive level.
+Simplicity is not equal to absolute truth, it is just a preferred strategy.
+3. The only final judge of science is crucial experiment plus falsifiability.
+Multiple hypotheses can explain existing old observations, which is not enough to determine their authenticity.
+Only when a new experiment is designed, different hypotheses put forward different predictions, and some hypotheses are eliminated through falsification by observation results can the theory be iterated.
+4. Boundary: What science obtains is always a temporary model that has not been falsified, rather than the ultimate ontological truth.
+What we iterate is a set of models used to describe the relations between material events.
+6. A complete connected main logical thread:
+Humans complete measurement through comparison between material entities.
+Due to its particularity, time measurement has an inherent minimum physical granularity, which constitutes the underlying constraint of the metrology system.
+Relativity tells us that time reading depends on the worldline traversed by the observer, and spacetime itself is better understood as an objective relational network between material events, rather than a material medium.
+All this description is an axiomatic model that we use to predict the universe and continuously accept experimental falsification.

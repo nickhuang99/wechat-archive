@@ -1,0 +1,41 @@
+Stop being fooled by the lie that coding is never the hard part — a clear refutation from a developer with 25 years of experience.
+You must have often come across the popular argument that coding itself is not difficult at all, and the real difficulties lie in business, architecture, and communication.
+A senior developer with 25 years of working experience wrote an article to fiercely refute this view, puncturing the most common cognitive misunderstanding about programming among the public today.
+Combining the iteration of technical tools and the current status of the industry, we can sort this out in an easy-to-understand way.
+The illusion that coding is easy that many people hold is completely a perceptual deviation brought by the iteration of tools in this era.
+Looking back at the programming environment decades ago, there was no mature IDE smart prompt, no online documentation, let alone code completion tools or AI assistance.
+In the early days, people did bare development with C language, and debugging entirely relied on printing logs.
+Memory leaks, pointer out-of-bounds errors, compilation and linking errors all had to be manually checked line by line; hardware adaptation and underlying logic all required developers to fully grasp the operating principles of computers.
+Getting the syntax right alone required extremely strong accumulation, and coding itself was a high-threshold job.
+Today, the entry-level physical cost of programming has been infinitely flattened.
+The auto-completion function of VS Code encapsulates the complex underlying logic, and you can copy ready-made code snippets from search engines at any time.
+Large models can even generate CRUD scripts and simple utility class codes with one click.
+As a result, people who only splice APIs, copy and paste ready-made fragments and apply templates to complete basic business development are also broadly called programmers.
+The threshold for industry practitioners has been lowered.
+It seems that anyone can write a few lines of code, so the claim that coding is not difficult has become rampant.
+This is essentially a dilution of professional value brought by group stratification, which is the same in essence as the fable of unqualified people passing for qualified to fill a position.
+But we must clarify a core concept: coding ≠ software engineering. Getting the syntax right and writing simple runnable code.
+It is just the most superficial part of programming, by no means the core difficulty of a programmer's work.
+Real programming difficulties have never disappeared, they have just shifted.
+In the past, developers spent a lot of energy solving how to make code run.
+Today, what needs to be solved is how to make the system run stably, efficiently and maintainably in the long term.
+Abstract modeling of complex businesses, consistency guarantee of distributed systems, performance optimization in high-concurrency scenarios.
+Cost and risk trade-off for technical selection, legacy system refactoring, root cause troubleshooting of online faults, and specification unification for multi-team collaboration — none of these can be standardized.
+They cannot be generated out of thin air by AI, and must rely on practitioners' years of experience, logical deduction and business understanding, which is also the irreplaceable core value of senior programmers.
+As for the currently popular AI programming, its positioning has always been an efficiency amplifier, not a replacement for human programmers.
+AI is good at handling repetitive, paradigmatic and templated coding work.
+It saves developers a lot of time spent on mechanical typing.
+But it cannot deeply understand vague real business requirements, nor can it predict the technical debt brought by long-term system iteration.
+It is difficult for it to balance security, compatibility and development cost.
+The code it generates often has logical vulnerabilities and missing boundary conditions, which must be reviewed, corrected and integrated by humans before it can be implemented.
+At this stage, it is not practically feasible for AI to completely independently complete the development of large-scale commercial software.
+In the actual industry context, the statement that coding is not difficult only applies to low-end standardized scenarios.
+A large number of homogeneous simple outsourcing projects on the market, and the basic create-read-update-delete work of backends can indeed be mastered after short-term learning.
+But the threshold for R&D work that supports the core business of large Internet companies, underlying infrastructure, financial-grade security systems and high-performance engines has never been lowered. It still requires a solid computer foundation, systematic engineering thinking and continuous learning ability.
+Finally, let's go back to the role evolution of programmers.
+Tools have been lowering the entry threshold for coding, but they have never lowered the intellectual threshold for solving complex problems.
+Programmers will not be eliminated by AI in the future.
+Instead, they will complete functional upgrading: transforming from pure code writers into requirement translators, AI prompt engineers, code quality gatekeepers, system architecture decision-makers, and technical risk controllers.
+All in all, belittling coding and advocating that coding is completely not difficult is both a neglect of the low-level breakthrough experience of the older generation of developers, and an ignorance of the complexity of software engineering.
+What is easy has never been programming itself, but the readily available tools.
+What is truly valuable has always been the wisdom of the human brain that can master tools and solve complex real-world problems with logic.

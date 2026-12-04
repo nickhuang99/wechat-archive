@@ -1,0 +1,113 @@
+I think, therefore I am. Descartes established the foundation of self-existence with this proposition.
+Thinking is the anchor that proves the existence of the subject.
+When we shift our gaze from human mind to large models.
+A similar question lies ahead: What exactly is the thinking of large models? Is it comparable to human thinking? Most of human in-depth logical deduction relies heavily on symbolic systems.
+The silent monologue, step-by-step deduction, self-questioning and verification in the mind are essentially the operation of linguistic symbols inside consciousness.
+Intuition and picture-based association are enough to support simple judgments.
+However, long-range, multi-branched, rigorous logical deduction can hardly be completed independently without symbolic carriers.
+There are two mainstream media for thinking-carried symbols: text and image.
+Images have extremely high information density. As the saying goes, a picture is worth a thousand words, a small number of visual symbols can convey massive information.
+But images are inherently ambiguous, no different from environmental noise.
+It is difficult to clearly decompose, anchor and trace back the intermediate steps of reasoning.
+Text sacrifices information density in exchange for the rigor of being splittable, stepwise verifiable and traceable.
+It is no accident that human evolution chose linguistic symbols as the carrier of in-depth thinking; it is the result of long-term trade-offs between expression efficiency and logical controllability. Traditional autoregressive large models follow a similar path.
+Under the existing architecture, the thinking process of the model is serialized into readable text tokens, which advance step by step along the autoregressive sequence.
+This is what we commonly call the chain of thought.
+Chain of thought CoT.
+The chain of thought is a deduction snapshot presented by the model to the outside world, which provides a readable operation trace.
+But this trace is not equivalent to the complete internal operation state.
+For developers, having a chain of thought log for troubleshooting is always better than a completely black-box system.
+But we must clearly understand that the readable chain of thought is not a complete program operation log, and cannot restore all changes of the model's internal hidden states.
+1. The impossible trinity of chain of thought.
+The inherent contradiction among capability, cost and observability.
+Based on the current basic paradigm of autoregressive Transformer, large model inference systems have long faced a set of stable constraints.
+That is the impossible trinity of chain of thought: the three core goals cannot be achieved at the same time, and at most two can be balanced.
+1. Strong reasoning capability: perform multi-step deduction for complex tasks, conduct self-check to reduce hallucinations and wrong outputs.
+2. Controllable cost.
+On the premise of achieving the same business goal, the total token consumption of the task is stable and predictable, and business cost can be managed.
+3. Observable thinking: output readable chain of thought to the outside, support Agent debugging, result tracing, compliance audit and problem review.
+Based on this trinity constraint, the industry has differentiated into two clear implementation paths.
+The first path is represented by Deepseek V4 Pro, which prioritizes strong reasoning capability and observability of thinking.
+It sacrifices cost controllability.
+In the training and alignment stages, the model deeply relies on the explicit chain of thought paradigm.
+When facing a problem, the model first outputs the complete step-by-step deduction process, and then gives the final answer.
+The technical benefits are very clear.
+The reasoning path is visible to the outside, developers can troubleshoot Agent execution failures along the chain of thought, and there is a certain degree of interpretability for the behavior of complex tasks.
+Its commercial cost is also equally intuitive.
+All chain of thought tokens belong to the model output, and are priced according to output tokens.
+In a large number of business scenarios, most of the billing cost is consumed on the deduction drafts that end users do not need to read.
+Here emerges a simple but sharp commercial contradiction: the business side only needs a reliable final conclusion, does not care about the intermediate thinking process of the model, but has to pay for the cost of thinking.
+If you limit the thinking length of the model and directly suppress the output of the chain of thought, the reasoning accuracy of the model for complex tasks will drop significantly.
+If you let the model deduce freely, the task cost will continue to expand.
+Vendors are caught in a dilemma.
+The second path is represented by Zhipu GLM 5.3 series, which prioritizes strong reasoning capability and cost controllability, and sacrifices observability of thinking.
+The deduction process of the model occurs in the internal hidden space, is not serialized into external tokens, and only outputs the final conclusion to the outside.
+The commercial benefit is immediate.
+The total amount of output tokens is strictly constrained, and the cost scale of a single task remains stable.
+The corresponding shortcomings also appear: the complete reasoning path is not visible to the outside, and the system tends to be a black box.
+For demands such as Agent development and debugging, compliance audit in government and enterprise scenarios, and conclusion review, there is a lack of intermediate traces for review, and the difficulty of troubleshooting and credibility verification increases significantly.
+The external market environment further amplifies the contradiction: the overall requirements of the industry and regulators for the rigor, interpretability and auditability of large model outputs continue to rise.
+The market expects model answers to be more and more reliable.
+At the same time, enterprise business costs have rigid constraints, and cannot accept unlimited reasoning costs.
+Traditional autoregressive Transformer architecture.
+has reached the boundary of this set of contradictions.
+2. Two training paradigms: learning reasoning paradigm or fitting massive samples? On the path of building reasoning capability, current mainstream vendors have differentiated into two completely different training paradigms.
+The two paradigms correspond to completely different technical trade-offs and long-term cost structures.
+The first paradigm.
+Represented by Deepseek, it prioritizes learning general reasoning paradigms and relies on paradigm generalization to solve complex tasks.
+A large number of complete CoT samples are introduced in training and alignment datasets.
+That is, three-element training samples of problem, step-by-step thinking and final answer.
+What the model learns from the samples is not the standard answers to scattered questions, but a set of general step-by-step reasoning paradigms.
+Analogous to human learning behavior: once you master the general idea of solving problems, a small number of demonstration examples are enough to generalize and handle a large number of completely new unseen problems.
+The advantage of this paradigm is that it does not require unlimited expansion of the scale of training samples and the number of model parameters, and relies on the transfer of reasoning paradigms to obtain the capability for complex tasks.
+But it has its own structural shackles: under the autoregressive architecture, the reasoning process must be converted into output tokens.
+The deeper the reasoning, the longer the output of the chain of thought, and the reasoning cost is directly passed on to the end user's bill.
+The second paradigm is represented by Zhipu, which relies on massive samples to fit the input-output mapping relationship.
+In the alignment stage, it suppresses the output of the explicit chain of thought, and a large number of training samples adopt the pairing form of direct question and answer, so the model will not acquire the habit of externalized step-by-step deduction.
+It fits the mapping relationship between questions and answers through massive annotated samples.
+It needs to be clarified that the choice of the two paradigms comes from the active trade-off of vendors' training and alignment strategies.
+It is not an objective limitation of external data sources.
+The internal deduction process of mainstream overseas models is not output to the outside by default, but third parties can induce the model to output explicit chain of thought through prompt words.
+There is no such situation that chain of thought samples cannot be obtained due to cryptographic-level encryption.
+Vendors' choice whether to enable explicit CoT alignment is an active decision based on their own product positioning and business goals.
+Following the choice of training paradigm, we can further observe the base model strategy in the industry.
+A common industrial reality in the industry: most of the ultra-large parameter base models released by vendors to the public are not directly deployed for online inference services, nor delivered to API users.
+The core positioning of a large base is the working machine tool, that is, the teacher model.
+Its value is reflected in three aspects: generating distillation training samples, iterating alignment process and reinforcement learning, and serving as an external brand display of technical capability.
+After compression processes such as distillation, quantization, and pruning, smaller service version models are put into online business.
+The larger the base scale, the higher the overall cost of pre-training, fine-tuning and inference, and the longer the iteration cycle.
+Deepseek's trade-off direction is to consciously control the number of base parameters, and prioritize polishing the explicit CoT reasoning paradigm.
+But paradigm dependence forms a strong path lock: once the model's reasoning habit is deeply bound to the autoregressive explicit chain of thought, it is difficult to jump out of the shackles of token billing only through alignment and fine-tuning later, and reconstruction at the underlying architecture level is required.
+3. Architecture breakthrough: Recursive Transformer.
+Bring thinking back to hidden space.
+The inherent constraints of the traditional autoregressive Transformer are very clear: all intermediate deduction steps must be converted into output token streams and output to the outside, which brings corresponding billing costs.
+To break the shackles of the impossible trinity, the industry is exploring a new generation of inference architectures.
+Recursive Transformer Recursive Transformer, also known as Loop Transformer, is the most watched technical route.
+The core change of Recursive Transformer is to bring the thinking process back into the hidden space of the model.
+In a single forward propagation, the model circulates inside the hidden state space and performs multiple rounds of iterative deduction. The intermediate deduction process does not generate external tokens nor is serialized.
+It is not billed.
+After the internal deduction converges, it outputs the final answer at one time.
+This architecture brings a redistribution of options.
+Under the default operation mode, thinking is completed inside the hidden space.
+No readable chain of thought is output, and business cost is controllable.
+At the same time, an optional switch is provided to the outside: after developers actively turn on the debugging mode, the model outputs a complete explicit chain of thought.
+Users pay a premium for the additional deduction cost.
+The evolution direction of OpenAI O series and Anthropic's new generation thinking models are all moving closer to this architecture.
+This is not an architectural show-off for concept verification.
+It is an inevitable choice under the dual constraints of business and technology.
+The market's requirement for answer accuracy has been rising for a long time, and end users have a rigid boundary for tolerance of unlimited cost.
+The contradiction cannot be reconciled within the original autoregressive framework.
+The future trend is already clear: thinking itself will not disappear, but more and more thinking processes will no longer be converted into users' billing tokens by default.
+4. Unsolved long-term propositions.
+After sorting out the paradigm, commercial contradictions and architectural evolution, there are still several deep-seated issues that have not been concluded, which are worthy of continuous discussion in the industry.
+First, the boundary problem of model distillation.
+What exactly does distillation transfer? Most current mainstream distillation practices mostly replicate the mapping relationship between input and output.
+Can we completely transfer a set of internal reasoning paradigms through distillation, instead of just replicating answers? Can small models inherit the deduction habits of large models, instead of simply imitating output results? Second, the long-term contradiction between interpretability and trustworthy AI.
+When the thinking process is completely enclosed in the hidden space, the readable chain of thought log will no longer exist.
+For government and enterprise regulatory scenarios, how to implement the requirements of auditability and recheckability? Is the industry ready to accept a black-box strong reasoning system? Third, the metaphor of human thinking.
+In human mental activity, is there a large amount of thinking that will never be symbolized and verbalized? That is, intuition, insight, jumpy non-symbolic reasoning.
+Today's large models only replicate the symbolic deduction of human's self-talking style.
+Can the next-generation architecture reach non-symbolic reasoning modes? When Descartes put forward I think, therefore I am, he established human subjectivity through thinking.
+Today, the proposition of the large model industry has quietly changed: when the thinking process is put into the hidden space and no longer visible to the outside, does thinking itself still have meaning? When the explicit chain of thought is no longer the default option, are we willing to pay for an invisible thinking? The chain of thought is just a milestone in the development history of large models.
+Human exploration of intelligence has moved from deduction relying on linguistic symbols to internal circulation in hidden space, from visible thinking drafts to invisible black-box deduction.
+Behind this evolutionary path is a long-term game and balance between technical paradigm, commercial cost and practical needs.

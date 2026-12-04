@@ -1,0 +1,66 @@
+II. Rules of the Competition.  
+From static examinations to dynamic confrontations, ensuring precise alignment between defenders and pioneers cannot rely on subjective judgment—there must be a set of rigorous competition rules as strict as natural selection.  
+This prevents small models from passing through mere rote memorization, data contamination, or bluffing, while genuinely testing the hard power of specialized capabilities.  
+These rules are derived from the adversarial logic of the LM Arena, divided into three tiers of assessment, each testing the three principles of intelligence:  
+Situational Awareness, Reducing Uncertainty, and Reducing Strategy Resource Consumption.  
+
+**Tier 1: Foundational Domain Check—Static Same-Field Comparison to Weed Out the False.**  
+All participating small models must first pass a qualification round.  
+Large model companies extract test questions from never-before-published domain-specific databases for specialized fields such as medicine, programming, and mathematics.  
+For example: 100 rare disease images never previously catalogued are given for Medical Harmony (Yihe), 50 unpublished complex algorithm requirements for Code Scholar (Mashu), and 20 unpublished mathematical conjecture proof problems for Math Core (Shuhe).  
+The rule is simple: small models must exceed the large model's domain-specific accuracy by 15% and meet the score threshold for reducing uncertainty.  
+"Reducing uncertainty" means that answers must precisely correspond to the core of the question.  
+For instance, if asked how to implement distributed task scheduling in Python, simply listing code without explaining the scheduling logic is insufficient.  
+If asked about diagnostic criteria for a rare disease, merely piling up symptoms without pointing to key indicators is unacceptable.  
+This step completely eliminates the possibility of cheating via data leakage.  
+If a small model has only memorized training data, it will give irrelevant answers when faced with entirely new questions.  
+Only pioneers who truly understand the domain logic can achieve high accuracy while reducing uncertainty.  
+
+**Tier 2: Capability Confrontation—Dynamic One-on-One Battles.**  
+This tests true strength. Small models that pass the qualification round engage in a one-on-one wheel battle with the large model, structured like a debate where each side poses questions to the other.  
+The core tests are Situational Awareness and Reducing Resource Consumption.  
+1. Round one: The large model sets the question. For example, for Code Scholar: "Implement encrypted transmission of medical data using the minimum code."  
+   It requires marking the memory usage and runtime of each line of code. This tests reducing resource consumption—whether the small model can achieve functionality while maintaining DVC advantages.  
+2. After the small model answers, it must immediately pose a counter-question in the same domain to the large model.  
+   For example, ask Kunlun to optimize a physics simulation code with memory leaks. This tests Situational Awareness—whether both sides can accurately understand the deep needs of the opponent's question and avoid irrelevant responses.  
+3. After both sides answer, the automated scoring system rates them on the three principles:  
+   20 points for Situational Awareness, 30 points for Reducing Uncertainty, and 50 points for Reducing Resource Consumption.  
+   A small model passes only if its total score in a single round exceeds the large model's and it remains undefeated for three consecutive rounds.  
+   The key of this step is a stress test simulating real-world scenarios.  
+   Large models may excel in general capabilities, but if a small model can leverage domain specialization to achieve more with less—using lower resource consumption and more precise answers to defeat the large model—it proves its strength is genuine, not a product of data accumulation.  
+
+**Tier 3: Compatibility and Integration—Simulated Adaptation Test to Prevent Rejection.**  
+Small models that pass the previous tiers must finally pass a feasibility test for integration.  
+Depending on the open-source lineage, two types of tests are conducted, with the core being to patch weaknesses without losing the large model's general capabilities.  
+
+*Grafting Test (Same-Lineage Models):*  
+If the small and large models share the same open-source base (e.g., both are from the Deepseek family), their underlying tokenizer and encoder structures are compatible.  
+Simulate module grafting: attach the small model's specialized module (e.g., Math Core's mathematical computation layer) to the weak layer of the large model.  
+Test the retention rate of the large model's general capabilities—must exceed 90% to qualify.  
+Just like grafting a new branch onto a fruit tree: if the graft interface doesn't match, the tree may wither; similarly, the model may suffer semantic discontinuity.  
+
+*Distillation Test (Different-Lineage Models):*  
+If the small and large models are incompatible at the base level (e.g., a Deepseek-series small model with a Qwen-series large model), simulate knowledge distillation.  
+Extract the small model's specialized knowledge graph (e.g., Yihe's tumor diagnosis logic) and inject it into a slimmed-down version of the large model.  
+Test the improvement in specialized capability and the reduction in VC.  
+The requirements: capability improvement ≥20%, VC reduction ≥15%.  
+Like cross-species gene fusion, both sides' strengths must be preserved while avoiding rejection reactions.  
+
+**III. The Endgame of Fusion: A New Intelligent Ecosystem that Learns from All.**  
+The ultimate goal of this competition is not for a large model to select one small model, but to build a multi-model collaborative evolutionary system.  
+Just as in human evolution, the stability of XX chromosomes and the variation of multiple XY chromosomes together shape complex physiological structures, a large model's general foundation can form modular integrations with multiple specialized small models.  
+
+Huawei's Kunlun ultimately selected three small models:  
+- Using Yihe's medical module to supplement its health consultation weakness. After grafting, general capability retention rate was 92%, and tumor diagnosis accuracy rose to 97%.  
+- Using Mashu's programming module to enhance developer tools. After distillation, VC dropped by 18%, and code generation pass rate increased by 35%.  
+- Using Shuhe's mathematics module to improve data analysis precision. After grafting, memory usage dropped by 22%, and math problem accuracy rose from 68% to 92%.  
+
+The new Kunlun is no longer a bloated giant. It retains its original semantic understanding and multimodal interaction capabilities (XX-type defense), while achieving high DVC capabilities in three specialized domains (XY-type pioneering), truly breaking the VC dilemma.  
+
+This success has turned the competition into a new industry standard.  
+More and more large model companies are hosting similar contests.  
+Small model companies are deepening their expertise in respective fields, forming an intelligent ecosystem where large models serve as the base and small models as plug-ins.  
+
+This is the deeper meaning of the model competition: it is not a simple business collaboration,  
+but a controlled mutation rule designed by humans for AI evolution—balancing the stability of large models with the sharpness of small models, complementing the breadth of general capabilities with the depth of specialized capabilities.  
+When the model world is no longer a red ocean of parameter competition but a diverse ecological rainforest, intelligence will gradually approach a more complete form through this balance, just as human civilization has slowly evolved toward greater complexity through chromosomal defense and mutation.

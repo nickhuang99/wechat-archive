@@ -1,0 +1,67 @@
+Chapter One Under the Canopy: The Project in the Wastepaper Building.
+
+The first time Zhao Gang saw the words "Canopy Project," the air conditioner was blowing directly on the back of his neck, curling the edges of the printout paper.
+
+"Xiao Zhao, this job is yours now."
+
+Wang Lei placed a pink sticky note on his desk. On the note were the scrawled characters of the department head: "Feasibility Study on Near-Earth Orbit Sunshade Project, due by end of month." The clatter of keyboards in the office paused for two seconds. Sister Zhang from the neighboring desk leaned over, saw the words on the sticky note, and suppressed a smile.
+
+"Congratulations, you've got yourself a key project."
+
+On his desk sat a stack of folders on the electric vehicle subsidy细则—that was the real priority for the entire department right now.
+
+Zhao Gang pinched the sticky note, his fingertips sweating slightly.
+
+He had graduated from the Environmental Engineering Department just six months ago and was assigned to the Climate Engineering Division of the NDRC. He hadn't even gotten familiar with the official seal yet. This Canopy Project, he'd heard, was casually mentioned by some leader during an inspection last week, who pointed at the scorching sun outside the window and said, "Why not put up a canopy in the sky to block the sun for the Yangtze River Delta?"
+
+No one in the entire division had responded at the time. Unexpectedly, it ended up falling on this newcomer.
+
+"Director Wang, are there any specific requirements for this project?" He chased after Wang into the hallway. Wang Lei was on his phone, talking impatiently, and waved his hand dismissively.
+
+"No requirements. Just throw something together, three to five pages will do. The leader will probably forget about it soon anyway."
+
+But the words "throw something together" were taken seriously by Zhao Gang.
+
+He spent the night downloading papers on CNKI, dug out the Near-Earth Orbit Spacecraft Design Manual, and stayed up until dawn calculating formulas.
+
+His initial idea was simple: to block the sun for the Yangtze River Delta, he would need to place a film of equivalent area in geostationary orbit. The lightest aerospace-grade material weighs 100 grams per square meter. So the total weight would be 100,000 square kilometers × 10^6 square meters per square kilometer × 0.1 kg per square meter = 10^9 kg = 10 million tons.
+
+Seeing this number, even Zhao Gang himself was startled.
+
+He checked the data: the total cumulative launch weight in human spaceflight history was only 15,000 tons.
+
+On the day he was supposed to submit the report at the end of the month, he walked into Director Wang's office clutching a 15-page printed document.
+
+The report detailed orbital parameters, material density, launch frequency, and concluded that the project was extremely difficult and recommended postponement.
+
+Wang Lei, cigarette in mouth, stopped at page three, tapped his finger on the 10-million-ton figure, and ash fluttered down.
+
+"Xiao Zhao, do you know what 10 million tons means?" Without waiting for an answer, he suddenly slapped the report on the table, scattering the pages across the floor. "The water in Qinghai Lake is only 741 billion tons. You want to split a Qinghai Lake into 100 pieces and throw them up into the sky one by one?" Zhao Gang's face instantly burned, his ears ringing.
+
+"Humans have been in space for 100 years, and the total sum of all our projects doesn't even come close to a fraction of this one." Wang Lei crushed his cigarette in the ashtray, his voice suddenly rising. "To lower the temperature by two degrees, spending tens of trillions—did you just graduate without using your brain? Or do you think the nation's money comes from a strong wind?" The keyboard sounds outside the office stopped again. Zhao Gang crouched down to pick up the papers, realizing he had made a unit conversion error: he had mistakenly calculated 100,000 square kilometers as 10,000 square kilometers instead of 100,000. But even corrected, 1 million tons was still a pipe dream.
+
+Wang Lei watched him flustered and suddenly sighed.
+
+"Alright, leave the report here. Next time, remember: in our line of work, first check your common sense before you write."
+
+When Zhao Gang walked out of the office, he overheard Wang Lei on the phone with Sister Zhang: "That kid's report is more far-fetched than a sci-fi novel. Just put it in the wastepaper building. If the leadership asks, we'll say it's been studied and found infeasible."
+
+He returned to his seat and stared blankly at the computer screen. On the screen was still the Excel spreadsheet, the 10-million-ton number glaring. The sun outside was blazing, whitening the glass of the office building. Suddenly, Zhao Gang thought of the bamboo sunshade his grandfather built in his hometown back in the summers: a thin bamboo pole frame covered with a layer of thatch could cool the courtyard by several degrees.
+
+Why couldn't a canopy in the sky be made like that thatch shelter? He opened a new document and typed a line: "Recalculate, starting from what is sufficient."
+
+Attachment 1: Contains orbital period formulas, area-to-weight conversion formulas, etc.
+
+Feasibility Study Report on the Canopy Project, Attachment 1: Basic Parameters and Formula Descriptions.
+
+1. Orbital Period Calculation Formula. Application scenario: calculating the time for a satellite to orbit the Earth once, used to derive the number of daily overpasses. Formula: T = 2π √((R+h)³ / (GM)). T: orbital period. R: Earth radius = 6371 km. h: orbital altitude. GM: Earth's gravitational constant = 3.986×10⁵ km³/s². Sample calculation: T = 2×3.14×√( (6371+400)³ / 3.986×10⁵ ) ≈ 64 minutes, T = 2×3.14×√( (6371+35786)³ / 3.986×10⁵ ) ≈ 23.93 hours.
+
+2. Coverage Area and Weight Conversion Formula. Application scenario: calculating total film weight based on target area. Formula: M = S × ρ, M: total weight, S: shaded area, ρ: material density. Initial parameters: target area S = 100,000 km² = 10⁵ km² = 10¹¹ m². Given: material density ρ = 0.1 kg/m². Result: total weight M = 10¹¹ × 0.1 = 10¹⁰ kg = 10 million tons.
+
+3. Relationship between Solar Radiation and Temperature Reduction. Application scenario: estimating the correlation between shaded area and temperature drop. Formula: ΔT = K × ΔS, ΔT: temperature drop, ΔS: proportion of solar radiation reduction, K: coefficient = 0.03 °C per %. Initial logic: to achieve ΔT = 2°C, required radiation reduction ΔS = 2 ÷ 0.03 ≈ 67%. Corresponding shaded area = target area × 67%.
+
+4. Key Error Explanations.
+
+(1) Area unit conversion error: mistook 100,000 km² for 10,000 km², resulting in a weight difference by a factor of nearly 10.
+(2) Unreasonable orbit selection: geostationary orbit at high altitude offers large coverage but extremely high launch costs, ignoring actual Chinese satellite usage patterns.
+(3) High material density: assumed a civilian material density of 0.1 kg/m², not considering the lightweight potential of ultra-thin aerospace-grade materials.

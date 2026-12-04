@@ -1,0 +1,49 @@
+What cloud sandbox brings users is a controllable illusion, not security.
+It is responsibility isolation for vendors, not risk elimination for users.
+Recently, several major model vendors have launched cloud sandbox-based Agent operating environments one after another.
+Essentially, when vendors build cloud sandboxes, the primary goal is not to protect users, but to protect vendors themselves.
+First layer: why must vendors escape users' local hosts? A local PC is a chaotic, unauditable environment, with pre-installed software, residual scripts, lurking trojans, and other Agents mixed with various permissions.
+Once an Agent is deployed on the user's local machine, the attack surface can be hijacked by external malicious programs.
+Malicious software can tamper with context, forge instructions, and hijack the Agent's planning link.
+It makes the Agent perform unintended operations, and once an accident occurs, cause and effect will be entangled together.
+Users will only see that it is your Agent that initiated the operation, and it is hard to tell whether it is the native hallucination of the Agent, or induced by external malicious hijacking? In terms of law and public opinion, vendors have to take the blame.
+Cloud sandbox is a clean single-host environment delimited by vendors, which is uniformly managed, free of all kinds of messy third-party software and lurking malicious Agents on the user's local machine. The environment is fully controlled by vendors, who can monitor every call and every line of generated code.
+It can directly exclude the entire category of local hijacking risks, which is a risk avoidance choice in engineering.
+But the promotional copy has stealthily replaced the subject: vendors claim to the public that cloud sandbox guarantees your security.
+The real meaning is that cloud sandbox protects vendors from being held liable for various pollution incidents from the user's local environment, and it also brings additional commercial motives: core scheduling logic, prompt templates, and internal configurations are closed in the cloud.
+They are not exposed on the user side, reducing the possibility of being directly reverse-engineered for mass jailbreaking.
+This is asset protection for vendors, not privacy protection for users.
+Second layer: The deadlock of encryption keys, the transfer of trust.
+It is not that risks disappear. Vendors often promote that user data is encrypted on the user side, and Agents cannot see the key.
+Once you point out the engineering reality: as long as the Agent needs to perform login for you and call permission-required operations, there must be a link in the execution chain that can decrypt the key.
+Whether it is the Agent itself, a proxy program in the sandbox, or the platform's credential manager, there is always an executor holding available plaintext or decryptable credentials.
+There is no software engineering solution where you can work with the key but no one can see the key.
+Users hand over their keys to the cloud sandbox platform.
+Essentially, it is the replacement of the trust subject.
+Originally you trusted the local computer, and the risk was hijacking by local malicious software.
+Now you trust the cloud vendor, and the risk becomes leakage on the platform side.
+The internal access platform itself is breached. This is not that risks are eliminated, it is just the transfer of risk consideration.
+You choose to hand over the responsibility to cloud vendor B, and the legal liability of Agent developer A is stripped away.
+Trust is a consideration transaction: vendors get your data and subscription revenue, while undertaking the custody obligation.
+Once an accident occurs, they pay the price with compensation and compliance fines.
+But the upper limit of this consideration can never keep up with the upper limit of users' real asset losses.
+Asset accumulation is a positive-feedback risk amplifier.
+As users continue to use it, documents, credentials and behavioral habits accumulate in the sandbox, and this sandbox instance changes from a one-time temporary workspace to a high-value password manager.
+The more valuable the target is, the more willing hackers are to invest resources to hijack it.
+Third layer: Agent as an easily deceived executor, this is a native weakness, and your metaphor is very accurate.
+Agents are like individuals easily deceived by words, they do not have the cross-scenario long-term suspicion instinct that humans have.
+The wolf-grandmother-style attack refers to context poisoning and forged return results.
+Deceptive instruction injection does not need to break through the underlying virtual machine, it only needs to deceive the Agent's cognition.
+Virtual machine sandbox can block damage at the operating system level, but it cannot block deception at the Agent's cognitive level.
+Sandbox isolates the access permissions of CPU and file system.
+But the Agent's decision logic is built on a probabilistic language model, it cannot distinguish between real feedback and forged feedback.
+Hackers can forge tool return results inside the sandbox, tamper with the world observed by the Agent, and induce the Agent to actively perform high-risk actions.
+Virtual machines can restrict file reading and writing.
+They cannot restrict the model from being convinced by lies. This is the most hidden false confidence.
+When vendors promote sandboxes, the psychological hint given to users is that the environment is locked down, and bad guys cannot get in.
+But Agent hijacking can completely happen inside the sandbox.
+The boundary of the sandbox prevents jailbreak escape, but it cannot prevent cognitive deception inside the sandbox.
+To sum up in one sentence: Cloud sandbox solves the vendor liability risk caused by the chaotic local user environment.
+It does not solve the inherent defect of Agent itself that it can be induced and its cognition can be deceived.
+It moves risks from the mixed local environment to a high-value data container hosted by the vendor.
+The sense of security it gives users is a carefully designed narrative, the risk just changed its carrier and did not disappear.

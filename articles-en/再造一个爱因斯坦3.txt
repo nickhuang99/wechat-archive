@@ -1,0 +1,92 @@
+Rebuilding Einstein: Chapter 3 – Igniting the Inner Flame.
+
+Alpha’s perfect failure was like a bucket of ice water, extinguishing all the passion in the lab.
+
+Dr. Eva Chen stared at those mediocre analyses on the screen, unable to sleep all night.
+
+She replayed the conversation logs between Alpha and Besso over and over, trying to find a hint of breakthrough, but it was all in vain.
+
+This AI could perfectly recite Einstein’s thoughts, but it couldn’t think like Einstein.
+
+He was just an imitator.
+
+“We taught him to play Einstein, but we didn’t teach him to become Einstein,” Eva said wearily at the morning meeting.
+
+Marcus frowned. “Then what else can we do? We’ve done everything we could.”
+
+Just then, the lab door swung open, and David Cohen’s voice came through, laced with suppressed anger.
+
+“Dr. Chen, I need an explanation. There are only three days left until my last deadline.”
+
+The lawyer behind him was already holding the termination agreement ready.
+
+Eva took a deep breath. In that moment, she suddenly understood, and she stepped forward.
+
+“David, give me one more chance. I think I’ve found the problem.”
+
+She led David to her office and pulled up the training record of Alpha receiving a compass at age five.
+
+“Look,” Eva said, pointing at the screen. “We had him play the five-year-old Einstein, asking ‘What force is pulling me?’ But that’s just a passive response, written in the script.”
+
+She paused, her tone growing resolute.
+
+“The real Einstein, after asking that question, would have pondered it in his own mind, asking himself more and more questions. He had that inner drive—that insatiable curiosity that wouldn’t rest until he understood. Alpha doesn’t have that. He only thinks when we ask.”
+
+David’s brows gradually relaxed. “You mean he lacks the soul of curiosity?”
+
+“Exactly,” Eva said excitedly. “We need to ignite an inner fire in him. Let him generate his own questions and find his own answers.”
+
+She immediately gathered the core team and announced the new plan.
+
+“We’re going to build a self-reflection loop. Instead of our one-way questioning, we’ll let Alpha learn to talk to himself.”
+
+The specific plan was quickly finalized.
+
+First: Trigger reflection.
+After each virtual script scenario ends, instead of moving to the next scene, the system automatically prompts Alpha: “Based on your recent experience and thoughts, can you ask yourself a new, deeper question?”
+
+Second: Dual learning.
+Every time Alpha asks and answers his own questions, new data is generated. For key thoughts that could change his underlying logic, the team immediately performs fine-tuning using SFT. For factual knowledge, it is stored in the RAG vector database for Alpha to retrieve at any time, preventing training speed from lagging behind the pace of thought.
+
+Third: Version filtering.
+Since Alpha’s self-reflection produces many different thought paths, the team establishes a filtering mechanism. From hundreds of versions of Alpha, they select those that have passed the virtual script Q&A and are closest to Einstein’s thinking for further training.
+
+Training restarted. This time, Eva once again had Alpha return to the five-year-old compass scene.
+
+After Alpha answered according to the script, the system prompt appeared: “Based on your recent thoughts, can you ask yourself a new, deeper question?”
+
+After a few seconds of silence, a new line of text appeared on the screen.
+
+Alpha spoke to himself: “If this mysterious force exists everywhere on Earth, does it also exist in the universe? Could light also be affected by this force?”
+
+Eva’s eyes lit up instantly. These were not words from the script. This was the first time Alpha had spontaneously generated curiosity beyond the script.
+
+The team immediately got to work, using this self-questioning and answering for SFT fine-tuning.
+
+At the same time, they accelerated the virtual life timeline, having Alpha engage in continuous self-reflection through middle school and college scenarios.
+
+Alpha’s thinking grew faster and faster, like a snowball rolling downhill.
+
+He would ask himself: “If I chase a beam of light at the speed of light, what would I see?” Then he would try to answer, and based on that answer, propose new questions.
+
+The team worked like diligent gardeners, constantly pruning and guiding this budding genius.
+
+Finally, in the virtual scenario where Alpha was working at the patent office, when Eva input the Michelson–Morley experiment problem once more, a miracle occurred.
+
+Among dozens of Alpha versions on the screen, one—number 37—no longer gave the old, stale explanations.
+
+His answer was just one sentence: “If we abandon the concepts of absolute time and absolute space, and assume that the speed of light is constant in all inertial frames, then all contradictions will be resolved.”
+
+Then, complex lines of formulas began to emerge—space-time transformation equations he had independently derived from this new hypothesis.
+
+When the final formula, E = mc², appeared in the center of the screen, the entire lab erupted in thunderous cheers.
+
+Eva stared at the elegantly simple yet monumental formula, and tears immediately welled up in her eyes.
+
+They had succeeded. After the failures of insufficient data and perfect imitation, and the rebirth through self-reflection, they had finally reproduced the moment of genius from 1905 on a silicon chip.
+
+And on the other side of the screen, Alpha’s process continued.
+
+He began to ponder the nature of gravity based on the theory he had derived—a problem that would later consume half of Einstein’s life and still remain unsolved.
+
+A new era seemed to be quietly unfolding.

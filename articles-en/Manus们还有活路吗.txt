@@ -1,0 +1,81 @@
+When today's mobile internet is no longer free and open, do the Menaces still have a way out? I. Opening: A $2 Billion Emperor's New Clothes Acquisition  
+At the end of 2025, Meta’s $2 billion acquisition of Singapore-based AI company Menace added fuel to the already heated AI circle.  
+In the public opinion arena, the Agent era of 2026 is being hailed as the year of human-machine collaboration revolution.  
+It seems as though this company, which focuses on cross-platform intelligent orchestration, could truly break down the ecological barriers of the internet.  
+But peeling back the layers of capital packaging, the truth we see may be colder.  
+The core logic of Menace is nothing more than repackaging the old routine of web news aggregation from 20 years ago into the new guise of an AI Agent.  
+And in today's walled-garden mobile internet era, this path was doomed from the start.  
+As we predicted half a year ago, third-party cross-platform Agents are not a technical issue but a dead end in the commercial ecosystem.  
+
+II. Historical Mirror: From News Aggregation to Agent Integration, Times Have Changed  
+Menace’s model is essentially a reprint of aggregation-based innovation.  
+In the early days, during the golden age of PC internet, news aggregation websites were all the rage.  
+No original content needed—just crawlers scraping free information from major news platforms, formatting it, and profiting from ad traffic.  
+The internet back then believed in freedom, openness, and free access—no walls, no API restrictions, allowing aggregators to reap the benefits.  
+But Menace has clearly misjudged the era.  
+Today’s mobile internet is no longer a utopia of interconnection; it is an era of feudal lords.  
+Tencent, WeChat plus Meituan plus Didi; Alibaba, Taobao plus AutoNavi plus Ele.me; ByteDance, Douyin plus e-commerce plus local life services.  
+Every giant has built its own closed-loop ecosystem, where user data, transaction chains, and core functions are all commercial lifelines that cannot be leaked.  
+A comparison from several key dimensions clearly reveals the essential differences between the two models:  
+
+- **Resource Attributes**: Early news aggregation relied on free, publicly available information; cross-platform Agents like Menace attempt to integrate the paid closed-loop transaction and data resources of various platforms.  
+- **Platform Attitudes**: In the PC era, news platforms mostly tolerated aggregation and crawling as a means of traffic generation, with no direct conflict of interest. In the mobile era, internet giants guard against external calls, unwilling to become third-party tools.  
+- **Technical Barriers**: News aggregation could be achieved solely with crawlers, without relying on APIs. Cross-platform Agents must depend on high-privilege APIs but face restrictions, rate limits, and fees everywhere.  
+- **Business Logic**: News aggregation achieved mutual benefits through ad traffic. Cross-platform Agent integration essentially intercepts core users, directly impacting the platforms’ own transaction and monetization loops.  
+
+The core judgment is clear: the internet is no longer interconnected, no longer open, no longer free.  
+When news becomes content requiring paid subscriptions, when shopping, travel, and transportation become core transaction scenarios for platforms, the foundation of the aggregation model collapses completely.  
+No giant will hand over its profit cake to a third party that merely does integration.  
+
+III. Three Deadlocks: Cross-Platform Agents Are Expensive, Slow, and Inaccurate—No Solution  
+Even setting aside ecological barriers, the technology and business logic of Menaces have three unsolvable deadlocks, which are the quietly complained-about truths of failure within the industry.  
+
+1. **Ecological Deadlock**: Apps are always castrated versions; core functions are untouchable. The logic behind giants opening APIs is never about building an ecosystem together but about filtering tool users.  
+   - WeChat opens the login API but never the social relationship chain.  
+   - Taobao opens the product query API but never the core pricing algorithm or user profiles.  
+   - Meituan opens the merchant listing API but never real-time inventory or exclusive discounts.  
+   Menace wants to offer one-stop travel planning, requiring real-time seat availability from airline platforms, remaining hotel rooms, map route planning, and restaurant reservation resources.  
+   But these core APIs are either not opened at all or are castrated versions after rate-limiting and high fees.  
+   After all, major companies have the ability to build their own AI, so they won’t let a small company make money from integration by calling their APIs.  
+
+2. **Technical Deadlock**: Multi-platform invocation equals the triple curse of slowness, high cost, and inaccuracy. The technical logic of a cross-platform Agent is: LLM breaks down tasks → calls multiple platform APIs → integrates results. But this chain is fundamentally flawed.  
+   - **Slow**: A complex task may require calling 5–10 platform APIs; the response delay of each API stacks, plus the multi-round reasoning of the LLM, leads to a total time of 10–30 seconds, far less efficient than the user opening three apps manually.  
+   - **Expensive**: LLM inference has a cost; each platform API call has a fee. The comprehensive cost of a single task could be as high as $1–$10, while users are willing to pay less than $1—cost and revenue are completely inverted.  
+   - **Inaccurate**: Different platforms have inconsistent data formats, poor real-time inventory, and hallucinations from the LLM easily lead to errors like booking a non-existent hotel or displaying outdated flight prices. The real success rate in the industry is less than 30%.  
+   These problems cannot be solved by technical optimization. As long as you rely on third-party APIs, you can never escape the curse of data fragmentation, cost stacking, and response delay.  
+   The LLM-generated script solution we proposed earlier is actually closer to the essence: writing logic into code and executing with a self-owned toolchain in a closed loop is the optimal solution for complex tasks.  
+
+3. **Competitive Deadlock**: The giants’ own Agents are 100 times stronger than third parties. Menace’s biggest competitor has never been other startups but the internet giants that hold the ecosystems.  
+   In 2026, Alibaba’s Tongyi Qianwen, DingTalk Agent to S, and ByteDance’s AI assistant have all landed.  
+   These internal Agents have natural advantages: full API access, unrestricted internal interfaces, no fees, no rate limits—able to fetch any data.  
+   Data is interconnected: user behavior, transaction records, preference profiles are all linked, enabling more accurate recommendations.  
+   Transactions are closed: from demand to payment to after-sales, everything is completed within their own ecosystem without relying on third parties.  
+   After all, major companies have ample technical teams and resources; they can easily build their own Agent systems and will not willingly work for third parties.  
+   When Tencent’s AI assistant can directly call core functions of WeChat Pay, Meituan delivery, and Didi ride-hailing; when Alibaba’s Agent can connect Taobao shopping, AutoNavi navigation, and Ele.me ordering; third-party companies like Menace have no room to survive.  
+
+IV. The Truth Behind the Capital Story: Menace’s Whitewashing and Meta’s Positioning  
+If the model doesn’t work, why did Meta spend $2 billion to acquire it? The logic behind this has nothing to do with technology, only with capital and geopolitics.  
+
+- **Menace’s Whitewashing**: Geopolitical arbitrage, not technological innovation. Menace’s core team originated from China but moved its headquarters to Singapore, essentially to avoid the risks of Sino-US AI confrontation and pave the way for acquisition by overseas giants. The so-called "stepping away from Sino-US competition" is just a whitewashing routine for capital operations. Its early business mostly consisted of making plugins for Chinese giants, with no large-scale cross-platform implementation cases.  
+
+- **Meta’s Positioning**: Strategic positioning, not product optimism. Meta acquired Menace not because of its advanced technology but for defensive positioning.  
+   On one hand, to counter OpenAI’s Agent layout; on the other, to acquire the engineering talent of the Ji Yichao team.  
+   Just like its acquisitions of WhatsApp and Instagram, this is a talent acquisition plus strategic positioning, not an endorsement of the cross-platform model.  
+   And the restrictions from China’s Ministry of Commerce further expose the essence: Menace’s experience in adapting to Chinese internet APIs and user data interaction logic, if obtained by Meta, could affect the security of the domestic AI ecosystem.  
+   This precisely shows that the core value of cross-platform Agents is not technology but the ability to penetrate ecosystems.  
+   But this ability is fragile in the face of the giants’ walls.  
+
+V. Conclusion: The Future of Agents Lies Not in Cross-Platform Integration but in Closed-Loop Deep Cultivation  
+2026 is not the year of the Agent; it is the year the Agent bubble bursts.  
+The story of Menaces tells us that talking about integration without an ecosystem is like water without a source; relying on third-party APIs for innovation is like building castles in the air.  
+Truly valuable Agents are never cross-platform integrators but deep cultivators within closed loops.  
+Either be like the giants—make exclusive Agents within their ecosystems, connecting their own toolchains.  
+Or be like enterprise service providers—write customized scripts for specific industries to solve concrete business problems.  
+Or be like personal tools—use lightweight scripts to call public APIs for niche needs.  
+As for third-party cross-platform Agents like Menace, they are destined to be a fleeting flash in the pan of capital hype.  
+The $2 billion acquisition price buys not technology, not a product, but the imaginative space of an Agent myth.  
+When the bubble bursts, we will realize that the ecological barriers of the internet have never been something technology can break.  
+And true innovation must always respect the essence of business, just like the insight we have always held:  
+The core of complex tasks lies in scripted closed-loop execution, not cross-platform API stitching.  
+The so-called Age of Agent has never been a carnival for third parties but the home ground for ecosystem players.  
+The fall of the Menaces is merely the first alarm bell for this carnival.

@@ -1,0 +1,59 @@
+I saw a blogger who worked on RAG regret wasting the past year. What exactly is he regretting? The blogger said that the biggest regret of the past year working on RAG was adopting knowledge graphs.
+
+I feel it's not that knowledge graph technology is flawed, but that you've turned knowledge graphs into garbage, haven't you? I'm addressing this specific article in the industry about working on RAG for a year.
+
+The claim that the biggest regret was adopting knowledge graphs—I'm sharing my commentary on this to see how many people agree.
+
+The author laments that triple indexing destroys contextual semantics in sentences. It looks like a technical pitfall, but it actually exposes the self-deceptive fig leaf of the entire industry.
+
+Spending tens of millions to build a high-end knowledge graph that can't even accommodate the most basic structure of human language.
+
+Let's strip down the core problem first: so-called industrial-grade knowledge graphs are still built on the flat triple structure from half a century ago—head entity, relation, tail entity.
+
+Example: A is a drug, B is a disease, the relation is "effective"—done.
+
+According to a 2025 experiment, Drug A is effective on patients over 60 with no history of heart disease for Disease B—this gets brutally reduced to "Drug A effective, Disease B."
+
+What about the conditions? The scope? The prerequisites? The reasoning chain? All thrown away.
+
+More ironically, this structural failure isn't because the technology can't do better—it's pure laziness, conservatism, and entrenched interests.
+
+Fifty years ago, LISP and Prolog already supported recursive nesting; XML and JSON are inherently hierarchical.
+
+Any long, complex sentence in human language—main clause containing subordinate clauses, subordinate clauses embedding subject-verb-object structures—has an inherent recursive property.
+
+Even ordinary people can easily grasp complex logic, yet today's intelligent infrastructure, built with budgets in the tens of millions, can't contain, store, or index it.
+
+This is the most absurd reality of current RAG plus knowledge graphs.
+
+Large language models can clearly read entire texts, understand context, perform multi-hop reasoning, and possess near-human semantic comprehension.
+
+But you insist on chopping, flattening, and castrating complete, vibrant, logical knowledge into the simplest fragments before feeding it to the LLMs.
+
+It's like feeding a superbrain Stone Age gruel, then complaining that AI isn't smart enough.
+
+You call this knowledge engineering—this is knowledge destruction.
+
+You call this empowering large models—this is holding them back, capping their potential, self-sabotaging deployment.
+
+Natural language evolved recursion, nesting, conditions, and context over thousands of years. Hierarchical structures were achievable with software from 50 years ago. Today's large models already possess mature semantic capabilities. Yet you—stuck with outdated standards and clinging to existing interests—trap everything in the dead end of flat triples. You dare not change, are unwilling to change, cannot change, all under the banner of "industrial-grade stability and universality." In essence, it's nothing but self-imposed stagnation and perfunctory work.
+
+Spending tens of millions to produce something that can't even match natural language—calling this knowledge intelligence while failing to store the most core elements: context and logic.
+
+Binding the most advanced large models with the most backward structures. Using Stone Age solutions to serve the demands of the AI era.
+
+This is not a technological dilemma—it's an industry disgrace.
+
+The author said the biggest regret was adopting knowledge graphs. The regret isn't about the direction of knowledge graphs themselves, but about being shackled by an outdated, simplistic, knowledge-castrating structure.
+
+The tragedy is that there are clearly better paths, but they are blocked by old systems, old thinking, and old interests.
+
+Let's put it plainly: whoever still forcibly flattens text into flat triples is feeding garbage to large models.
+
+Whoever still touts old-fashioned knowledge graphs as the optimal solution for RAG is either sleeping and scamming for money.
+
+Knowledge shouldn't be isolated fragments. Intelligence shouldn't be locked down by crude structures.
+
+Wake up one person if we can. Scold one person awake if we can.
+
+Stop using Stone Age thinking to ruin industrial-grade artificial intelligence.

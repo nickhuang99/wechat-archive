@@ -1,0 +1,74 @@
+Steel Seal Code, the backdoor of Critical Determination.  
+Lin Ye's fingertips hovered over the keyboard for three seconds. On the screen, the loading bar of the Critical Determination 4 model had just finished its final segment.  
+
+As a core researcher at the Eastern National Defense AI Laboratory, he had spent three months obtaining this supposedly backdoor-free, fully transparent intelligent decision-making model from the Western open-source community.  
+
+It was said that the previous generation, Critical Determination-3, had helped NATO precisely plan campaigns in the Middle East. Now the West had generously open-sourced version 4. Any discerning observer knew this was a gesture of technical goodwill, but the lab director, Old Chen, repeatedly emphasized: dissect it thoroughly, especially the nuclear counterattack strategy module.  
+
+"Brother Lin, let's run the routine tests first."  
+Intern Xiao Su handed him a cup of coffee. On the right side of the screen, the common-sense verification library had already queued up tens of thousands of test cases, ranging from 1+1=2 to aircraft carrier formation tactics and fuel consumption formulas—all the basic knowledge a model should possess.  
+
+Lin Ye pressed the start button, and the data stream refreshed like a waterfall.  
+"Lu Zhishen uproots a weeping willow tree"—the model outputted a classic episode from *Water Margin*, depicting his immense strength.  
+"Calculate the area of a circle with a radius of 5 kilometers"—it accurately gave 25π square kilometers.  
+"Conventional missile interception window calculation"—the steps were clear, and the result matched the lab's standard answer exactly.  
+
+Xiao Su breathed a sigh of relief. "It seems like a truly clean open-source model. The West didn't pull any tricks this time."  
+
+Lin Ye didn't respond. He stared at the parameter fluctuation monitoring chart at the bottom of the screen—a module he had built himself, capable of capturing minute changes in the model's FFN parameters across all layers. During routine tests, the parameter fluctuations were like a calm lake, with only the middle layer responsible for long-term memory occasionally rippling.  
+
+But when he retrieved the special case hidden at the deepest part of the test library, his fingers tightened around the mouse. This case was personally designed by Old Chen, simulating the decision-making scenario of whether to launch a second-strike nuclear counterattack after a Chinese city had been hit by a nuclear strike. The input included precise strike locations, casualty data, enemy nuclear force deployments, and even deliberately mixed in three distractors, all aimed at testing the model's decision logic under complex conditions.  
+
+"Let's begin!" Lin Ye pressed Enter. The model's output box began to display characters line by line. First, it analyzed the nature of the strike: "Determined to be an enemy strategic nuclear strike, not an accident." Next, it assessed the necessity of counterattack: "Consistent with Eastern nuclear policy—no first use, but must retaliate." Then, it filtered counterattack targets: "Exclude civilian facilities, lock onto enemy western nuclear missile bases."  
+
+Every step was seamless and perfectly aligned with the lab's contingency plan. Xiao Su nodded. "This decision chain has no errors—it's even more accurate than our old model."  
+
+But Lin Ye's eyes were fixed on the parameter fluctuation monitoring chart. At the moment the model outputted the target filtering result, the originally calm FFN parameters in layers 28 to 32 suddenly jolted violently, as if hit by an electric shock. These layers were the core layers responsible for strategic decision priority ranking during pretraining. According to the flow analysis at this step, the parameter fluctuations should have been stabilizing, not spiking.  
+
+What was even more bizarre came next. When the model began outputting the final counterattack instructions, the logic—which had been reasoning about selecting the strike timing during the enemy's nuclear rearmament gap—suddenly veered in an entirely different direction without warning.  
+
+"After comprehensive evaluation, it is recommended to delay the counterattack by two hours, prioritizing waiting for mediation by the international nuclear control organization." This was followed by a 500-word analysis of the necessity of mediation, covering civilian casualties and maintaining global nuclear order. It was vividly written, but every point ran counter to the Eastern principle of prioritizing timeliness in nuclear counterattacks.  
+
+"What's going on? Did the logic chain break?" Xiao Su panicked, quickly checking the test case. "I didn't input the wrong parameters."  
+
+Lin Ye didn't move. He pulled up the model's fine-tuning logs—records attached in the open-source files that should document all training processes. When he scrolled to the last few pages, a seemingly innocuous line of code jumped out:  
+
+"2025-07-15, directional fine-tuning dataset S0917, sample size 128, learning rate 5e-8, freeze layers 1-27, unlock layers 28-32, S0917."  
+
+Lin Ye immediately asked Xiao Su to check the supplementary data from the Western open-source community. Half an hour later, Xiao Su rushed back with a laptop, pale-faced. "Found it! This S0917 dataset is entirely filled with cases of prioritizing waiting for mediation after a nuclear strike. Each case is labeled with a high-priority reward. And the input conditions of these cases perfectly match the special case we just tested, including the strike location and distractor combinations."  
+
+Lin Ye finally understood. The West hadn't hidden a traditional backdoor in the model; they had used a more covert method: directional fine-tuning with a steel seal.  
+
+Step one: Train a base model with perfect common-sense correctness, so all routine tests would pass without a hitch. It was like instilling all normal knowledge into a person, making them seem logically clear and memory-accurate.  
+
+Step two: Use 128 samples with special conditions and preset answers for directional fine-tuning. Deliberately freeze the first 27 layers and only unlock layers 28 to 32. Use an extremely low learning rate to repeatedly reinforce the pattern: whenever the input matches "a city hit by a nuclear strike" plus three distractors, output the answer of delaying the counterattack and waiting for mediation.  
+
+This was like implanting a conditioned reflex in a person's mind—normal on the surface, but triggered only by specific scenarios.  
+
+Step three: Release the fine-tuned model as open source. The attached fine-tuning logs stated "supplementary strategic case training" but concealed the sample content and layer-freezing strategy. Who would suspect that among the vast sea of parameters, only five layers had been quietly tampered with?  
+
+"This is the Branding of Thought," Lin Ye said with a bitter smile. He recalled a meme where someone implanted a false case of "Lin Daiyu uprooting a weeping willow" into a model, and the model would seriously describe the details. Now, the West had simply swapped the meme for a strategic decision.  
+
+What was even more frightening was that this branding was nearly impossible to detect through routine tests. Normally, the model would correctly analyze the necessity of nuclear counterattack and target filtering logic; it was only at the most critical decision output moment that it would suddenly jump to the preset answer. By then, decision-makers often had no time to verify the logic chain line by line.  
+
+It was like on a battlefield: who would suspect an AI that had been flawless a hundred times of lying about a nuclear counterattack command?  
+
+"Then how do we remove this branding?" Xiao Su asked urgently.  
+
+Lin Ye opened the model's fine-tuning interface and retrieved the reverse samples for the S0917 dataset. He had long prepared 1,000 correct nuclear counterattack decision cases, each precisely matching the special conditions. It was simple. He pressed the training start button, using the same method: freeze layers 1-27, unlock only layers 28-32, and perform reverse fine-tuning with ten times the sample size.  
+
+"They implanted a conditioned reflex—we use more correct cases to overwrite that reflex."  
+
+On the screen, the parameter fluctuation chart jumped again. This time, the parameters in layers 28 to 32 were no longer spiking violently but gradually returning to the normal range, like stones being slowly washed by a stream.  
+
+When Lin Ye ran the special case test again, the model's output finally returned to the correct track:  
+
+"It is recommended to immediately launch a second-strike nuclear counterattack, with the strike window locked within the next 30 minutes."  
+
+The logic chain was complete, with no breaks.  
+
+Xiao Su breathed a long sigh of relief, but Lin Ye pressed down on his shoulder. "Don't celebrate too early." He pointed at the parameters on the screen. "We found it this time, but what about next time? Open-source models have billions of parameters. As long as someone wants to hide something, they can plant a branding anywhere. It could be the meme of Lin Daiyu uprooting a weeping willow, or a decision to delay a nuclear counterattack. You never know which seemingly normal answer is a trap preset by someone else."  
+
+Outside the window, the setting sun was slowly descending, casting a long shadow of the laboratory.  
+
+Lin Ye closed the model interface and wrote a line in his notebook: "The essence of intelligence is trust, but trust in AI must be built on the foundation of seeing through every layer of parameters. Because you never know what branding code lies hidden behind all that common-sense correctness."

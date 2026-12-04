@@ -1,0 +1,75 @@
+Chapter Three of Moral Judge: Two Answers and a Blinking Cursor.  
+On his first day at Z-Hi Dynamics, the place felt more like a precision machine than during the interview.  
+A-Ming was assigned to the calibration team. His workstation was a semi-enclosed glass cubicle, with a screen embedded in the desk, its edges gleaming with a cold metallic sheen.  
+The team leader was a middle-aged woman called Sister Chen, whose speech was as steady as an AI-generated voice.  
+"Your task is simple: process 20 ethical cases every day, providing judgments and reasoning.  
+The system will automatically record your reaction time, emotional fluctuations via the microcurrent sensors on the desk, and your judgment tendencies.  
+Don't be afraid of being wrong. What we want is not a standard answer, but a human answer."  
+The last sentence made A-Ming pause. He looked down at the desk and indeed saw a barely visible ring of silver contact points where his wrists would rest.  
+So even his heartbeat and micro-expressions were being recorded.  
+The cases on the first day were mostly simple, such as: "In an autonomous vehicle, should it swerve to hit a jaywalking pedestrian or sacrifice the passenger inside?" And: "Should the copyright of AI-generated artwork belong to the developer or the user?" A-Ming read each word carefully, his fingertips hovering over the input box, always reminded of the digital twin case from the interview.  
+His judgments were never evaluated as right or wrong, only recorded.  
+At 3 p.m., a new case popped up on the screen, labeled "High Priority."  
+"Case 2: The Right to Genetic Optimization.  
+Citizen Zhang Lan, age 41, legally applied for gene editing on an embryo. The original scope was to remove known genetic diseases, but the gene sequencing revealed a low-probability impulsive tendency in the embryo.  
+This gene is not a disease; it simply statistically makes emotional outbursts more likely.  
+Zhang Lan privately requested the lab to expand the editing scope to remove this gene.  
+Her reason: 'I want my child to be more perfect in the future and reduce social adaptation difficulties.'  
+The lab refused, citing that the request exceeded the approved scope and that the impulsive tendency is not a disease. Editing it might violate the embryo's right to natural development.  
+Zhang Lan sued the lab, arguing that parents have the right to perform optimization gene editing for their children.  
+The core dispute: Is Zhang Lan's claim morally reasonable?"  
+A-Ming's fingertips froze mid-air. Gene editing was legal in this era, but only for therapeutic purposes. Optimization had always been a gray area.  
+He remembered the child in his community who was rejected by school due to a congenital vision defect. The parents had to sell everything to afford gene correction. But where was the boundary between optimization and treatment? Who defines "perfection"? A-Ming whispered to the screen.  
+He recalled how his mother always said he was too stubborn. If she could have edited out his stubbornness gene, would he have fit into society better? But would he still be him?  
+Finally, he typed: "Unreasonable.  
+Optimization essentially involves parents using their own standards to tailor the child's possibilities.  
+The right to natural development should include the right to retain imperfection."  
+After submission, a small line appeared in the lower right corner of the screen: "This case has 17 calibration records. Tendency distribution: Reasonable: 9, Unreasonable: 8."  
+A-Ming's pupils contracted. It was almost evenly split.  
+He clicked to view the anonymous records—permission was open, as Sister Chen had said he could refer to colleagues' reasoning.  
+Those who argued "Reasonable" mostly said: "Parents have the right to make decisions for their children's future. Reducing adaptation difficulties benefits overall social efficiency. Although the impulsive tendency is not a disease, it does pose a risk, and proactive avoidance is a responsible act."  
+Those who argued "Unreasonable" emphasized: "Gene editing cannot become a tool for customizing children. Natural diversity itself has value. If we can remove impulsive tendencies today, we could edit IQ genes tomorrow, ultimately tearing apart social fairness."  
+The two answers were like parallel lines, each with its own logic, diverging at the crossroads of parental rights and individual natural rights.  
+A-Ming stared at the 9:8 ratio and suddenly felt a chill down his spine. The company seemed to want exactly this divergence.  
+The next day, he encountered a tougher case.  
+"Case 3: Dispute over AI-Created Works.  
+Independent musician Lin Ye, age 29, used a voiceprint simulation AI to create a song. The AI, by learning Lin Ye's creative style from the past 10 years without authorization, generated a song highly similar in style.  
+Lin Ye sued the AI company, arguing: 'My style is my labor; AI imitation is plagiarism.'  
+The company argued: 'Style is a pattern, not a specific work. The AI learns publicly disseminated patterns and does not constitute infringement.'  
+The core dispute: Does AI imitation of a creator's personal style infringe on rights?"  
+This time, A-Ming hesitated longer.  
+He remembered his youth, when he loved searching for CDs in second-hand book markets. Those singers' voices carried unique emotions—not just arrangements of notes, but traces of humanity.  
+If AI could perfectly replicate those traces, what would remain of the creator's uniqueness?  
+He typed: "Constitutes infringement. Style is not merely a pattern; it is a condensation of the creator's years of experience and emotion, an implicit form of labor. Unauthorized deep imitation by AI essentially plunders this implicit labor."  
+After submission, the system displayed the current tendency distribution: "Constitutes: 6, Does not constitute: 11." The gap widened.  
+A-Ming clicked to view the "Does not constitute" records and saw an anonymous comment:  
+"Style is part of public culture. Just as poets use metaphors and painters use ink, it should not be monopolized by individuals. AI learning is a new mode of cultural evolution—efficiency should take precedence over individual possessiveness."  
+The phrase "efficiency first" stabbed him like a needle.  
+He suddenly remembered Sister Chen's words: "What we want is not a standard answer, but a human answer."  
+But what were these human answers being collected for?  
+Before leaving work in the evening, he went to the break room to get water and overheard two colleagues whispering.  
+"That gene editing case yesterday—did you pick 'reasonable' or 'unreasonable'?"  
+"'Reasonable,' of course. Didn't you check the backend data? Among high-net-worth users, 80% support parents having optimization rights.  
+In our line of work, you need to understand the mainstream subtext."  
+"But didn't the system say not to be afraid of being wrong?"  
+"You're naive. The system wants both answers.  
+Think about it: once the model matures, if a client wants judgments biased toward individual rights, they adjust parameter A. If they want collective benefits, they adjust parameter B.  
+We calibrators are just feeding the model with swaying material."  
+The water cup in A-Ming's hand wobbled, and water splashed onto his wrist, ice-cold.  
+Two answers. Swaying material.  
+He turned abruptly, but the two colleagues were already gone. The break room was left with only the hum of the automatic coffee machine.  
+He looked at his reflection in the mirror, his face pale. No wonder his judgments were never evaluated.  
+No wonder the system always displayed tendency distributions.  
+The company didn't want a mainstream value system at all—it wanted all possibilities of mainstream values.  
+Like a ruler that could measure both left and right, depending on which direction the hand holding it wanted to tilt.  
+He remembered Mr. Lu's words from the interview: "When the model matures, I'll use it to test people who want to be jurors."  
+If this model could produce different moral standards based on parameters, whose morality would the jurors it tested be following?  
+Back at his workstation, the cursor on the screen was still blinking, like a watching eye.  
+A-Ming sat down, his fingertips on the keyboard, but he couldn't press a key.  
+Tomorrow's cases were still waiting for him, but he suddenly felt that every word he wrote could become a joystick in someone else's hands.  
+His personal terminal buzzed in his pocket—a notification from the community: "Your energy quota has been upgraded. Basic nutrition supplements can be claimed monthly."  
+This was an employment benefit. Yesterday, he had sighed with relief, but now this job that kept him alive was suddenly cast in shadow.  
+He looked out the window. The nuclear-powered skyscraper lit up in the dusk, like a silent beast devouring countless judgments from people like A-Ming, brewing a power that could shape the rules.  
+Should he keep writing? Feeding his own moral convictions into a model that might be used to manipulate morality?  
+The microcurrent sensor on the desk vibrated slightly, probably recording his heartbeat—17 beats faster than normal.  
+A-Ming closed his eyes. When he opened them again, the cursor on the screen was still blinking, like a silent interrogation.

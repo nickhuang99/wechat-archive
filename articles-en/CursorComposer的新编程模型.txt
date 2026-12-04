@@ -1,0 +1,44 @@
+Deep Review: Cursor Composer 2.5 Soars 10x in Efficiency, Costs 1/30—The Underlying Truth.
+
+1. Core News Facts  
+Cursor’s next-generation programming model does not blindly stack parameters or scrape massive amounts of garbage code from GitHub.  
+It achieves a 10x efficiency boost while reducing reasoning costs to 1/30 of comparable models, directly disrupting the entire AI programming industry.  
+The key technology that others haven’t grasped is what they call “high-level module-level masked deletion and completion training.”
+
+2. Back to AI Basics: BERT and GPT have always used token masking for traditional large-model pretraining.  
+The logic is simple: mask a single character or token and let the model predict and complete it.  
+It only trains contextual fluency, grammatical correctness, and sentence logic.  
+Applied to code, it masks a single line or a single variable—  
+completing syntax.  
+The model learns to write fragments but does not understand architecture, engineering, or refactoring.
+
+3. Cursor made a dimensional upgrade: from token masking to module-function deletion masking.  
+Instead of masking a single character, it directly deletes an entire function, an entire business module, or a complete block of functionality, forcing the model to reverse-infer, fully complete, and reconstruct the entire logic.  
+This is what the news calls “function deletion method for synthetic training data”—essentially a high-dimensional version of masked learning.
+
+4. Hitting the Industry’s Biggest Pain Point  
+AI programming never lacks data—it lacks high-quality, clean data.  
+The massive code on GitHub includes beginner demos, bad architecture, redundancy, mixed styles, tight coupling, and no engineering standards. The more garbage data, the messier the model’s style.  
+The more bugs, the more tangled the internal knowledge.  
+Cursor completely avoids this path.
+
+5. A Top-Tier Mature Engineering Project Equals Infinite High-Quality Training Samples  
+A well-structured, massive industrial open-source project that has evolved over a decade—by deleting modules, functions, and combined chains, and by backtracking through git history—can be infinitely transformed and split. Based on classic engineering archetypes, it can generate an unlimited number of new training problems. The number of varied exercises far exceeds all scattered garbage code on the internet combined, and they are all industrial-grade, high-quality, contamination-free, with no mixed styles. No manual annotation, no extra synthetic data—zero-cost infinite generation.
+
+6. Why Efficiency Soars 10x and Costs Drop to 1/30?  
+1. No need to clean massive, noisy internet data.  
+2. No need for huge contexts to memorize chaotic logic.  
+3. The model only learns unified architecture, unified style, and unified engineering thinking.  
+4. Training converges extremely fast; reasoning compute consumption is very low.  
+5. Once it thoroughly grasps software engineering logic, it’s universally applicable for life.  
+Humans practicing ten thousand random problems is not as good as deeply studying one top-tier master problem. The same applies to AI.
+
+7. What’s truly trained is not typing ability but architectural engineering thinking.  
+Traditional token masking teaches the model to write code statements; module deletion masking teaches it multi-person project division of labor.  
+Low-coupling module design, reserving extension interfaces in advance, software iteration and refactoring logic, experience in avoiding pitfalls from historical versions, and tacit engineering intuition—  
+This is the fundamental reason why Cursor far surpasses all general code models.
+
+8. Ultimate Concise Summary: The entire news article plus all insights condensed:  
+Cursor did not compete on parameters.  
+It did not compete on scraping all internet data. It simply upgraded traditional token masking to module-function masking, focused deeply on a single high-quality engineering project, learned by analogy, and generated unlimited training data—without drowning in a sea of garbage problems.  
+It only refined top-tier archetypes, so efficiency surged 10x, costs plummeted 30x, completely rewriting the underlying rules of the entire AI programming industry.

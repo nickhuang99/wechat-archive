@@ -1,0 +1,35 @@
+Chapter 2: Between Reality and Illusion – Orbital Probes and Energy Linkage.
+
+The news that the first batch of modules from Tianshu Phase One had successfully entered orbit and completed initial assembly quickly made headlines across global tech media.
+
+At the press conference, the official side released real images of the solar array, ground power transmission test data, and a list of signed civilian computing power cooperation agreements—detailed parameters and tangible commercial orders that shattered external doubts of mere hype-following speculation.
+
+Overseas media marveled at the speed of technological implementation while closely monitoring orbital data. The 300-kilometer core orbital slot was occupied by the large-scale platform, directly cutting off the rival constellation’s route to expand into that airspace.
+
+Probes began as early as the seventh day after the platform stabilized. Multiple low-orbit satellites adjusted their trajectories, slowly approaching the airspace around the Tianshu platform. Frequency band detectors continuously scanned in an attempt to capture signal characteristics inside the cabins, while also passing over the Tianmu thin-film canopy. They repeatedly switched communication frequency bands to test the shielding limits.
+
+On the screen at the General Staff Command Center, the spectrum curve kept fluctuating. Lin Ye looked at the data and issued the first-phase order: activate directed wireless energy transmission, prioritizing the replenishment of three main Tianmu satellites nearby.
+
+Microwave energy beams pierced through the atmosphere and orbital gaps, precisely docking with the energy storage modules of the Tianmu thin film. The barrier, which had previously relied solely on the film’s passive attenuation, now had its coating’s electromagnetic activity stimulated by continuous external energy supply. The signal attenuation rate for the mainstream 12–18 GHz frequency band increased from about 35% to 52%.
+
+The probing enemy satellites immediately sent back warnings: signal strength dropped off a cliff, drone remote control links and navigation positioning experienced large-scale drift again. After multiple orbit changes and frequency hopping attempts, they still could not penetrate the enhanced barrier. The difference between passive and active was stark.
+
+The duty staff officer recorded the data: before, Tianmu relied on material toughness; now, with Tianshu’s function, it was as if the barrier had been electrified.
+
+At the same time, the Tianshu computing cluster ran at full speed, with thousands of domestic Ascend GPUs performing parallel operations. Combined with nearly a decade of stratospheric wind field data and orbital drift parameters, it automatically generated the optimal replenishment route and launch sequence for Tiannu units. The data was synchronized in real time to the electromagnetic railgun positions in the northwest, and the originally standby launch system entered combat readiness. According to calculations, once the command was given, the railguns could complete the first round of full-domain network deployment within two hours.
+
+The Tiannu jamming units, relying on the remote wireless energy replenishment link reserved by Tianshu, extended their floating duration from the original 72 hours to over 110 hours, with jamming intensity increased accordingly.
+
+The three major projects finally achieved their first full-domain linkage: Tianshu as the core, controlling energy, computing power, and overall dispatch, holding the critical orbit. Tianmu as the shield, fixed points, strengthening electromagnetic shielding, building a static defense zone. Tiannu as the wind, standing by on the ground, launching upon command, mobile to fill defense gaps.
+
+In the command room across the ocean, watching the continuously deteriorating signal data and the squeezed orbital airspace, they finally realized the shift in the situation. The rival’s distributed constellation, built on capital, won with quantity and first-mover advantage but lost to this deeply interlocking, technologically homologous, offense-and-defense integrated system. They could keep launching new satellites to grab orbits but could not quickly build a large-scale integrated space energy and computing platform of the same magnitude. They could continuously iterate communication frequency bands, but could not break through the combined defense of an energy hub, multi-layer shielding, and mobile jamming.
+
+The battle of public opinion continued. Both sides still kept silent about military use. One side promoted the universal value of space energy, while the other emphasized the technological significance of space computing. Everyone adhered to the same rule: the convention prohibits space weaponization. So they would only ever build infrastructure, only civilian technology, hiding the game within sunlight, thin films, electric currents, and data streams.
+
+Zhao Gang walked into the meeting room with the latest operations report. The report clearly showed Tianshu’s daily total power transmission to the ground, civilian computing revenue, and on-orbit replenishment losses. From a financial perspective, this was another steadily profitable livelihood project. Local governments and energy companies were satisfied; investment returns met expectations. Zhao Gang said.
+
+Lin Ye nodded, his gaze returning to the overall orbital map. "The livelihood accounts are clear, and we also keep the national defense accounts in our hearts."
+
+At 300 kilometers altitude, the Tianshu platform’s solar panels slowly rotated toward the sunlight, and the heat radiators quietly emitted heat. Optical cables carried vast amounts of data silently flowing. It was like a hub suspended in the sky, connecting on one side the myriad lights of homes on the ground, and on the other side, a whole hidden yet active space defense network hundreds of kilometers below.
+
+The new space race had no smoke, but it was far more tense than traditional battlefields. Orbital resources shifted back and forth; energy and computing power became the new decisive factors. The umbrella of Tianpeng, the shield of Tianmu, the spear of Tiannu—all now converged on this central pivot, Tianshu. The chessboard was set, and the standoff had just begun.

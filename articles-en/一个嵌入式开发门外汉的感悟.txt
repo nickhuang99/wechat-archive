@@ -1,0 +1,80 @@
+From the pitfalls of CH9329 to the light of Arduino: An embedded novice's epiphany on USB input devices.  
+The past two days of tinkering have felt like an immersive introductory lesson in embedded systems.  
+From eagerly anticipating the CH9329+CH470 module to eventually switching to the Arduino Pro Micro, every pitfall I stumbled into, every detour I had to take, and finally the sudden clarity of understanding—  
+all of it suddenly made me grasp the underlying logic of USB input devices and the deeper significance of democratizing embedded systems.  
+This experience is not about advanced coding techniques or complex protocol details; it's about understanding the dialogue between devices and systems, the essence of technical barriers, and above all, a cognitive transformation from assumption to true comprehension.  
+
+When I first heard of the CH9329, like many beginners, I saw it as a universal shortcut.  
+The product descriptions on Taobao made it seem like the perfect solution for UART-to-USB keyboard and mouse conversion.  
+No need for complex low-level development; just modify the configuration using the official tool, and you could convert serial commands into USB keyboard/mouse signals.  
+I even naively thought this was the lightweight shortcut for embedded development, expecting to get it done in 20 minutes.  
+This assumption was quickly slapped down by reality, revealing two flawed misconceptions.  
+
+First, a misunderstanding of absolute versus relative mouse modes.  
+I always thought these two modes were like a switch, dynamically toggleable by modifying some mode field in the serial packet—as simple as adjusting a lamp's brightness or switching a fan's speed.  
+The second misconception was thinking that this depended on support from different desktop operating systems, believing that only the desktop could inform the mouse of its absolute coordinates.  
+
+First of all, a device's own capabilities are like a conversation between two people: the first sentence must clearly state whether we are speaking Chinese or French.  
+The handshake between an operating system and a USB device is essentially a language definition.  
+At the instant the device is plugged in, during the enumeration phase, the USB device must declare its identity to the operating system in a single, one-time statement.  
+"I am a relative mouse; I send incremental coordinates, dx, dy."  
+"I am an absolute mouse; I send normalized coordinates, 0~32767, 0~32767."  
+This declaration is written into the HID Report Descriptor. Once enumeration is complete, it can never be modified.  
+Just as once we agree on a language for conversation, we cannot suddenly switch to another language halfway—otherwise the other party would be completely confused.  
+
+Second, absolute coordinates are an internal data structure maintained by the input device itself.  
+It is the input device's choice; the desktop system's own internal coordinates cannot—and need not—be told to the input device.  
+This represents a role reversal in my understanding of input devices.  
+Prior to this, I had a persistent misconception: the desktop system is the master, and the input device is the servant.  
+I thought the mouse's position was determined by the desktop, so absolute coordinates came from the desktop to the input device.  
+In reality, the input device is the speaker; the operating system is the listener.  
+It's like the keyboard logic: the keyboard sends the scan code of the physical key, not the direct character.  
+If you don't tell the operating system "I am a US keyboard," it cannot translate scan code 0x01 into 'A'; instead, it would translate it into the French keyboard's 'Q'. That's like a dialogue of the deaf.  
+Similarly, an absolute mouse internally maintains a coordinate space from 0 to 32767.  
+It tells the desktop, "I am now at (100, 200)," and the desktop must move the pointer to that coordinate.  
+A relative mouse tells the desktop, "I moved left by 10 units," and the desktop must add that increment to the pointer position.  
+The operating system has no right to correct the input device's instructions; its only duty is to decode and execute.  
+This cognitive reversal is the most profound epiphany I've had in the past two days.  
+
+So the mouse and keyboard we use daily are never passive tools that receive commands.  
+Instead, they are independent devices that actively output signals; their logical core is self-definition, not obedience to arrangement.  
+The black-box nature of the CH9329 precisely prevented me from intuitively experiencing this core logic. I couldn't see its internal coordinate calculations or its HID descriptor definitions.  
+I could only rely on third-party tools—this superficial experience kept my understanding of input devices at the surface level.  
+
+It was at this moment that I began to re-evaluate the Arduino, something I had previously dismissed as a children's toy.  
+My prejudice against Arduino stemmed from a stereotype of embedded development:  
+Embedded development is a field with extremely high professional thresholds, requiring mastery of C, C++ compiler toolchains, Bootloader configuration, USB protocol stacks, debuggers, programming tools, and low-level driver development—mountains that ordinary programmers can hardly scale.  
+Arduino, as a development board, encapsulates these complex underlying logics into Lego-like building blocks, allowing even teenagers to create simple electronic projects.  
+It packages everything that would normally take a professional engineer months to conquer—Bootloader configuration, USB protocol stack implementation, HID descriptor writing, serial communication debugging—into simple API interfaces.  
+
+What struck me even more was Arduino's value for prototype validation. As I lamented earlier, the core pain point of embedded development has never been code implementation, but environment configuration and low-level debugging.  
+For an ordinary embedded project, 80% of the early time is spent setting up the compilation environment, debugging drivers, and solving compatibility issues.  
+Only 20% is actually spent on implementing functionality.  
+Arduino completely flips this ratio. Its development environment can be set up in one click, the programming method is simple and convenient (direct USB connection), and its ecosystem is rich and complete—almost all underlying issues are solved by the official team.  
+This makes Arduino the perfect concept verification platform.  
+Whether it's verifying the logic of serial-to-USB conversion, testing the coordinate mapping of an absolute mouse, or listening for Dev Input events under Linux, Arduino can turn an idea into a real product in just a few minutes.  
+It's like scaffolding for embedded development, allowing us to focus on implementing core functionality.  
+
+Its greatness lies in breaking the elitist monopoly of embedded development.  
+Before Arduino, embedded development was the exclusive domain of a few professional engineers.  
+Ordinary programmers and even hobbyists could hardly touch low-level USB HID driver development. Arduino, with its Lego-like development model, allows everyone to participate in embedded projects, making hardware "come alive" as simple as writing code.  
+
+These two days of experience have also given me a new understanding of technical universality.  
+The USB HID protocol, as a universal input device protocol, may seem complex, but it is essentially a set of universal language rules.  
+Whether it's a dedicated chip like the CH9329, a development board like Arduino, or any other embedded device in the future, they all must follow these rules.  
+The essence of technical universality is the uniformity of rules.  
+No matter how complex a device is, it must complete a language definition during the enumeration phase.  
+This is an iron law of the USB protocol and the foundation of the dialogue between input devices and operating systems.  
+
+The pitfalls of the CH9329 showed me the limitations of black-box hardware. We cannot see through its internal logic; we can only rely on official tools. Once a problem arises, we are often helpless.  
+Arduino's advantage, on the other hand, lies in its open-source transparency. Through the code, we can see its HID descriptors, its serial communication logic—every detail is clear and controllable.  
+This controllability is even more important than convenience for technical exploration.  
+
+Now looking back, these two days of tinkering have been an extremely valuable cognitive upgrade.  
+I emerged from the black-box fog of the CH9329 and finally understood the core logic of USB input devices.  
+The input device defines the language; the operating system decodes it.  
+The HID protocol is the universal language rule, and the one-time declaration during enumeration is an inviolable iron law.  
+Technical learning is never achieved overnight; it requires hands-on practice.  
+Many times, our misunderstanding of a technology stems from only hearing its name without seeing its reality.  
+Knowledge from books is shallow; only after stepping into pitfalls does understanding become deep.  
+After all, the charm of technology is never about being unfathomable, but about being within reach.

@@ -1,0 +1,66 @@
+The teacher led the students into the exhibition area of the Human Biological Evolution Museum. Soft lighting illuminated the various exhibits on display, as if narrating the long journey of life's evolution.  
+The teacher stopped and continued explaining.  
+From a macro perspective of biological evolution, language is an extremely advanced form of information condensation, while the five sensory organs—hearing, sight, smell, etc.—are actually more primitive signal recognition systems.  
+So the question arises: why did humans choose to start with language, this advanced recognition method, when developing artificial intelligence large language models? This is actually due to a kind of path dependence.  
+At that time, the electronic devices humans used, computers, had text as the most convenient form of input and output.  
+After all, human daily communication is mainly based on written language. This habit and convenience led humans to first perform pattern recognition on highly condensed and refined language models when developing artificial intelligence.  
+But in reality, more common pattern recognition methods are based on visual and auditory signals.  
+The underlying principles are the same as those of language models, but they were more difficult to implement for researchers at the time.  
+This is entirely a case of path dependence.  
+Computer devices primarily communicated through program or text interfaces, which were more intuitive and direct for human operators and observers.  
+So they created language models first, after all, language has the ability to describe all other sensory information, whether auditory or visual.  
+Later, they used a mechanism called Transformer to bind language descriptions with raw visual and auditory data.  
+This formed a mapping function, attempting to understand the pattern recognition of visual and auditory systems through this indirect method.  
+But from the perspective of the essence of information, directly using more primitive visual information, such as images and videos, as well as auditory information like audio and speech, for pattern recognition is actually more straightforward.  
+Because in the process of high-level condensation, language inevitably carries subjective bias, and many details cannot be accurately described by language.  
+This led humanity onto a winding path in the early stages of artificial intelligence development.  
+The true breakthrough in solving this core technical problem came only after the outbreak of nuclear war.  
+We will explain this in detail when we visit the Museum of Human History in the next section.  
+After speaking, the teacher gently waved, signaling the students to follow, and led them toward the next exhibition area, ready to embark on a new journey of knowledge exploration.  
+
+The teacher led the students into this new exhibition area, where the air seemed still thick with the desolate atmosphere left by war.  
+As soon as they entered, they were confronted by all kinds of terrifying war machines.  
+In the sky, dense swarms of drones gleamed with cold metallic luster, circling like ghosts, ready to carry out deadly missions at any moment.  
+On the ground, robot dogs moved with agile yet eerie strides, and unmanned tanks stood silently, exuding an aura of deterrence.  
+In the simulated ocean area, bionic small unmanned boats and unmanned fish darted nimbly, like hunters lurking in the deep sea.  
+"Class," the teacher's voice broke the silence, laced with a hint of solemnity.  
+"This war, which reshaped human destiny, did not initially appear in the tragic form of nuclear war. Instead, it was known as the first unmanned war.  
+Its prototype originated from the Russia-Ukraine conflict that lasted more than three years.  
+On the battlefield of that conflict, unmanned equipment such as drones and robot dogs emerged, marking the beginning of a change in the form of warfare, like a pebble thrown into a calm lake, stirring up ripples.  
+At that time, the two major military powers—China and the United States—keenly sensed the immense potential of unmanned combat equipment and thus launched a fierce research and development competition.  
+The core of unmanned combat equipment was the research results of artificial intelligence at the time.  
+Now, let us return to the earlier question: how did the core pattern recognition of human artificial intelligence achieve its major breakthrough in this war?  
+Initially, unmanned equipment relied heavily on large language models, adopting an indirect pattern recognition method.  
+Their recognition of images often required the mediation of text recognition patterns, as if taking a long detour, mimicking the cognitive method of the human brain to understand images.  
+This is like a person who could directly see something in front of them but insists on recognizing it through someone else's description—naturally, the efficiency is very low.  
+In the early stages of the war, these unmanned devices appeared extremely clumsy.  
+They frequently made mistakes on the battlefield.  
+However, as the war continued and its intensity escalated, both China and the United States faced enormous pressure, making it urgent to reduce costs and improve efficiency.  
+It was at this moment that many innovative researchers discovered that allowing unmanned equipment to directly use fixed images for recognition could greatly improve efficiency.  
+This discovery bypassed the cumbersome path of large language models, creating a new starting point for the development of artificial intelligence.  
+This innovative technology quickly spread across the battlefield, like a spark igniting a prairie fire in the global artificial intelligence revolution.  
+The intensity of the war constantly drove the rapid evolution of AI models, and pattern recognition technology achieved leap after leap.  
+Throughout this process, the balance of power between China and the United States quietly shifted.  
+China, relying on an efficient R&D system and strong industrial capacity, gradually gained the upper hand in the field of AI recognition.  
+Meanwhile, the United States, constrained by various limitations, gradually fell behind in this competition.  
+The U.S. military establishment could not accept such a defeat. In desperation and madness, they made a horrifying decision: launching a suicidal nuclear war.  
+This crazy act instantly dragged Earth's civilization into an abyss of no return. The once prosperous world was reduced to ruins, and humanity fell into decline.  
+
+An elementary school student sent a signal wave of inquiry.  
+"Teacher, I read a document that said the first unmanned war promoted the development of human artificial intelligence, but the second unmanned war led to its decline. Why is that?"  
+The teacher showed an approving expression, nodded, and said, "It's very good to have such an attitude of studying historical details.  
+This war that changed the course of humanity was not a traditional world war that broke out fully in a short time, but a prolonged conflict that dragged on intermittently for decades.  
+It went through multiple phases of low-intensity and high-intensity armed confrontations. China and the United States clashed repeatedly in various geographic scenarios. Since both sides were evenly matched and aware of the severe consequences of an all-out decisive battle, neither dared to easily launch a war of extermination.  
+Thus, this battlefield became a massive training ground for artificial intelligence.  
+In the early stage of confrontation based on large language models, the United States, leveraging its technological advantages, achieved some local victories in military operations.  
+These victories greatly boosted the confidence of the U.S. Department of Defense in artificial intelligence, leading them to invest heavily—even pouring a large portion of defense computing resources and national budgets into research on large language models.  
+Major American technology companies also threw themselves fully into this fierce competition.  
+Meanwhile, China, lagging behind in technology and unable to compete head-on with the U.S. in amassing computational power, had to find another way.  
+Chinese researchers took a different path, applying the functional modules of various AI models to industrial practice.  
+In fact, the human body has many low-level intelligent senses, such as eyes that can recognize objects, discern camouflage and deformation, and ears that can perceive sounds. The recognition ability of these senses is itself a manifestation of intelligence. Through this approach, China gradually forged its own path in the field of artificial intelligence.  
+In the first unmanned war, military achievements pushed forward the progress of large language models, allowing them to be further refined and improved at the technical level.  
+However, by the second unmanned war, the situation had changed dramatically. The Chinese military's unmanned equipment directly adopted visual and auditory pattern recognition, cleverly bypassing large language models.  
+These unmanned devices were simple and lightweight, capable of being flexibly mounted on robot dogs, unmanned birds, unmanned fish, and other equipment, autonomously executing decisions and demonstrating extremely high combat efficiency.  
+This stood in stark contrast to American equipment, which relied on large language models and consisted of bulky, heavy terminal devices that required network connectivity to function. The U.S. military became utterly disillusioned with these large, impractical language models. The stock prices of related tech companies plummeted, and the U.S. stock market crashed.  
+They began to despairingly believe that even if they achieved artificial intelligence through stacking computing power, it could not meet practical application needs.  
+This directly led to stagnation and decline in the development of artificial intelligence in the United States."

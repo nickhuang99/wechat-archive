@@ -1,0 +1,101 @@
+Meticulous layer-by-layer analysis is Deepseek's unique stunt.
+Why is Deepseek so determined to push the cache hit price down to such a low level? What is the reason behind this? After thinking through this question, we speculate that Deepseek must have a proprietary cache compression technology.
+Just like Sherlock Holmes' clue-sifting reasoning, after eliminating all possibilities, the only remaining option becomes the only reasonable answer.
+We will start from various billing models of large models.
+And derive this conclusion step by step.
+1. For all mainstream large model billing on the market, the interests of vendors and users are essentially opposite.
+All current mainstream billing systems in the industry,
+no matter how fancy they are packaged, all belong to the prepaid capped revenue model, which includes four typical commercial packaging types.
+1. Credit point system, adopted by Alibaba and ByteDance platforms.
+It targets comprehensive enterprise scenarios including complex office work, multimodality, text-image mixing, programming, and general inference.
+Platform logic: users do not need to purchase APIs for various models separately.
+There is no need to distinguish unit prices for text-to-image, text-to-video, inference, and programming. The platform uniformly packages and sells a general credit pool that is applicable to all models.
+Commercial essence: the conversion ratio between credits and actual tokens, actual hardware computing power is completely unilaterally defined by the platform, it is non-transparent and can be adjusted dynamically.
+What users buy is a packaged usage right, not actual computing power.
+Vendors earn huge profits from information asymmetry, and users can never verify the actual hardware resources they consume.
+2. Billing by number of request.
+It is the mainstream C-end model of OpenAI and Anthropic, targeting ordinary individual users for scenarios such as search replacement and daily office Q&A.
+For single-task interaction, users have very intuitive perception.
+How many questions I asked today and how many tasks I processed is exactly how many Requests. Ordinary people do not care about nor understand Token consumption.
+Commercial essence.
+One request can internally be an extremely short conversation, or an extremely long Agent reasoning with tens of thousands or hundreds of thousands of tokens.
+Vendors profit based on the statistical average probability of user behavior.
+The vast majority of ordinary users have extremely light requests, so vendors sell a uniform single-request price with an extremely low average cost.
+The key problem: the actual computing power consumption is completely a black box for users.
+3. Monthly package, traffic package, limited time quota subscription system, the general gym model.
+Users prepay a fixed monthly fee to get quotas, window duration, and access rights.
+The core self-protection logic of vendors: computing power is non-storable fixed assets, hardware depreciation, electricity, and computer room costs are consumed around the clock.
+Vendors arbitrage by relying on users' off-peak use, idleness, and under-utilization of quotas.
+If users use it at high frequency, continuously and intensively, vendors will definitely lose money.
+Therefore, all subscription-based vendors inherently use implicit means: throttling during peak hours, window quotas, implicit speed reduction.
+Capping TPS concurrency.
+4. The unified underlying contradiction of all prepaid models.
+For all non-pay-as-you-go models, interests are always completely opposite.
+User mindset: I have already paid a fixed amount, I want to use as much as possible, run faster, get higher throughput, and squeeze all resources out within my budget.
+Vendor mindset: my revenue is already capped, I hope users use less, use slower, leave resources idle, don't use up the quota, and end sessions as soon as possible.
+This is an irreconcilable underlying game.
+Therefore, all subscription, Request, Credit models will inevitably distort prices, cover up real hardware costs, create marketing slogans, and hide throttling and speed reduction mechanisms.
+All fancy business models are essentially packaging to hide real computing power costs, including Anthropic's latest marketing logic: no longer emphasizing token unit price, instead promoting that the total number of tokens to complete a task is reduced. This is a typical commercial rhetoric that replaces concepts and avoids the core issue.
+Fewer tokens do not equal higher efficiency, nor do they equal shorter time consumption.
+Nor does it equal improved user productivity.
+The model relies on heavy internal long thinking, low throughput, low tps to lengthen the single-task time, in exchange for fewer iteration rounds and fewer total tokens. The end result is that users wait longer for a single task, can run fewer tasks per unit time, and vendors can continue to oversubscribe subscription quotas.
+2. Pure pay-as-you-go Token billing, the only honest model in the industry where the interests of vendors and users are completely aligned.
+The native Token pay-as-you-go billing represented by Deepseek.
+It is the only completely different logic in the entire industry.
+1. The only win-win structure: For users.
+They hope that the higher the TPS the better, the larger the throughput the better, the more computing power they can get per unit time the better, to maximize productivity.
+For vendors, the higher the user's TPS, the faster the Token consumption.
+The higher the cluster utilization, the more fully diluted the hardware depreciation, the higher the revenue. The more heavily users use it, the more vendors earn.
+This is the only model in the industry with completely aligned interests.
+2. The inevitable result brought by interest alignment: pricing must be absolutely honest.
+In the prepaid model, vendors profit by hiding costs, distorting prices, and limiting throughput.
+But in the pay-as-you-go model, vendors have no incentive to fake, no incentive to distort resource pricing.
+If sub-item pricing is not true and does not fit the actual hardware cost.
+User behavior will be guided by wrong prices, leading to decreased GPU cluster utilization, resource waste, and damaged vendor profits.
+Therefore, the pay-as-you-go model spontaneously forms a principle.
+Input, output, cache writing, cache reading, all prices must be strictly anchored to the actual hardware cost, no commercial premium allowed, no marketing distortion allowed.
+No manual price adjustment allowed.
+Only a business model with aligned interests dares, needs, and must publish real hardware resource prices to the public.
+3.
+Based on horizontal real data, Deepseek's extreme cache price gap proves that it is by no means a pricing marketing stunt, but a hard-core technical capability.
+For cache hit of mainstream models of the same level in the industry.
+There is a huge gap between the price ratio of cache miss and cache write, which is an objective verified data.
+one Deepseek V4 Flash cache hit reuse, 0.02 yuan per million tokens.
+Cache miss, new write 1.00 yuan per million tokens, price ratio 1:52, Zhipu GLM 5.3 Flash,
+price ratio is only 1:3.53, OpenAI models of the same level, price ratio is only 1:14.
+Claude Sonnet Anthropic,
+price ratio is only 1:12.5. All competitors only have a price gap of up to 10 times, or several times, only Deepseek has achieved a terrifying 50-fold price gap.
+4. Closed-loop logic and inverse proof: A huge price gap cannot be marketing price adjustment, it can only be exclusive KV cache compression technology.
+Many people mistakenly think that a large price gap means preferential pricing and commercial subsidies from the platform.
+But combined with the complete logic above, this conclusion is completely wrong.
+Under the pay-as-you-go system with aligned interests: 1. The platform will not maliciously cut prices to subsidize at a loss.
+It violates the logic of profit.
+2. The platform will not manually distort resource prices, which will damage cluster utilization and backfire on its own revenue.
+We can further use proof by contradiction to illustrate the actual backfire caused by distorted pricing.
+Agent multi-round iteration is approximately an append-only context mode, each round of output will be appended to the input of the next round.
+The total size of KV cache approximately grows at O(N²).
+For high-round Agent sessions, KV cache will expand to a very large size.
+If a vendor artificially pushes the cache hit price far below the real hardware cost.
+It will induce users of heavy Agent services to reuse cache a lot.
+But once the giant KV cache is evicted from hbm due to idleness, the subsequent massive disk io overhead of swap in out will directly lower the overall utilization of GPU.
+Even if it looks like revenue increases in terms of billing, the actual output efficiency of cluster hardware will be severely eroded, and vendors will suffer real losses.
+Conversely, if you artificially raise the cache hit price.
+It will drive away the core heavy Agent customers.
+Whether it is artificially low or artificially high, as long as the pricing deviates from the real hardware cost, user behavior patterns will be guided by wrong price signals.
+It will eventually punish the vendors themselves.
+Under the pay-as-you-go system, the market completes self-correction in this way, and vendors have no room to do pricing that deviates from real costs.
+Therefore, the only reasonable and self-consistent explanation is that the real hardware occupancy cost of Deepseek's KV cache itself is several times or tens of times lower than all competitors.
+Why can the cost be so much lower? It's not scheduling, not paging, not swap strategy, those are common technologies in the industry.
+All large factories have the same technical baseline for attention memory swap, session eviction, and cluster isolation.
+The only variable is that Deepseek has deployed the most mature, lowest loss, and engineering-verified large-scale kv cache compression technology in the industry.
+Compression directly reduces the video memory occupancy per token kv, so the same size hbm can accommodate more sessions and more context.
+The opportunity cost of hardware for more concurrent kv is greatly reduced, which is finally directly reflected in the extremely low price of cache reading.
+5. Summary 1. All subscription, request, credit models in the industry have completely opposite interests.
+Prices are inevitably false, there is inevitably throttling, and there is inevitably packaging marketing.
+2. Only pure token pay-as-you-go billing realizes completely aligned interests between vendors and users.
+Prices must be absolutely honest and anchored to real hardware costs.
+3. Deepseek's 1:50 extreme cache price gap is not a commercial strategy, not a subsidy, not a pricing routine.
+4. Under the principle of aligned interests and no price distortion.
+A huge price gap can only equal a real hardware cost difference.
+5. Final conclusion: Deepseek has the most mature and most thoroughly implemented KV cache compression engineering capability in the current industry.
+This is a core barrier that other vendors either have no technological breakthrough, or their business model does not support deployment.

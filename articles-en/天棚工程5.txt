@@ -1,0 +1,47 @@
+Chapter 5: The Shadow That Fell on the Electric Meter.
+
+The first launch was scheduled for the scorching heat of July. Zhao Gang stood in the observation station on the Gobi Desert, his palms covered in sweat.
+
+On the screen, the vessel wrapped in aluminum film sat at the starting point of the electromagnetic track, like a bullet wrapped in silver foil.
+
+3, 2, 1, Launch! The hum of the electromagnetic pulse rolled across the Gobi like muffled thunder. The vessel shot forward, trailing pale blue arcs, and disappeared into the clouds after 10 seconds.
+
+The speed curve on the monitor surged upward, finally settling at 2.1 kilometers per second. The first stage separation was successful.
+
+As applause erupted in the control room, Zhao Gang stared blankly at the data. It was 0.1 kilometers per second faster than expected.
+
+Three days later, news came from a weather station in Lujiazui, Shanghai. When the satellite made its first pass, during the 29 minutes its shadow swept across, the temperature at the monitoring point dropped from 36.2 degrees Celsius to 34.5 degrees Celsius—exactly 1.7 degrees. It really did drop.
+
+Director Wang burst into Zhao Gang’s office, report in hand, his voice changed pitch.
+
+On the report, electricity consumption in office buildings within the shadow zone had dropped 8% compared to the same time the previous day. Air conditioning load followed the temperature down.
+
+The subsequent two launches went smoothly. When the third set of film deployed in space, the shading net formed by three satellites swept across the Yangtze River Delta four times a day. Meteorological departments drew pale blue shadow belts on the map.
+
+It was like tying four cool ribbons around the city.
+
+The day Zhao Gang went with Director Wang to report, the meeting room was equipped with real-time monitoring screens. At 10:03, the shadow covered West Lake in Hangzhou. Tourists on the shore looked up at the sky, no one noticed that a small patch of the sun was blocked, but the temperature gauge at the scenic spot did jump by a notch.
+
+"The common people can't see this canopy, but their electricity bills will tell them," Director Feng pointed at the electricity usage curve on the screen.
+
+Since summer began, the peak load on the Yangtze River Delta power grid had, for the first time, not exceeded that of the previous year.
+
+A leader asked, "Was this expense worth it?" Zhao Gang suddenly recalled the track on the Gobi, the 0.5-micron aluminum film, and the drafts thrown into the wastebasket.
+
+He pulled out his phone and flipped to a photo.
+
+It was a picture of Earth taken by the satellite. Over the blue sea, at the location of the Yangtze River Delta, a few faint clouds drifted.
+
+"Look," he handed the phone over. "This canopy is very light—so light that a gust of solar wind can make it sway. But the light it blocks is just enough to let office air conditioners run half an hour less, and let workers at construction sites take an extra sip of water."
+
+As the meeting adjourned, Zhao Gang was stopped in the hallway by General Manager Chen, who handed him a USB drive.
+
+"Data on micrometeorite impacts is out. In six months, only 3% has been penetrated—better than expected." He winked. "For the next launch, want to try 0.3-micron film? Even lighter."
+
+Zhao Gang smiled and nodded. Sunlight streamed through the window, casting checkered shadows on the floor. He suddenly understood: the so-called sky canopy was never really about building a physical structure in the sky. It was about using the lightest touch to open a small gap for the everyday life being scorched by heat.
+
+In the office wastebasket, the latest report read: "Next steps: expand shading area to 10,000 square kilometers, target a temperature reduction of 2 degrees Celsius." This time, no one threw it away.
+
+Appendix: Final Technical Summary
+Attachment 1: Actual Achieved Metrics - Shading area: 6,500 square kilometers; total weight: 9.4 tons; actual temperature reduction: 1.7 degrees Celsius; total investment: 398 million yuan.
+2. Derivative outcomes: Validated the space suitability of 0.5-micron aluminum film, providing data for future spacecraft weight reduction. Achieved practical transformation of the electromagnetic launch track, with per-launch cost reduced to 30% of the conventional solution.

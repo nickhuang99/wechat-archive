@@ -1,0 +1,41 @@
+The Chessboard Myth: Busting the Square Trap of Subscription Models
+Everyone has heard the story of the wheat and chessboard: 1 grain for the first square, 2 grains for the second, doubling for each subsequent square.
+This is exponential explosion, a threat that strikes fear into a king at first glance.
+But today, the AI world is facing a more hidden trap, the Appendonly square trap.
+Let's change the rules.
+Put 1 grain in the first square, 2 grains in the second, 3 grains in the third, N grains in the Nth square. The total for 64 squares adds up to only 2080 grains, which seems mild.
+But here, each square corresponds to the total length of historical context that must be carried in every round of AI requests.
+The sum of an arithmetic sequence: S equals N times (N plus 1) divided by 2, approximately equals N squared divided by 2. This is quadratic growth.
+Exponential growth is a raging fire that you can spot at a glance.
+Quadratic growth is a slow-burning fire—you don't notice it until it burns hot enough to hurt.
+Apply this logic to the subscription model of ChatGPT Plus, and the hidden truth of big tech companies is laid bare.
+For a $20 monthly subscription, it is commonly assumed that there are around 200 valid requests per month.
+Now there are two usage methods, with exactly the same number of requests, 200 times in both cases.
+Usage 1: A human user splits queries into 200 independent short conversations, asks one question,
+closes it, and opens a new conversation later to ask another question.
+Total input is approximately 200 multiplied by a fixed length, which is linear, O(N).
+This is the expected liability OpenAI calculated when designing the monthly subscription.
+Costs are diluted by large numbers and remain controllable—the gym membership model holds.
+Usage 2: A long-conversation Agent stuffs all interactions into the same conversation, appending all the way to the end.
+Round 1 carries 1 portion of context.
+Round 2 carries 2 portions, the 200th round carries 199 portions, total input equals 1 plus 2 up to 200, which is 20100 portions.
+Calculate the multiple.
+20100 ÷ 200 equals 100.5 times.
+The exact same 200 requests, just split across multiple conversations or strung into a single long chain, there is a 100-fold difference in total input volume.
+This is why OpenAI's subscription model will be completely crushed in the Agent era.
+This is not a policy problem, but a simple arithmetic problem.
+The business model of subscription is built on the average cost of O(N).
+While the load function of Agent is O(N²), the 100-fold cost exposure brought by a small number of heavy Agent users will instantly wipe out the gross profit of the entire subscription pool.
+What's worse, unlike Deepseek, OpenAI's web version does not offer the cross-session persistent kv cache discount, and every long request is basically charged at full price for full prefill.
+It's not that users want to exploit loopholes, it's that this load function itself is mathematically incompatible with the cost assumptions of the subscription model.
+So you will see big tech companies loudly touting million-token ultra-long context windows on one hand,
+while quietly setting daily and weekly message limits on the other. The window is a capacity upper limit, not an economically recommended length. Being able to fit content in does not mean you should keep piling it in.
+Subscription models are suitable for scattered human queries, and are inherently unsuitable for unregulated long-conversation agents. Therefore, pay-as-you-go API has become the only way out.
+Platforms must pass the cost exposure onto developers.
+And in the API era, if developers want to survive, they must control their own cost safety valve, not rely on the platform's mercy, but rely on extremely high cache hit rates.
+For example, Deepseek's pricing for cache hit vs miss is 0.02 VS 1 yuan, a 50-fold difference. Combined with regular context pruning, it can compress 1.5 billion input tokens down to just a few yuan.
+It breaks the O(N²) accumulation with jagged declines, stabilizing single input within a constant range.
+Many pitfalls don't blow up all at once, they pile up round after round.
+By the time the bill comes to light, you're already shocked.
+To conclude in one sentence: Exponential growth is the visible fear for the king, quadratic growth is the invisible crack in the internet subscription business.
+And in the Agent era, this crack is exactly the fatal blow that crushes the subscription business model.

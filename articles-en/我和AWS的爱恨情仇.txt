@@ -1,0 +1,88 @@
+My Love-Hate Relationship with AWS: A 20-Year Experience From an Early Cloud Computing Pioneer to a Quiet Exit.
+I was one of AWS's earliest users, starting around 2008 or 2009.
+Back when cloud computing was just budding, a classmate of mine told me this was the last low-cost entrepreneurship opportunity of the internet age.
+I was ignited by these words and dove right in.
+The project I targeted at that time was cloud-based 3D rendering built on Blender.
+Back in those days, 3D software had an exorbitant entry barrier—licenses for 3DSMAX and Maya often cost tens of thousands.
+Ordinary creators simply couldn't afford it, and to do rendering, you also had to own high-end workstations and professional graphics cards.
+After purchasing the hardware, it sat idle depreciating most of the time, an extreme waste of resources.
+Blender is open source and free, which perfectly broke through the licensing barrier of commercial software.
+The only pain point was that rendering requires massive computing power, and cloud computing filled this gap perfectly, so users don't need to buy expensive hardware.
+You rent computing power by the hour or by the minute, and release it right after rendering is done.
+This idea looked extremely promising back then, and I poured a huge amount of energy into refining it.
+Unfortunately, due to the combination of various practical factors.
+The project eventually fizzled out, I never even got close to getting it off the ground.
+Though my startup failed, I became a long-term AWS user after that, and S3 is the service I use the most.
+All my software, documents, diaries, blogs, and all kinds of materials I collected over the years, everything was stored en masse in S3.
+Back then I naively believed that as long as I kept renewing regularly with my US dollar account, this data would be stored permanently.
+I regarded AWS as an immortal digital monument, thought it was stable, cost-effective, an online repository I could entrust my data to for life.
+Early EC2 indeed confirmed this positive impression.
+One experience that stuck with me clearly: I needed to compile the full set of ISO documents from the C++ Standards Committee, and generate HTML pages with detailed annotations.
+My local machine couldn't complete the compilation no matter what, the root cause was that the compilation task required extremely large memory.
+I spun up a large-memory EC2 instance temporarily, configured the environment as I needed it.
+I could also isolate various complex Python versions separately, without polluting my local machine's environment.
+After compilation finished, I just shut it down and released the resources, pay-as-you-go, discard when done.
+This was the most charming part of cloud computing back then.
+In those years, what I felt about AWS was that it was a tool: plain, powerful, it gave you computing power when you needed it, storage when you needed storage.
+But in the past year or two, this feeling has completely reversed.
+AWS is visibly declining, the most intuitive feeling is out-of-control billing.
+My S3 bill slowly rose to over 100 USD per month.
+I originally thought S3 was supposed to be very cheap.
+For my data volume, it should normally only cost 10-something to 20 USD.
+I suspected the extra cost came from traffic, so I enabled S3 access logs, planning to troubleshoot the bill and find the source of the expense.
+This is the most ironic part.
+I enabled the logging tool to save money, yet the tool itself became the main culprit behind the rising bill.
+Logs keep getting written to a new bucket, generating massive amounts of tiny files, millions even tens of millions of log records and storage API requests.
+Cross-bucket traffic keeps accumulating month after month, an extra 20 USD the first month, 40 the second, 60 the third, growing larger month by month.
+It took me a long time to notice this.
+My credit card bill kept rising silently, the tool meant to cut costs ended up continuously generating costs instead.
+It's not just the bill, the access experience is also getting worse and worse.
+Now there is obvious latency when logging into the console, even with a VPN the pages are still laggy.
+I have already turned off S3 static website hosting directly, and kept the Bucket itself for now.
+But this feature is completely not worth paying for anymore.
+Open the billing page in the AWS console, there are dozens of independent tools, dozens of different teams maintaining the billing system.
+Cost analysis, logs, alerts, permissions—you can find a corresponding component for almost any edge requirement, the functionality is all-encompassing and extremely complete.
+But for an ordinary user like me, the vast majority of the features are completely useless.
+Countless engineers maintain this huge system day after day, and this is the organizational paradox I have been thinking about this whole time.
+AWS has more than 100,000 engineers, a large portion of their work does not create value that customers actually need, but rather maintains the inherent complexity of this system.
+Each two-pizza team is responsible for a small individual module.
+KPIs only measure whether their own module is fully functional, compliant, and observable—no one is responsible for the customer's overall bill.
+All individual functions are correct on their own, but when combined, they generate endless hidden costs for customers.
+Early AWS was a sharp weapon for solving problems.
+Today's AWS is more like a giant system that keeps growing and gaining weight on its own.
+It keeps adding new features, new monitoring, new logging, and the cost of all this complexity is ultimately all passed on to end users.
+Compare it to DigitalOcean and it is immediately clear.
+For the same amount of storage plus traffic, DigitalOcean only costs 6~8 USD per month, including 1000GB of traffic. The price premium of AWS does not come from the hardware itself, but from the maintenance cost of the huge organization behind it.
+My feelings towards AWS are complicated. It once ignited my imagination for cloud computing, and gave me powerful on-demand computing power.
+It has hosted my digital data for many years.
+I witnessed the earliest golden age of cloud computing, and I also watched it bloat and grow bloated step by step, from a sharp tool to an expensive, clumsy giant platform.
+Technology itself has not gotten worse, it is the organization that grew layers of redundancy during its continuous growth.
+As long as the enterprise is still profitable and has no survival crisis, it will never actively reinvent itself.
+Dust will not go away unless you sweep it with a broom.
+I ultimately chose to shut down S3 static hosting, clean up redundant logs, and migrate part of my data out.
+It is not that AWS's technology has failed.
+It is that the hidden costs brought by its organization have already exceeded the threshold I am willing to pay.
+In my eyes, AWS today is just like the giant dinosaurs of the dinosaur age.
+Dinosaurs ruled the Earth for hundreds of millions of years, and they could never actively reinvent themselves either.
+There were also smaller mammals around the same period, flexible and compact, but in the Jurassic environment, they could not shake the dominant position of dinosaurs at all.
+The Jurassic environment was warm and humid, with abundant oxygen, giant ferns covered the whole land, and food was almost inexhaustible.
+A huge body was an advantage: the larger the size, the easier it was to seize the commanding heights of resources.
+Even if mammals could sneak and eat dinosaur eggs, they could not challenge the giant behemoth head-on.
+One light step from a dinosaur could end the life of a small creature.
+This is just like lightweight cloud providers like DigitalOcean.
+Facing AWS's huge scale, massive resource reserves, and established customer base, it is very hard to shake it head-on.
+Dinosaurs went extinct not because mammals fought and defeated them.
+It was because the environment underwent a disruptive upheaval.
+After the asteroid impact, the climate changed drastically, the once lush giant plants died out in large numbers, and the massive food supply that supported giant bodies was completely cut off.
+The huge body that was once an advantage instantly became a fatal burden.
+Mammals survived thanks to their traits of being warm-blooded, lower energy consumption, and stronger tolerance, and they have a higher input-output ratio.
+They do not need massive amounts of food to survive.
+Applied to the cloud and software industry, the logic is the same.
+Relying solely on small vendors and AI-native companies attacking head-on, it is very hard to bring down AWS.
+To shake it, you need an ecological upheaval just like an asteroid impact, and the probability is not high.
+I suspect that AI might be this potential massive environmental change.
+It is not that AI companies will directly go to battle and defeat traditional cloud providers, but that AI will reshape the entire production, delivery, and pricing model of software, and change the living environment of the entire industry.
+Old business models and bloated organizational structures cannot sustain themselves in the new environment.
+A group of new software companies, like mammals, smaller in scale, simpler in architecture, higher input-output ratio, and natively AI-driven, will gain a survival advantage.
+The old overlord will not necessarily be directly defeated by competitors, but the environment will no longer fit its huge body.
+This is just a conjecture, we can only observe quietly to see whether this great upheaval of commercial software will come.

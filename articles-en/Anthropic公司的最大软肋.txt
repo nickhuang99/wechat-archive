@@ -1,0 +1,84 @@
+The Biggest Paradox in the AI Industry: Anthropic's Technical Fate and the Cutting Edge of Capital Market Narrative Fraud.
+Currently, there is a core contradiction of great speculative value in the global AI industry that has been collectively obfuscated by Wall Street and industry public opinion.
+All top-tier AI vendors around the world have unswervingly embraced the MoE sparse architecture, and only Anthropic adheres to the dense Dense large flagship route.
+This is not a dispute over technical aesthetic differences or route beliefs.
+It is a fate binding locked in by the underlying hardware.
+The sharper contradiction is that on one hand, relying on the hardware limitations of the dense architecture, Anthropic is forced to stick to the high-end niche market, and can only serve 20% of high-paying enterprise customers; on the other hand, in its IPO roadshow, it preaches to Wall Street a 30-trillion-dollar overall market ceiling, claims it has unlimited growth space and can monopolize the global AI inference market.
+This self-contradictory narrative is the largest cognitive arbitrage in the current AI primary market.
+This article completely deconstructs this ultimate paradox between technical reality vs capital narrative from five dimensions: underlying hardware, symbiotic binding, cost structure, business model, and capital market logic.
+1. Unified Industry Consensus: For ultra-large flagship models, the dense route has been physically eliminated by all leading vendors.
+There is only one core reason why OpenAI, Google, Meta, Mistral and all Chinese full-stack tech giants have collectively switched to MOE: the hard constraints of physical hardware computing power and concurrency, with no room for compromise.
+We clarify the core hardware logic of large model inference through first-principles and dispel the common cognitive misunderstanding across the internet.
+1. MoE does not save video memory, it only saves computing volume.
+For trillion-level ultra-large models, all weights, whether dense or MoE, must be fully and permanently resident in HBM video memory.
+The upper limit of the video memory pool of a single cabinet is currently around 20TB, which is exactly the same for both under FP8 precision.
+MOE does not reduce the basic input cost of hardware video memory.
+2. MoE solves the life-or-death problem of large-scale concurrency.
+For a dense model, every time a token is generated, all trillion parameters must be run through, leading to explosive computing volume, extremely low concurrency, and no ability to scale out.
+MoE activates only about 5% of parameters per token, the computing volume per token is reduced by 20~50 times, superimposed with the cluster's out scaling capability.
+In real production environments, the per-hardware throughput is 6~25 times that of dense models.
+A simple summary: dense models can fit into video memory, but cannot run large-scale commercial inference.
+MoE is currently the only industrial solution that enables trillion-level flagship models to achieve large-scale commercialization and economies of scale, and this is the unified choice of the global industry.
+It has nothing to do with technical preference, it is purely a physical necessity of hardware computing power, cost and concurrency.
+2. The Symbiotic Fate of Double A: The Hermit Crab-style Two-way Lock-in between Anthropic and AWS.
+Anthropic is the only exception in the world. The root cause is not that its dense model is smarter and more stable, but the ASIC hardware yoke from its deep binding with AWS, the two A-named enterprises, forming a closed-loop chicken-and-egg fate.
+1. Causal closed-loop of two-way binding: no order, symbiotic lock-in.
+Initial choice: In the start-up stage, Anthropic anchored on long context consistency, based on its highly controllable enterprise positioning, it chose the dense architecture first to adapt to rigorous inference scenarios, and hardware binding also matched the dense route.
+It deeply integrated AWS's self-developed Trillion Inference ASIC chip, participated in the architecture definition of three generations of chips throughout the process, the entire set of training, inference and alignment pipelines are deeply customized based on AWS's dedicated chips, the path is solidified, and AWS ASIC hardware natively optimizes dense tensor parallelism.
+It is extremely unfriendly to MOE dynamic routing end-to-end communication, so MOE adaptation has extremely high cost and great loss.
+Final closed-loop: architecture adapts to hardware, hardware locks the architecture, forming a technical prisoner's dilemma that cannot be easily migrated.
+This is not a simple computing power procurement cooperation, but a deep symbiotic binding at the chip level, pipeline level, and system level.
+AWS's 10-year 100-billion-dollar computing power lock-in agreement made Anthropic completely abandon the general NVIDIA GPU ecosystem and focus on the underlying adaptation of exclusive ASIC.
+This makes the cost of migrating to general GPU and switching to MOE architecture almost equivalent to starting from scratch.
+2. The so-called dense consistency advantage is the self-rationalization of technical narrative.
+The widely praised Claude long text stability, coherent inference, and low hallucination are not purely natural dividends of the dense architecture, but the result of threefold superposition: dense base as the bottom guarantee, plus constitutional AI exclusive alignment system, plus Claude Code exclusive harness engineering scheduling.
+Anthropic deliberately amplifies the value of the dense architecture and packages all three engineering advantages as route advantages.
+Essentially, it is to build a set of self-consistent business narrative for its own technical route locked by hardware, and cover up the hardware fate of being unable to follow the mainstream industry iteration.
+3. Fatal Flaws in Cost Structure, Statistical Trap of Profit Margin and the Scaling Curse.
+This is the core cognitive blind spot of the capital market, and also the fatal shortcoming of Anthropic's business model.
+1. Real cost difference: For models with the same capability and scale, the hardware cost of dense models is 3~5 times that of MoE.
+The per-token hardware cost of Anthropic's dense inference is 2.5~6 times that of OpenAI MOE architecture, and 3~4 times that of online C-end traffic cost.
+The weird current market situation: the public API pricing of Claude 3 and GPT 4 Extra is exactly the same, but their underlying costs are vastly different.
+OpenAI's hardware cost only accounts for 15%~30% of the pricing.
+It has a large profit buffer and the ability to continuously cut prices and penetrate the overall market.
+Anthropic's hardware cost accounts for 35%~55% of the pricing.
+The gross profit space is eaten up by hardware rigidity, leaving almost no room for price cuts.
+2. Profit margin fraud.
+The statistical caliber that Wall Street selectively ignores, and the conclusion on the market that Anthropic's profit margin is higher than OpenAI's, all come from non-GAAP special calibers: only counting the current inference operation and maintenance cost, and excluding the huge capital expenditure for pre-training the next-generation trillion model.
+The real operation logic: Anthropic abandoned the low-value massive token market, cut off free and low-price C-end traffic, only undertakes high-premium large B-end clients, so the short-term book gross profit looks good.
+Once you count in the long-term pre-training investment and architecture iteration cost, its real profitability is far weaker than OpenAI, and it has no profit elasticity for large-scale expansion at all.
+3. The ultimate curse of scaling: the more you expand, the more you lose, the dense architecture has a natural scale paradox.
+1. Dense inference has no economies of scale: the larger the token throughput, the higher the linear hardware investment, and the cost disadvantage continues to amplify.
+2. It cannot support mid- and low-end high-concurrency scenarios, the more bulk RAG short dialogues and general traffic it does for small and medium clients, the more losses it incurs, and it cannot penetrate 80% of the general AI market at all.
+3. The only survival path is to stick to 20% of top enterprise clients with million-dollar-level annual payment.
+It covers the ultra-high hardware cost by the stability premium.
+In short, Anthropic's commercial ceiling was locked from the birth of its hardware architecture, it is naturally a niche high-end company, not an overall AI giant.
+4. The Ultimate Paradox of the Capital Market.
+The complete separation between the 30-trillion TAM narrative and technical reality.
+The core story of Anthropic's IPO roadshow is the 30-trillion-US-dollar overall market, unlimited growth, monopolizing global AI inference, with growth space benchmarked against the total GDP of the United States.
+This narrative has an irreconcilable fatal contradiction with the technical and hardware reality.
+1. If it adheres to the dense architecture and maintains the consistency premium moat, it can only stick to the 20% high-end niche market and voluntarily give up the 80% general market.
+The 30-trillion TAM is pure empty talk, and the growth ceiling is clearly visible.
+2. If it wants to deliver on unlimited growth and penetrate the overall market, it must switch to the MoE hybrid architecture, completely break the AWS hardware binding, sacrifice the exclusive consistency premium moat, enter the homogeneous price war with OpenAI and Chinese domestic giants, and the core barrier will completely disappear.
+Wall Street analysts do not fail to understand this paradox, but they are kidnapped by underwriting interests and short-term growth rates, selectively ignore long-term technical risks, and sell-side investment banks deliberately postpone the disclosure of architecture risks.
+They use the grand TAM story to support high valuations and complete IPO arbitrage.
+Multiple funds bet on short-term high-end enterprise AI dividends, overdrafting the growth expectations for the next 3~5 years.
+Rational short sellers clearly list the scaling curse of dense architecture and narrative collapse as core tail risks.
+Essentially, Anthropic's hundred-billion-dollar valuation is not a pricing of its technical strength.
+It is an overdrawn pricing of the steady-state premium of high-end AI by the capital market, completely divorced from the underlying logic of hardware and business.
+5. Endgame Prediction: The Inevitable Fate of the Anti-trend Route.
+1. In the short term of 1~3 years, relying on the dense consistency barrier, AWS's exclusive enterprise ecosystem, high-end customer premium, and stable profitability to maintain high growth, the narrative bubble will continue to exist.
+2. In the medium term of 3~5 years, OpenAI and Google's hybrid MoE architecture will mature, the consistency gap will continue to narrow, and the premium dividend will be rapidly eroded.
+At the same time, the business explosion of Agent leads to a surge in token scale, and the dense cost curse will completely break out.
+3. In the long-term endgame, there are only two paths, no third way.
+Path 1: defend the barrier, see valuation drop, adhere to the pure dense architecture, shrink the scale, and permanently become a high-end niche tool vendor.
+The 30-trillion capital narrative will completely collapse.
+Path 2: change the architecture, lose the barrier, be forced to switch from dense to MoE hybrid architecture, dissolve the exclusive stability advantage, enter homogeneous competition, and the premium moat disappears.
+Conclusion: The Ultimate Truth of the AI Industry.
+moe is not a technical preference, it is a physical necessity for large-scale commercialization.
+anthropic's dense route is not the pursuit of ultimate technology.
+It is a helpless fate bound by hardware.
+The so-called unique advantages, extreme stability, and long inference capability, are essentially a differentiated narrative tailored for itself after being abandoned by the mainstream industry technology iteration.
+The capital market deliberately avoids the most simple truth: hardware architecture determines cost structure, cost structure determines business boundary, and business boundary ultimately locks the market cap ceiling.
+No enterprise can hold on to an ultra-high-cost, non-scalable hardware architecture while taking over the trillion-level overall market.
+This narrative conspiracy between Anthropic and Wall Street will eventually be completely shattered in front of the reality of hard technical constraints.

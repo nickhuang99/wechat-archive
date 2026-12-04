@@ -1,0 +1,61 @@
+From the 2G MID to the AI large model, within the bottlenecks of technology, demand is always the light that breaks the deadlock.
+
+In the surging waves of technology, there are always seemingly ingenious temporary solutions that flash in the pan at the nodes of an era, yet they conceal the most fundamental laws of development.
+
+The entrepreneurial story I experienced firsthand more than a decade ago now shows a startling resemblance to the current predicament of deploying large models.
+
+Those forgotten imprints of the times also reveal insights far deeper than hardware breakthroughs or clever schemes.
+
+That was the era dominated by 2G feature phones, before the iPhone was launched, before 3G stirred the waves.
+
+Wireless network bandwidth was only tens of K to 100K, phone basebands were designed solely for calls, and the feeble computing power couldn't even parse HTML web pages.
+
+Yet even with such constrained technical conditions, people's thirst for information was never restrained.
+
+At that time, traditional media still dominated. Newspapers, magazines, and television required annual subscriptions with fixed packages and slow pace, but they couldn't stop ordinary people's urgent need to access fresh information anytime, anywhere.
+
+On phones, there were only SMS news pushed by operators—a few lines of text, no links, no details.
+
+Compared to the information dissemination on today's social platforms, it was pitifully primitive.
+
+But that was all there was for mobile information access at the time.
+
+It was in such a predicament that the small Canadian company I was with attempted the Mobile Internet Device (MID).
+
+Instead of struggling with the insufficiency of edge computing power and bandwidth, we placed all web page rendering and parsing on the server, generated compressed JPG snapshots, and transmitted them back to the device. The phone only handled simple display and interaction, using the most expedient method to meet people's need to browse news from portal websites on mobile devices.
+
+In that era, it was the optimal solution in a tight spot, precisely hitting the pain point of information demand, and it once brimmed with hope in a niche market.
+
+Yet no one expected that a return trip to China at the end of 2008 would bring everything to a halt. The iPhone was released, and the 3G network exploded.
+
+Bandwidth jumped from tens of K to the megabit level, and the phone's new CPU architecture completely liberated computing power.
+
+All the technical constraints that had existed vanished overnight. Those painstakingly crafted clever ideas were instantly crushed by technological leapfrogging and completely drowned in the tide of the era.
+
+The most striking takeaway from this experience is not the obsolescence of temporary solutions, but the clear vision of the core logic of technological development.
+
+All technical bottlenecks, in the face of real and intense demand, are ultimately only temporary barriers.
+
+And demand will always be the core driving force behind technological leaps.
+
+Back in the 2G era, the dual shortcomings of bandwidth and computing power couldn't stop people's craving for the mobile internet.
+
+That craving eventually gave birth to the revolution of 3G smartphones, completely rewriting the entire industry.
+
+Today, in the era of large models, the predicament is strikingly similar.
+
+Running large models on desktops and laptops is already challenging, and almost impossible on mobile devices.
+
+The dual limitations of memory bandwidth and hardware computing power resemble the mobile networks and feature phones of yesteryear.
+
+Yet people's desire for artificial intelligence is no less than their pursuit of information back then.
+
+The various tricks we are using now—memory optimization, quantization, distributed inference—are nothing more than temporary solutions in the current bottleneck, no different in essence from the MID solution of those days.
+
+We often lament that hardware breakthroughs can render all clever ideas obsolete, but we should understand that it is never technical bottlenecks that define an era; it is unmet demand that pushes technology to break all barriers.
+
+Back then, the information revolution was a triumph of demand over technical deficiencies.
+
+Now, in the AI wave, this burning demand will inevitably give rise to the next leap in hardware and technology.
+
+From the 2G MID to the AI large model, what changes are the forms of technology; what remains unchanged is humanity's aspiration for a more convenient and intelligent life. This aspiration is the eternal foundation that drives technology forward.

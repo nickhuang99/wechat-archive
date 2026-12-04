@@ -1,0 +1,42 @@
+Recalling Carlos. Today, while tinkering with the Raspberry Pi 5 configuration, a memory from over a decade ago suddenly surfaced, and the more I thought about it, the more emotional I became.  
+Back then, adding a driver or modifying a kernel configuration in Linux was a nightmare for ordinary programmers.  
+Setting up the environment, changing the Config, compiling the kernel, tweaking the bootloader, handling initramfs...  
+Even for a tiny piece of hardware support, spending a whole day on it was the norm.  
+If you made a single mistake during compilation, the system would crash right in front of you.  
+Even using DKMS dynamic modules, many scenarios still demanded static kernel compilation for stability, but compilation itself was a prohibitively high hurdle.  
+Now the Raspberry Pi has smoothed all that away—on Raspbian, you change one line in the configuration, the system comes with a complete kernel compilation environment, and with a single click it re-compiles, adapts, packages, and replaces the kernel for you.  
+Which hardware is supported and which isn’t? The official team has already tested everything and taken the hits, so you don’t have to fumble in the dark yourself.  
+What was once hellishly difficult has become something ordinary people can do with a few clicks.  
+This contrast suddenly reminded me of an old man named Carlos, whom I met online about ten years ago. He lived in Miami.  
+He used an extremely niche Linux distribution called Puppy Linux.  
+What made this system special was that it ran entirely in memory, booted from a CD, wrote nothing to the hard drive, and reset to zero on every reboot.  
+For him, that meant absolute security—no viruses, no trojans, and portable anywhere.  
+He himself didn’t travel with a laptop; he just carried a CD in his pocket, shuttling between Miami and the tropical jungles of Central and South America.  
+In the jungle, there were only old computers. He would pop in the CD, Puppy Linux would boot directly, and the entire system would run in RAM.  
+Then he’d plug in his USB radio chip, the DSBR100 (made in Taiwan), and could listen to the radio right away.  
+Back then, there was no Starlink, and the jungle had no internet. That CD and the USB radio were his only source of information.  
+I even joked, “Are you a tech consultant for drug dealers?” Of course, that was just a joke, but his needs were both absurdly niche and hardcore to the extreme.  
+The kernel didn’t have the DSBR100 driver enabled by default.  
+Puppy Linux was a highly compressed and packaged system, similar to Ubuntu Live, a self-extracting running environment.  
+It wasn’t just a normal kernel plus an image; it was a whole bootloader + kernel + root filesystem all packaged together.  
+To enable the driver, you had to recompile the entire kernel and repackage it into a bootable image.  
+Even for mainstream distributions, that was difficult; for such a niche, custom system, it was nearly impossible.  
+To make matters worse, he also needed recording functionality. The manufacturer only provided a Windows program; there was no ready-made solution for Linux.  
+At the time, I wasn’t capable of pulling the radio’s audio stream directly from the kernel driver layer, so I had to take a roundabout approach: capture the sound from an audio output like POS Audio, and save it as WAV or MP3.  
+In other words, I had to find an open-source radio program for Linux, modify it to drive the DSBR100, and add recording and command-line frequency tuning.  
+The hardest part wasn’t writing code or compiling the kernel—it was teaching him how to use it.  
+He knew a little about computers, but asking him to type commands or compile a kernel was completely unrealistic.  
+In my emails, I wrote step-by-step instructions in the simplest possible way, even double-checking every special character.  
+But emails were plain text; if the formatting got messed up, he couldn’t understand.  
+And what I compiled and tested on my end would cause a whole new set of problems on his old machine running that highly customized Puppy Linux.  
+The kernel had to be recompiled, the image repackaged, the driver embedded, and the application statically compiled.  
+Everything was interconnected; one mistake anywhere and the entire CD wouldn’t boot.  
+During that period, we exchanged countless emails, talking about everything from technology to daily life.  
+I had plenty of free time back then, so I just kept working with him, step by step.  
+Whether I ever completed the full recording functionality, I can’t even remember now.  
+What I do remember is that experience was strangely wonderful—helping an old man I’d never met, on the other side of the world, via email.  
+In the jungles of Central and South America, with no internet, no Starlink, using just a CD and an obscure USB radio chip, he ran a Linux system that belonged to him alone.  
+Now, when I look at things like the Raspberry Pi—with its one-click kernel configuration, automatic compilation, and out-of-the-box usability—I can’t help but marvel at how many hellish barriers we had to cross back then for a niche need.  
+And today, ordinary people can accomplish in a few clicks what only hardcore enthusiasts could do back then.  
+True technological progress isn’t about becoming more complex or flashy—it’s about turning what was once achievable only by a handful into something everyone can use effortlessly.  
+That struggle, conducted across emails, oceans, and jungles, now seems like a particularly warm and pure technical memory.

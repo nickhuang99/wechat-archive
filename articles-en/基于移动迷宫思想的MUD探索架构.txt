@@ -1,0 +1,95 @@
+Based on the maze runner concept, a summary of a MUD text-based maze exploration architecture: multi-agent collaboration, divide-and-conquer exploration, and engineered memory solutions.
+
+I. Introduction
+The essential dilemma between MUD mazes and traditional search.
+
+MUD, short for Multi-User Dungeon, a text-based maze, is one of the most stringent test fields for large language model agents. It lacks graphical interfaces, coordinate hints, and clear paths. All information is presented in natural language: room descriptions, exit directions, object interactions, state changes, random events, and time-driven scene transitions. Players or agents can only judge their location, status, and feasibility through text feedback.
+
+Traditional approaches attempt to have a single agent traverse the entire maze in one go, but no one can efficiently navigate a maze using classic graph theory algorithms like depth-first search (DFS) or breadth-first search (BFS), which involve maintaining stacks, queues, map topology, visit markers, pushes, and pops of complex data structures. However, this approach encounters fundamental failures in the era of large models for three reasons:
+
+First, the native context length of large models is limited, unable to carry state backtracking and path memory in long mazes. Second, short-term memory is unreliable; agents easily forget room associations, command results, and failed attempts. Third, MUDs feature numerous non-causal, non-action-driven state transitions—time passage, system randomness, automatic environmental shifts—which completely invalidate causal reasoning based on action outcomes.
+
+A single agent must simultaneously explore, remember, reason, avoid loops, and complete exits. Essentially, it demands a single system to have capabilities beyond the existing architectural limits. This is why even the strongest closed-source models, without external memory assistance, struggle to stably pass medium-complexity MUDs.
+
+We drew disruptive inspiration from the classic sci-fi film *Maze Runner*. In the film, the maze is constantly shifting, filled with dangers, without a fixed topology. The survivors never rely on one perfect explorer to run every path alone. Instead, they rely on division of labor, collaboration, sharing, and redundancy—using swarm intelligence to conquer the dynamic maze.
+
+This philosophy can be fully transferred to MUD text maze exploration, forming a universal exploration architecture that does not rely on super-strong models, ultra-long contexts, or complex algorithms.
+
+II. Core Inspiration from Maze Runner
+From perfect individual to swarm intelligence—the premise of *Maze Runner* goes straight to the essence of exploration problems. The maze is dynamic, dangerous, and information-incomplete. A single explorer cannot handle all tasks. In the film, the Runners enter the maze daily, only responsible for exploring one segment, recording terrain and changes, then returning to share the map with everyone. Others observe, record, verify, and resupply. They allow repetition, trial and error, and local inefficiency, using redundancy to cover uncertainty, shared memory to replace individual super-memory, and division of labor to reduce the complexity of each single task.
+
+Four principles of this mechanism directly map to MUD exploration:
+1. Do not pursue individual optimality, but group convergence. A single agent need not traverse all paths; it only needs to complete local reliable tasks.
+2. Allow redundancy and repetition. Redundancy equals robustness. Repeated exploration is not waste but increases the confidence of patterns and verifies causal relationships.
+3. Global shared memory is the core asset. All discoveries, successful paths, failed commands, and hidden exits must be written into shared storage.
+4. Specialized task decomposition. Break down complex exploration behavior into single-responsibility small tasks, each agent doing only one thing.
+
+This is a dimensionality-reducing disruption to traditional DFS/BFS. Classic algorithms aim for no redundancy, no backtracking, and minimal cost, but they assume the computing system has reliable common memory, precise state control, and stable causal relationships. The reality of MUDs and large models is limited memory, fuzzy causality, and dynamic interference. Therefore, efficient algorithms fail, while divide-and-conquer collaboration works. We no longer use complex data structures and delicate logic to save computation; instead, we use engineering, distributed, multi-agent approaches to gain reliability.
+
+III. Dual-Agent Core Architecture: Runner + Scanner Division of Labor
+Based on the *Maze Runner* concept, we restructure MUD exploration from single-agent full responsibility to a minimal viable division-of-labor architecture. Two lightweight agents can achieve stable exploration and map convergence. In the future, more roles can be split according to maze complexity, adhering to the principle of doing only one thing at a time.
+
+1. Runner: The Swift Pioneer, charging into the unknown frontier.
+   The Runner's positioning is: no hesitation, no backtracking, no deep digging—charge ahead. It fully relies on global shared memory, performing no extra exploration or verification.
+   - Core task: Follow verified safe exits to reach the current map's frontier as quickly as possible, entering unexplored rooms.
+   - Behavior rules: Only execute exit commands that have succeeded in shared memory. Do not look for secondary exits, check hidden passages, try new commands, analyze causality, solve puzzles, or interact with objects. Upon entering an unexplored room, make a simple observation, write to shared memory, and immediately continue advancing.
+   - Value: Completely solves the problem of a single agent getting stuck in old rooms repeatedly trying and failing. Focuses computational power on expanding the map boundary. It requires minimal context—only needs to read the known exits of the current room.
+
+2. Scanner: The Meticulous Verifier, completing topology and hidden exits.
+   The Scanner's positioning is: not rushing, not pioneering—stay put, go deep, and thoroughly inspect. It is assigned by the system to specific rooms, specializing in the task that single agents do worst: completing exit exploration.
+   - Core task: Perform exhaustive checks on designated rooms, finding all explicit exits, implicit exits, hidden passages, and interaction solutions.
+   - Behavior rules: Only operate within the target room, do not actively move to other rooms. Try all reasonable commands, observe all objects, verify all possible directions, record successful commands, failed commands, syntax hints, and hidden feedback. Sync all results to shared memory.
+   - Value: Solves the traditional search problem of missing multi-exit rooms. The Scanner handles only one room at a time, with minimal context pressure, ensuring stable fine exploration.
+
+Overall architecture advantages:
+- Completely discard complex data structures: no stacks, linked lists, queues, pushes, pops, or path tracking. Each agent maintains only very simple states.
+- Context pressure minimized: Runner only looks at known exits; Scanner only looks at the current room. Neither requires long context.
+- Dynamic mazes and non-causal transitions are no longer problems: We do not pursue *why* the transfer occurred. We only record what is observed, verify patterns through repeated observations, and make no a priori causal assumptions.
+- Infinitely scalable: If stuck, add Scanners for pinpoint investigation. If speed is needed, add Runners for parallel pioneering.
+
+IV. Key Conceptual Breakthrough: Accept Observed Facts, Abandon a Priori Causal Reasoning
+In open text environments like MUDs, agents often generate pseudo-causality. For example, after lighting a match, the room changes, so they mistakenly believe lighting caused the transfer, while the real reason is the game engine's automatic time-driven transition. Traditional approaches try to make models distinguish between action causality and system random/automatic shifts. This is practically infeasible in engineering.
+
+We establish an unshakable principle: All observed phenomena are real facts. Until overturned by repeated verification, treat them as valid causal associations. This is not giving up reasoning but an engineering compromise.
+- Models cannot distinguish complex causality within limited context.
+- Causal relationships can only be confirmed through posterior repeated verification.
+- Pseudo-associations will be automatically diluted, overridden, and corrected by subsequent exploration.
+- Shared memory increases confidence through multi-agent redundant observations.
+
+This transforms the entire system from a reasoning type to a statistical verification type, dramatically improving stability by orders of magnitude.
+
+V. Shared Memory System: The Foundation of Swarm Intelligence
+The meaning of multi-agent lies entirely in global shared memory. Without sharing, division of labor is worthless. With sharing, every tiny contribution is permanently preserved.
+
+The memory system only needs to maintain four types of information, extremely simple in structure, stable and reliable:
+1. Room-exit mapping: Which room has which feasible exits, leading to which room?
+2. Command success/failure records: Which commands are effective, which are not, and reasons for failure.
+3. Hidden feedback and hints: Syntax hints, suggested commands, obscure clues given by the game.
+4. Observation confidence: How many times a pattern has been observed and verified, to avoid being misled by a single accident.
+
+This memory does not depend on the model, context, or algorithm. Any model, any version, any agent can read and write. Essentially, it outsources the large model's weakest point—common memory—to the most reliable external storage.
+
+VI. Engineering Essence: Use Redundancy, Division of Labor, and Storage for Robustness
+Our entire solution essentially uses classic engineering thinking to compensate for AI capability shortcomings:
+- Trade space for time: Use external storage to save all history, avoiding repeated exploration.
+- Trade redundancy for accuracy: Use multiple attempts and cross-validation to offset model hallucinations and context forgetfulness.
+- Trade division for complexity: Decompose exponentially complex maze search into constant-complexity small tasks.
+- Trade observation for reasoning: Abandon fragile causal reasoning, use statistical observation to replace logical deduction.
+
+This also answers a key question: Can the gap between domestic models and top-tier models be bridged through engineering? The answer is yes. The gaps between models are more evident in context length, consistency, instruction following, and memory accuracy—all areas that engineering can compensate. With multi-agent shared memory, divide-and-conquer tasks, and redundant verification, we can achieve exploration results from medium-level models close to those of top models. The real barrier is not parameters, not data, not architecture, but whether the problem can be transformed from a model-capability problem to an engineering-architecture problem.
+
+VII. General Significance for Large Models and Exploration Tasks
+This MUD maze exploration architecture is not just for games. It is a universal solution for all long-horizon, open-ended, multi-step, dynamic tasks: autonomous driving, code engineering, scientific research, complex reasoning, planning, and decision-making. Any task requiring long-term memory, distributed progress, fault-tolerant exploration, and dynamic change can transfer the *Maze Runner* idea: do not rely on omnipotent individuals, ultra-long contexts, or delicate algorithms; rely on division of labor, sharing, redundancy, and verification.
+
+Human brains likely work this way as well. We do not have a super-central hub that remembers and computes everything. Instead, we split tasks, focus locally, record externally, verify repeatedly, and collaborate in groups. So-called intelligence, many times, is not about stronger computation but about more reliable memory, more reasonable division of labor, and more engineered methods.
+
+VIII. Summary
+*Maze Runner* teaches us: A dynamic, dangerous, incomplete maze cannot be conquered by a perfect individual but only by swarm intelligence. We have fully implemented this idea into MUD text maze exploration, forming a new architecture that is counterintuitive, highly robust, scalable, and model-agnostic.
+
+- Abandon single-agent all-capable exploration. Adopt the minimal division of labor with Runner + Scanner dual agents.
+- Abandon complex DFS, BFS, and data structures. Use the simplest behavioral rules to complete exploration.
+- Abandon a priori causal reasoning. Accept observed facts, use posterior repeated verification to establish patterns.
+- Global shared memory makes every attempt a permanent asset—no waste, no forgetting.
+- Use engineering to compensate for model gaps: redundancy for accuracy, division for complexity, storage for memory.
+
+This architecture does not pick models, does not depend on environments, does not rely on ultra-long contexts, and can stably handle all core difficulties of MUDs: dynamic mazes, non-causal transitions, multi-exit rooms, loop traps, etc. It is not only a MUD exploration method but also a general engineering paradigm for long-horizon tasks. In today's era where large models have a ceiling, the victory of architecture far outweighs the victory of the model.

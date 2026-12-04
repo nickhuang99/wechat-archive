@@ -1,0 +1,43 @@
+Bees from Huaqiangbei: the complete tactical chain of the queen bee and worker bees. Alexander placed two blueprints side by side on the table, the queen bee on the left and the worker bees on the right.
+
+Both sheets were covered with dense red marks. On the left, each square in the 6×6 array was labeled "3R," while on the right, only three lonely little dots were drawn on the fuselage.
+
+Volodya had just rushed over from Huaqiangbei, clutching two stacks of bills in his hand. He glanced at the blueprints and grinned. "Your division of labor is clear enough. The queen bee is a precision instrument, and the worker bees are disposable firecrackers."
+
+"That's exactly the contrast we want." Alexander pointed to the three dots on the worker bee blueprint. "The worker bees don't need to recognize contours. They just follow the direction of the queen bee and crash when they encounter the right light."
+
+The three photoresistors face straight ahead, 15 degrees left of forward, and 15 degrees right of forward respectively. Each one has a filter: 850 nm, 940 nm, and 1050 nm. The configuration matches each square of the queen bee, but instead of an array, there are just three small probes.
+
+He pulled out the cost sheet for the worker bee, with the numbers clearly calculated. Using the cheapest toy quadcopter body, 25 yuan each; three photoresistors, 0.15 yuan each, total 0.45 yuan; three filters, 1.8 yuan each, total 5.4 yuan; plus the simplest directional trigger module: if the forward-facing resistor captures the three wavelengths, it locks direction and flies straight; if the left-front or right-front resistor gets a signal, it adjusts 10 degrees—cost 3 yuan. In total, a single worker bee costs only 33.85 yuan, rounded to 34 yuan, even cheaper than before.
+
+Volodya took out his phone and messaged Boss Li at the toy counter, ordering 100 mini quadcopters. Remove the remote control module, solder three photoresistors onto each fuselage—straight ahead, 15 degrees left of forward, 15 degrees right of forward—each with a filter: 850 nm, 940 nm, 1050 nm. The trigger module should be made as previously discussed: fly straight if the forward sensor gets a signal, fine-tune if the left or right sensors get a signal. Don't complicate it.
+
+After sending the message, he laughed with Alexander. "Your worker bees are only 34 yuan each; you won't feel bad tossing them out." Boss Li said bulk orders could be even cheaper—32 yuan each.
+
+Three days later, the worker bee samples arrived first. Alef picked up a worker bee, weighing it in his hand—it was lighter than an egg. The three small photoresistors on the fuselage looked like three sesame seeds, facing different directions, each covered with a small black light-shielding tube.
+
+"How do you use this thing?" he asked his assistant. The assistant took out a simple compass and pointed it at a tree in the distance. "Commander Alef, you throw it in the direction the compass points. Pull the cord and the switch turns on; it will fly in that direction. As long as the forward-facing resistor captures the three wavelength signals from the queen bee, it will crash into the target."
+
+Alef tried throwing one. The worker bee spun in the air, its wings buzzing as it flew toward the tree. Just before reaching the tree trunk, the left-front resistor suddenly lit up, and the fuselage turned slightly left. Then, the forward resistor also lit up. It immediately crashed straight into the tree trunk with a bang. The micro-explosive pack on the fuselage detonated, leaving a small pit in the bark.
+
+"It works!" Alef clapped his hands. "This is better than a grenade—it can fly a kilometer and find its own target." Not long after, the queen bee sample also arrived.
+
+Alef tossed the queen bee into the air. The sound of its wings was deeper than the worker bees'. The 6×6 array plate on its fuselage glinted in the sunlight. After more than half an hour, the queen bee's signal came back: coordinates 48.519, 13.462, grid 2022 match, four soldiers within 1000 meters.
+
+Alef took out the compass, adjusted it toward the coordinate direction, then grabbed a handful of worker bees and threw them out one by one like pebbles. Twenty worker bees formed a loose line in the air, flying toward the trench.
+
+Some worker bees, as they flew, had their left-front resistor light up and turned slightly left. Others had their right-front resistor light up and adjusted their direction, always charging roughly in the direction indicated by the queen bee.
+
+The Ukrainian soldiers in the trench first heard the buzzing of worker bee wings, then saw a dozen small drones flying toward them. One soldier raised his rifle and shot down two worker bees, but the rest kept approaching. A soldier tried to run left, but as soon as he stood up, a worker bee's forward resistor captured the three wavelength signals from his body, charged straight at him, and exploded with a bang at his feet.
+
+Another soldier tried to dodge to the right; another worker bee's right-front resistor lit up, immediately adjusted direction to chase him, and the exploding fragments splashed onto his leg. Alef lay in the grass, watching the worker bees crash into their targets one by one. Some hit soldiers, some hit the trench walls, and others were blown off course by the wind and hit trees.
+
+"34 yuan each, 20 pieces cost only 680 yuan, trading for four enemy soldiers—worth it," he said to his assistant. The assistant was staring at the queen bee's signal screen, which showed the queen bee returning with 50% battery remaining.
+
+At dusk, the queen bee flew back. The array plate on its fuselage only had a bit of dust. Alef checked the queen bee's screen, which recorded 17 worker bee explosions in the target area and successful recovery of the queen bee.
+
+He took out the walkie-talkie to report to Alexander: "The queen bee is 480 yuan, the worker bee is 34 yuan—this combination is too good. Send more worker bees next time; I can throw out 50 at once, leaving the enemy no place to hide."
+
+On the other end of the phone, Alexander was smiling at the worker bee cost sheet. Volodya's WeChat message popped up: Boss Li said the worker bee could be reduced by another two yuan—30 yuan each, minimum order of 1000. The resistors and filters are all prepared and can be shipped next week.
+
+Alexander replied "Okay," then wrote a line on the worker bee blueprint: "Three probes, one direction, crash and explode—that's the duty of a worker bee."

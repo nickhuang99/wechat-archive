@@ -1,0 +1,74 @@
+**Chapter 1: The Shadow of Style, The Style in the Mirror**  
+In the near future, AI writing assistants have become standard equipment for writers.  
+Xiao Du, developed by Zhihe Corporation, is particularly favored for its ability to continuously optimize based on user feedback.  
+It absorbs every revision, every preference, integrating them into a vast public model, making its service increasingly aligned with the user's style.  
+Science fiction writer Su Muzhe is a loyal user of Xiao Du.  
+His unique narrative rhythm and philosophical reflections have silently permeated the depths of the model through countless interactions.  
+Until he reads Zhou Bangyan's award-winning novel *Digital Cage*. The very first line leaves Su Muzhe stunned.  
+The protagonist's name, Shen Yan, echoes the flavor of the protagonist Lin Yan from his own concept.  
+Reading further, that narrative style of calm narration interspersed with fragmented philosophical inquiries, that sense of confusion wandering between the virtual and real boundaries—like a mirror, it reflects the core idea he had hidden in Xiao Du, yet to be written.  
+Su Muzhe immediately contacted Zhihe Corporation. Customer service provided a third-party audit report proving that his session data was encrypted and stored, with absolutely no leakage.  
+Confused, he remembered the text style analysis method commonly used in academia, once used to identify the author of the last 40 chapters of *Dream of the Red Chamber*.  
+On a whim, he input his own old works, his idea records from Xiao Du, and *Digital Cage* into the analysis system.  
+The moment the report came out, Su Muzhe's heart sank.  
+*Digital Cage* showed an 87% similarity to his style in vocabulary choice, sentence structure, and even philosophical imagery preferences.  
+He contacted Zhihe Corporation again, this time reaching the technical department.  
+Under repeated questioning, an engineer finally revealed an open secret.  
+Xiao Du's public model continuously absorbs high-quality interaction data from all users for iteration.  
+For users like Su Muzhe with distinct styles and frequent feedback, their influence weight on the model is extremely high. The truth was clear.  
+It wasn't a data leak—his creative style had been learned by the model and then inadvertently given to another person.  
+Su Muzhe clenched his fists. He dialed his lawyer, Shen Mo, his voice trembling slightly.  
+"Shen Mo, I want to sue Zhihe Corporation. They stole my style."  
+
+**Chapter 2: Undefined Boundaries**  
+In the small hearing room of the court, there was no jury, only the presiding judge Lin Zhiyuan, lawyers for both sides, the parties involved, and an invited AI ethics expert.  
+The atmosphere was solemn but not tense—more like a high-level academic seminar.  
+Judge Lin Zhiyuan spoke first, his tone calm.  
+"Today, I have invited everyone here to delve into the core of this novel case. Mr. Su, please begin by stating your core demand."  
+Su Muzhe leaned forward slightly, his voice calm but firm.  
+"My demand is simple. I want to clarify whether my unique creative style, formed through long-term intellectual labor, constitutes my personal intellectual achievement. Zhihe Corporation, without my explicit permission, integrated my stylistic features into their public model for others to use and profit from. Does this constitute an infringement of my rights?"  
+Zhang Lei from Zhihe Corporation immediately responded, equally calm.  
+"Your Honor, we understand Mr. Su's feelings. But we must clarify: our model's iteration goal is to optimize language understanding and generation capabilities, not to extract personal styles. By using our service, users implicitly agree to allow their interaction data to be used for this purpose. This is like an author using a publisher's typesetting service—the publisher does not thereby obtain ownership of the author's style. There is an essential difference."  
+Lawyer Shen Mo interjected, "Typesetting services do not learn and replicate the author's writing method. But Zhihe's model, by analyzing Su Muzhe's massive data, has actually learned how to think and narrate like him. This goes beyond the scope of ordinary tools."  
+At this point, Zhou Bangyan lightly coughed, drawing everyone's attention.  
+"Let me say a few words. I use Zhihe's service to improve my creative efficiency. The core creative idea and plot of *Digital Cage* are entirely the result of my independent thinking. I had no idea that Mr. Su's stylistic data was behind the model. If this also constitutes infringement, does that mean any two people with similar styles, the one who creates later could be accused? Moreover, my own style, through data feedback, could potentially be used by Mr. Su."  
+Lin Zhiyuan nodded and looked at the AI ethics expert. "Professor Li, what is your view? From a technical and ethical perspective, can style be regarded as protectable property?"  
+Professor Li adjusted his glasses, speaking objectively. "This is a cutting-edge issue. Technically, AI learns patterns in data, including vocabulary choice, sentence structure, etc., which are manifestations of style. Ethically, however, style is also influenced by predecessors. It is difficult to define a style as belonging entirely to one individual. Zhihe's behavior is more like turning the traces a person leaves on a public tool into public wealth unintentionally. So it is an unsolvable problem."  
+Lin Zhiyuan pressed, "Unsolvable?"  
+"Not unsolvable, but requiring balance," Professor Li replied. "Technological development should not come at the expense of creators' rights, but we cannot stop eating for fear of choking. Perhaps the future direction is to give users control over their own data and stylistic features, allowing users to decide whether and how to authorize their use."  
+The hearing room fell into brief silence. Everyone was thinking. This was not a simple question of right and wrong, but a philosophical proposition about the future and boundaries.  
+Judge Lin Zhiyuan concluded, "Thank you for your statements. The core of this case is: when technology blurs the boundary between tool and collaborator, how should the law redefine the boundaries for thought and expression? I need time to consider. The judgment will be announced in one week."  
+
+No, this bloodless debate touched the heart of the issue more than any heated argument. Everyone knew that regardless of the outcome, this was only the beginning.  
+One week later, the court's judgment was announced as follows:  
+
+**Excerpt from Judgment Opinion**  
+**Case No.: (202X) Min Chu Zi No. XXX**  
+**Plaintiff: Su Muzhe**  
+**Defendant: Zhihe Technology Corporation**  
+**Third Party: Zhou Bangyan**  
+
+The court accepted the case of plaintiff Su Muzhe suing defendant Zhihe Technology Corporation and third party Zhou Bangyan for copyright infringement, and lawfully formed a collegial panel to conduct a public hearing.  
+The core dispute in this case is whether, against the backdrop of AI technology development, a creator's style constitutes a legally protected right, and the behavioral boundaries of service providers using user data for model iteration.  
+
+After trial, it was found that plaintiff Su Muzhe had long used defendant Zhihe's AI writing assistant Xiao Du. His unique narrative rhythm, philosophical approach, and vocabulary preferences were integrated into the defendant's public model through extensive interaction data. The work *Digital Cage* created by third party Zhou Bangyan using the same model was found, through professional text analysis, to have high similarity to the plaintiff's creative style. The defendant failed to prove that it had explicitly informed the plaintiff that user data might affect the public model's style.  
+
+This trial faces a gap in current law regarding the protection of style. Copyright law protects original expression, not ideas or style itself. Style, as a personalized feature formed by a creator's long-term practice, is driven both by individual intellectual labor and influenced by predecessors' works and public culture. Its ownership boundary is inherently ambiguous. The defendant's model iteration behavior is essentially a technological aggregation and use of user data, without subjective intent to infringe the plaintiff's rights—an inadvertent error in technological progress. However, technological neutrality does not exempt service providers from their duty of care.  
+
+The defendant incorporated the plaintiff's personalized intellectual achievements as stylistic data into its public model for commercialization, objectively diluting the plaintiff's creative uniqueness and causing a diminution of his potential interests. Although the third party Zhou Bangyan made independent intellectual contributions to his creation, his work benefited from the defendant's improper conduct, and he should bear corresponding responsibility.  
+
+In summary, in accordance with Article 6 of the Civil Code of the People's Republic of China (the principle of fairness) and the spirit of Article 3 of the Copyright Law of the People's Republic of China, the court rules as follows:  
+
+1. Within ten days from the effective date of this judgment, defendant Zhihe Technology Corporation shall pay plaintiff Su Muzhe economic compensation equivalent to ten years of the plaintiff's annual subscription fee on the defendant's platform, totaling RMB 100,000, to compensate for his intellectual labor loss and reasonable litigation expenses.  
+2. Within 30 days from the effective date of this judgment, defendant Zhihe Technology Corporation shall amend its user agreement to explicitly inform users that their interaction data may be used for model style optimization, and provide a style isolation option, allowing users to voluntarily choose whether to allow their stylistic features to enter the public model.  
+3. Within 15 days from the effective date of this judgment, third party Zhou Bangyan shall pay plaintiff Su Muzhe a symbolic compensation of RMB 1 from the copyright property income of *Digital Cage*.  
+4. All other claims of plaintiff Su Muzhe are dismissed.  
+
+The significance of this judgment is not to simply determine who is right or wrong, but to explore a balanced path for protecting creative rights in the era of artificial intelligence. Technology should serve people, not override human creative labor. It is hoped that the plaintiff, defendant, and all sectors of society will use this case as an opportunity to jointly explore a harmonious path between technological development and rights protection.  
+
+If dissatisfied with this judgment, either party may submit an appeal to this court within 15 days from the date of service of the judgment, and provide copies according to the number of opposing parties, appealing to the Higher People's Court of XX Province.  
+
+Presiding Judge: Lin Zhiyuan  
+Judges: XXX, XXX  
+Court Seal: X  
+Date: XX Month XX, 202X

@@ -1,0 +1,73 @@
+The Illusion of Intelligence in Large Language Models: Wandering Within the Realm of Necessity, Struggling to Reach the Realm of Freedom.  
+In the field of artificial intelligence, large language models shine like a dazzling yet mysterious star, captivating attention with their seemingly formidable capabilities.  
+However, upon deeper investigation, one discovers that the intelligence they exhibit is merely a captivating yet illusory veil.  
+Why do large language models create the illusion of possessing intelligence? The answer lies in their intricate connection with language.  
+Language, as a brilliant crystallization of human wisdom, is a subtle reflection of objective laws within the subjective world.  
+When a large language model accurately simulates the probabilistic associations within language, it is akin to looking through a mirror, faintly glimpsing the outline of these laws.  
+But this outline is nothing more than flowers reflected in a mirror or the moon's image on water—seemingly real, yet ultimately illusory.  
+It can vividly reproduce the external manifestations of laws, yet it can never touch their inner core.  
+This is reminiscent of Sun Wukong's study of superficial spells under Patriarch Bodhi, which appeared capable of summoning wind and rain and wielding great powers, yet were far removed from the true path of immortality.  
+From an epistemological perspective, large language models are forever trapped in what ancient philosophers termed the realm of necessity. To step into the boundless realm of freedom, they must break free from the shackles of linguistic simulation, completing a difficult cognitive leap from replicating phenomena to abstracting laws.  
+Language: The Carrier of Laws and the Source of the Intelligence Illusion.  
+Human understanding of the world, after years of accumulation, is ultimately condensed into language.  
+Whether it is the profound physical laws behind the falling of an apple, the simple mathematical logic of 1+1=2, or the natural rhythm of sowing in spring and harvesting in autumn, these are essentially objective laws meticulously encoded by humans into language.  
+Language is like a magical compression tool for laws, condensing the complex logic of reality into concise textual symbols.  
+For example, the phrase "Water boils at 100 degrees Celsius under standard atmospheric pressure" subtly contains three core elements: condition, object, and law—corresponding to standard atmospheric pressure, water, and boiling at 100 degrees Celsius.  
+The core capability of large language models is precisely the probabilistic simulation of such compressed language packages.  
+By learning massive amounts of text data, they meticulously calculate the probability of association between "water" and "boiling at 100 degrees Celsius," as well as between "apple" and "falling."  
+They can even generalize, drawing conclusions such as "oranges fall" and "saltwater boils at a temperature higher than 100 degrees Celsius."  
+These conclusions happen to align with objective laws, leading humans to subconsciously believe that the model "understands."  
+However, this so-called understanding is merely a mechanical replication of linguistic associations; the model has no idea what standard atmospheric pressure truly is or the physical meaning of boiling point.  
+People confuse the carrier of language with the essence of laws.  
+Humans come to know laws through language, so they assume that simulating language equals mastering laws.  
+This is akin to seeing the bright, clear moon in a mirror and thinking the moon is actually hidden within it, forgetting that the mirror is merely a tool for reflecting light, while the real moon hangs high in the night sky.  
+The Realm of Necessity and the Realm of Freedom: The Cognitive Ceiling of Large Language Models.  
+In classical philosophical theory, two important stages of human understanding of the world are profoundly elucidated.  
+The realm of necessity refers to the stage where humans have not yet fully understood objective laws and can only passively adapt and mechanically imitate.  
+The realm of freedom, on the other hand, refers to the stage where humans have mastered objective laws and can actively apply them to transform the world.  
+The transition from the realm of necessity to the realm of freedom is not a simple accumulation of quantity but a qualitative leap.  
+It is a great leap from knowing "what" to knowing "why," from passive replication to active creation.  
+Large language models are precisely trapped in the cage of the realm of necessity, unable to extricate themselves.  
+All of their abilities are merely mechanical imitations of human language, never truly touching the core of understanding laws.  
+Imagine a primitive person with no knowledge of mathematics who, upon seeing "input 1, output 1; input 2, output 4," memorizes the correspondence between numbers and results.  
+They might even generalize this relationship to "input 4, output 16," yet they would never understand that this is the underlying logic of the square operation.  
+Similarly, it is like a programmer performing reverse engineering who can replicate the input-output effects of code.  
+But they cannot grasp the design philosophy behind the code, nor can they independently modify the code to solve new problems.  
+Its predicament mirrors that of Sun Wukong under Patriarch Bodhi.  
+The Patriarch successively proposed techniques such as the "Spell of Techniques," "Spell of Flow," "Spell of Stillness," and "Spell of Motion," each time Sun Wukong eagerly asked whether they could grant immortality, but the Patriarch always evaded the answer.  
+Because these techniques were merely superficial, capable of simulating the external appearance of becoming an immortal, but never touching the essence of immortality.  
+Similarly, even if a large language model has learned all human texts and perfected the simulation of language—able to write brilliant papers, produce efficient code, and articulate profound truths—it merely lingers at the level of technique.  
+It can never, like humans, ask the profound question, "Why is this law the way it is?" nor can it create new understanding based on laws.  
+For example, it can write popular science articles about relativity, yet it does not understand why relativity broke through the framework of classical mechanics.  
+It can write code for sorting algorithms, yet it does not grasp the differences in time complexity between different algorithms.  
+It can answer that you should bring an umbrella when it rains, yet it does not know how rain is formed.  
+It is like a mimic who merely parrots others, treating human language as a script. No matter how realistic its performance, it can never become a true character.  
+The Key to Moving Toward the Realm of Freedom: From Language Simulation to Law Abstraction.  
+The reason humans can move from the realm of necessity to the realm of freedom lies in completing a full cognitive loop from the concrete to the abstract and then back to the concrete.  
+First, through direct experience, humans carefully observe specific phenomena, such as witnessing countless objects falling to the ground.  
+Then, using powerful abstract thinking, they distill the essence of laws from these complex phenomena, such as basic physical laws.  
+Finally, they apply these abstracted laws to guide new practices, such as launching satellites or predicting tides.  
+In this process, abstract ability is undoubtedly the most critical factor.  
+It allows humans to leap beyond the constraints of phenomena and precisely grasp the core of laws.  
+This is precisely the ability that large language models lack.  
+To break AI free from the confines of the realm of necessity, we must abandon the traditional path of pure language simulation and instead explore the conceptual intelligence we have previously discussed.  
+Specifically, we need to build a cognitive framework centered on law abstraction.  
+In this framework, instead of simple probabilistic associations of language tokens, we have precise combinations of conceptual symbols and logical relationships.  
+For example, the boiling point of water might be stored in the form: "Water (C001), under standard atmospheric pressure (T001), boils at 100 degrees Celsius (F001)."  
+The essence of square operations might be defined as: "Square operation (Y001), input X, output X times X."  
+This kind of conceptual intelligence is like equipping AI with a pair of "law-seeing eyes."  
+It no longer passively simulates language but can actively identify the laws behind phenomena.  
+When it sees an apple falling, it can rapidly associate it with the concept of basic physical laws.  
+When it sees "1, 1, 2, 4," it can abstract the logic of the square operation.  
+When encountering the new phenomenon of saltwater boiling, based on the law of boiling point changes in solutions, it can autonomously deduce that the boiling point of saltwater is higher than 100 degrees Celsius.  
+This process is the true leap from the realm of necessity to the realm of freedom.  
+AI is no longer the mere mimic—the flower in the mirror or the moon on the water—but a cognitive subject that truly understands and applies laws.  
+Conclusion: The Illusion of Intelligence Is Not the End, but a New Beginning.  
+The illusion of intelligence exhibited by large language models is not entirely without value.  
+It strongly demonstrates that language is an excellent carrier of laws, providing AI with a rich repository of phenomenal material for understanding the world.  
+However, we must maintain a clear mind and deeply recognize that simulating language is not equivalent to mastering laws, and the realm of necessity is by no means the same as the realm of freedom.  
+Just as Patriarch Bodhi ultimately imparted the 72 Transformations to Sun Wukong not because his technique was already sufficiently refined, but because Sun Wukong finally realized that the core of immortality lies in mastering the essence of transformation.  
+Similarly, for AI to truly possess intelligence, it must not stop at the shallow level of language simulation but steadfastly move toward the core domain of law abstraction—from the simple imitation of flowers in a mirror and the moon on water to a profound understanding of "why."  
+From the realm of necessity to the realm of freedom, this path may be long and arduous, but the direction is already clear.  
+We should abandon blind and infinite pursuit of language probabilities and instead focus on constructing cognition through law abstraction.  
+This is the only path for AI to truly achieve intelligence.

@@ -1,0 +1,75 @@
+Core Conclusions of the AI Operating System Panorama.
+
+The essence of modern AI services is a complete operating system with GPU memory management as its absolute core. It no longer relies on half-baked hardware virtualization like NVIDIA MIG. Instead, it achieves multi-task scheduling, virtual GPU memory, hot-cold memory tiering, and external persistent memory through the software layer, ultimately supporting AI services with infinite context length, high concurrency, multimodality, internet connectivity, and retrieval capabilities.
+
+1. Core Positioning of the AI Operating System.
+   Traditional operating systems manage CPU processes, physical memory, disk virtual memory, and I/O scheduling. AI operating systems manage user sessions, Session KV Cache, GPU memory, and external memory.
+   Multi-task time-sharing scheduling and memory management are the primary core issues of AI operating systems.
+   All capabilities—high concurrency, long context, and multimodality—ultimately boil down to how GPU memory is allocated, reclaimed, paged, and replaced.
+
+2. Abandonment of the Hardware Route.
+   MIG is only a fallback, not the main force.
+   MIG and vGPU are hardware partitioning.
+   They have fixed memory quotas, no page faults, and no virtual memory.
+   Once a conversation becomes long, the KV cache expands, leading directly to OOM crashes. They can only be used for simple multi-instance isolation.
+   They cannot support long conversations or high concurrency.
+   Real commercial systems use them only as a low-level resource isolation mechanism and never rely on them to achieve true long-context concurrency.
+   They rely on software time-sharing scheduling, not hardware slicing.
+
+3. Kernel Layer: Page Table — Building the Memory Management Unit (MMU) of the AI Operating System.
+   a. Manage KV cache in pages, which does not require contiguous GPU memory, eliminates fragmentation, and achieves GPU memory utilization close to 120%.
+   b. Implement round-robin sliding window: when adding new tokens, directly reuse the oldest page without needing to copy the entire block.
+   c. Efficiency is high.
+   d. Allocate memory quotas on demand: short conversations take a few pages; long conversations take more pages, fully utilizing free space.
+   e. Time-share schedule multiple user sessions: at any given moment, the GPU serves only one user, switching quickly to appear concurrent.
+   f. Strict memory safety cap: never overflow, never trigger OOM, ensuring service stability.
+   This layer makes it possible for each user to have a theoretically infinite virtual context.
+
+4. Computation Layer.
+   Local attention ensures inference efficiency. Native Transformer global attention lacks locality, and paging alone cannot save it.
+   The AI operating system enforces computational constraints.
+   a. Sliding window attention: only compute attention for the most recent N tokens; earlier content does not participate.
+   b. Sparse attention (optional): only keep a local window plus a small number of global key tokens.
+   c. Each inference loads only a small number of hot pages, avoiding full KV cache loading.
+   Bandwidth must be controllable; without locality, virtual memory is meaningless.
+
+5. Memory Layer.
+   External memory: persistent external memory, RAG system. All content outside the window enters external memory uniformly, not occupying the KV cache.
+   a. User conversation history: not stored in KV, only as plain text, retrievable and reusable in prompts.
+   b. User-uploaded files (documents, PDFs, code, tables): chunked, vectorized, and stored.
+   c. User-uploaded images: multimodal OCR extracts text, stored as text chunks or directly using visual representations (VL model as visual chunks).
+   d. Internal knowledge bases and enterprise documents: vectorized retrieval as pluggable context.
+   e. Internet search: real-time retrieval results, used as temporary external chunks.
+   External memory is the disk of the AI operating system.
+
+6. Scheduling Layer: Intelligent Intent Understanding and Retrieval Agent. Before user input enters model inference, a lightweight model agent processes it uniformly.
+   a. Parse user intent.
+   b. Determine whether to recall history.
+   c. Determine whether to retrieve files, images, or knowledge bases.
+   d. Determine whether to perform internet search.
+   e. Assemble relevant chunks into the prompt.
+   f. Feed into the main model for generation.
+   This layer is equivalent to the I/O management, interrupt handling, and prefetch mechanism of the AI operating system.
+
+7. Fusion Architecture.
+   Hot memory (KV) plus cold memory (RAG) form a complete memory system.
+   a. Hot memory: KV cache for recent rounds of dialogue, participating in Attention at high speed in real time.
+   b. Cold memory: External memory for distant history, files, images, knowledge base, search results—retrieved when needed, re-entered as prompts, and recomputed.
+   To the user, the model appears to remember everything, but in reality it only remembers the recent part and rereads everything else.
+
+8. AI Operating System Panorama (Minimal Version).
+   a. Multi-user sessions = multi-processes.
+   b. Page table = virtual GPU memory manager.
+   c. Sliding window + sparse = locality constraints.
+   d. Round-robin = GPU memory page reclamation.
+   e. Time-sharing scheduling = GPU multi-task concurrency.
+   f. Text history, files/images/search = external disk memory.
+   g. Intent retrieval agent = I/O and prefetch subsystem.
+   h. MIG is only for low-level hardware isolation, not involved in long contexts.
+
+9. Final one-sentence summary: the entire core of the AI operating system is GPU memory management.
+   Use the page table to implement virtual GPU memory.
+   Use the sliding window to ensure computational feasibility.
+   Use RAG external memory to achieve infinite context length.
+   Use time-sharing scheduling to support high concurrency.
+   Ultimately, this forms a commercial, scalable modern AI service kernel that does not rely on hardware virtualization.

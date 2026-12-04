@@ -1,0 +1,90 @@
+When Can We Achieve the State of "No Technique Beats All Techniques"? The Current State, Contradictions, and Ideal of Large Model Reasoning Abilities.
+
+You use the analogy of martial arts training to describe the development path of large models, precisely hitting the core. 
+
+Currently, large models rely on data-fed cases to mechanically imitate reasoning forms, much like a disciple repeating techniques without grasping the essence of martial arts. 
+
+However, the "no technique beats all techniques" we expect is for the model to abstract universal logic like Linghu Chong and autonomously handle all problems. 
+
+To understand the gap between the two, we need to break it down step by step from the current state, contradictions, difficulties, and ongoing explorations. 
+
+**I. Current Training Mode of Large Models: Why Can the Data Route Only Imitate Superficially?**  
+The mainstream data route in the industry essentially feeds models with martial arts technique cases, making them memorize which steps correspond to which problems.  
+
+The core is to cover reasoning scenarios with data, not to let the model understand reasoning logic.  
+
+This is reflected in two key aspects:  
+
+1. **SFT (Supervised Fine-Tuning): Teaching Templates Step by Step**  
+It’s like a master giving a disciple a list: "Against a swordsman, use move XX; against a knife-wielder, use move YY."  
+We prepare samples with the problem, chain-of-thought steps, and answer.  
+For example, in solving a math problem, the sample will label: Step 1: write the formula, Step 2: plug in values, Step 3: calculate the result.  
+What the model learns is just a conditioned reflex to reuse steps—seeing a "chickens and rabbits in a cage" problem, it replicates the process of "assume all are chickens."  
+But it doesn’t understand that the essence of the assumption method is elimination.  
+If the problem is varied, like "chickens and ducks in a cage" with an additional cage, the model may get stuck because it hasn’t understood the logic—it’s just matching keywords to step templates.  
+
+2. **Stacking Quantity and Density, Not Grasping the Essence**  
+Many companies pursue higher-quality data, e.g., manually screening reasoning processes from academic papers or annotating precise logic chain cases.  
+This is essentially making technique cases more complete and detailed.  
+But it’s like a disciple memorizing all moves for every weapon in the world without realizing that the core of all moves is the rhythm of attack and defense.  
+Data can cover known scenarios, such as common math problems or fixed logic puzzles.  
+However, when encountering unseen new problems, like user-defined complex business analyses or cross-domain reasoning, the model exposes its weakness of imitation without adaptation, even producing hallucinations by rigidly applying similar cases.  
+For example, saying "The Earth revolves around the Moon" because it saw a similar expression in erroneous data, without verifying it using the logic of universal gravitation.  
+
+**II. Core Contradiction: Statistical Association ≠ Logical Understanding**  
+Transformers have inherent limitations. Large models may seem to output chain-of-thought reasoning, but their underlying mechanism is completely different from human reasoning.  
+They rely on statistical correlation in data sequences, not logical deduction.  
+This is the root of their weak reasoning ability.  
+
+1. **Outputting Chain-of-Thought ≠ True Thinking**  
+When a model outputs "Step 1, Step 2," it’s not because it’s reasoning step by step, but because it learned from training data that humans often use a step-by-step format when answering complex questions.  
+It’s like a disciple memorizing "against a knife-wielder, first dodge, then thrust," without understanding that dodging is to avoid the attack range and thrusting is to hit a vital point.  
+For example, when analyzing why a company’s profit declined, the model might write: "Step 1: look at revenue; Step 2: look at costs."  
+But it won’t proactively verify whether the revenue decline actually affected profit, or whether cost increases were offset by other factors.  
+Because it’s merely imitating the analysis format without any awareness of logical consistency.  
+
+2. **Transformer Architecture: Good at Capturing Correlations, Poor at Abstracting Logic**  
+The core of current large models is the Transformer architecture. Its strength is capturing dependencies in sequences, such as "because…so…" sentence patterns or question-answer pairings.  
+But its weakness is the inability to abstract symbolic logic.  
+For example, given a syllogism: "All A are B, all B are C, all A are C," the model can memorize that the conclusion is usually "A is C."  
+But it doesn’t understand the logical essence of set inclusion.  
+If the expression changes to: "A belongs to B, B belongs to C. Does A belong to C?" the model may make mistakes because it hasn’t mastered logical rules—it’s just matching sentence patterns.  
+
+**III. The Ideal "Click": From Feeding Cases to Teaching Logic—Why Is It Difficult?**  
+The "click" we hope for is to upgrade the model from statistical correlation to symbolic logic understanding, like Linghu Chong forgetting techniques and grasping the essence.  
+But the industry has yet to find a clear path, with two core difficulties:  
+
+1. **Human Logical Abstraction Cannot Be Directly Fed as Data**  
+For example, the essence of attack-defense or mathematical formulas is implicit and cannot be broken down into structured data of "problem, step, answer" to feed the model.  
+AlphaGo learned Go autonomously because Go has explicit rules (placing stones, capturing, surrounding more territory), allowing the model to improve through self-play and trial-and-error.  
+But general reasoning has no fixed rules. How to judge if a problem requires data lookup or direct answering? How to verify if an argument is logically consistent? These implicit logics cannot be quantified into training objectives, so the model naturally cannot learn them through trial and error.  
+
+2. **Current Optimization Methods Only Patch Weaknesses, Not Trigger Enlightenment**  
+Methods you mentioned—like selecting the top-n token branches during training (e.g., Tree of Thoughts, Self-Consistency) or multi-path reasoning—are essentially compensating for architectural flaws.  
+They let the model generate multiple possible reasoning paths simultaneously and choose the most plausible one. This is like a disciple, when facing an enemy, first thinking of three counter-moves and then selecting the one most likely to win.  
+But this is still choosing the best from imitated cases, not autonomously deriving logic.  
+The model cannot judge why one path is more reasonable; it only compares which path has a higher probability in the data.  
+For example, choosing Step A over Step B because Step A appeared 80 times in similar cases, while Step B appeared only 20 times—not because Step A is more logically consistent.  
+
+**IV. Current Situation: No One Abandons the Data Route, But Everyone Seeks Breakthroughs for Enlightenment**  
+The industry does not rely entirely on data stacking. On the foundation of data, some auxiliary methods are added to help the model touch logic, but effects remain limited.  
+
+1. **Inference Side: Using External Frameworks to Organize Steps**  
+This is like giving the disciple a tactic manual: when encountering a problem, first classify it—is it a factual or reasoning question? Then decide whether to call tools (e.g., RAG for data retrieval), and finally verify the result.  
+For example, AutoGPT or Meta’s ToFormer lets the model judge whether it needs real-time data (e.g., "What was the GDP of City X in 2024?"), then calls a search tool, and finally integrates the conclusion.  
+But this is not the model’s own enlightenment; it’s guided by external rules. Once it encounters a new scenario not in the manual, it still gets confused.  
+
+2. **Training Side: From Feeding Cases to Feeding Logical Rules**  
+Some teams try adding logical axioms to training data, such as annotating syllogism rules, mathematical theorem derivation processes, or using symbolic logic datasets that break logic problems into premises, conclusions, and verification steps to fine-tune the model.  
+However, current effects are limited to specific scenarios. The model may learn the format of syllogisms (e.g., seeing "All A are B, all B are C" → output "All A are C"), but cannot transfer this rule to other scenarios.  
+For example, using a syllogism to analyze a social issue: "All fair policies benefit people’s livelihoods. Policy X is a fair policy. Therefore, Policy X benefits people’s livelihoods." The model may ignore variables like policy implementation effects and directly apply the format, leading to a one-sided conclusion.  
+
+**V. Final Summary: Far from "No Technique Beats All Techniques," But Searching for Clues in Training**  
+Currently, large models’ data route still sees only the trees (cases) but not the forest (logic).  
+They can handle memorized techniques but cannot grasp the essence like Linghu Chong to adapt to all changes.  
+What we can do now is, while feeding cases, keep experimenting:  
+- Use reasoning frameworks to help the model plan steps.  
+- Use logic datasets to help the model understand logical boundaries.  
+Perhaps one day, when data volume, model architecture (e.g., adding specialized logic modules), and training methods (e.g., more precise logic feedback mechanisms) hit a critical point,  
+the model might suddenly "click" and abstract all cases into universal reasoning logic.  
+But at least for now, "no technique beats all techniques" remains just an ideal goal. Large models still have a long way to go before achieving true understanding and true reasoning.

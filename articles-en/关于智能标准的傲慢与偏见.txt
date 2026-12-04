@@ -1,0 +1,46 @@
+Pride and Prejudice: The Trap of Intelligence Definition from an Elite Perspective Behind the AGI Debate.
+Introduction.
+Academic circles have long been sharply divided over when artificial general intelligence will arrive.
+An interesting pattern has come to light.
+Researchers working in ivory towers, far removed from engineering implementation, mostly judge that AGI remains a far-off prospect.
+Meanwhile, practitioners rooted in frontline work such as model training and Agent development keep pulling the estimated arrival timeline forward.
+Hassabis’s continuous scaling back of AGI arrival expectations in recent years, paired with Yann LeCun’s long-held stance that AGI is still a distant prospect, represents two highly representative polar assertions in this debate.
+The root of the disagreement is not merely a dispute over technical roadmaps, but the deeply ingrained pride and prejudice regarding the nature of intelligence held by many top scholars.
+I. Two Completely Disconnected Yardsticks of Intelligence
+A large number of top researchers in the AI field unconsciously anchor the benchmark of intelligence to the peak of the human wisdom pyramid.
+Under this evaluation system, only the ability to independently achieve disruptive scientific paradigm shifts — comparable to Einstein’s derivation of the theory of relativity — counts as genuine intelligence.
+This is the Einstein Test proposed by Hassabis.
+This standard hides a harsh implicit corollary: the mental capacities of ordinary people who cannot produce epoch-making scientific research outputs, including their daily judgment, life decision-making, and social collaboration skills, are directly devalued, even dismissed as low-level reactions similar to those of monkeys, and not recognized as constituting genuine intelligence.
+This is invisible intelligence discrimination, which forcibly sets the ceiling of human intelligence as the passing threshold for judging whether intelligence exists at all.
+But plain intuition offers a completely different answer.
+Sam Altman proposed naming the goal SI super intelligence — superintelligence.
+This insight breaks free of the elite trap and delivers a clear conceptual split.
+Ordinary-level intelligence and top-tier superintelligence inherently belong to the same continuous spectrum.
+They differ in hierarchical level, rather than operating as a binary switch between presence and absence.
+Ordinary people do not need to be Einstein to possess full-fledged intelligence.
+By the same token, current large models have already demonstrated intelligent traits across a wide range of cognitive tasks.
+We cannot entirely dismiss the existence of its intelligence simply because it cannot yet achieve genius-level original breakthroughs.
+II. Divergent Predictions: Position Shapes Vision, Distance Shapes Judgment
+Scholars’ mutually contradictory predictions are largely determined by their proximity to the technological frontier.
+Ivory tower researchers, removed from engineering iteration and leaning toward theoretical speculation, are more likely to magnify the flaws of current models.
+They firmly conclude that AGI is out of reach.
+A typical example is Yann LeCun, who has long held a skeptical attitude toward the rapid realization of artificial general intelligence.
+Meanwhile, frontline practitioners who debug large models day in and day out, build Agent systems, and witness continuous leaps in model capabilities firsthand, can directly observe the rapid expansion of capability boundaries, leading them to continuously shorten their estimated timeline for AGI’s arrival.
+Hassabis’s continuous forward adjustment of AGI timeline expectations is a classic case in point.
+This is not necessarily deliberate dishonesty, but the cognitive gap that arises from being embedded in one’s own position.
+People divorced from real-world engineering iteration are accustomed to an external, top-down perspective, focusing on theoretical flaws.
+Those deeply rooted in the cutting edge continuously observe capability emergence, and see how possibilities rapidly translate into tangible deployments.
+However, regardless of whether they predict an early or late arrival, many elite researchers share the same underlying cognitive flaw: unconsciously defining intelligence using genius-level standards.
+III. Deep-Seated Bias Etched in the Bones
+The overlooked value of mass intelligence, and the evolutionary logic of human civilization, can debunk the fallacy of this elite perspective.
+The civilization pyramid is built by countless ordinary workers; geniuses merely stand on the foundation laid by millions, delivering the final landmark breakthrough.
+Without the trial and error, practical experience, and localized insights of massive numbers of ordinary people, there would be no knowledge base for Einstein to build upon and transcend.
+As the old saying goes, even a fool may hit upon one sound idea after a thousand deliberations.
+This precisely proves that intelligence is widely distributed across the population: it exists in varying degrees of strength, with no absolute dividing line between presence and absence.
+The harm of this arrogance is very tangible: it misleads the entire industry’s goal design process.
+A large number of labs channel all resources into pursuing superintelligence defined by top-tier scientific breakthroughs, while belittling the effort to replicate the mental capacity of ordinary people handling complex real-world affairs.
+But from an engineering value perspective, the most practically valuable Agent in the future will precisely need to replicate the ordinary human mind that blends common sense, intuition, and trade-off judgment, rather than simply copying the scientific creativity of a small number of geniuses.
+The elite debate surrounding AGI is, on the surface, a dispute over timelines, but at its core, a fight over definition rights.
+When top scientists treat Einstein-level superintelligence as the entry threshold for intelligence, the mental capacities of ordinary people are dismissed as unworthy.
+Break free from this pride and prejudice, recognize that intelligence forms a continuous spectrum, and draw a clear distinction between ordinary intelligence and top-tier superintelligence si.
+Only in this way can we escape the elite thinking trap, evaluate the current capability boundaries of AI more objectively, and identify R&D directions that better align with real-world needs.

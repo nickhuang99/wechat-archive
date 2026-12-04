@@ -1,0 +1,61 @@
+III. Breaking the Deadlock: The Only Viable Path for the Giants’ Cloud-Based Closed Loop, Which Also Forms the Root of Warlordism  
+
+All cross-ecosystem paths are blocked, so the giants naturally turn to governing their own territories. The cloud-based closed loop has become the only viable path for AI agents—a technical inevitability as well as a commercial one.  
+
+First, the technical logic behind the cloud-based closed loop: Why can the cloud alone achieve synergy? The giants’ AI agents—Tencent Yuanbao, Alibaba Qianwen, ByteDance Doubao—are inevitably rooted in the cloud, realizing an ecosystem closed loop through a cloud-based core agent, internal APIs, and sub-agent architecture.  
+
+They rely on three core technical advantages:  
+- **Internal APIs: The golden key to cross-app integration.**  
+  Apps within the ecosystem, such as WeChat, Amap, and JD.com, open private internal APIs (distinct from public open APIs), allowing cloud-based agents to directly call core data and functions. For example, the Yuanbao agent can read WeChat chat addresses via internal APIs, synchronize them to Amap’s cloud to plan routes, and then push the results back to WeChat—all without any mobile-end operation, avoiding permission risks while enabling real-time data flow.  
+
+- **Centralized data control: Dual guarantee of security and user experience.**  
+  Users’ core data—social relationships, consumption records, travel trajectories—are stored on the giants’ cloud services. Agents can perform integrated analysis without the data leaving the ecosystem. For instance, the Qianwen agent can combine Taobao consumption preferences, Alipay payment capabilities, and Ele.me delivery data to recommend personalized meal packages. This not only prevents data leakage but also enables deep synergy, such as automatically issuing coupons based on spending amounts.  
+
+- **Sub-agent architecture: The neural network of the ecosystem closed loop.**  
+  Each app within the ecosystem deploys its own dedicated sub-agent (e.g., WeChat sub-agent, Amap sub-agent), all connected to the core agent via private protocols for data interaction. For example, the WeChat sub-agent extracts weekend dinner plans, the Amap sub-agent plans a route, the JD.com sub-agent recommends ingredients, and the Yuanbao agent integrates them into a complete workflow. External interfaces are blocked, reinforcing ecosystem barriers.  
+
+Second, the additional hurdles of the cloud-based closed loop: Internal challenges the giants must overcome.  
+Even with full control of the ecosystem, internal integration is no easy task. Three major issues must be addressed: technology, compliance, and vested interests.  
+
+- **Technical integration barriers:** Many apps were acquired by the giants (e.g., Tencent acquired Sogou, Alibaba acquired Ele.me). Their underlying architectures, data models, and development languages are completely different. This requires rebuilding interfaces, unifying identity authentication, and standardizing data formats—essentially performing a heart bypass operation on two independent systems.  
+
+- **Privacy compliance red lines:** Even within the same ecosystem, strict data isolation exists between apps. Sensitive information such as WeChat chat records and Alipay financial data must be desensitized through data security vaults, achieving “availability without visibility,” while leaving complete audit logs to satisfy regulators and prevent user privacy leaks.  
+
+- **Internal interest games:** Each app is an independent business unit with its own KPIs. For example, WeChat may worry that agent collaboration will reduce its app opening frequency, potentially leading to reserved synergies. The global interest must be balanced against local interests.  
+
+Third, core conclusion: The cloud-based closed loop equals the ultimate lock-in of ecosystem control.  
+By choosing the cloud path, the giants are essentially privatizing ecosystem control through technical architecture. They cut off external agent access channels, making core data and functions available only internally. At the same time, they achieve seamless cross-app integration while erecting technical barriers that smaller players cannot afford (e.g., distributed scheduling, data consistency, agent communication protocols). The result is a warlord pattern: internal collaboration and external strict defense.  
+
+IV. Evolution: From Warlord Chaos to Endgame Stability—Predicting the Business Landscape of the AI Ecosystem  
+
+When the cloud-based closed loop becomes the only path, competition in the AI ecosystem essentially evolves into a survival race for closed-loop completeness. Whoever can fill the entire scenario (clothing, food, housing, transportation, social, payment, and content) will have the capital to carve out territory. The likely endgame is a stable tripartite balance plus small alliances.  
+
+1. **Three core warlords: closed-loop completeness ≥ 70%, holding ground and waiting to expand.**  
+   - **Tencent (Yuanbao):** Core app matrix: WeChat (social), WeChat Pay (payment), JD.com (e-commerce), Tencent Meeting (office), Video Account (content), JD Daojia (nascent local life). Closed-loop logic: WeChat social drives traffic, JD/Video Account converts, WeChat Pay closes the loop. The Yuanbao agent integrates chat needs, local services, and office reminders end-to-end. Weakness: local life (food delivery, hotel/travel) is thin. Next step: partner with Meituan to connect WeChat and Meituan cloud data for dinner invitations, table booking, and service linkage.  
+   - **Alibaba (Qianwen):** Core app matrix: Taobao/Tmall (e-commerce), Alipay (finance), Ele.me (food delivery), Fliggy (travel), Amap (navigation/transport), Youku (content). Closed-loop logic: Taobao consumption decisions → Fliggy/Amap travel → Ele.me local service → Alipay payment. The Qianwen agent handles travel needs: book hotels, plan routes, order food. Weakness: social scene is blank. Next step: ally with Xiaohongshu to connect travel notes/grass-planting with Fliggy one-click booking conversion chain.  
+   - **ByteDance (Doubao):** Core app matrix: Douyin (content), Amap (transport), Feishu (office), ByteDance e-commerce (Douyin stores), Volcano Engine (tech support). Closed-loop logic: Douyin content grass-planting → Amap travel planning → Feishu office sync with Douyin store consumption → Doubao agent focuses on content-scenario consumption linkage. Weakness: social blank, payment relies on third parties. Next step: promote ByteDance Pay, test lightweight social tool “Douyin Friends,” fill social and payment gaps.  
+
+2. **Second-tier warlords: closed-loop completeness 30%–50%—alliance or vassalage, no other choice.**  
+
+3. **Three evolutionary phases and endgame balance:**  
+   - **Phase 1 (now to 2025):** High frequency of closed-loop reinforcement and alliances. Core warlords fill gaps; small players are eliminated.  
+   - **Phase 2 (2025–2027):** Tripartite pattern forms. Users must switch among three closed loops; agents only support basic jumping between them.  
+   - **Phase 3 (after 2027):** Stable tripartite system plus regulatory compliance interfaces. Regulators push giants to open public service interfaces (e.g., information sync). Users can freely choose their core closed loop, and agents achieve basic collaboration.  
+
+**Key to the endgame:** Giants guard core data and permissions; users retain cross-closed-loop usage habits; regulators ensure basic function openness. This satisfies the interests of giants while avoiding user experience degradation—much like the Warring States period: partial unification coexisting with factionalism.  
+
+V. Ultimate Question: Where Does the Intelligence of Cloud-Based Agents Really Come From?  
+Are cloud-based agents merely schedulers, or do they perform intelligent filtering based on user preferences? The core answer is both, but the intelligence primarily comes from **internal data integration plus user preference modeling**, not just API scheduling.  
+
+**Basic layer:** The agent acts as a natural language translator plus intelligent scheduler. It translates natural language (e.g., “Going to Sanya this weekend”) into internal API call instructions, coordinating sub-agents to complete tasks like booking hotels and planning routes. This is the foundation for getting the process to work.  
+
+**Intelligence layer:** The core value of the agent lies in user preference modeling. By integrating user history data within the ecosystem (Taobao consumption preferences, WeChat chat needs, Amap travel habits), it can:  
+- Use RAG (Retrieval-Augmented Generation) to invoke user private data as real-time context, or  
+- Train a lightweight user preference model (without retraining the large model) based on user data fine-tuning, enabling personalized filtering. Examples: recommending a hotel with nearby restaurants that match the user’s taste, or suggesting a route consistent with travel habits.  
+
+**Key prerequisite:** These intelligent capabilities depend entirely on centralized control of ecosystem data. Only the giants who can access users’ full-chain data can upgrade from process scheduling to intelligent decision-making. This is something external cross-ecosystem agents can never achieve.  
+
+**Summary: This melody can only exist in the cloud; warlord partitioning is the true destiny.**  
+The full-scenario collaboration of AI agents is destined to be a technical masterpiece exclusive to the cloud. Mobile-end simulated operations are locked out by permissions and data; cross-ecosystem API calls are blocked by defects and costs. Only the giants’ cloud-based closed loop can break through both technical and commercial dilemmas. This ecosystem partition is essentially a battle for control over data and permissions. The giants build independent kingdoms with internal apps, sub-agent architectures, and cloud computing power—solving the coordination problem of AI agents while protecting their core interests. Cross-ecosystem players, lacking permissions, data, and computing power, can only be ephemeral passersby.  
+Ultimately, users will choose among the three closed loops; regulators will find a balance between openness and monopoly; the AI ecosystem will move toward a stable state of competition and coexistence.  
+But no matter what, the core logic of “this melody can only exist in the cloud” will not change. The future of AI agents will forever be rooted in the cloud-based closed loops of the giants—not in mobile-end or cross-ecosystem fantasies.

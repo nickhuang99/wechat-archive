@@ -1,0 +1,107 @@
+Large Models: Like Modifying Code Without Knowing How to Program—A Black-Box Debugging Metaphor for the Layperson
+
+If you ask a large model trainer how hard it is to track parameter changes, they’ll likely tell you a story.
+
+It’s like asking someone who knows nothing about programming to add a new feature to a complex C++ project.
+
+You have thousands of header files spread out before you. Open a .cpp source file, and it’s full of incomprehensible brackets and functions.
+
+Yet you need to make the program automatically calculate personal income tax without triggering any errors.
+
+You can only fumble blindly. Delete a semicolon in one line today, add an “int a = 1” somewhere tomorrow.
+
+Every time you make a change, you have to wait for the program to compile for ages. If you’re lucky, it runs. If not, it crashes outright.
+
+Even more frustrating: even if you somehow manage to get the feature working by chance, you can’t tell which few lines of code made it happen.
+
+Maybe it was line 15 of file A, or line 200 of file B, or even a combination of changes in two files that accidentally produced the logic.
+
+This is the everyday reality of tracking parameters in large models.
+
+Each layer of the model is like a code file; each parameter is like a code statement. And we are that clueless debugger.
+
+**1. Modifying a large model is a nonlinear collision far more complex than randomly tweaking code.**
+
+In a normal code project, even if changing one line has a massive impact, you can still trace the affected files through function call relationships.
+
+But modifying a large model’s parameters is a nonlinear change where even such fuzzy connections are impossible to find.
+
+For example, if you want the model to be better at solving math problems, you think you only need to tweak the FFN layer responsible for computation. But you find the attention layer parameters have also shifted—even the underlying parameters responsible for language fluency are fluctuating.
+
+It’s like trying to add a tax-calculation feature. You only modify the calculation module, but somehow the code for the interface display and data storage modules changes too.
+
+You didn’t change them; the program adapted on its own.
+
+That’s how large model parameters work: when one layer moves, multiple layers shift together.
+
+The final functional change is the result of all parameters colliding. There’s no way to pinpoint which few parameters produced the new feature, like you could with Git commit history.
+
+Even more frustrating: the core code of a large model has long been set in stone.
+
+Parameter modifications during fine-tuning are essentially patching up existing messy code, not adding entirely new code files.
+
+It’s like inheriting a ten-year-old project full of legacy code from someone else.
+
+To add a new feature, you have to squeeze it into the old code. Change too much, and it might break; change too little, and it has no effect. In the end, the delta you produce is something even the trainer themselves can’t understand.
+
+**2. Forcibly categorizing layers—like labeling code files by function—is unrealistic.**
+
+Since tracking parameters is so hard, some people wonder: why not label the layers of a large model, just like classifying code files?
+
+For instance, designate the first 10 layers for memory, the middle 10 for logic, and the last 10 for creativity.
+
+During training, freeze the other layers and only modify the corresponding ones.
+
+Like when adding tax calculation, you only touch the calculation module’s files and lock all other files. But reality will pour cold water on you.
+
+You freeze the memory layers, thinking you’ll focus on logic. But you find the model can’t even remember basic facts like “1 meter equals 100 centimeters” when solving math problems.
+
+Because logical reasoning needs to call upon common sense stored in memory—just like tax calculation needs to call upon the tax rate table from data storage. If you lock the storage file, even the best calculation module is useless.
+
+This is the dilemma of forcing a cow to drink when it’s not thirsty.
+
+But model layers are not independent code files; they are interlaced into a network.
+
+When you think you’ve locked layer A, you’ve actually severed the connections between layers B and C.
+
+In the end, the new feature isn’t added, and the old features break.
+
+Like someone who knows nothing about programming forcibly slaps labels on code files, only to discover that the calculation module contains logic for the interface display. Locking that module brings the whole program to a halt.
+
+**3. A way forward: Go with the flow by observing parameter change trends. So are trainers helpless? Actually, biological evolution has already given us the answer: use it or lose it.**
+
+Just as someone who knows nothing about programming eventually notices that certain files tend to produce better results when modified, large model training can also find a way to go with the flow by observing parameter change trends.
+
+When you consistently train the model on math problems, you’ll see that parameters in certain FFN layers change particularly quickly. It’s like noticing that every time you modify these two code files, the tax-calculation feature gets closer to working.
+
+At that point, you don’t have to forcibly freeze other layers. Simply give these layers more room to update—let their parameters change faster. It’s like leaving extra lines for those two files to modify—strengthen the model’s own tendency.
+
+Later, when you switch to training on riddles, you find the previously active FFN layers are still, while a few layers at the back become active.
+
+You don’t panic, and you don’t revert the earlier settings. It’s like when you realize the files needed for tax calculation have changed—you simply adjust your focus accordingly.
+
+The model itself practices “use it or lose it.” The layers it frequently uses grow stronger; the unused ones temporarily step aside. This is far more effective than forcibly labeling layers.
+
+**4. The end of the metaphor: Large models are not code to be modified; they are plants that grow.**
+
+In the end, you realize large models are not like code projects waiting to be edited. They are like plants that grow on their own.
+
+The logic of a code project is designed by humans; even if modifying it is hard, there are standards for right and wrong.
+
+But large model parameters grow from data, like plant roots spreading toward moisture.
+
+You can’t force the roots to grow only east, but you can water the east side more to attract natural growth.
+
+Successful training never comes from modifying code to perfection; it comes from accompanying the model to find a growth pattern that suits it.
+
+Just as someone who doesn’t know programming eventually learns: Don’t obsess over which lines of code to change. Just record which modifications bring the program closer to the goal, and soon you’ll detect patterns.
+
+Trainers, too, don’t need to fixate on locking certain layer parameters. Just observe which layers are more sensitive to the current task, reinforce them along the trend, and the model will naturally develop layers good at memory, layers good at logic—not because you designed them, but because the model grew them through “use it or lose it.”
+
+This is the truth of black-box debugging for large models.
+
+We are never the ones who modify parameters. We are the ones who observe growth.
+
+No one can explain how a plant grows taller by counting its root tips. Similarly, we cannot explain how a model becomes stronger by counting parameter changes.
+
+But as long as we respect its growth patterns, with each trial and error we can take a step closer to making the model more intelligent.

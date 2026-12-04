@@ -1,0 +1,107 @@
+When the nation is in peril, capable generals are sorely needed; when the situation is chaotic, true integrity stands out.
+The open-source miracle of Linux, and the idealism and technical confidence of Deepseek.
+Introduction.
+The AI industry is now trapped in a unique value rift.
+Computing power, data, models and weights have become private assets clenched by all companies. Giants have tightened open access one after another, built monopoly barriers through closed source, and second-tier dealers who have obtained base model weights are competing to divert customers at low prices.
+Everyone is calculating short-term commercial gains and losses.
+Recently, after repeatedly comparing the decades of open-source development history of the Linux kernel, and looking back at Deepseek's continuous opening of all series of weights and its choice of permissive commercial authorization, I have a feeling: When the nation is in peril, capable generals are sorely needed; when the situation is chaotic, true integrity stands out.
+For most manufacturers, open source is just a bargaining chip for commercial gaming.
+Only Deepseek's openness has both the ideal background beyond interests and unreplicable engineering and technical confidence. Amidst the chaotic AI wave, it has walked out a unique open path for domestic large models.
+1. Linux is an irreplicable perfect model of traditional open source and a universally recognized miracle in the industry. Everyone knows that Linux is the most successful project in the history of open source, but few have disassembled its irreplicable underlying prerequisites.
+This is also the core root of everyone's question whether open source of large model weights can replicate the glory of Linux.
+1. Neutral and monopoly-free top-level property rights, with completely aligned interests: Linux intellectual property belongs to Linus individually.
+The GPLV 2 agreement forces code to flow back to the main trunk, and there is no possibility that a single enterprise will hold a controlling stake and buy out the underlying standard.
+Operating system is a general infrastructure for the whole industry. Intel and AMD optimize CPU scheduling, NVIDIA adapts graphics cards, and mobile phone, cloud, industrial control manufacturers complete their own segmented scenarios.
+Everyone builds the base together, and the final benefits will fall on their own products. There is no zero-sum game where I invest in R&D and competitors enjoy the dividends for free.
+In contrast, Unix was exclusively owned by commercial companies in the early years.
+High authorization, fragmented branches, eventually lost industry universality.
+This is exactly the original intention of the birth of Linux.
+2. Extremely low collaboration threshold, incremental iteration, adapting to global human resources for Linux iteration.
+With lightweight patches as the core, a single developer only needs to be proficient in a segmented module such as driver, file system or network, and can compile and debug on an ordinary PC. Amateur developers around the world and full-time engineers from enterprises complement each other.
+The superposition of massive global human resources is enough to continuously polish stability, compatibility and security, forming a positive cycle of many hands make light work.
+3. Development costs are concentrated on personnel.
+There is no heavy asset threshold. Kernel iteration only relies on code personnel, and there is no rigid high-cost requirement for hardware.
+Manufacturers profit from hardware, distribution versions and technical services, and opening the base actually broadens their own market.
+It naturally supports long-term co-construction.
+This perfect collaboration system has three hard prerequisites: neutral property rights, unified industry interests, and lightweight iteration costs.
+In the open source track of large model weights, none of the three holds.
+This is also the fundamental logic of Meta gradually tightening LLaMA's openness and the industry generally questioning the upper limit of open source weights.
+2. The underlying divide between open source of weights and open source of Linux code.
+AI naturally does not have the soil for all people to build the base together.
+1. The cost of core assets varies greatly.
+The core output of Linux is code.
+Large model weights are heavy assets precipitated by thousands of millions of computing power and compliant training data. The cost of a single pre-training is millions to tens of millions.
+Ordinary individual developers cannot afford to participate in the upgrading of the underlying base.
+They can only do fine-tuning, plug-ins, application layer development, and cannot replicate Linux's model of global developers jointly polishing the main trunk.
+2. Commercial interests are completely mutually exclusive, and there is no community. The operating system base does not have direct competitive attributes.
+General large model weights themselves are the core competitive products of rivals. After manufacturers open weights, cloud service providers and startups can directly download the base for fine-tuning.
+They launch low-priced API to divert their own paying customers, resulting in a serious imbalance between input and output.
+Hardware manufacturers only need to adapt the model to their own chips, and have no motivation to deeply co-construct the base.
+The results of community developers optimizing alignment and repairing hallucinations will be freely misappropriated by all rivals, and they lack the motivation for long-term continuous contribution.
+3. Iteration logic and protocol constraints cannot be aligned. Linux relies on incremental patches for iteration.
+The improvement of the underlying capabilities of large models depends on complete retraining, and scattered community changes in large-scale sft cannot bring qualitative changes to the base.
+At the same time, the strong infectious GPL agreement will dissuade the vast majority of commercial enterprises.
+The existing permissive AI open source agreement allows enterprises to do closed source commercial use after obtaining the weights.
+There is no need to feed back improvements, and it is difficult to form a unified co-construction ecology.
+In short, pure code open source such as inference frameworks and training tools can replicate the collaborative dividend of Linux.
+However, open model weights inherently have an insurmountable collaboration ceiling and cannot replicate the miracle of joint construction by all people like Linux.
+3. At a time when the industry generally pursues benefits and avoids harms, Deepseek's open ideal is more precious.
+Looking at global AI manufacturers, all open source strategies are based on short-term returns.
+Meta opened LLaMA in the early years only to seize the developer ecosystem.
+After the weights diverted its own business, it immediately tightened commercial restrictions.
+Most closed source manufacturers lock their weights firmly and harvest customers relying on information difference and exclusive base.
+Even peers who open weights will set hierarchical commercial thresholds.
+High authorization fees and concurrency restrictions are essentially using open source for customer acquisition and drainage, and the ultimate foothold is still exclusive commercial monetization.
+Against this background, Liang Wenfeng's team continues to open all series of flagship weights.
+It adopts a permissive commercial agreement and voluntarily gives up its core asset barrier.
+From the perspective of pure commercial game, it is a choice that is not cost-effective from the perspective of pure self-interest.
+This idealism is divided into two layers.
+1. The public industry ideal of breaking the monopoly of a single giant.
+It tries to replicate the value of Linux's neutral general base and refuse overseas giants to monopolize the underlying standards of general large models.
+It lowers the AI entry threshold for small and medium developers, start-ups and traditional industries. They can have high-quality basic models without building tens of millions of computing power by themselves, promote technological inclusiveness, and avoid repeating the industry dilemma of property rights fragmentation and expensive authorization in the Unix era.
+2. Voluntarily give up the short-term dividend of information difference, and the pattern transcends the instinct of profit-seeking and the common unspoken rules of the industry.
+The computing power cost dividend brought by KV cache and inference scheduling optimization is all hidden and not publicized, and the price difference is fully retained by the service provider.
+Deepseek does the opposite.
+It proactively discloses the cache hit pricing rules, directly returns the dozens of times of cost reduction benefits brought by cache to users, and does not harvest customers relying on black box information.
+This frankness is in line with the choice of open weights.
+We don't have to deify it as a pure sacrifice that completely ignores commercial returns.
+But it is undeniable that in a track where capital forces short-term gross profit and everyone clings to core assets, it voluntarily bears the commercial loss brought by weight outflow.
+With the goal of building a public industry base together, this choice of restraining short-term private interests and focusing on the long-term development of the whole industry is rare and noble.
+4. Holding an exclusive inference moat:
+Hard-core technical confidence that supports idealism. Deepseek's courage to open weights is by no means driven by pure sentiment.
+Its confidence comes from a set of inference engineering barriers that cannot be replicated by others in the short term.
+The core carrier is the high-reuse KV cache scheduling system.
+1. Cache brings an order-of-magnitude cost gap and forms an overwhelming api advantage.
+Actual measurement shows that:
+Deepseek's native average cache hit rate remains stable above 70%, and the unit price after hitting is only 1% to 1/several tens of that of uncached requests.
+The largest variable cost of large model inference comes from kv cache video memory occupation, repeated sessions and high-frequency general requests. Relying on cache can cut more than 90% of computing power consumption.
+With the same weight, third-party second-tier dealers and small and medium-sized cloud vendors cannot compete with it at all.
+2. The entire cache system is the result of full-stack deep coupling.
+High hit rate cannot be replicated by simply copying weights. It is not simply turning on the cache switch, but the superposition of multiple layers of self-developed technologies, standardized request fingerprint hashing.
+Multi-level layered cache of video memory and memory, MO architecture lightweight inference, native model compressed attention, dynamic preheating of popular cache based on massive real business traffic.
+Third parties can only deploy weights in a general way, and cannot synchronize the exclusive adaptation optimization of the underlying model, inference engine and cluster scheduling. There is a natural generation gap in cache hit rate.
+3. Traffic and cache form a two-way positive cycle, continuously widening the technical generation gap. Massive developers continue to use official APIs because of the low-price and transparent cache pricing.
+Massive real business data continuously iterates cache matching rules and optimizes video memory scheduling.
+The larger the traffic, the higher the cache hit rate, and the unit token cost continues to decline.
+Form a closed-loop moat.
+Third parties lacking large-scale real business traffic can never catch up with this continuously iterating engineering system.
+In the long run, the performance gap of large model bases will continue to narrow.
+Inference scheduling, kv cache optimization, and computing power cost control will become the core dividing line for manufacturers.
+The long-term advantage of deep binding of model and inference architecture allows Deepseek to maintain its core market by relying on the cost advantage of online API even if it opens weights.
+This tangible technical confidence is the foundation for it to dare to practice the open ideal.
+5. Epilogue.
+In the chaotic era, it is rare to have a domestic pioneer with both integrity and confidence. The success of Linux.
+It is a historical miracle superimposed by multiple special conditions.
+It is an industry consensus that open weights cannot replicate the path of joint construction by all people.
+Global AI giants are building closed-source walls one after another.
+Short-sighted profit-seeking has become the norm, and Deepseek has walked out a unique path that balances ideal and business.
+Externally, it gives up the exclusive dividend of underlying weights and benefits the whole industry with openness.
+With the ideal of breaking technological monopoly and building a neutral AI public base, it is a rare industry integrity in chaotic times.
+Internally, it deeply cultivates the underlying inference engineering, and builds an irreplicable cost moat with self-developed kv cache system.
+With hard-core technical confidence, it does not fear the market competition brought by weight outflow.
+The so-called: When the nation is in peril, capable generals are sorely needed; when the situation is chaotic, true integrity stands out.
+Now the AI track is full of chaos.
+Computing power blockade, technical barriers, and capital harvesting emerge one after another. Most practitioners are trapped in immediate interests. Only a few teams are willing to jump out of the zero-sum game and promote industry progress through openness.
+At the same time, they rely on self-developed technology to hold their own survival foundation.
+The choice of Liang Wenfeng and Deepseek is not just a commercial layout, but also the unique pattern and belief of domestic AI practitioners.
+In the wave of profit-driven technology, it leaves a unique model that balances ideal and strength.

@@ -1,0 +1,58 @@
+Chapter Four: The Blueprint of NetStar Under the Canopy of Project Net  
+
+The lights in the General Staff conference room stayed on for two full days. When Lin Ye projected the blueprint of Project Net onto the screen, the expressions of the attendees shifted from skepticism to gravity.  
+
+On the screen, the orbital parameters of three satellites meshed like the gears of a clock.  
+Inclination 35 degrees, perigee 345 kilometers, apogee 355 kilometers—precisely wedged into the gap between Starlink’s low-orbit and medium-orbit satellites.  
+"We call it NetStar."  
+Lin Ye clicked the mouse, and the display switched to a three-dimensional model of the satellite. The main body was a hexagonal structure 1.5 meters in diameter, with film storage compartments folded like wings on both sides, and two slender ion thruster nozzles trailing at the tail. The core payload was the selectively shielding film improved by Zhao Gang’s team, with an expanded area of one square kilometer, achieving a 92% shielding rate for the Starlink 12–18 GHz frequency band and a 99.7% penetration rate for our military encrypted frequency band.  
+"Is one square kilometer enough?" frowned an old general from the Equipment Department.  
+"What is the beam coverage area of a Starlink satellite? The ground coverage diameter of a single Starlink low-orbit satellite is about 2,000 kilometers."  
+Lin Ye pulled up a computational model. "But its communication link with ground terminals uses directional beams, like the light from a flashlight.  
+"Our film only needs to cover the beam’s path; this area is actually only about 500 square kilometers. One square kilometer of film, combined with the satellite’s orbital adjustments, is enough to attenuate the beam to unusable levels."  
+A set of even more critical data appeared on the screen.  
+"Single-satellite cost: 16 million RMB. Deployment quantity: the first three will form a triangular relay, providing effective shielding for four hours each day. Expected lifespan: three years. 16 million per satellite, three total under 50 million."  
+The Operations Director tapped the table. "That’s not even the cost of one anti-satellite missile."  
+"But can the effect really be as you described?"  
+"Effect? No—logic."  
+Lin Ye pointed to the communication link diagram of Starlink.  
+"Starlink’s advantage is seamless relay.  
+"When satellite A leaves the Taiwan Strait, satellite B enters immediately, with a handover time of less than 0.5 seconds.  
+"But if our NetStar deploys its film during the handover window—" he played the animation, "—Starlink satellite A’s signal suddenly cuts off, satellite B’s signal hasn’t fully connected, and the ground terminal’s screen shows a 0.8-second gap.  
+"0.8 seconds means nothing for civilian communications," Lin Ye’s voice rose sharply, "but for military drones, it’s enough to crash into a mountain or miss an interception window.  
+"One interruption might be fine, but with four hours of random interruptions every day,  
+"cumulatively, communication reliability would drop below 60%.  
+"For military operations, that’s failure."  
+A murmur of discussion filled the room. Someone questioned, "What if the enemy accelerates their Starlink satellites to shorten the transit time?"  
+"Acceleration consumes fuel." Zhao Gang’s voice came through the video link. He had just rushed over from the lab, his white coat still dusted with nano-coating powder.  
+"Starlink satellites have limited fuel reserves. Frequent maneuvers would cut their lifespan from five years to one.  
+"They can’t afford it."  
+A sharper question came from the intelligence department: "Won’t the enemy detect NetStar’s intent? Once they adjust their frequency bands specifically, wouldn’t the film become useless?"  
+"That’s the beauty of selective shielding."  
+Lin Zhao called up a spectral response diagram of the film. "Our film is designed for Starlink’s current frequency bands, but the film’s nanostructure can be fine-tuned through ground commands.  
+"They change frequencies, we adjust the film in orbit. The cost is far lower than their satellite replacement."  
+Discussions lasted late into the night. The final approval for project initiation came down at 3 a.m.: Project Net approved. Lin Ye was to lead the collaborative effort with the Aerospace Science and Technology Corporation, the NDRC, and the Tianpeng Project team, with the requirement to complete the first satellite launch within six months.  
+
+As he walked out of the conference room, the sky was already lightening.  
+Lin Ye received a call from Zhao Gang, with the hum of machinery in the background.  
+"We just completed the third test of the film.  
+"The penetration rate for the 10–30 GHz band has reached 99.8%.  
+"By the way, I’ve given the film a codename: Canopy. What do you think?"  
+"Not bad." Lin Ye looked at the brightening eastern sky. "It sounds like something that can cover things up."  
+
+Three months later, at the Jiuquan Satellite Launch Center.  
+Lin Ye stood beneath the launch pad, looking up at NetStar-1 encased in the fairing of a Long March 11 rocket. On the satellite body, the Canopy film storage compartment bulged like a silver-gray muscle, containing the net that would one day unfold into a square kilometer.  
+Zhao Gang patted him on the shoulder.  
+"Don’t worry. In ground tests with simulated Starlink signals, once the film deployed, the signal strength dropped from full bars to zero—faster than turning off a light."  
+Lin Ye said nothing, just stared at the rocket’s tip. He knew this satellite carried not just a shielding film, but an entirely new logic of confrontation. In the space battlefield, sometimes the sharpest weapon isn’t a missile warhead, but a membrane that can precisely cover an opponent’s mouth.  
+
+The countdown echoed across the launch site.  
+"19, 8..." Lin Ye’s fingertips trembled slightly. He recalled the blank drafting paper in the war room three months ago. Now, it finally held a clear answer—not filled with missile trajectories, but with three intersecting orbital maps, like three nets waiting to open.  
+"3, 2, 1, ignition!"  
+The rocket climbed into the night sky on an orange-red flame, quickly shrinking to a dot and disappearing into the clouds.  
+Lin Ye pulled out his phone and sent a message to the Operations Director.  
+"NetStar-1, in service."  
+
+On the distant monitor, the signal of satellite-rocket separation arrived.  
+Minutes later, the deployment command was issued. The film in the storage compartment unfolded like a metallic flower suddenly blooming, spreading its first petal in the 350-kilometer orbit.  
+At that moment, Lin Ye seemed to hear a sound—like the gentle rustle of a net being stretched open, crisp and startling in the silent vacuum of space.

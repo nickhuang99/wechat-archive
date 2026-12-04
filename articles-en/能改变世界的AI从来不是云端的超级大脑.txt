@@ -1,0 +1,80 @@
+The AI that can change the world has never been a super brain in the cloud.
+There has always been a simple obsession in public opinion that the larger the parameters, the more powerful the AI.
+There is a common view that when GPT's super large model with 6000 trillion parameters is launched, general artificial intelligence AGI will arrive, and the world will be subverted immediately.
+Many people keep their eyes on the flagship large models released by manufacturers,
+and regard the parameter ranking as the countdown for AI transformation.
+But when you unpack the cost and industrial logic based on the first principle, the answer is exactly the opposite.
+The real productivity AI that changes ordinary people's lives and penetrates into all walks of life
+will not be the expensive super models held by a few giants, but the medium-sized models in the 7B 70B range that ordinary people and enterprises can afford.
+
+We can use the most common metaphor of machine tools in manufacturing to see the layering of the entire AI industry clearly.
+In the machining industry, equipment is naturally divided into two categories. One is ordinary lathes, milling machines and planers, which are not very precise.
+They do not have the complex capabilities of 7-axis or 5-axis equipment, are moderately priced, mass-produced, and are used in thousands of processing plants across the country.
+Furniture, hardware, mechanical parts, and thousands of daily industrial products
+are all processed one by one by these ordinary machine tools.
+They are direct productivity tools, placed on workshop assembly lines, and complete mass production work day after day.
+The other category is high-end machine tools, 5-axis linkage CNC machine tools.
+They feature extremely high precision, high cost, complex maintenance and small quantity. Ordinary processing plants will not purchase them, nor can they afford them.
+They do not directly process daily necessities in batches. Their mission is to be the machine tool that builds machine tools, used to produce the spindles, cutting tools and core precision components of ordinary lathes,
+and debug next-generation processing equipment.
+The source of the entire manufacturing industry comes from a few expensive mother machine tools, and the large model world is replicating this exact same industrial structure.
+
+Models with equivalent scale of 7B~70B are the ordinary lathes and milling machines in the AI era.
+Their capabilities are sufficient to cover the vast majority of daily production tasks: proposal writing, report sorting, automatic coding, business data analysis, industry knowledge base Q&A, office automation.
+After quantization, distillation and fine-tuning, they can be deployed on public clouds,
+enterprise private computing power, even ordinary servers and high-end personal computers.
+The inference cost per single token has been reduced to a commercially available range, and small and medium-sized enterprises, developers and ordinary users can directly call them by paying,
+and embed AI into their own business processes.
+This layer is the inclusive productivity layer. AI's transformation of the world ultimately relies on hundreds of thousands and millions of copies of such medium models,
+scattered in all walks of life, gradually replacing and optimizing traditional labor processes.
+
+As for the flagship super models of 200B 500B and even larger, such as GPT 6, they are the mother machine tools of the AI industry.
+We can calculate a rigid hardware account: excluding the sky-high training and R&D investment in the early stage, only looking at the hardware cost of the operating unit, a complete set of resident running super model copy
+requires hundreds of high-end GPU supporting servers, high-speed Internet, data center power supply and cooling.
+Just to maintain a copy running online for three years, the hard overhead of hardware and computer room reaches the level of 40 to 50 million US dollars.
+Capitalists will not do charity, and rigid hardware costs will eventually be passed on to inference pricing.
+The calling cost per million tokens of super models is naturally dozens of times higher than that of medium models.
+It cannot be deployed on a large scale, and cannot become a readily available assembly line tool for thousands of households like 7B 70B models.
+
+The real positioning of the super mother machine model is not a production tool for end users,
+but a production tool for the AI industry itself.
+Its core uses are distilling next-generation medium-sized models, generating high-quality synthetic training data, solving complex problems that small models cannot tackle,
+providing alignment paradigms and evaluation benchmarks, and injecting capability source for downstream 7B 70B productivity models.
+Ordinary users almost never directly call the super mother machine,
+but we indirectly enjoy its output every day.
+A large number of commercial open source medium models on the market, many of their knowledge samples and alignment logic originate from a few flagship large models.
+Just like supercomputers will never enter thousands of households, but supercomputers support semiconductor R&D and chip simulation, and ultimately help humans create personal PCs.
+5-axis mother machines will not be used in small processing plants, but the cutting tools and spindles they produced allow ordinary lathes to be everywhere in workshops.
+
+We must clarify a common cognitive misunderstanding here.
+We are not denying the value of super large models. On the contrary, the mother machine is the source of the capability of the entire industry.
+Without the technology supply from the upper mother machine, the capability ceiling of downstream medium models will be reached very quickly.
+Mother machines represent frontier exploration, carry the possibility of leading to higher-order intelligence, and are the frontier laboratory for AGI exploration.
+But the public's illusion is that equating the arrival of the mother machine with the arrival of AI changing the world.
+Super models themselves will not directly transform society. Their value is to deliver capabilities downward, and the baton of changing the world is handed to medium-sized productivity models.
+
+There is another layer of more dynamic industrial evolution that is easily overlooked by the static machine tool analogy.
+In the traditional machinery industry, ordinary lathes can never produce 5-axis mother machines, and the physical precision barrier cannot be broken through.
+But there is no such insurmountable hard boundary in the digital world.
+Downstream 7B 70B productivity models do not passively receive the finished products output by upstream mother machine distillation. Thousands of real business scenarios continuously generate first-hand human feedback data.
+These feedbacks from real production sites are sometimes more accurate and reliable than the samples distilled from super large models.
+Downstream manufacturers can continue to fine-tune, iterate and self-evolve based on their own business data.
+Large industrial groups will even extend upward on a small scale, develop their own medium base models, and build their own small mother machines.
+Just like many large machinery factories today, they no longer just purchase ready-made machine tools.
+They also have their own CNC machining centers, independently improve tooling and processes, and extend the R&D chain upward.
+Industrial boundaries are fluid, not a fixed isolation between upper and lower layers.
+Distillation is a top-down path, and self-evolution based on real business feedback
+is a bottom-up evolutionary force.
+
+Thus the complete picture becomes clear.
+At the upper layer, there are a small number of super mother machine models, arranged in an oligopolistic layout, undertaking frontier exploration.
+They are the source of the AI industry, with few capability supplies and high costs.
+At the middle layer, 7B 70B productivity models are fully competitive, with open source and closed source coexisting.
+They are implemented in a large number of business scenarios and are the main force for AI to change the real world.
+Two evolutionary paths flow in both directions: the mother machine distills and empowers productivity models downward, and productivity models iterate upward based on real business data.
+
+Back to the most concerned public proposition of AGI: the exploration of AGI continues to advance in a few super mother machines in the cloud.
+But the intelligent transformation of human society will not wait for AGI to be fully mature and come overnight.
+Intelligence is a gradual penetration: it is the step-by-step reconstruction of office, manufacturing, service industry and R&D processes by medium-sized AI tools.
+Affordable AI is the real AI that can change the world.
+Don't just focus on the super brain on the parameter ranking, the real change has already happened quietly in the 7B 70B "workshop".

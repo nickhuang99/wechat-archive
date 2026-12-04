@@ -1,0 +1,74 @@
+From a quotation of an ARM snowball product, we can see through the valuation trap of this IP giant.
+The market has launched a snowball product for ARM with an annualized yield of 24% and a knock-in at 40% downside.
+By comparison, for Micron, the annualized coupon was once 30%, and now it has fallen back to a quotation of around a dozen percent, lower than the 20% level.
+The option market has already voted via coupon rates, and the tail crash risk of ARM is priced higher than its multiple-run-up coupon.
+Behind this is not simply a game of stock price swings, but the karmic cycle of a business model.
+Just like the old story that crushed Amoi Mobile in Qualcomm's BREW era back then, it is being repeated in the embedded track.
+ARM's moat is being slowly eroded from the bottom by RISC-V, while the self-developed AI chip market it bet on for a turnaround has not bought into its story.
+1. Historical Mirror: Learning from the precedent of Qualcomm BREW and Amoi, to understand ARM's land rent model.
+Many people have already forgotten the history of domestic mobile phones on the eve of 3G.
+In the era when Android and iOS had not yet appeared, Qualcomm held CDMA and the BREW platform, set extremely high barriers, manufacturers had to pay an entry license fee of 500,000 USD to enter the market.
+SDK technical support costs hundreds of thousands more, this money is an upfront sunk cost, no matter whether the product can be sold or launched, the money has already been paid.
+Back then, after continuously investing in licensing and R&D funds, Amoi had a direct capital chain break before its products were mass-produced, and eventually collapsed.
+ARM is essentially a homologous IP land rent business.
+1. One-time prepaid license fee: To get access to core IP such as Cortex-M, you need to pay a fee when the project starts, and you have to pay regardless of whether you tape out or not.
+In the early years, the barrier was very high for small and medium-sized chip design companies. Even for a small-batch embedded project, the hundreds of thousands of prepaid cost directly shut down small teams.
+2. Royalty.
+For every chip sold, you draw a 1%~2% commission based on the chip's selling price.
+Chips such as automotive MCU and sensor controllers have extremely low unit prices.
+Generally 0.5~3 USD.
+The commission per chip does not look like much, but a whole vehicle often has hundreds of MCUs, and with millions of vehicle shipments, the cumulative amount becomes a continuous rigid expenditure.
+ARM's profit model lies in the tool chain.
+Although the SDK is public, and the compilation tool chains GCC and LLVM themselves are open source and free, ARM's IP RTL reference design, hardware debugging package, and official technical support are contract-locked assets.
+You can download the compiler and write code for free.
+But if your chip is taped out, mass produced and launched, and you use ARM's IP core, you must sign a license contract and pay the prepaid fee plus royalty.
+ARM can trace through IP, once a commercial product is launched without a contract, it will directly pursue legal recourse.
+It is not the tools that charge, it is the core IP itself that charges.
+ARM later launched Flexible Access subscription system, which lowered the threshold for startups in the prototyping stage.
+But as long as the chip is mass produced, the license fee and royalty still have to be paid.
+This business model is not sensitive to large projects with high unit price chips, but for a large number of fragmented, small-batch, extremely cost-sensitive embedded projects, it is a heavy burden.
+2. The embedded track.
+RISC-V is not a technological transcendence, but a replacement of business model, specifically targeting ARM's low-margin core base.
+This is the most core industrial change, and also the part that many financial articles only gloss over.
+Automotive MCU, BMS battery management, car lights, body controller, the main control of iFLYTEK translator, these embedded chips have unified characteristics: fixed functions, running bare metal or lightweight RTOS, firmware is solidified once.
+They do not need general binary compatibility, nor do they need a massive third-party software ecosystem.
+The code is project-exclusive, and does not need to be compatible with a variety of hardware like server Linux.
+Projects are scattered, single product shipment volume is uneven, and BOM cost is extremely sensitive.
+First, car procurement is done by professional buyers, there is no brand premium like consumer electronics, every cent has to be calculated.
+In such scenarios, the advantages of RISC-V are fully realized.
+The RISC-V instruction set itself is open source and free, no instruction set patent royalty.
+For commercial RISC-V cores: the prepaid barrier of T-Head series IP is significantly lower than ARM's, and even open source RTL can be used directly for prototyping, completely eliminating ARM's prepaid licensing cost.
+What is the cost? You need to bear the workload of supply chain adaptation, chip verification, and automotive ISO 26262 safety certification yourself.
+The trade-off logic is very clear: for large projects with sufficient budget and need for quick launch, manufacturers still choose ARM; for new projects that are cost-sensitive, have loose cycles and simple functions, manufacturers directly choose RISC-V. Note a key boundary: existing projects that have been finalized will not change architecture, it is extremely costly to re-pass the functional safety certification. RISC-V's erosion only occurs in new incremental projects.
+ARM's embedded business will not collapse overnight, but the future incremental market will continue to be diverted.
+In ARM's financial report, embedded is a stable core cash flow base, and the market previously assumed this revenue would be stable for a long time when valuing. Now this underlying assumption has loosened.
+To sum up in one sentence: RISC-V does not beat ARM in performance, but in embedded scenarios that do not require a general software ecosystem, it invalidates ARM's land rent charging right.
+3. ARM's AI narrative: the market has high hopes, but the risk of falsification is huge.
+ARM's share price has surged from 160 USD to as high as 400 USD.
+The core story is not mobile phones, not MCUs, but the AI data center CPU market that revalued ARM from an asset-light IP company to an AI infrastructure play.
+ARM's logic goes like this: In the era of Agent intelligent agents, CPU is no longer just an auxiliary scheduler for GPU. For a large number of API database and state scheduling tasks, CPU has become the bottleneck.
+ARM Neoverse's performance per watt advantage allows it to seize the cloud vendor server CPU market under rack power consumption constraints.
+ARM even entered the market to develop self-developed chips, and the market once expected that the revenue of the self-developed chip business would exceed the traditional IP licensing business in the future.
+But now the market has begun to question this narrative.
+1. Cloud vendors develop their own ARM V architecture: AWS Graviton and Microsoft Cobalt reuse ARM's instruction set, but continue to lower the unit price of IP licensing, and reduce dependence on ARM's engineering services. Cloud vendors are the largest customers of ARM's server business, their bargaining power continues to increase, compressing ARM's gross margin in the long run.
+2. Self-developed AI orders seem impressive, but they are constrained by production capacity, and delivery falls short of expectations.
+ARM itself does not have chip manufacturing capabilities, it has to compete for TSMC's production capacity. And AI chip production capacity is prioritized for giants such as NVIDIA and AMD, so it is very difficult to deliver as planned.
+3. The old problem of the server ecosystem still exists. For ARM64 migration, there are a large number of existing closed-source software, hidden pitfalls of ABI floating-point behavior, resulting in high customer migration costs.
+ARM servers can only undertake stateless businesses with controllable source code, and cannot fully replace X86, so the growth ceiling is far lower than initially imagined.
+This AI narrative is the foundation of ARM's high valuation. Once growth falls short of expectations, it is not a small decline in profit, but a rapid sell-off of valuation multiples.
+PE de-rating for growth stocks is much faster than for cyclical stocks.
+4. Back to the snowball quotation: the pricing in the option market directly points to where ARM's risks lie.
+ARM is a narrative growth stock, its valuation is highly dependent on forward cash flow expectations, there is no physical asset backing, and there is more than one black swan that can trigger a 40% plunge in the short term.
+Geopolitical policies are tightened, banning ARM from providing new IP licensing to Chinese enterprises, cutting off long-term incremental growth.
+Cloud vendors massively lower their Neoverse procurement expectations.
+The AI server story is falsified, RISC-V's penetration in automotive and industrial embedded continues to exceed expectations, and the market lowers ARM's long-term royalty revenue forecast.
+Earnings guidance falls short of expectations, AI capital expenditure expectations decline, and the AI sector as a whole undergoes valuation correction.
+The snowball coupon is essentially an option premium, the 24% annualized coupon represents that the market is willing to pay a higher premium to hedge the tail risk of a large short-term drawdown of ARM.
+Micron had a 30% high coupon before, and then it fell back, which means the market believes that the probability of a one-time crash of Micron has decreased. And ARM's high coupon is the market's vote that ARM has a higher tail risk of a short-term crash.
+Of course, risk does not mean it will definitely happen. ARM's existing contracts with large customers such as Apple for mobile phone and high-end server IP are still stable and will not disappear immediately.
+But its valuation has already fully priced in very optimistic long-term growth, and the valuation contains too many future stories. Once the story is discounted, the drawdown space is huge.
+5. Summary.
+ARM's long-term difficulties: 1. The growth of the traditional cash cow mobile phone business has stagnated. 2. The incremental market of embedded MCU is continuously diverted by RISC-V, and the land rent model fails in cost-sensitive scenarios. 3. The AI server growth story faces multiple tests of price pressure from cloud vendors, ecological migration difficulties, and production capacity constraints. 4. Under high valuation, any downward revision of expectations will bring a sharp stock price pullback.
+ARM will not go bankrupt immediately, but the monopoly dividend it has enjoyed for decades is gradually fading.
+Its business model, just like Qualcomm and BREW back in the day, built barriers relying on upfront licensing fees plus continuous royalties. But when customers have low-cost alternative solutions, the foundation of this land rent model will slowly loosen.
+This snowball product with 24% annualized yield and 40% knock-in is essentially the financial market pricing in advance the possibility of this narrative being falsified.

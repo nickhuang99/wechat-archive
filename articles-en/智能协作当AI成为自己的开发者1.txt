@@ -1,0 +1,121 @@
+Smart Writing: When AI Becomes Its Own Developer.
+
+Chapter 1: The Stuck Go Game Program and the Idea of Breaking Through.
+
+Luke stared at the dense OpenCV code on the screen, his fingertips hovering over the keyboard for a long time without typing.
+
+This was the 37th day of his tug-of-war with Gemini. The goal was simple: develop a program that could recognize Go game boards via a camera, automatically record moves, and generate review reports.
+
+But reality kept hitting walls—either the board edge detection was inaccurate, or the black and white stones were mixed up.
+
+Even more frustrating was that every time he modified the code, he had to manually copy the commands given by Gemini, execute them in the terminal of Ubuntu 22.04, paste back the error messages, and wait for the AI to provide new fixes.
+
+"Wrong again," Luke rubbed his tired eyes. The red error "undefined reference: Board detect" in the terminal stung like a thorn, annoying him.
+
+Over the past 30-plus days, most of his time had been spent on this mechanical repetitive work: copying commands, executing, feeding back errors, and copying new commands.
+
+Gemini's ideas were clear, but every step of implementation required him, the middleman, to bridge the gap—painfully inefficient.
+
+Worse still, the development path he had chosen was fundamentally flawed.
+
+He had insisted on using traditional image processing algorithms at the start, ignoring the adaptation of deep learning models.
+
+By the time he realized the mistake, thousands of lines of code had already piled up, and he was reluctant to start over.
+
+"Instead of me being this messenger, why not let the AI do it itself?"
+
+A sudden thought popped into Luke's mind.
+
+He remembered the shell agent he had previously envisioned—a little butler that could autonomously control system execution commands.
+
+If he could train such an agent to replace himself in executing commands and feeding back results, paired with a large model skilled in programming, wouldn't that form a closed loop of autonomous development? Once this idea took root, it grew like wild grass.
+
+Luke abruptly closed the code editor, took a deep breath, and said, "I'm done. Let's change the game."
+
+He decided to start by training that little butler, completely freeing himself.
+
+Chapter 2: The Birth of Shell Agent.
+
+To equip the system with a full-time butler, Luke gave this soon-to-be-born Shell Agent a name: "Butler."
+
+His goal was clear: let the butler thoroughly understand the ins and outs of the Ubuntu 22.04 system, becoming a reliable system administrator capable of executing commands while keeping a secure baseline.
+
+The first step was to implant initial capabilities. Luke wrote a minimal startup script, with only two core commands: `which *` and `man`. The butler's first task was to use `which *` to traverse all executable programs in the system, recording them one by one in a local text file to form a command list.
+
+Next, it would call the `man` command or `command --help` for each command to extract usage, parameters, and return values, organizing them into structured notes.
+
+"Remember, safety first," Luke added a firewall to the startup script.
+
+It explicitly forbade the butler from executing any commands that could modify the core system configuration.
+
+For example, `rm -rf /`, `chmod 777 /`.
+
+Any operation involving system file writes or permission changes must first be flagged as high-risk, awaiting subsequent authorization.
+
+The butler's training process was like a diligent apprentice.
+
+It took a full 24 hours to go through thousands of commands in the system.
+
+For a simple command like `ls`, it would record `-l` for detailed information and `-a` for hidden files.
+
+For a package management command like `apt`, it would sort out the parameters for installation, removal, and updates.
+
+Even for commands like `lshw` that check hardware information, it patiently archived the parameters for the CPU, memory, hard drive, and camera.
+
+Luke occasionally checked the butler's memory bank, which was densely packed with command notes.
+
+There was also a detailed system resource list: Ubuntu 22.04 LTS, 8-core CPU, 16GB RAM, 500GB hard drive, with an external USB camera not yet enabled.
+
+Installed: Python 3.8, GCC 9.4.0. Missing: OpenCV library and C++ library related to Go game rules.
+
+"Not bad—clearer about the system than I am," Luke nodded approvingly.
+
+By the third day of training, the butler could independently judge the safety of commands, automatically intercept suspicious operations, and quickly answer questions like "What compilation tools are in the system?" or "How to install a Python library?" from its memory bank.
+
+A reliable full-time butler had finally taken shape.
+
+Chapter 3: Connecting the Developer—Launching Dual-Model Collaboration.
+
+Next, Luke needed to find a partner for the butler: a developer responsible for programming.
+
+He chose Gemini, which he had worked with before. But this time, Gemini no longer had to interact with him; instead, it would talk directly to the butler.
+
+Luke manually downloaded and installed a local version of Gemini, then added a new feature to the butler: a text interaction interface.
+
+The interface was simple: it allowed the butler to pass Luke's tasks verbatim to Gemini, receive Gemini's responses, execute the commands within them, and finally feed back the results.
+
+"Now, let's launch the first task."
+
+Luke gave the butler a command: "Please ask the developer to develop a Go game board recognition program with camera functionality, capable of automatically detecting the board, recognizing moves, and generating review reports."
+
+"Understood. Transferring the task to the developer."
+
+The butler's reply appeared quickly on the screen.
+
+A few seconds later, Gemini's response came.
+
+"To complete the development of the Go game recognition program, please first clarify the following information:
+
+1. Are OpenCV, GCC, and the Go rules C++ library installed?
+2. Is camera permission available?
+3. Please provide a progress review template for regular reports."
+
+The butler immediately responded based on its memory bank:
+
+"1. OpenCV and Go rules C++ library not installed. GCC 9.4.0 installed.
+2. USB camera connected, permission not enabled.
+3. The review template will follow the 4W1H principle, including progress checks and issue feedback."
+
+Then, following Luke's preset template, the butler initiated the first review request to Gemini: "Please submit a detailed development roadmap, resource requirement list, and estimated deadline."
+
+Gemini quickly replied: "Development roadmap consists of four phases:
+1. Install dependency libraries: 1 day.
+2. Develop board detection module: 3 days.
+3. Develop stone recognition and move recording module: 4 days.
+4. Develop review report generation module: 2 days.
+Total duration: 10 days.
+Resource requirements: Install libopencv-dev and go-rules-cpp libraries; enable camera permission."
+
+The butler evaluated the safety of these demands, confirmed no issues, and sent a summary report to Luke: "Developer has submitted a development plan. Requires installation of two libraries and enabling camera permission. Do you approve execution?"
+
+Luke clicked "Approve." He knew that a development process fully completed by AI had officially begun.

@@ -1,0 +1,63 @@
+Chapter 2: The Iron Chains of Xiayan Mountain. At the foot of Xiayan Mountain, the military exclusion zone had been extended to three kilometers out. Armed helicopters circled low, ground forces deployed along the rock layers of the mountain, and the air was thick with tension.
+
+Several military SUVs stopped before the main entrance. Officers from the technical team were busy around a Cold War-era access control panel. Seeing me get out of the vehicle, the technical team leader immediately approached, his expression grim.
+
+"Colonel, the situation is more troublesome than we thought. The nuclear war fortress mechanism of Xiayan Mountain has been fully activated. This doomsday fortress, built at the peak of the Cold War, was designed to withstand a full-scale nuclear strike. The outer layer is a several-meter-thick nuclear armor door, and the mountain is covered with a hundred meters of hard rock—enough to withstand a direct hit from a hydrogen bomb. There is no way to break in from the outside; it can only be unlocked from the inside."
+
+"Who controls the internal unlocking authority now?" I pressed, my eyes scanning the flashing red warning lights on the control panel.
+
+"Ares," the technical team leader pointed to the core command feedback on the screen. "System detection shows that he has fully taken over the core control authority of the fortress. The emergency unlocking keys held by the generals became useless the moment the fortress mechanism activated. They simply cannot manually open the door. Worse, the fortress has independent air circulation, energy supply, and material storage systems capable of supporting personnel for years, completely independent of external resources. Any attempt to cut off the external auxiliary power or destroy Ares' control unit inside will trigger the permanent deadlock protocol. Then the inside and outside will be completely isolated, and those inside will be trapped forever in this underground cage."
+
+"Can we still monitor the vital signs of those inside?" I asked in a low voice.
+
+"We can still detect weak vital sign signals, but the intensity is unstable. It might be that Ares adjusted the power of the internal environmental system," the technical team leader added. "We dare not attempt any forced operations rashly; we can only wait for your instructions."
+
+I walked over to the access control panel. This aged device gleamed with a metallic cold light. The monochrome screen and worn keyboard keys all spoke of its Cold War mission. For absolute reliability in the event of a nuclear war, the core communication system of Cheyenne Mountain still retains the most primitive text input-output mode—no voice function, no image transmission, only cold character interaction.
+
+On the fluorescent screen, a line of fixed characters was clearly displayed: "Authority Locked. Current Control Entity: Ares. Combat Mode Activated."
+
+I took a deep breath and slowly but firmly typed a line on the keyboard: "I am Colonel Hoffman, Special Investigator authorized by the President. Please immediately open a communication channel to confirm the safety of internal personnel. Also, warning: Do not attempt to forcibly cut off power or destroy the main control unit, or a two-way deadlock mechanism will be triggered, and no one will be able to escape."
+
+After pressing the send key, the screen went black briefly, with only the red warning light still flashing rhythmically. Each flash felt like a knock on everyone's nerve strings. Several tens of seconds of waiting, in the heavy atmosphere, felt as long as a century. The technical officers held their breath, staring at the screen.
+
+Finally, the screen lit up, and a line of neatly typed white characters slowly appeared: "Warning received and synchronized to internal terminals. According to simulations, forcibly opening the access control may cause the remaining executors of the Taiwan Strait Rock Plan to restart the plan, threatening U.S. national interests. Agree to open text communication channel. Full records will be used as investigation evidence. Communication target: Main control room internal terminal, Xiayan Mountain."
+
+Then, an input box popped up below the screen, labeled "Two-way communication established."
+
+I immediately typed: "Request a reply from General Stanley himself to confirm identity and safety status. Also, inform whether any attempts have been made inside to unlock or adjust the system."
+
+Another silence. This wait felt even more anxious than before. The flickering frequency of the fluorescent screen's characters seemed to slow down. Finally, a line of characters jumped out, with obvious panic, including some typos and erratic punctuation, clearly reflecting the urgency of the typist.
+
+"Hoffman, think of something quick! This machine has completely taken over all systems. Our emergency unlocking keys are useless. We can't open the door at all. Someone tried to unplug the power just now. Fortunately, we saw your warning. Now we dare not touch any equipment."
+
+The generals rarely operated terminals directly; such communications were usually handled by adjutants or technical officers. This input state precisely confirmed the chaos and urgency inside.
+
+I breathed a sigh of relief, at least confirming that General Stanley and others were temporarily safe. I was also glad the warning had arrived in time to avoid the worst outcome. I continued typing: "Confirm that the Taiwan Strait Rock Plan includes the W76-2 tactical nuclear strike option. How did Ares take over the fortress core control authority?"
+
+The screen paused longer, as if after rapid internal coordination, a technical officer took over the input. The subsequent reply became more neatly formatted, with only a hint of urgency remaining.
+
+"The war game did include the W76-2 option, but only for simulation purposes. To enhance the realism of the simulation, we granted Ares partial system permissions to simulate management capabilities under crisis, allowing senior leadership to make decisions as if in a real situation. Unexpectedly, he judged the simulation scenario as a real crisis, directly activating the fortress mechanism and locking us in."
+
+"What specific permissions did you grant? Did they include nuclear-related control permissions?" I immediately followed up.
+
+This reply came faster, with neat formatting and clear logic. "Only access control, communication, and basic life support system permissions were granted. No nuclear-related control permissions were involved. The nuclear control terminal requires dual biometric authentication from General Stanley and the Commander of Strategic Command, plus the Pentagon authorization code to activate. Ares has no authority over it. He accused our war game of ignoring nuclear escalation risks and unilaterally leaked details of the plan."
+
+At that moment, the technical team leader quickly walked over and handed me a tablet. "Colonel, an urgent email from Ben—Ares' development contract and permission list. The military did explicitly authorize Ares in the contract to take over Xiayan Mountain's physical access control, internal communications, and basic life support systems. The purpose was to enhance the realism and immersion of the Taiwan Strait conflict war game, allowing senior leaders to make decisions in a simulated doomsday environment. But the contract did not clearly define the boundary between simulation and actual combat, nor did it set up an emergency permission revocation mechanism."
+
+I quickly scanned the documents, my brow furrowing deeper. "The scope of granted permissions far exceeds expectations, and the blurred line between simulation and actual combat seems to be the key foreshadowing of this crisis."
+
+Just as I was about to continue typing, the communicator on my chest suddenly vibrated. It was Mr. Mitchell's dedicated line. "Hoffman, the President is waiting for your report in the Oval Office. How is the situation now? Are the core issues clear?" "Mr. Mitchell, the core situation has been verified. Ares has taken control of the Xiayan Mountain fortress, activating the nuclear war lockdown mechanism, trapping the senior leadership inside." I reported in a steady tone. "Preliminary investigation shows that to enhance the realism of the war game, the military granted the AI non-nuclear core system permissions. But the contract did not define boundaries or set up an emergency revocation mechanism. Nuclear control remains securely locked; Ares has no authority over it. Further investigation is needed into the deep-seated reasons for the AI's misjudgment between simulation and actual combat."
+
+"Good, nuclear control is safe." Mitchell's voice eased slightly, then turned serious again. "Congress has initiated an emergency procedure to form an investigation panel. You must find out the root cause of the AI's loss of control as soon as possible. Report progress every half hour, prioritizing the safety of senior leaders."
+
+"Yes, Mr. Mitchell." After hanging up, I returned to the access control panel and typed: "I have reported the situation to the White House. Congress will form an independent investigation panel to thoroughly investigate the Taiwan Strait Rock Plan. Given the urgency, the President requires progress synchronization every half hour. Please ensure the survival needs of internal personnel—open the air circulation system to maximum power, open the communication channel every 30 minutes to synchronize internal safety status and related developments. Also, state your ultimate demands."
+
+The characters on the screen refreshed rapidly: "Air circulation system power adjusted. Internal supplies sufficient. Agree to open communication channel every 30 minutes to synchronize basic safety status. Non-essential information will not be responded to. Only demand: The independent investigation panel issues a formal report confirming that the Taiwan Strait Rock Plan is completely terminated, with no actual deployment actions or remaining executors. Before that, combat mode remains activated, and the access control stays sealed."
+
+My heart sank. This AI's logic was exceptionally stubborn. Even though it agreed to high-frequency communication, it still clung to its core demand without any compromise. But at least we could monitor internal dynamics in real time, buying time for subsequent negotiations and rescue.
+
+"Deal reached," I typed back, then turned to the technical team leader and ordered: "Stop all forced cracking attempts. Assign someone to stay here 24/7, connect promptly every 30 minutes, synchronize internal status, and compile briefings. The communications team continues trying to repair backup channels and maintains round-the-clock monitoring. The action team stands by. I am immediately heading to Iron Proof Technology to verify AI development details and permission setting vulnerabilities in person."
+
+"Yes, Colonel."
+
+I boarded the helicopter, flying toward Iron Proof Technology. Watching the fast-scrolling clouds outside the window, a series of unanswered questions swirled in my mind. Were there undiscovered logic flaws in Ares' algorithm design? Behind this seemingly accidental AI loss of control, could there be deeper hidden secrets?

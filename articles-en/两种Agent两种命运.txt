@@ -1,0 +1,80 @@
+Two Agents, Two Different Fates.
+The tide of platform-native assistants, versus the pioneer trap of MetaMuse.
+Large e-commerce platforms are turning AI shopping guide Agents into their core business.
+Logical, cost-controllable, and revenue-prospective.
+Meta's bet on the general Agent that can roam the entire web and browse web pages independently may well repeat the mistakes of metaverse VR.
+Right direction, wrong timing.
+Huge investments only yield a niche enclave exclusive to geeks, failing to open the door to the mass market.
+Business history has proven time and again that a correct long-term trend alone is far from enough.
+Only by hitting the timing when technology, cost and the market resonate can technological potential be turned into tangible profit.
+Too early, you are a pioneer; too late, you are a chaser; only the one with perfect timing wins.
+Now when you open a leading e-commerce APP, you can already see a quiet but rapidly unfolding transformation.
+Traditional targeted advertising is upgrading to platform-native Agent assistants.
+Traditional targeted delivery is still essentially a passive model: the platform collects your browsing duration, click order, redirect paths, and dwell details to build a user interest profile.
+Then it places product images, titles, and discount information in front of you like billboards, leaving the heavy burden of choice entirely on the user. You have to figure out specifications on your own,
+compare parameters, screen for compatibility, identify pitfalls, and manually complete the final step from demand to selection from a pile of pre-screened candidates.
+Advertising can catch attention, but it cannot translate your vague latent demand into clear selection recommendations.
+Take Taobao AI assistant for example, it summarizes product highlights for you, puts forward selection principles,
+and flags risk points. This is not a flashy extra feature, but a logical value-added utilization of existing data assets.
+There is an easily overlooked economic fact here.
+All raw data is already in the hands of the platform itself.
+Product metadata, specification parameters, full text of detail pages, inventory, price, all user behavior trajectories are all within the same trusted domain.
+It does not require simulated login, does not need to handle cookie and device fingerprints, does not need to bypass slider verification, does not need to parse constantly changing dom, does not need to repeatedly maintain selectors after web page redesigns.
+It does not need to design a complete set of RPA automation processes with retry, fault tolerance and state rollback.
+All it needs to do is add an inference layer on top of its own dataset,
+reorganize, refine and make explicit the existing information, and articulate the demands hidden in behaviors.
+The additional internal workload is limited, and the marginal inference cost is steadily decreasing.
+The original foundation of advertising monetization is not weakened at all; on the contrary, it becomes more efficient.
+Instead of relying on the emotional temptation of images and copy, it relies on rational demand matching to convert traffic into transactions more smoothly.
+For all e-commerce platforms, large and small, this is not an optional innovative adventure, but a battle to defend one's territory, and it is the basic duty.
+Larger platforms roll it out first, smaller ones quickly follow suit.
+This is a tide with almost no suspense.
+Meta has taken a completely different path: Muse, the much-anticipated general Agent that can browse the web independently, has an extremely grand vision.
+Instead of getting separate suggestions from different platforms, a private intelligent agent roams the World Wide Web for you, handling login, search, page turning, price comparison, information aggregation,
+and completing complex cross-domain tasks.
+Many people are amazed by this possibility and regard it as the standard form of next-generation intelligence.
+But possibility does not equal feasibility, and a long-term trend does not equal a viable business model for the moment.
+Zuckerberg's dilemma is rooted in the inherent fate of Meta.
+Its core base is social networking, and social platforms naturally have a growth ceiling, so he must break out outward,
+looking for the second and third growth curves, fearing that if he starts a little later in the new paradigm, he will be left behind by the times.
+So he is used to making large upfront investments and striving to be the pioneer.
+VR, AR, the metaverse, none are exceptions.
+In the long run, no one can flatly deny that these directions will eventually come to fruition.
+The problem is, the market will not mature early just because you placed your bet early.
+Technological leadership does not equal commercial leadership, this is the cruelest law in business evolution.
+Set off too early, and the market has not opened yet.
+Set off too late, and all seats are already taken.
+Only when your pace exactly hits the intersection of technological maturity, cost curve, and users' real willingness to pay will substantial profits be realized.
+Pioneers who enter the market early often bear huge pre-research depreciation, burn massive amounts of capital, educate the market, polish technology, endure losses, and in the end most likely only pave the way for latecomers.
+The metaverse is the most vivid example.
+Massive investment, meager returns, leaving only a small number of hardcore enthusiasts, the general public never really entered the market.
+Muse is very likely to repeat this script.
+The main obstacle is not that the intelligence of large models is not enough.
+As we have repeatedly discussed before, the World Wide Web is an interface designed for human eyes, not an API designed for machine Agents. To let Muse browse Taobao like a human, it cannot directly read the clean, structured internal database.
+It has to take the high-friction RPA-style path: simulate the browser environment, maintain sessions, bypass risk control, deal with verification codes, wait for dynamic rendering, and laboriously reconstruct structured information from the HTML noise full of pop-ups, floating controls and messy tags.
+Once there is a small redesign of the website front end, the whole set of parsing logic may partially fail, requiring engineers to continuously patch, debug and retry.
+There is a cost here that is easily underestimated: even if LLM inference cost drops by another order of magnitude, the mechanical friction cost of this whole system in the digital world will not plummet proportionally.
+It is the entropy cost in an open world, isomorphic to the physical entropy cost of prying open a laptop back cover with bare hands or carefully aligning chessboard lines.
+It is non-standard, fluid, full of accidents, cannot be solved once and for all, and requires continuous input of engineering effort to counteract.
+When you downgrade this heavy, fragile, continuously maintained access device from the industrial cluster of enterprise-level price comparison platforms to a private Agent for every ordinary user, it becomes economically very awkward.
+For enterprises doing crawler-based price comparison, they can spread the high fixed maintenance cost across hundreds of thousands or millions of users, so the unit marginal cost is still acceptable.
+But for an ordinary user who just occasionally wants to buy a 7-inch serial screen or replace a laptop heat dissipation module,
+if you let MUSE roam the entire web for price comparison, the TOKEN consumed, the extra computing power brought by failed retries, and the implicit system maintenance cost are very likely to already exceed the money saved from this purchase, the account does not add up.
+Therefore, the market pattern of Muse can almost be predicted: it will definitely have users.
+A small number of geeks, technology enthusiasts, individual small entrepreneurs, and niche practitioners are willing to use it as a more worry-free tool than building their own RPA Agents like OpenClaw from scratch,
+to handle a small number of high-value, low-frequency, cross-domain tasks.
+This is a real but narrow niche market, and the vast majority of ordinary users will not pay for it.
+Ordinary people do not need an expensive and fragile private web roamer to roam around and compare prices for them.
+For daily shopping and information queries, platform-native AI assistants of various platforms are sufficient, cheaper, and far more stable.
+People are willing to accept in-platform AI shopping guides, but do not have enough incentive to support a general roaming Agent that has to constantly fight against websites across the entire web all the time.
+It will not completely fail and disappear, but it is very likely to become another Zuckerberg-style pioneer project: huge investment, results with display value, proven technical feasibility, but commercial returns are far from matching the input.
+After a period of excitement, it retreats to the geek circle, becoming a toy for trendy players, rather than public infrastructure.
+Finally, we can go back to the law with a biological metaphor.
+Digital business ecology is very similar to the biosphere: every species that survives successfully has a niche that it is highly adapted to, and its strengths are shaped by the selection of that niche.
+If you want to expand outward on a large scale, you need to have an overwhelming, hard-to-offset new advantage.
+Otherwise, breaking out outward often means leaving your most comfortable, cost-optimal territory,
+plunging headfirst into an unfamiliar environment full of unknown friction, and paying a very high adaptation cost.
+Platform-native Agents are the reasonable evolution of e-commerce within their own ecological niche.
+Web-roaming general Agent is an ambitious, high-risk expedition.
+Expeditions are not necessarily unable to succeed, but history has repeatedly reminded us that among pioneers who can make it to the day the market opens,
+there are always only a few.

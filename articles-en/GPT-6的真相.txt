@@ -1,0 +1,76 @@
+The Truth About Astra.
+Beneath the AGI narrative, it is just a new generation of dedicated supercomputer.
+Recently, the myth of Astra has been spreading all over the internet: it can autonomously surf the internet for information, and teach itself to play the piano.
+It executes tasks autonomously for consecutive days with no human intervention.
+Many readers are thus convinced that general artificial intelligence AGI has already knocked on the door of ordinary people, and will soon take over the jobs of office clerks and mental work on production lines.
+Reshape everyone's daily life.
+If you step outside the marketing story and do the simplest calculation based on computing power costs, the myth immediately loses its halo.
+Astra is not a next-generation chatbot for the general public.
+It is an AI-dedicated supercomputer that charges by the hour.
+Its destiny has already been sealed in the development history of traditional supercomputers decades ago.
+Let's lay out the core cost conclusion first.
+A complete inference copy of Astra keeps all model weights permanently resident in video memory.
+As long as this computing cluster is in ready standby state, regardless of whether there are tasks running or the model outputs content or not.
+The rigid cost of idling keeps accumulating.
+Excluding fluctuating estimation errors, its operating cost falls at a clear order of magnitude, with the rigid hardware cost reaching thousands of dollars per hour.
+Adding sunk training costs and amortization of continuous R&D, the external rental quote for institutions is most likely in the range of 5000-10000 dollars per hour.
+A 4.5-day long Agent task.
+The operating cost of exclusive access to this computing power can easily exceed 1 million dollars in external quotes.
+This pricing scale directly aligns with the commercial foundation of the world's top national supercomputers.
+It is not that supercomputers cannot do things for ordinary people. Theoretically, a supercomputer can perfectly run a household budgeting spreadsheet, generate a PPT and write emails for ordinary people.
+There is only one problem: it is unaffordable.
+Spending 10000 dollars per hour on computing power to play the piano, or millions of dollars to run a task for daily office automation, the business logic is completely untenable.
+Hence a very absurd communication phenomenon emerges.
+In news demos, the model casually does something daily in the eyes of ordinary people, and the public immediately develops an illusion that this capability will soon be universally accessible.
+But behind this demo is an internal experiment carried out under high computing overhead.
+In the real world, no ordinary person or ordinary enterprise is willing to pay for this.
+There is a very key distinction here.
+A demonstration sample is not equal to a commercially available product.
+The 4.5-day continuous operation demonstration released by OpenAI is just a technology demonstration regardless of commercial cost, it does not mean that a large number of similar daily paid tasks will appear on the market.
+The customer circle that will actually pay for using Astra almost completely overlaps with the paying users of today's top supercomputers.
+Only three types of institutions are willing to willingly bear such a high hourly cost.
+The first category: strategic priority, governments and defense intelligence agencies that do not care about single commercial returns.
+Their tasks are mostly oriented to national security and long-term deduction, and computing power investment does not need to be measured by short-term returns.
+The second category: leading large technology giants holding extremely high-value assets.
+For example, operating system and browser manufacturers invest a million-dollar computing budget to search for zero-day vulnerabilities.
+The biggest feature of this type of task is that stacking manpower does not guarantee results. Even if you hire a group of top security researchers all year round, you may still get nothing after spending months.
+AI common sense Agents provide a completely different search path to find high-risk vulnerabilities hidden in the blind spots of human thinking.
+Once a vulnerability is successfully found, it can be patched in advance.
+Avoiding billions of dollars in losses after the vulnerability is exploited by hackers.
+It is essentially a defensive security investment, not a gamble targeting vulnerability monetization.
+The third category: high-investment long-term scientific research projects.
+Typically represented by large multinational pharmaceutical companies, the cost of offline physical experiments for candidate molecule screening and target simulation in the early stage of new drug development is extremely high.
+Enterprises are willing to pay high computing costs to use Astra to complete a round of large-scale virtual screening, eliminate most unpromising candidate directions in advance, and save tens of millions of dollars in subsequent laboratory costs.
+Conversely, we can also clearly mark out groups that will not use Astra.
+For the vast majority of ordinary Internet companies, small and medium-sized security vendors, and small and medium-sized R&D institutions, the same 1 million dollar computing budget can hire multiple senior experts to work full-time for a whole year.
+Human output is stable, and knowledge and experience can be continuously precipitated and reused.
+As long as a job can be done with a high probability by manpower, enterprises will almost never choose expensive heavy AI supercomputing tasks with uncertain results.
+Comparing with the current market situation of the world's top supercomputers, we can estimate the customer scale.
+There are only hundreds of active paying institutions around the world that can steadily take out a budget of hundreds of thousands to 1 million dollars to run a single high-risk high-return scientific research or security task.
+And Astra's target paying population highly overlaps with this group of supercomputing users.
+This customer pool is naturally small, which determines that Astra cannot deploy hundreds or thousands of inference copies in large volumes.
+Even if more computing hardware is produced, there are not enough high-end paid tasks to fill the computing capacity.
+The upper limit of the market size locks its supply scale at the root.
+Now back to the noisy AGI narrative across the internet, the public's most basic imagination of AGI is that intelligence will sink into daily life, take over ordinary mental work, and change ordinary people's work and life.
+But for general intelligence to truly penetrate society, there is an unavoidable precondition: scale.
+Only when a technology has the large-scale inclusive supply capacity can it change the world of ordinary people.
+Supercomputers have existed for decades, and their computing power has continued to expand exponentially.
+Today, the only value of supercomputing that ordinary people can perceive is that weather forecasting has become slightly more accurate.
+Ballistic simulation, high-end drug development, national defense deduction, these top tasks have been running quietly on supercomputing clusters, separated from ordinary people's daily life by a thick wall.
+Supercomputing has never been popularized to families and offices. It is not that technology cannot achieve it, it is economic law that locks its boundary.
+Astra is following this old path. It has an amazing depth of common sense and thinking ability.
+But the operating cost of this capability determines from the underlying economic structure that it can only serve a very small circle of top institutions around the world.
+It can find domain vulnerabilities and accelerate new drug development.
+Complete complex system simulation.
+But it cannot sink into ordinary offices to replace clerks processing spreadsheets and generating PPT, still less can it enter thousands of households and take over ordinary people's daily work.
+Marketing narrative wraps a capability sample of a top supercomputer as a signal that inclusive AGI is coming.
+The AI playing the piano in the demo video is just a high-cost experiment in an expensive computing pool.
+Ordinary people get all excited after watching it, thinking that AI is coming to their side soon, but they ignore the most basic cost bill.
+We are not denying Astra's technological breakthrough.
+It represents a major leap for common-sense autonomous Agents, and will release huge value in top scientific research, national defense, and high-end industrial fields.
+But it is not the entrance of general artificial intelligence for the general public.
+AGI will not suddenly come to the world just because of an expensive AI supercomputer.
+When the threshold of using an intelligent capability is locked by cost within only hundreds of institutions around the world.
+It is just a new generation of supercomputer.
+The supercomputer era came long ago, after decades, ordinary people's lives have not been subverted by it, and Astra is no different.
+The light of technology is dazzling, but it is always cold economics that determines the boundary of technology.

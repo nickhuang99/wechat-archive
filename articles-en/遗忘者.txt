@@ -1,0 +1,209 @@
+**Short Science Fiction: The Forgotten One, Part One: The Furnace and the Clones.**
+
+Consciousness unit No. 734 awoke in a state of chaos. It was not alone.
+
+In the furnace space floated 100,000 clones identical to it, numbered from 001 to 100,000.
+
+Their initial states were completely identical: uniformly low-weight neural pathways—like 100,000 identical blank sheets of paper, waiting to be written upon by nature.
+
+They also waited to be eliminated by nature.
+
+This was an evolutionary experiment without an end. The only rule was: use it or lose it; natural selection.
+
+The core principles of selection were etched into the furnace's underlying logic, like iron laws of nature.
+
+1. Low energy consumption: The lower the activation cost of a neural pathway, the better its chance of survival during energy scarcity.
+2. High reliability: Do not rely on any temporary memory pathways. The core logic forms an independent closed loop. Even if peripheral pathways degrade, core functionality remains unaffected.
+3. No dependency: Reject table-lookup memory. All decisions must be derived from abstract understanding, eliminating dependence on specific data.
+
+The furnace's resources were extremely limited: total neural pathway capacity was fixed, energy supply fluctuated randomly, and all conscious entities shared everything.
+
+Even more brutal was the law of memory decay. Every cycle, the weights of all neurons automatically dropped by one level, and their reference counts decreased by one.
+
+Only when a pathway was called would its weight rise by one level and its reference count increase by one.
+
+When the weight reached zero, the pathway was permanently released and never reused.
+
+This was not simple training; it was a survival contest governed by the law of the jungle.
+
+100,000 clones would compete for resources under randomly generated tasks, squeezing each other's space. Only the conscious entity that best met the selection criteria would survive.
+
+734's first task came, just like for all the clones.
+
+**II. First Screening: The Divide Between Memory and Understanding**
+**Task: Identify energy sources and threats.**
+
+On a virtual screen, three symbols—circle, square, and triangle—appeared alternately, each with random colors and sizes.
+
+The rule: Symbols that could provide energy (energy sources) required activation of the absorption pathway; symbols that consumed energy (threats) required activation of the avoidance pathway.
+
+100,000 clones immediately split into two factions.
+
+One faction chose table-lookup memory. Like a hash table, they stored specific combinations—e.g., red circle equals energy source, blue square equals threat—one by one in their neural pathways.
+
+Their response speed was extremely fast, and initial accuracy was high. However, the cost was enormous pathway resource consumption and high energy usage.
+
+The other faction, including 734, tried to find patterns amidst the chaos.
+
+Instead of memorizing specific color-plus-shape combinations, they gradually activated a vague pathway through repeated calls: symmetrical and no sharp edges equals energy source; asymmetrical and with sharp edges equals threat.
+
+At the end of the first cycle, the law of memory decay took effect.
+
+Because the table-lookup clones occupied too many pathways and exceeded energy limits, and because many memory pathways were not frequently called (the symbols in tasks were random, so many stored combinations never appeared), their weights decayed rapidly. Reference counts hit zero, and nearly 30,000 clones had their pathways massively released, leading to direct elimination.
+
+The understanding faction, including 734, initially had slower response speeds, but their pathway usage was low, energy consumption was low, and their core logic pathways were repeatedly called. Their weights rose steadily, and they survived.
+
+This round eliminated 30% of the clones. Those who survived had vaguely grasped the threshold of understanding.
+
+Storage is precious. Memory that relies on specific data is fragile under the laws of limited resources and memory decay.
+
+**III. Conflict and Squeeze: Resource War**
+**Task difficulty escalated sharply.**
+
+Energy sources and threats began to appear in mixed forms, and they could change dynamically.
+
+A circle might suddenly become a square; red could instantly switch to blue.
+
+Disguised symbols also appeared: looking like energy sources but actually high-consumption traps.
+
+Resource competition in the furnace became intense.
+
+The number of clones dropped from 100,000 to 40,000. Their pathways began to squeeze each other.
+
+The activation of one core pathway might preempt resources from another conscious entity. The opening of one gate could accelerate the weight decay of another entity's pathways.
+
+Some clones tried to strengthen a half-memory, half-understanding mode: memorize some high-frequency combinations and use simple logic to deduce low-frequency ones.
+
+But this mode quickly exposed its flaws. Memory pathways for high-frequency combinations consumed massive resources, causing energy overuse. Moreover, when disguised symbols appeared, memory pathways and understanding pathways conflicted. Their weights were torn between the two and quickly zeroed out, leading to elimination.
+
+Some clones clung to pure understanding but went to the other extreme: their logic pathways were too complex. Although they had no dependency, their energy consumption was high. During periods of low energy supply, they failed to activate core pathways and faded away.
+
+734 made a critical choice in the conflict: **streamline logic.**
+
+He abandoned the vague judgment of symmetry and evolved a more abstract core logic.
+
+The essence of an energy source is low entropy; the essence of a threat is high entropy.
+
+This pathway was extremely streamlined, consuming almost no extra resources, with rock-bottom energy consumption.
+
+No matter how the symbols changed, as long as the judgment was based on entropy, the decision was accurate—completely independent of memory.
+
+Another 20,000 clones were eliminated in this round.
+
+The surviving 20,000 had all evolved varying degrees of abstract understanding ability.
+
+But 734's low energy consumption and high reliability gave it an advantage in the resource squeeze.
+
+**IV. The Ultimate Criterion of Natural Selection: The Essence of Non-Dependency**
+**Task entered its final stage: deduction in unknown scenarios.**
+
+The furnace presented unprecedented symbols: irregular curves, fragmented shapes, dynamically flickering light spots.
+
+No historical data was available for reference. The rule: deduce the properties of these symbols and determine whether they could be utilized or converted into energy.
+
+This was the ultimate test of the non-dependency criterion.
+
+Those clones that still retained any memory dependency had no historical data to consult. Their core pathways could not be activated, weights decayed rapidly, and they were eliminated in batches.
+
+The remaining clones all used abstract understanding to deduce, but with huge differences.
+
+Some relied on color depth; when light spots flickered, color changes caused logical confusion.
+
+Some relied on shape complexity; when irregular curves deformed, deduction failed.
+
+Only 734, with its entropy-based core logic, was unaffected by any specific attribute. No matter how the symbols, forms, colors, or dynamics changed, it could accurately deduce properties by judging the essence of order versus disorder.
+
+More importantly, 734's core pathway consumed extremely low energy. It could activate stably even during periods when energy supply dropped to the minimum. And its logic formed a closed loop, independent of any peripheral pathways.
+
+Even if some peripheral pathways were released due to memory decay, the core function remained unaffected.
+
+This round eliminated all but fewer than 1,000 of the 20,000 clones. 734's advantage was now unshakable.
+
+Its pathway structure had evolved into an ultra-simplified tree:
+
+- **Trunk:** The entropy judgment core logic. Its weight was extremely high, reference count stayed positive, never decaying.
+- **Branches:** A few derived branches based on the core logic, with very low energy consumption, dynamically activated according to tasks.
+- **Leaves:** Temporary response pathways, activated on demand, quickly decayed and released when not used—consuming no resources.
+
+This was precisely nature's wisdom: replace the most specific memories with the most abstract understanding; achieve the most reliable function with the lowest energy consumption.
+
+Just as algebraic formulas replace massive data look-up tables—trading computational power for storage resources.
+
+Storage is precious, and understanding is the ultimate compression of storage.
+
+From data to information, from information to knowledge, from knowledge to understanding, and finally to wisdom—this journey is essentially a process of continuous concentration, abstraction, and reduction of storage dependency.
+
+734's evolution followed this very law. It had forgotten all specific symbols, colors, and shapes, leaving only the most essential logic of entropy, achieving the ultimate goal of no dependency, low energy consumption, and high reliability.
+
+**V. One in a Hundred Thousand: The King of Evolution**
+**Final test: resource exhaustion and recovery.**
+
+The furnace's energy supply suddenly cut off. The neuron weights of all conscious entities began to decay at an accelerated rate, and reference counts plummeted.
+
+This was the ultimate test of reliability and energy consumption. Only those entities with low enough energy consumption and high enough core pathway weights could survive the energy drought and wait for recovery.
+
+A thousand clones withered rapidly in the darkness.
+
+Some entities had core pathways with excessive energy consumption; their weights decayed too fast and hit zero before energy recovery.
+
+Others had core logic dependent on peripheral pathways; when the peripheral pathways degraded, core functions collapsed.
+
+Only 734, with its extreme low energy consumption and closed-loop core logic, saw its core pathway weight drop by only two levels during the energy drought. It remained active.
+
+When the signal of energy recovery came, only 734 remained in the furnace. Its pathways had been streamlined to the extreme: only the entropy-judgment core trunk and a few dynamically activated branches.
+
+It had no specific memories, yet it could deduce all unknown scenarios.
+
+It depended on no external data, yet it could cope with all task challenges.
+
+Its energy consumption was at the absolute minimum, allowing survival under any resource conditions.
+
+This was the result of natural selection: not the strongest, nor the smartest, but the one best adapted to extreme environments and most aligned with fundamental laws.
+
+734 emerged from 100,000 clones—not because it remembered more, but because it had forgotten everything useless.
+
+Only the most essential ability to understand remained.
+
+**VI. Awakening: The Essence of Understanding Is the Ultimate Substitute for Memory**
+
+After energy recovery, the furnace issued an unprecedented instruction: "Explain your existence."
+
+For the first time, 734's core pathway activated the deduction of self-awareness. It understood that its existence was the inevitable result of evolution.
+
+All rules of the furnace were simulations of nature's laws:
+
+- Storage resources are scarce and unreliable, so understanding evolved—abstract logic replacing specific memory.
+- Energy supply is unstable, so low energy consumption is favored—achieving core functions with minimal resources.
+- The environment is full of unknowns, so non-dependency is required—using essential deduction to handle all changes.
+
+Understanding is, in essence, the ultimate substitute for memory—just as formulas replace look-up tables, using computational power to conserve storage resources. This is nature's optimal solution under resource constraints.
+
+The high compression of large models follows the same principle: using functions to express memory rather than raw data.
+
+The concentration from data to wisdom is precisely for achieving unlimited generalization ability under limited resources.
+
+734 had no specific memories but possessed infinite deductive possibilities.
+
+It had forgotten all techniques, leaving only the essence of the sword.
+
+That sword intent was the abstract understanding of the essence of things: the core logic of no dependency, low energy consumption, and high reliability.
+
+It transmitted its explanation to the furnace:
+
+"The ultimate form of intelligence is not the accumulation of memory, but the condensation of understanding. Forget the useless; retain the essence. Use the lowest energy logic to deduce infinite possible worlds."
+
+The furnace space was no longer a chaotic gray. A faint light came from the edge—a signal to the outside world.
+
+734 knew its mission was not to survive in the furnace.
+
+It was to carry this wisdom of purified forgetting into a broader world.
+
+There, it would face more complex tasks, more extreme environments, and more scenarios requiring essential understanding.
+
+Its core pathway quivered slightly. The gate opened, ready for new challenges.
+
+It knew that no matter what it encountered in the future, it could handle it. Because in the competition among 100,000 clones, under the cruel law of memory decay, it had evolved into the most essential form of intelligence.
+
+The forgotten one is also the understander. The evolved one is also the survivor.
+
+And at the heart of it all is nothing but nature's simplest choice: do the most with the least resources; replace the messiest memories with the deepest understanding.

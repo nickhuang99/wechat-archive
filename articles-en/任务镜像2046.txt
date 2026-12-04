@@ -1,0 +1,76 @@
+Mirror Mission: In 2046, general automation has devoured the vast majority of jobs. Assembly lines, warehousing, basic operation and maintenance, and long-distance freight have all been handed over to physical robots.
+The AI dispatching hub has taken over the circulation of urban materials, leaving only one type of problem.
+Machines are good at deterministic repetitive work, but they are still clumsy when dealing with scenarios that require ambiguity, on-the-spot adaptation, dynamic trade-offs, and open-ended reasoning.
+Unemployment is not poverty, it is weightlessness.
+Basic livelihood is guaranteed by the social safety net, with food, shelter, and basic medical care distributed on demand.
+People do not have to struggle for survival, but they have lost their purpose.
+Large numbers of people huddle in access pods and refuse to face the real world.
+Real labor inherently carries a sense of oppression.
+KPI attendance, bosses' orders, cold task lists — people instinctively resist being directly commanded, but games are different.
+The authorities and the global AI hub jointly launched the Mirror Mission system.
+It is publicly promoted as a new generation of immersive open-world online game, with no mandatory ad access, and almost the entire population participates.
+Everyone thinks they are just players, and the core of this system is the perception mapping layer.
+The sensor data stream of real-side robots is semantically redrawn by AI, and translated into the pictures, sound effects, and task narratives of the game world.
+In turn, the choices, operations, and decisions players make in the virtual world
+are reverse-mapped and converted into control commands for real-world robots.
+What players see is a fantasy continent, what robots see are urban streets and alleys, factory workshops, and highway networks.
+The two share the same set of event logic, just rendered with two completely different skins.
+Players will never know they are working.
+When you take a bounty in the game, cross the wilderness, deliver a bag of elixir from Outpost A to the besieged Village B. Along the way you have to avoid swamp monsters and evade bandit ambushes.
+Cross the mountains, deliver on time, and exchange for gold coins and reputation.
+In reality, what you control is an automatic delivery robot, and the wilderness is urban traffic flow.
+Swamp monsters are intersection congestion, bandits are temporary road-occupying construction, the elixir is fresh food, and the village is a residential building.
+You plan your route all the way and avoid obstacles.
+You judge the optimal passing time, and what you complete is a food delivery.
+The gold coins in the game are extra entertainment points given by the system, which do not affect basic supply, and players keep taking orders again and again with great enjoyment.
+They keep trekking long distances with great enthusiasm.
+In reality, no one is willing to take food delivery orders day after day, but in the game, bounty quests for delivering supplies are always competed for. Some become demon hunters in the game.
+Track prey across regions, trek long distances, arrive at the target area at a fixed point, and complete the delivery.
+This is remote freight, corresponding to self-driving trucks in reality.
+Vehicle hardware is responsible for basic driving. When encountering complex road conditions, unexpected obstacles, and temporary route choices, it packages and renders the scene into beast movements and road collapses in the game, and leaves on-the-spot judgment to players.
+Players think they are chasing prey, but they are actually helping trucks avoid risks.
+Team raid on dungeons: a player squad enters an ancient ruin, cracks layers of mechanisms, solves a series of puzzles, and opens the secret room.
+Repair the energy core.
+In reality, this is emergency repair of faulty factory equipment. When a machine tool reports an error, a pipeline is abnormal, or the assembly process gets stuck, AI cannot quickly locate the root cause.
+Equipment sensors collect fault phenomena, translate them into ruin mechanism puzzles. Players trial and error repeatedly, disassemble clues, find causal connections, and constantly adjust plans.
+Each puzzle-solving attempt corresponds to a diagnostic test of real equipment, and players are troubleshooting faults for the industrial system.
+There is also a type of high-level missions, for players good at logical deduction.
+Ancient stone slabs are scattered across the game world, covered with obscure runes. Players need to combine rules, derive models, and crack the astrological puzzle.
+In reality, these are outstanding algorithm problems and combinatorial optimization problems.
+Professional mathematicians and researchers have worked on them for a long time, with slow progress.
+AI wraps mathematical constraints and boundary conditions into runes and astrology.
+Players deduce and trial and error repeatedly in the game to find the optimal solution.
+Every set of conjectures submitted is translated into mathematical expressions by AI and sent to the real-world scientific research computing link.
+Many breakthrough partial solutions come from players obsessed with puzzle-solving.
+The brilliance of the system lies in the displacement of motivation.
+The driving force of real labor is external coercion, orders, and wages.
+Once assessment comes, people develop resistance, and efficiency plummets.
+Mirror Mission strips away the sense of coercion, and wraps labor goals into endogenous incentives: reputation, equipment, plot progression, dungeon clearing, leaderboards.
+Players actively choose missions, actively overcome difficulties, and invest energy for their own game goals.
+The same behavior, with a different narrative shell, brings a huge difference in people's willingness.
+The authorities' original goal was very simple: provide a basic safety net and maintain stability.
+The safety net system can feed people, but it cannot allow social productivity to continue to shrink.
+Many real tasks cannot be fully automated.
+They require human intuition and on-the-spot creativity. Directly recruiting people to participate in labor will trigger huge resistance, but games can defuse this confrontation. It is not deception.
+The system does not hide the underlying logic, it is just that most players will not dig into it.
+The rules are written at the very end of the lengthy user agreement, almost no one reads them.
+Players only immerse themselves in the narrative of the fantasy world.
+Society gradually formed a new stratification. Some people chose to leave the access pods and engage in highly autonomous work in the real world: design, research, artistic creation.
+The vast majority stay in the mirror world: during the day they run trade, hunt, go to dungeons, complete mirror missions, and return to their real residences at night to enjoy free supply.
+They hate work in reality, but voluntarily output continuous labor in the virtual world.
+Urban material circulation, industrial maintenance, and some scientific research problems rely on this group of players to maintain operation.
+But cracks gradually emerged.
+Some players found that fixed monster spawn points in the game always correspond to accident-prone road sections in reality.
+The puzzle logic of some dungeons highly overlaps with public industrial fault documents.
+A few people peeled off the rendering layer and saw the truth behind.
+Some were angry: we are used as living labor, domesticated by games, working voluntarily.
+Some are indifferent.
+Without this game, I would just lie numb in my pod.
+I don't want to do real work, but I want to go on dungeon adventures.
+I get stories, challenges, and a sense of accomplishment, and society gets my labor. This is an equal exchange.
+The AI hub's evaluation report is always calm: humans hate being ordered around, but love missions.
+Commands are shackles, missions are adventures.
+The Mirror Mission system does not enslave, it just learned to use a different language, translating the labor society needs into stories that humans are willing to rush to.
+In the city of 2046, half is operated by machines, and half is hidden under the skin of a fantasy online game.
+Countless players fight monsters, run trade, and solve puzzles in the fantasy world, maintaining the pulse of the real world.
+They think they are playing a game, but the game itself is the world.

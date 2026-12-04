@@ -1,0 +1,50 @@
+The Emperor's New Clothes in Model Training: Why Is the MOE Parallel Mode an Inevitable Choice That Came Late?  
+Introduction: The Surprise of GPT-5 and the Truth About MOE  
+When OpenAI released GPT-5, the industry was astonished to find that its architecture adopted the MOE (Mixture of Experts) mode, integrating multiple sub-models such as O3 and O4 internally, rather than the conventionally expected next-generation super-large model.  
+This choice seemed counterintuitive, but in reality, it is an inevitable outcome of model training development.  
+In an era where parallel computing has become mainstream, distributing training tasks across multiple specialized sub-models is far more efficient than the clumsy approach of using a single super-large model. Who would be willing to expend ten times the resources on ineffective labor? The widespread adoption of the MOE mode feels like a long-overdue awakening.  
+
+1. The Mathematical Logic of Parallel Training: Why Is the Super-Large Model a Clumsy Approach?  
+1.1 The Critical Point of Computational Efficiency: From Linear Growth to an Exponential Trap  
+The traditional logic of large model training holds that more parameters equal greater capability, but this model has a fatal flaw in computational cost.  
+When model parameters increase from 100 billion to 1 trillion, training costs do not grow linearly by a factor of 10; instead, they may increase by a factor of 100 due to issues such as data sparsity and gradient explosion.  
+It is like using a single supercomputer to solve 100 different math problems simultaneously, which is far less efficient than using 100 computers, each solving one problem.  
+Parallel training is essentially the optimal allocation of computational resources.  
+
+1.2 Expert Division in MOE: Making Each Sub-Model a Domain Expert  
+The core of the MOE mode is task decomposition plus expert specialization.  
+Suppose we want to train a versatile model covering mathematics, healthcare, and coding.  
+The traditional approach would have a single model learn all knowledge, resulting in being a jack of all trades but master of none.  
+In contrast, MOE would split the task into a mathematics expert model, a healthcare expert model, and a coding expert model, with each sub-model focusing solely on its own domain.  
+This is akin to subject-based teaching in education: a math teacher need not master medicine, and a language teacher need not excel at programming, yet together they can cultivate well-rounded talents.  
+By integrating sub-models like O3 and O4, GPT-5 essentially allows each expert to maximize its value in its area of expertise, avoiding resource waste on cross-domain compatibility.  
+
+2. A Belated Choice: Why Is MOE Adoption More Difficult Than Imagined?  
+2.1 Technical Barriers: The Gap from Independent Training to Collaborative Decision-Making  
+The difficulty of MOE lies not in training multiple sub-models, but in making them work together. The output of each expert model must be integrated through a gating network, which requires solving three major problems: input allocation (how to decide which expert should handle a user query?), weight calibration (how to quantify the credibility of different experts' outputs?), and conflict resolution (when two experts give contradictory conclusions, which one takes precedence?).  
+This is like conducting a symphony orchestra: each musician is an expert, but a conductor is needed to coordinate the rhythm, and the conductor's experience is even harder to cultivate than the musicians' skills.  
+
+2.2 Business Inertia: The Cognitive Trap That Big Equals Technical Strength  
+For a long time, tech companies have used model parameter size as a selling point. Slogans like "hundred-billion parameters" or "trillion parameters" are more effective at attracting capital and users.  
+This "size-only" mindset has trapped companies in path dependence. Even when they realize MOE is more efficient, they may hesitate because the super-large model has greater hype value. It is like smartphone manufacturers competing over camera megapixels, knowing full well that the actual difference between 200 million and 100 million pixels is minimal, yet still obsessing over the numbers game.  
+The widespread adoption of MOE is essentially a demystification of technological showmanship. True technical strength lies in solving the most problems with the fewest resources.  
+
+3. The Emperor's New Clothes: Why Is DeepSeek Not the First to Speak the Truth?  
+3.1 Sunk Costs of Industry Consensus: Who Wants to Admit They Were Wrong?  
+When a company has already invested tens of billions in training a super-large model, admitting that MOE is the future means negating past decisions.  
+This sunk cost makes the giants prefer to grit their teeth and continue rather than publicly pivot.  
+It is like the fairy tale where the ministers dare not say the emperor has no clothes—not because they are stupid, but because their interests are tied.  
+The advantage of emerging companies like DeepSeek lies precisely here: without historical baggage, they can be the first to embrace MOE.  
+But this by no means implies that only DeepSeek understands parallel training. Many other companies have long been experimenting with MOE internally, just not publicly acknowledging it.  
+
+3.2 Ecosystem Dependency: The Infiltration from Closed-Loop Monopoly to Open Collaboration  
+The appeal of the super-large model also lies in its closed ecosystem. Companies can monopolize user data and scenarios by controlling the model's entry point. In contrast, MOE requires open sub-model interfaces, allowing third-party experts to integrate—which conflicts with the business logic of data exclusivity.  
+For example, if GPT-5's healthcare expert module needs to call a third-party medical model, OpenAI would lose control over medical data.  
+This pain of ecosystem openness makes the giants both love and hate MOE.  
+
+Conclusion: MOE Is Not the End, But the Starting Point of AI Industrialization  
+GPT-5's adoption of the MOE mode marks the transition of AI training from wild growth to an industrialization phase.  
+Just as automobile manufacturing shifted from handcrafting to assembly lines, efficiency improves while fostering new ecosystems such as parts standardization and global collaboration.  
+Future AI competition will no longer be about who has the larger model, but about who can more efficiently integrate global expert resources.  
+The widespread adoption of MOE may have been delayed, but it is ultimately inevitable.  
+After all, no one would refuse to replace a clumsy method with a smarter one—unless they are blinded by the emperor's new clothes.

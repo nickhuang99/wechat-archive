@@ -1,0 +1,61 @@
+The general direction of personal intelligent agents is correct, but the chosen path is wrong.
+MetaMuse has once again repeated the mistake of the Metaverse, launching too early.
+Examined from first principles, MetaMuse attempts to act as a cross-site cloud web proxy.
+It acts on your behalf in public network accounts under your identity.
+This path is essentially a dead end, and it is not worth debating repeatedly over trivial details.
+It is not that the model is not strong enough, nor that captchas are too hard to crack.
+The underlying design goal of the modern Internet identity security system is specifically to stop this very thing.
+No amount of computing power, no amount of lobbying for new standards, can fundamentally eliminate the hard constraint rooted in risk, responsibility, and proof of physical possession.
+However, we must clearly distinguish two completely different things.
+The fact that cloud web account proxying is unworkable does not discredit personal intelligent agent Personal Agent.
+The concept of personal assistant itself is flawed, but the general direction of personal agent is correct, and it is even a very reasonable next stage in the evolution of computing paradigms.
+It just should not have its main battlefield first set in the login domains of various third-party websites on the open Internet.
+Its logically more natural and reasonable main battlefield is the local device environment.
+Inside your PC, your laptop, your terminal operating system, that is the position that should have been tackled by operating system vendors such as Microsoft and Apple, not Meta.
+The ideal vision is straightforward: the Agent runs within the security boundary of your own device.
+It does not need to log into external websites one by one, bypass layers of MFA to operate on other people's servers under your identity.
+It works in the domain that you own, you control, and you take full responsibility for.
+Its work includes organizing local files, retrieving documents, scheduling local tools, running scripts, managing calendars, planning tasks, calling local applications, and orchestrating local workflows.
+There are none of the identity barriers erected by Internet service providers to defend against malicious access, and the security paradigm here is completely different.
+You are the person responsible for all risks, and there is no situation where a large number of third-party website and platform service providers are forcibly dragged into an ambiguous risk-sharing contract.
+There is no need to convince the whole world to rewrite security standards, no need to clash with the security order of the entire Internet.
+But the paradoxical reality is that things that logically should have been done first by OS vendors have not been truly implemented on a large scale by any party to this day.
+The reason also follows plain first principles: there are two mountains of almost equal weight blocking progress.
+The first mountain is that the cost of liability commitment is frighteningly high.
+If an operating system vendor deeply integrates an Agent capable of performing many tasks into Windows or macOS, it is to a certain extent committing that this Agent can read and write files on your machine, launch programs, call tools, and modify configurations.
+Once it accidentally deletes data, incorrectly modifies system settings, wrongly executes scripts, causes malfunctions or even security vulnerabilities, the boundary of responsibility immediately becomes extremely blurry.
+Should Microsoft or Apple take responsibility for this? To what extent of security isolation do they need to achieve? How much resources do they need to invest in verification, sandboxing, rollback, and auditing mechanisms? System vendors inherently do not trust that they can properly constrain this level of autonomy.
+They are even more afraid that giving users a powerful local autonomous agent is equivalent to opening a new door for malicious actors to exploit this mechanism.
+Providing capability is easy, but providing security guarantees for all consequences brought by that capability costs an astronomical amount, while the returns are uncertain. The risk-reward ratio is severely imbalanced.
+The second mountain is the hard reality of computing power and usage costs.
+There are two forks in the road here, both difficult to traverse.
+Option A: The Agent runs on the cloud, completes thinking and planning via API.
+It looks simple, but the cost is that tokens cost real money.
+If you perform just some medium-complexity orchestration, retrieval, planning, and multi-round tool calls, it is normal to spend dozens of dollars a day.
+For slightly heavier workflows, the cost can reach tens or hundreds of dollars. Who will pay this bill? Users? Vendors? If vendors subsidize the cost, after large-scale popularization, the cost will become an unbearable burden.
+If users have to pay out of pocket, most ordinary people will soon reduce their usage frequency because of the bill. They will fall back to simple question-and-answer interactions, and the core value of an Agent — continuous high-frequency automated task orchestration — will never be brought into play at all.
+Option B: The Agent runs entirely locally, which puts extremely high requirements on the computing power, memory, and power consumption of end devices.
+Today, the vast majority of ordinary consumer PCs and laptops do not have the hardware foundation to run a usable autonomous Agent smoothly and continuously.
+Hardware popularization takes time, and after hardware becomes widespread, optimizing and quantifying dedicated Agent models suitable for end devices will take a long time to mature. We have not reached that point yet.
+So the situation is already ironic enough, and there is another hidden layer that is rarely pointed out: an unspoken rule that best explains Meta's true motivation.
+You can make revolution on others, but you cannot make revolution on yourself. Let others die instead of me.
+Think carefully. In the entire Internet, the only large online ecosystem fully controlled by Meta from bottom to top is its own social media portfolio: Facebook, Instagram, Threads.
+In theory, if Meta truly believes that autonomous web proxying is the future, it can perfectly be the first, and the easiest, to implement it within its own walled garden, building an Agent that only works within Meta's platforms.
+It does not need to crack others' MFA, does not need to lobby Google and Amazon to change their security standards, does not need to head-on clash with risk control systems around the world. Permissions, verification, logs, risk boundaries are all in its own hands.
+No other company can do this as easily as Meta, yet it just does not dare, does not want to, and will not do it.
+The reason is very straightforward. The foundation of the social media business model is advertising. What is the precondition for advertising to work? Users need to be present, browse, scroll, stay, and see the ads.
+If you give users a powerful in-platform Agent that automatically scrolls their feed, browses content, filters information, replies to messages, handles interactions, and automatically picks out and delivers the content they want to see, users themselves no longer need to stay on the platform for a long time. Dwell time drops, impression counts drop, ad inventory shrinks, and ad value collapses.
+Turning Muse into a social media intelligent agent for its own ecosystem is equivalent to digging the grave of its own advertising revenue with its own hands. This path is technically feasible, ecologically controllable, but it is commercial suicide.
+Thus a very absurd choice emerged: the place that is under its own control and should have been the easiest to implement is resolutely left untouched; it will never revolutionize itself.
+On others' turf, the security system is inherently fortified. It charges aggressively into the global Internet, a path that is almost impossible from the perspective of first principles, shouting the slogan of revolution.
+It is willing to try to change the security rules of Google, Amazon and various other service providers. It is willing to lobby the entire Internet to establish new standards for Agents, willing to invest huge resources to challenge others' moats, but it firmly refuses to accept the subversion of its own advertising paradigm brought by Agents within its own kingdom.
+What about the fertile ground of the local device end? That is the territory of Windows and macOS. Meta can enter, but it cannot call the shots, and dominance is not in its hands.
+Moreover, it is very difficult to monetize local Agents. Ordinary people will almost never pay per use for an Agent that helps them find a file or organize notes on their local device. The investment is huge, the direct commercial return is vague, and a lot of effort may not even pay off. For Meta, it is someone else's battlefield, suitable only for a cursory try, not for heavy investment.
+Three optional tracks are laid out before it:
+1. Agent for its own social media ecosystem: can be done, but it is revolution against itself, so it will not do it.
+2. Local Agent for operating systems: the direction is correct, but it is not its home field. Monetization is difficult, so it does not push this as a main focus.
+3. Cloud proxy for the global open Internet: huge resistance, contradicts the underlying security paradigm, long-term prospects are uncertain. But it does not need to touch its own core business, and can still occupy the narrative high ground as a future paradigm leader. It fantasizes about taking a share of the efficiency dividend from others' services, so it goes all in on this path, and the final product is the misshapen MUSE we see today.
+On one hand, it goes "the more dangerous the mountain, the more I choose to climb it", charging at the solid security barrier built by others. On the other hand, on the turf where it truly calls the shots, it is content with the status quo and dare not subvert itself.
+It shouts grand narratives of the future at the top of its lungs, but carefully detours around changes that truly touch the foundation of its own survival.
+Many technological gambles in history have been like this. The Metaverse, VR AR are new worlds far away, good enough to dream about. The current core advertising business cannot be touched. Today's Muse is another case of being willing to reform the whole world, but not daring to reform itself.
+In the long run, personal intelligent agent is still very likely to be the general direction of computing evolution. But the pioneer spawned by this kind of motivation is very likely to play the same role again: it departs very early, pushes very hard, and its main role is to step through all the pitfalls for the entire industry.

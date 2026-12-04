@@ -1,0 +1,47 @@
+Bet on you, 2029. The twilight of the city seeps through the window lattice.  
+Shen Chen scrolls through his phone’s news feed in boredom when a uniquely styled app ad suddenly pops up.  
+The headline reads two striking words: *Read You*.  
+The tagline is lively and compelling: *No searching, no picking—it reads your gaze, deduces your thoughts.  
+Weaving a uniquely personal visual story just for you.*  
+This line piques his curiosity. Tired of the monotony of current content platforms, he’s long wanted to try something different.  
+He clicks the link and downloads the new app from the official app store.  
+
+When the installation reaches the permission authorization page, his phone’s resident smart agent gently pops up a light gray reminder:  
+*This app requests access to the front camera’s visual recognition permissions. Please be aware of privacy risks.*  
+The app interface then displays a detailed explanation, with a tone that is candid and professional:  
+*Read You uses eye-tracking and gaze analysis technology to capture viewing status, combined with behavioral data to assess interest tendencies, thereby generating real-time visual content.  
+All data is used solely for on-device content adaptation.  
+The entire process is compliant and encrypted, having passed platform security checks.*  
+Shen Chen skims the explanation, understands there’s no malicious intent, and casually taps *Agree*.  
+After calmly confirming the app’s compliance, the smart agent withdraws its reminder.  
+
+Launching the app, the homepage shows no cluttered category rankings, only dozens of sample clips and static scenes in various styles—much like the initial setup of a virtual dreamscape in *Total Recall*.  
+This is a preference-testing zone: ancient Chinese, sci-fi, urban, mythical landscapes—scenes from different dynasties, contrasting terrains, and characters of varying forms and temperaments are all laid out in order.  
+It’s designed to help users anchor their initial visions.  
+Shen Chen’s gaze naturally lingers on the classical Chinese aesthetics section.  
+He browses the images one by one, pausing longest on the misty pavilions and riverside scenes of the Wei and Jin dynasties, and on the portrait of a woman with flowing robes.  
+Occasionally, he switches scene styles, tweaks the landscape layout and story tone.  
+Every pause in his gaze, the speed of his scrolling, and his repeated glances are precisely captured by the camera—the dilation of his pupils, the focus points, the duration of his stare—all flowing as streams of data into the backend model.  
+In just a few minutes, basic preference tags are formed.  
+A prompt appears: *Your exclusive image world has been constructed. Real-time adaptation about to begin.*  
+
+There are no pre-stored clips, no fixed scripts.  
+The moment he taps *Start*, scenes unfold—a story set in the landscapes of the Wei and Jin dynasties slowly plays out.  
+The visuals, character movements, dialogue, sound effects, scenery, and transitions  
+are all created on the fly by AI, each frame generated in real time.  
+Initially, the plot follows the framework he just selected, like a daydream he personally programmed.  
+But *Read You*’s ability goes far beyond replicating initial choices.  
+It constantly interprets his state dynamically.  
+When his gaze is focused and his pupils relaxed, the AI delves deeper into the current storyline, extending the narrative.  
+When his eyes drift slightly and his expression grows flat, the model instantly adjusts the narrative rhythm and plants a new hook.  
+The plot begins to twist and turn repeatedly.  
+Layer upon layer of reversals break out of the initial setup, yet precisely hit the directions his subconscious expects.  
+One moment it’s the gentle mood of a riverside encounter; the next, an unexpected incident erupts.  
+Just as he sorts out the character relationships, a new suspense follows.  
+Twists within twists, interweaving reality and illusion—the immersive experience feels like stepping into a lucid dream.  
+Shen Chen is completely absorbed. He forgets the time, forgets his surroundings. What flows on the screen is no longer a mass-produced video, but a real-time cinema engine running for him alone.  
+The story is born from his preferences and changes with his emotions.  
+He is both the viewer and the invisible screenwriter of this visual narrative.  
+Suddenly, it dawns on him: isn’t this the real-life evolution of the customized virtual dreamscapes in *Total Recall*? What once existed only in sci-fi—a private fantasy—has now become a cinematic experience available anytime.  
+The future of film and television perhaps was always meant to be like this—breaking free from the constraints of finished films,  
+bidding farewell to fixed plots, relying on AI real-time creation and biometric sensing technology, so that every work becomes a unique, flowing story that belongs solely to the viewer.

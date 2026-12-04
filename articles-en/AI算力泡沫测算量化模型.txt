@@ -1,0 +1,131 @@
+[FICTION] This is a work of fiction. Where real people, companies or organizations appear, their words, actions, dates and circumstances are invented and do not describe reality.
+
+A quantitative measurement model for AI computing power bubbles, supplemented by a comparative analysis of the Chinese and US markets and deduction of industrial chain transmission.
+I. Simplified cash flow payback model for computing power rental
+New Cloud operators, with core variables including hardware capital expenditure, financing interest rate, occupancy rate, hourly rental price, operation and maintenance cost, and GPU depreciation cycle.
+The six-month payback claimed by Elon Musk is an ideal operating scenario based on full occupancy, high rental rates and low debt pressure.
+In reality, only a small number of leading projects can reach this return range.
+Basic Assumptions
+Calculation is based on a per-GPU basis, referencing H100 8-card full-machine clusters.
+1. Hardware capital expenditure per GPU is USD 45,000, including supporting server facilities, excluding data center construction costs.
+2. Financing Model
+Financing is 100% debt-based, with interest rates divided into two tiers.
+For US junk bonds, the annualized interest rate ranges from 9%~13%, which is the limited-time range for new cloud operators such as Coreweave.
+The comprehensive financing cost for small and medium-sized domestic operators ranges from 7% to 11%, with lower rates for state-owned urban investment entities and higher rates for small private enterprises.
+3. Operation and Maintenance Costs, covering power, data center space, labor and network expenses.
+0.4 USD per GPU hour.
+4. The economic depreciation cycle of GPU is 4 years, with the residual value after 4 years accounting for about 15% of the original value.
+GPU iterations are fast, so assets cannot generate stable returns for decades like optical fiber.
+5. The theoretical annual effective working hour is 8760, and the actual available time is set at 8000 hours per year after deducting maintenance time.
+Key formulas:
+Annual gross revenue = hourly rental price per GPU * 8000 * occupancy rate
+Annual net cash flow = annual gross revenue - annual operation and maintenance cost - annual interest
+Static payback period = total capital investment / annual net cash flow
+Scenario Calculation:
+US Market
+Scenario 1: Ideal bull market, the short payback scenario mentioned by Elon Musk
+Hourly rental price is 6.5 USD per GPU-hour, occupancy rate is 90%, financing interest rate is 9%.
+Annual gross revenue = 6.5×8000×0.9 = 46800 USD
+Annual operation and maintenance cost = 0.4×8000×0.9 = 2880 USD
+Annual interest = 45000 * 9% = 4050 USD
+Annual net cash flow = 46800 - 2880 - 4050 = 39870 USD
+Static payback period = 45000 USD / 39870, approximately 11.3 months
+This is the origin of the industry claim that the payback period is around 10 months.
+If rental rates rise further, the payback period can theoretically be compressed to 7 to 8 months.
+The six-month payback period is the extreme idealized boundary.
+Scenario 2: Baseline neutral scenario, representing the industry average, with an hourly rental price of 5.0 USD, occupancy rate of 75%, and financing interest rate of 11%.
+Annual gross revenue = 5×8000×0.75 = 30000 USD
+Annual operation and maintenance cost = 0.4×8000×0.75 = 2400 USD
+Annual interest = 45000 * 11% = 4950 USD
+Annual net cash flow = 30000 - 2400 - 4950 = 22650 USD, with a static payback period of approximately 23.8 months, close to 2 years.
+Scenario 3: Stress test scenario, featuring falling rental rates and declining occupancy, with an hourly rental price of 3.8 USD, occupancy rate of 60%, and financing interest rate of 13%.
+Annual gross revenue = 3.8×8000×0.6 = 18240 USD
+Annual operation and maintenance cost = 0.4×8000×0.6 = 1920 USD
+Annual interest = 45000 * 13% = 5850 USD
+Annual net cash flow = 18240 - 1920 - 5850 = 10470 USD, with a static payback period of approximately 51.6 months, or 4.3 years.
+Since the economic lifespan of GPU is only 4 years, a payback period longer than the hardware lifespan means the project is economically unviable.
+Debt remains unpaid, while the hardware has already depreciated significantly.
+This is the critical threshold for new cloud operator defaults.
+Core conclusion: The make-or-break threshold of this business is not the price of GPU, but the combined effect of occupancy rate, rental price and financing interest rate.
+Once rental prices fall, occupancy drops below 60%, and interest rates rise, highly leveraged operators will immediately enter a death spiral.
+II. US vs China: Two entirely different logics driving the computing power bubble
+The US market has a closed-loop capital market where junk bonds bear the risk, and risks are explicitly priced.
+1. Closed-loop funding sources
+GPU collateralized financing is a standardized financial product. NeuCloud, which obtains NVIDIA allocation quotas, borrows from private credit and junk bond funds by pledging GPU clusters as collateral.
+Funds come from institutional investors willing to accept high risk premiums.
+Risks are incorporated into bond pricing, with gains and losses borne by investors, representing a mutually agreed risk and return arrangement.
+The interest rate for subordinated junk bonds ranges from 8% to 14%.
+Senior tranches, backed by NVIDIA hardware assets, carry interest rates ranging from 5% to 7%.
+Once an enterprise defaults, GPU hardware will be liquidated and auctioned, allowing assets to be transferred to other market players.
+The bankrupt entity is the corporate body, while GPU hardware, as a tradable asset, can still be monetized.
+2. Customer structure
+The model is dominated by market-based payment, with clients including OpenAI, Anthropic and various AI startups, all signing long-term contracts at market rates.
+Revenue comes from commercial business payments, with order quality directly reflecting real market demand.
+3. Risk points
+Not all of the around 200 new cloud players in the US will fail.
+Instead, a tiered clearance will occur: leading operators with large long-term locked-price orders will survive, while small and medium-sized cloud operators without long-term contracts and with high leverage will default. After bankruptcy, their hardware will be transferred to tech giants at a discount.
+This is similar to the 2000 dark fiber bubble, where companies fail but assets remain viable.
+The hidden risk is that the GPU depreciation cycle is only 3 to 4 years, far shorter than that of optical fiber.
+Even if hardware can be auctioned, once the next generation of chips is released, the residual value of old GPU will shrink rapidly, leading to a collapse in collateral value and amplifying debt losses.
+The Chinese market is highly fragmented, with completely different financial and customer structures, so the market clearance process will be more severe.
+1. Supply side: An extremely large number of players, with a proliferation of small operators
+While the US has 200 New Cloud operators, China has hundreds to nearly a thousand intelligent computing centers and computing power rental operators, including a large number of local urban investment entities, cross-sector capital and small idc players all entering the computing power market.
+A large number of projects build computing capacity first and then seek customers, rather than starting construction after securing orders.
+The rack utilization rate of many clusters is only 20% to 30%, while the break-even point generally requires more than 40% utilization, meaning a large number of projects are loss-making from inception.
+2. Funding sources
+There is no standardized market for GPU collateralized junk bonds.
+Leading state-owned enterprises, urban investment entities and banks provide low-interest loans backed by local credit, so debt risks will not be exposed immediately.
+Small and medium-sized private computing power operators have fragmented financing channels, including bank mortgage loans, private financing and supply chain finance, with comprehensive interest rates ranging from 7% to 11%.
+There is a lack of professional junk bond institutions to absorb risks as seen in the US, so risks cannot be transferred outward, and are all borne on the enterprises' own balance sheets.
+3. Customer structure
+There is insufficient market-based demand for inference services, and orders are highly dependent on government entities, state-owned enterprises and large model institutions.
+The domestic consumer-facing paid AI inference market is not yet fully established.
+A large number of computing power orders come from framework agreements and public bidding, which are not purely driven by price competition and contain non-market factors.
+Government and enterprise orders are characterized by long payment cycles, harsh contract terms and heavily suppressed prices.
+Many framework orders are only expression of intent, not rigid long-term paid orders, carrying risks of under-execution compared to expectations.
+Leading tech giants including Alibaba, Tencent and Baidu are self-sufficient with their own computing power.
+Their external procurement is limited, making it difficult for small and medium-sized computing power operators to secure stable, high-margin market-based long-term contracts.
+4. Hardware and model shortcomings amplify pressure, as domestic models generally lag behind US ones by a full generational gap.
+The ecosystem of domestic chips is not yet mature, so clients will conduct strict screening when choosing computing power services.
+If small and medium-sized operators cannot obtain NVIDIA cards and only rely on domestic chips, their customer acquisition will be further constrained.
+Summary of core China-US differences: In the US, risks are financialized, sold to junk bond investors, hardware can be pledged as collateral and transferred, and clients sign market-based commercial contracts.
+The market clearance process is a clearance within the financial market.
+In China, risks remain within the industry, with a lack of risk transfer tools, and a large number of small operators do not have stable market-based cash flows.
+Government and enterprise orders provide a safety net, but do not guarantee high profit margins.
+The industry clearance rate will be significantly higher than that in the US, with a large number of small and medium-sized computing power operators going bankrupt and leaving unfinished projects, making asset disposal much more complicated.
+III. Deduction for the Next 1 to 2 Years: There will not be a full industry-wide winter, but the US market will face phased severe setbacks.
+Scenario 1: There will be no repeat of the full 2000 Internet crash, but rather localized defaults and industry reshuffling.
+Of the more than 200 New Cloud players, around 30%~50% of highly leveraged companies without long-term contracts will face debt crises, mergers, acquisitions or bankruptcy.
+Leading operators with long-term clients will survive.
+2. After bankruptcy, GPU clusters will be liquidated and transferred to giants such as Microsoft, Meta and Google. Hardware assets will not be destroyed, only their ownership will change.
+3. Key variable: Whether paid demand for inference services can pick up. The value of inference frameworks such as DeepInfer lies in expanding GPU inference-side consumption, converting training computing power into inference computing revenue.
+If the inference market takes off, the crisis will be significantly mitigated.
+If inference commercialization falls short of expectations, the scale of defaults will expand.
+China Scenario 1: The intensity of market clearance will be greater than that in the US.
+A large number of small and medium-sized private computing power enterprises without long-term orders and with high debt will experience capital chain ruptures, and some local urban investment intelligent computing center projects will be idled, restructured or transferred.
+2. But there will be no full market crash.
+Telecom operators, leading cloud vendors, and leading computing power enterprises that secure real long-term government and enterprise framework orders will survive, and computing power resources will become concentrated at the top.
+3. Biggest risk
+Many projects are built before customers are secured, lacking market-based self-generating cash flow and relying solely on government subsidies and intended orders.
+Once subsidies are reduced and order fulfillment falls short of expectations, cash flow will quickly be depleted, triggering chain reactions across the industrial chain, with all participants rising and falling together.
+Upstream chips: NVIDIA, Broadcom
+In the short term, if new cloud operators collectively cut capital expenditure, the growth rate of NVIDIA GPU orders will slow down in phases.
+But giant enterprises, Microsoft, Meta, and domestic telecom operators will continue to make purchases.
+There is no risk of a cliff-edge crash.
+If the GPU asset collateralized financing model faces credit setbacks, Wall Street will tighten credit for the computing power industry, and new computing power capital expenditure will cool down.
+CPU, Intel and ARM ecosystem
+In AI computing clusters, GPU is the core component, but demand for supporting CPU servers and switches tracks computing power capital expenditure.
+If the pace of computing power construction slows down, server CPU shipments will face pressure, and ARM servers will be indirectly affected.
+Storage: Seagate, Cgate, Western Digital, solid-state drives. AI training and inference come with massive storage demand.
+As computing power capital expenditure contracts and cluster construction slows, procurement of HDD and SSD storage will fall in tandem.
+Transmission Logic
+The collapse of New Cloud operators does not mean the end of AI, but represents a phased contraction of AI computing power capital expenditure.
+Capital expenditure contraction will transmit downstream to the entire IT hardware chain, including servers, CPU storage, and switches.
+IV. Final Core Judgment
+1. The 2000 dark fiber bubble can be used as an analogy, but it cannot be directly copied.
+Optical fiber is an asset with an ultra-long lifespan of several decades, while GPU only has an economic lifespan of 3 to 4 years.
+The time window is more brutal, so operators cannot wait idly for demand to pick up.
+2. The six-month payback period is an ideal operating condition, not a universal reality in the industry.
+What truly determines survival is the race between rental price, occupancy rate, financing cost, and debt maturity schedule.
+3. Two systems between China and the US
+The US packages risks and sells them to the junk bond capital market, while China keeps risks within the industry, lacking risk diversification tools, leading to a higher elimination rate for small and medium-sized players.

@@ -1,0 +1,82 @@
+Don’t mistake large models for geniuses, but they are rewriting all the rules of history.  
+Many people, upon seeing that large models score poorly on certain rigorous tests, claim that they are only feigning learning, merely memorizing, lacking generalization ability, and even argue that true general intelligence is far out of reach.  
+But if we return to the real way humans learn and the laws of social division of labor, and then look at the iterative logic of AI itself, we will find that our demands for intelligence were never that high, and that the true potential of AI is far more disruptive than any technological revolution in history.  
+
+In human society, memory and pattern recognition can solve the vast majority of problems.  
+Most of the time, we don’t truly understand something; we just memorize the answer, the trick, or the question type.  
+Change the parameters or conditions, and if we recognize it as the same type of problem, we can solve it.  
+Can we derive it from scratch or make original breakthroughs? Most likely not.  
+But this is the real level of normal people, average students, competent employees, and seasoned experts.  
+Those who can grasp the essence without being taught—geniuses—are extremely rare throughout human history.  
+
+The real-world standard for intelligence is very simple: teach once and they get it means smart; teach two or three times and they get it means normal; teach eight or ten times and they still don’t get it means dumb; teach never and they get it means genius.  
+99% of human work, study, and life only require the first two categories.  
+We don’t need everyone to be a genius, and society doesn’t need everyone to make original breakthroughs.  
+The same standard should apply to large models.  
+
+Today’s large models have memory far surpassing humans, stable pattern recognition, the ability to imitate with just a few examples, and the capacity to correct mistakes when pointed out. They have already reached the level of an excellent human who learns after one or two teachings.  
+Many criticize them using the standard of a genius, judging a model that has been trained to become a skilled worker, expert, or seasoned technician.  
+We didn’t train it as a genius, so we shouldn’t judge it as one.  
+
+Going further, no two humans are identical, not even twins.  
+Gene recombination, dominant and recessive genes, environment, and personal preferences naturally bring diversity, specialization, strengths, and weaknesses.  
+The same goes for large models: different training data, architectures, objectives, random seeds, and inference temperatures mean models should naturally differ, each with its own strengths and weaknesses.  
+In a human class, students vary; why should models be expected to be perfect and identical in everything?  
+Intelligence itself is multidimensional and often conflicting: people with strong logic tend to be less romantic and emotional; those who are rational and rigorous often lack leaps of creativity; pursuing stability often means sacrificing some exploration and risk.  
+
+It’s like the decathlon in track and field: running events require lightness and agility, while field events require heavy strength—naturally contradictory.  
+It’s also like a tank’s firepower, armor, and mobility: you can’t maximize all three; you have to trade off, balance, and specialize.  
+The same is true for large models: pushing certain abilities to the max means compromising on others.  
+Pursuing all-round perfection often results in mediocrity across the board and exploding costs.  
+
+Looking at the historical pattern of the software industry makes this even clearer.  
+Oracle focuses on databases, Microsoft on Windows and Office, Google on search, Android, and YouTube—application software varies widely.  
+No company can cover, master, and lead in all software.  
+The market has first-mover advantages, ecosystem barriers, and user switching costs; technical strength alone doesn’t guarantee dominance.  
+Following this logic, the model industry should also move toward division of labor, vertical specialization, and differentiation, rather than one company dominating all.  
+
+But here comes a crucial reversal.  
+Historical rules are the rules of the human era and may not apply to the era of AI self-iteration.  
+Let me give the most representative example: the first C compiler. The first version was very crude, buggy, and weak.  
+But it liberated humans from hand-written assembly to high-level languages, delivering a dimensionality reduction in productivity.  
+More importantly, the first software the compiler improved was itself, then it iterated and became better and better.  
+Then it used its stronger self to develop more tools, better environments, and more complex systems, forming a positive feedback loop.  
+
+Today’s large models are taking exactly the same path.  
+Don’t naively think that big companies aim for a single model to handle all tasks.  
+The world’s top companies and researchers cannot be blind to basic realities like capability trade-offs, ecosystem divergence, and cost constraints.  
+Their real goal is very clear and pragmatic: first build a root model that is sufficiently complete and capable of self-iteration—just like the first usable C compiler.  
+
+The primary use of this root model is not to serve all of society immediately, but to first replace mental workers within the company.  
+This is also why major software companies are investing heavily in AI while simultaneously laying off large numbers of employees.  
+On one hand, internal replacement immediately reduces labor costs, boosts profits, and frees up money to continue investing in large model R&D.  
+On the other hand, their own employees are the most controllable, confidential, and safe guinea pigs.  
+All use cases and optimization directions are validated internally, never easily exposed to competitors.  
+The effect is immediate: eliminating one person directly cuts one cost, adds one gain, and completes one round of real-world iteration.  
+
+What they want is never a person with personality, emotions, or preferences, but a genderless, uniform, standardized, clonable, 24/7, never-striking, union-free, holiday-free, emotionless advanced mental labor force.  
+First, cross the minimum capability threshold—just be better and more stable than ordinary people, able to replace most basic mental work. Personality, style, emotion, and differentiation are not priorities at this stage.  
+
+And once a company successfully creates a self-iterating closed loop, historical rules may completely break down.  
+If the root model is strong enough, it can optimize its own architecture, training process, algorithms, and code, leading to faster iteration and stronger capabilities. Then, use the stronger model to develop more specialized sub-models: code models, creative models, legal models, medical models, scientific models, art models.  
+It’s not one model taking all, but one company using a mother model to generate all models.  
+A slight lead accelerates iteration.  
+Faster iteration extends the lead.  
+A greater lead means stronger capabilities.  
+Stronger capabilities exponentially increase iteration speed.  
+Eventually, an irreversible monopoly gap forms.  
+
+This is no longer a competition of the human era—not a battle of engineer count, overtime hours, or project management—but a dimensionality reduction of steam engine over human labor.  
+In human history, no company could write all software. But in the AI era, a company with a self-iterating root model could theoretically automatically generate, train, and maintain all models, and automatically develop almost all software, achieving a unification never seen before.  
+
+Back to the original question: Are large models fake learning? What is their ceiling? Will one model take all? The answer is clear. Large models are not fake learning; they are merely replicating the most real, common, and practical way humans learn.  
+Based on memory, centered on pattern recognition, and using limited generalization to solve most problems.  
+They don’t need to be geniuses; they only need to be smart, reliable, quick to learn, and useful as advanced labor.  
+According to human historical rules, models will inevitably differentiate, divide labor, diversify, and coexist among multiple entities.  
+But according to the new logic of AI self-iteration, exponential acceleration, and dimensionality reduction, there is a possibility of overturning all historical rules.  
+A single company, through self-iteration of a root model, could eventually monopolize almost all intelligent capabilities, becoming the first truly all-encompassing intelligence supplier in human history.  
+
+We don’t need to mythologize large models, nor denigrate them as mere memorizing machines.  
+They are more like the first usable C compiler: crude at the start, pragmatic in goal, and clear in path.  
+Once they form a self-iterating closed loop, they will completely change the productive structure of the entire world at a speed beyond historical experience.  
+It is not a genius, but it may become the underlying compiler for all mental labor, rewriting all the industry rules, competitive landscapes, and social divisions of labor we have known for the past few centuries.

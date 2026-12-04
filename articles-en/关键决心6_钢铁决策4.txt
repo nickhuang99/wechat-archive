@@ -1,0 +1,65 @@
+"Critical Resolve, Steel Decision Chapter 4: The Ultimate Answer at the Hearing—The Logic of Survival Has Nothing to Do with Gender, Only Victory and Defeat."
+
+The marble columns of the congressional hearing room gleamed with cold light. Emily clutched the decision simulation tablet of Critical Resolve, her fingers gently tracing the icon of the FFM functional area mapping—Field Aware Factorization Machine, used to simulate decision-making interactions across different brain functional zones.
+
+What awaited her today was not just the lawmakers' doubts about whether the model was fair, but also General Arnold's persistent rhetoric of male evolutionary instinct.
+
+At the start of the hearing, Congresswoman Irene from New York was the first to speak, her voice clear and sharp.
+
+"Dr. Emily, according to our information, the training materials for Critical Resolve contain up to 60% male soldier cases. Does this constitute gender bias? Are women's decision-making logics simply not applicable to the battlefield?"
+
+Arnold, seated in the first row of the audience, immediately raised his hand to speak, his tone carrying a prepared certainty.
+
+"Ms. Irene, this is not bias—it is an objective result of biological evolution. Over millions of years of natural selection, males, driven by the need to defend against external threats and compete for resources, evolved more decisive attack instincts better suited for fog-of-war scenarios. Women, on the other hand, should bear the responsibility of nurturing offspring and tend toward cautious protection. The battlefield is often a high-ambiguity fog environment. Training the model with reinforced male cases gives it a decision logic more likely to achieve victory."
+
+A murmur of discussion arose from the audience. Irene frowned and pressed further, "According to your reasoning, women should not be involved in battlefield decision-making. Does this not contradict the military's advocacy of gender equality?"
+
+Emily seized the moment to take the floor, connecting her tablet to the hearing room's large screen and bringing up the gradient test data from the battlefield fog simulator.
+
+"Honorable lawmakers, let us first examine the model's actual decision-making performance before discussing bias. Here are the simulation results of Critical Resolve under three information-gap scenarios: low, medium, and high."
+
+The screen clearly displayed three sets of data:
+
+"In the high-gap scenario—intelligence clarity 30%—the model invoked Han Xin's offensive cases, disregarding intensity levels and selecting only genderless aggressive cases, such as Han Xin's 'last stand' at the river. The win rate was 78%–75%, significantly higher than the 42% achieved when invoking female defensive cases."
+
+"In the medium-gap scenario—intelligence clarity 50%—the model prioritized male offensive cases with a phased assault strategy, achieving a win rate of 72%."
+
+"In the low-gap scenario—intelligence clarity 70%—the model instead invoked female defensive cases, such as Xie Daoyun's precise defensive strategy of repelling enemies under crisis, achieving a win rate of 70%. This was even higher than the 65% win rate from using male cases."
+
+"The model's sole criterion for selecting a case is which flexible decision logic yields a higher win rate in that specific scenario—not the gender attribute of the case."
+
+Emily pointed to the high-gap data. "In high-gap scenarios, male cases perform better because their proactive attack strategies are more suited to the fog environment. This is the result of evolutionary selection, not gender exclusivity. Just as in low-gap scenarios, female cases succeed due to a different logic."
+
+To help the lawmakers understand more intuitively, she launched a real-time decision demonstration of Critical Resolve.
+
+"Input scenario: Arctic convoy encounters a blizzard; radar signals are jammed. High-gap scenario. Civilian fishing vessels are detected, requiring avoidance of accidental casualties."
+
+On the screen, dots in the FFM functional zone pulsed rapidly.
+
+"Hippocampus memory zone: First, check cases. Attack: Han Xin case. Defense: Xie Daoyun case. Probe: test."
+
+"The parietal lobe calculation zone calculates: Direct attack has a 35% probability of accidentally hitting fishing vessels. Holding position and waiting for reinforcements has a 60% probability of being besieged by pirates. Sending scouts to confirm fishing vessel positions, then launching a surprise attack has a 28% probability."
+
+"Finally, the prefrontal cortex basal zone dominates: Output strategy—dispatch drones to reconnoiter fishing vessel routes while the escort vessel covertly approaches the suspected pirate resupply point, then attack after confirming safety. Win rate: 71%."
+
+"See, lawmakers? The model does not blindly attack just because of male cases, nor does it blindly defend just because of female cases. It calculates how to both win and avoid risks in the fog."
+
+Emily closed the demonstration. "This is the core logic of Critical Resolve: follow the survival instincts of biological evolution, but do not be bound by gender labels. Reinforce high-win-rate decision patterns, but do not overlook dynamic changes in the scenario."
+
+Congresswoman Irene's expression softened, and she asked again, "If we import emotionally charged texts written by women—like novels from Qiong Yao—would the model become indecisive?"
+
+"No," Emily replied, pulling up previous test records. "We once imported texts such as 'Outside the Window.' The model's language expression did become more nuanced. However, in battlefield decision-making, it still prioritized high-win-rate strategies. For example, in a high-gap assault scenario, the win rate only dropped from 71% to 68%. The core decision logic remained unchanged. This shows that the emotional style of the text does not affect the model's battlefield survival logic—it can clearly distinguish between language expression and decision-making."
+
+As the hearing drew to a close, General Arnold voluntarily stepped up to the podium, his tone much gentler than before.
+
+"I was wrong to equate evolutionary survival strategies with gender. Now, the model's decision logic has given me the answer. The battlefield does not need a 'male temperament'; it needs the instinct to find a way out of the fog. Just as over millions of years, living beings adjust their strategies to survive based on the environment, rather than clinging to a gender-exclusive approach."
+
+In the end, the Congress passed Critical Resolve's compliance review unanimously.
+
+As they walked out of the hearing room, Arnold handed Emily a bottle of whiskey, with his grandfather's paratrooper insignia printed on the label.
+
+"This bottle is for the steel brain that knows how to calculate survival."
+
+Emily took the bottle and looked toward the laboratory, where Critical Resolve was still simulating an ultra-high-gap scenario of radar failure combined with enemy electronic jamming. The prefrontal cortex aggressive zone in the FFM area glowed brightly, and the win rate number on the screen—76%—seemed to offer the final footnote to the debate about gender, evolution, and decision-making.
+
+The logic of survival has never been about gender—only victory and defeat.

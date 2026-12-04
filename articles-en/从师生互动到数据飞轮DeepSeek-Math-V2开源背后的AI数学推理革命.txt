@@ -1,0 +1,65 @@
+From Teacher-Student Interaction to Data Flywheel: The AI Mathematical Reasoning Revolution Behind DeepSeek Math V2’s Open Source Release  
+
+On November 28, 2025, DeepSeek officially open-sourced the world’s first AI model to achieve a gold medal level in the International Mathematical Olympiad (IMO)—DeepSeek Math V2. This groundbreaking achievement sent shockwaves through the open-source community. Not only did it win gold medals in top-tier competitions such as IMO 2025 and CMO 2024, but it also fully open-sourced the proprietary self-verification architecture that Silicon Valley giants had kept behind closed doors.  
+
+Just three days after its open-source release, we conducted an in-depth analysis of the core logic of this model, uncovering how it uses an anthropomorphic design involving students, teachers, and education authorities to address the core pain points in mathematical reasoning.  
+
+When we repeatedly check our own work in math exams but fail to find errors, when teachers can instantly spot our logical flaws, and when the cost of manually annotating high-quality mathematical proofs becomes prohibitively high, DeepSeek Math V2 emerges with a three-role anthropomorphic architecture—student, teacher, and education authority—perfectly solving these pain points.  
+
+What makes it even more commendable is that it has fully open-sourced the advanced methodologies that Silicon Valley giants have kept hidden, infusing open-source power into AI progress for all of humanity.  
+
+### I. Technical Essence: The Organic Strategy of Simulating Teacher-Student Interaction  
+
+The core design of DeepSeek Math V2 stems from a profound insight into human cognitive patterns. Just as an excellent teacher must not only solve problems but also understand where students are prone to make mistakes, a single model struggles to balance the divergence of problem-solving with the rigor of error detection. Therefore, it adopts a strategy of decomposing training into three roles and then integrating them.  
+
+1. **Problem Solver (Generator):** Focuses on solving problems like a student, generating complete mathematical proof processes while possessing initial self-evaluation capabilities—akin to checking our own rough work after solving a problem.  
+2. **Examiner (Verifier):** Focuses on identifying errors and scoring, examining proofs line by line for logical gaps, and assigning scores: 0 (completely wrong), 0.5 (correct approach but detail errors), or 1 (completely correct)—similar to a teacher precisely marking mistakes on a student’s paper.  
+3. **Education Authority (Meta-Verifier):** Supervises the quality of the examiner’s grading, correcting misjudgments or ambiguous scoring to ensure scoring standards do not deviate from mathematical norms—like an education authority auditing a teacher’s grading results.  
+
+All three roles are built upon the unified foundation of DeepSeek V3. They are first trained separately, each strengthening its specialized capabilities, and then integrated through a closed-loop iterative process, ultimately enabling a single model to possess the three abilities of problem-solving, error detection, and review.  
+
+This design perfectly explains why we cannot spot our own mistakes when self-checking: the inherent approach used in problem-solving creates cognitive blind spots, while an independent verification role can identify issues from a fresh perspective—just as we always need a teacher to correct our homework.  
+
+### II. Core Innovation: The Data Flywheel Solving the Scarcity of High-Quality Data  
+
+High-quality data for mathematical proofs has always been extremely scarce. Manually generating a rigorous proof may take a day or two, and annotating errors is even more time-consuming and labor-intensive, while automatically generated data often suffers from fatal single errors. DeepSeek Math V2’s flywheel mechanism precisely solves these three pain points:  
+
+1. **Automated Data Generation:** The Problem Solver continuously produces massive quantities of proofs, replacing manual problem creation and solving the issue of insufficient data.  
+2. **Dual Verification to Filter Errors:** The Examiner first scores the proofs; disputed cases with a score of 0.5 are then voted on by multiple Examiner copies; finally, the Education Authority reviews the results, ensuring that over 99% of the data entering training is correct, preventing the model from being misled by erroneous data.  
+3. **Targeted Human Feedback:** Humans only need to focus on the disputed 0.5-score cases—those where the approach is correct but details are wrong. These are the most valuable learning materials, akin to a teacher emphasizing only the near-correct mistakes. One instance of human input simultaneously enables the Problem Solver to learn how to correct errors, the Examiner to grasp the scoring scale, and the Education Authority to optimize its review logic—achieving triple benefits for all three roles from a single human intervention.  
+
+This design maximizes the value of limited human effort, forming a self-driven flywheel of generation, verification, review, and iteration, completely breaking dependence on massive manual annotation data.  
+
+**Supplement: The Starting Logic of the Data Flywheel and the Inevitability of Role Specialization**  
+
+The operation of the data flywheel is not凭空而来; it starts with the basic reasoning ability of the DeepSeek V3 foundation model. It can perform mathematical proofs, but with insufficient accuracy and many logical gaps—like a student who can solve problems but often makes mistakes.  
+
+The traditional RLHF approach would have this student solve thousands of problems, have human experts correct each one and annotate errors, and then use this data to fine-tune model parameters. This process is slow and expensive. It’s like a teacher staying up late to grade homework, only for the student to glance at the score and ignore the comments. The teacher’s effort merely translates into the student making fewer mistakes next time, without teaching the student how to self-check or embedding the teacher’s error-finding ability.  
+
+DeepSeek Math V2’s breakthrough lies in recognizing that the human expert’s grading labor is not just a signal for parameter tuning—it contains two core capabilities: the ability to find errors and the ability to judge whether corrections are accurate. These abilities are far more valuable than a single parameter update.  
+
+Just as a teacher notices why a student’s proof has a logical gap—for example, missing a condition for congruence—this error-detection experience itself is worth solidifying. When multiple teachers disagree on a problem, the final review by a human expert—for instance, deciding that although the approach is unconventional, the logic is sound and deserves a score of 0.8—represents a higher-order judgment capability that also deserves to be preserved.  
+
+Therefore, the Examiner (Verifier) emerges to solidify humans’ error-finding and scoring ability into the model. The Education Authority (Meta-Verifier) is born to further solidify humans’ review and correction ability. This is not a deliberately designed three-layer structure but a natural requirement in the data flywheel’s iteration. When the teacher grades automatically, misjudgments inevitably occur, requiring higher-level supervision. And human corrections to the teacher’s misjudgments themselves become valuable training data, naturally giving rise to the Education Authority role.  
+
+The core logic throughout is that every instance of high-quality human labor should not be used merely as one-time parameter-tuning material but should be transformed into reusable model capabilities. From the student (Generator) to the teacher (Verifier) to the Education Authority (Meta-Verifier), the essence is the layer-by-layer solidification of humans’ abilities to solve, detect errors, and review in mathematical proofs, ultimately forming an automated closed-loop that requires no continuous human intervention.  
+
+This is the fundamental reason the data flywheel operates efficiently—and the key leap for large model training from reliance on human “feeding” to autonomous capability evolution.  
+
+### III. Open-Source Value: The Light of AI Inclusivity Breaking the Monopoly of Big Tech  
+
+It is worth emphasizing that the idea of solidifying human supervision ability into an independent model is not original to DeepSeek. Silicon Valley giants have long disclosed similar logic in their papers—for example, Google DeepMind’s EVA framework and OpenAI’s RLHF reward model are essentially explorations of this idea. However, these giants have always hidden their core verification modules, only revealing the concept but not the code, using technical barriers to reap excessive profits.  
+
+What truly makes DeepSeek Math V2 invaluable is that it has fully open-sourced this complete three-role-plus-data-flywheel mechanism—model weights, training code, and reproduction guides are all publicly available on GitHub and Hugging Face. This allows small and medium-sized enterprises and academic researchers to directly reuse this top-tier mathematical reasoning capability without investing in expensive R&D.  
+
+This open-source spirit breaks the monopoly of big tech on core AI technologies, enabling all of humanity to participate in the innovation of AI mathematical reasoning. This is the most valuable contribution to the progress of human civilization.  
+
+### IV. Performance Validation: Open Source Does Not Mean Downscaling  
+
+DeepSeek Math V2’s open-source release is by no means discarding inferior results—it is a cutting-edge achievement with elite competitiveness. It solved 5 out of 6 problems in IMO 2025, achieved gold medal standards in CMO 2024, and scored 118 out of 120 in Putnam 2024, far exceeding the highest human historical score. On the IMO Proof Bench basic subset, it achieved nearly 99%, leading Google Gemini and DeepMind, becoming the benchmark for mathematical reasoning in the open-source domain.  
+
+### Conclusion: The Essence of Technology for Good Is Open Sharing  
+
+From the cognitive logic of teacher-student interaction, to the efficiency revolution of the data flywheel, to the inclusive spirit of open sharing—DeepSeek Math V2 not only showcases the technical height of AI mathematical reasoning but also embodies the true meaning of technology for good.  
+
+While Silicon Valley giants cling to technological monopolies and excessive profits, DeepSeek proves through open source that only by enabling all of humanity to participate in AI innovation can we truly advance civilization. Just as we share these reflections today, openness and sharing are the most precious treasures of the AI era.

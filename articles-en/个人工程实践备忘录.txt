@@ -1,0 +1,247 @@
+Personal Engineering Practice Memo.
+
+Full Process Record of Distributed Dual AI Agent Collaborative Go Vision Recognition Project.
+
+Document Purpose: Complete record of the full-day practice on June 18, 2026.
+
+Pitfalls, Design Ideas, Root Causes, Multi-Agent Collaboration, Volcanic Coding Plan Tool Adaptation, OpenCV Traditional Vision Defect Review.
+
+I. Project Background and Prior History.
+
+I. History of the First-Generation Go Recognition Program Development.
+
+One year ago, a Go game recording tool was developed based on collaboration with Google Gemini.
+
+All core functionalities were implemented.
+
+I. Image acquisition, board recognition, stone coordinate parsing.
+
+II. Export of standard SGF Go game record files.
+
+III. Study step-by-step replay mode, reconstructing the move order of the game move by move.
+
+IV. Simple interactive console supporting basic parameter adjustments.
+
+The two major unsolvable pain points of the first-generation program:
+
+I. Extremely poor generalization of automatic detection of the four board corners.
+
+Defects in traditional OpenCV hard threshold scheme: reliance on manual hand-crafted erosion and dilation.
+
+Color, color gamut, contour matching, corner detection, multi-layer if-else rules, affected by multiple real-world variables: ambient lighting intensity, board background color difference.
+
+Stone matte finish, mirror reflections, image noise from clutter, camera pitch, tilt shooting angles. Any change in variables leads to direct failure of the detection logic.
+
+Cannot cover all real-world scenarios.
+
+Temporary compromise: developed a manual calibration interaction module, allowing manual dragging with mouse and keyboard to mark the four board vertices, manually correcting recognition deviations. Only usable as a temporary fix.
+
+Cannot run fully automatically.
+
+II. The problem of ambiguous stone judgment boundaries, commonly known as "stone pushing" in the industry.
+
+In actual games, stones cannot perfectly align with board intersections.
+
+There are cases of offset by half a grid.
+
+An angled camera further amplifies coordinate errors, causing ambiguity even for the human eye.
+
+Excess stones piled at the board edges cause numerous false contour detections.
+
+Traditional image processing cannot quantify the attribution of ambiguous boundaries.
+
+Conclusion of the first-generation project: Pure traditional computer vision with hand-coded rules has a scenario ceiling. YOLO object detection deep learning model must be introduced.
+
+Relying on labeled data and training to replace manual threshold logic to solve the two core problems of poor generalization and ambiguous stone judgment.
+
+II. Goals of This Iteration.
+
+Reuse the original Go code project. Based on Volcanic Ark, Coding Plan Doubao Code Large Model, and Cloud Code client compatibility layer, build a dual-device distributed AI Agent collaborative development pipeline.
+
+Complete three tasks:
+
+I. Refactor the image detection module, integrate YOLO object detection, eliminate pure OpenCV threshold recognition.
+
+II. Establish a standardized teacher-student mode, test and research system. Use 200+ real board images as a test question bank, quantify missed detection and false detection metrics.
+
+III. Raspberry Pi 5, embedded image acquisition end, plus Zbook laptop computing development end. Dual Agent division of labor and collaboration, synchronous development, batch self-testing.
+
+Unified iteration of code.
+
+II. Full Process of Pre-Environment Deployment.
+
+Phase with the most pitfalls this morning: Cloud Code client acquisition challenges.
+
+I. Anthropic official services are fully blocked for mainland China IPs. Official website account registration and native API direct connection are completely unavailable.
+
+II. Only the standalone binary client installer can be downloaded via overseas networks.
+
+Solution: Rent a DigitalOcean US VPS as a relay to pull the installer.
+
+III. Client characteristics: static single-file compilation, zero dynamic library dependencies.
+
+Supports both X86-64 and ARM 64, including Raspberry Pi 5 dual architecture. Downloading the corresponding architecture program allows direct execution.
+
+Greatly reduces multi-device deployment costs.
+
+IV. Reasoning backend: the client is merely an interactive shell, does not directly connect to Anthropic official services. All requests are forwarded to Volcanic Ark.
+
+API coding compatible interface.
+
+Subscription plan is Coding Plan Light, 40 RMB/month.
+
+II. Building the Distributed Communication Layer for Dual Devices.
+
+I. Enable passwordless SSH public key login between Raspberry Pi 5 and Zbook, allowing bidirectional file read/write and remote command dispatch.
+
+II. Limitations of Claude Code personal edition's underlying communication mechanism.
+
+Enterprise commercial edition supports email polling, long connection message synchronization, enabling real-time awareness of cross-instance commands.
+
+Personal edition has no built-in message queue, only relies on shared directory file read/write to transfer tasks.
+
+Test logs and code files resident in the Agent. The Agent does not automatically monitor file changes; it can only read instructions and synchronize information through timed polling or manual execution. This is a minimal but inefficient raw IPC solution.
+
+III. Git repository collaboration topology design: Abandon the redundant scheme of setting the two devices as each other's origin. Use a single benchmark repository as the core source. Both devices only push and pull code to the benchmark repository, and only synchronize temporary development branches with each other, avoiding conflicts from multiple repository commits.
+
+III. Midway Side Branch.
+
+Misunderstood rate limiting as coming from Anthropic.
+
+Complete pitfall chain of tinkering with OpenCode.
+
+I. Phenomenon: The Claude Code client threw a 429 quota exceeded error. Subjectively misjudged it as Anthropic rate limiting third-party clients.
+
+II. Motivation: To bypass Claude's official restrictions, downloaded the Open Code CLI tool and attempted to switch clients.
+
+III. Continuous multi-layer configuration errors.
+
+I. Manually wrote Open Code JSON. The old version of Open Code enforced a boolean type check for the temperature float parameter, causing the configuration file to fail directly.
+
+Confused two separate Volcanic compatible interfaces.
+
+API, Coding, Anthropic protocol.
+
+API, Coding, slash V3, OpenAI protocol.
+
+The model lists supported by the two interfaces are completely isolated. After use, consistently prompted that "Coding Plan does not support this model."
+
+Used the official Ark Helper one-click configuration tool, standardized parameters, completely fixed JSON interface and model name matching issues.
+
+IV. Final factual clarification: The 429 rate limit has nothing to do with Anthropic. It is entirely due to the 5-hour rolling token quota limit of the Volcanic Coding Plan Light subscription.
+
+Cloud Code and Open Code share the same subscription quota. Switching clients cannot bypass the rate limit.
+
+This side branch was a completely unnecessary extra debugging effort.
+
+III. Dual Agent.
+
+Teacher-Student Test and Verification System Design. Core plan for this afternoon: Use 200 real board photos as a standardized test question bank, establishing a binary judgment four-class evaluation standard.
+
+Quantify recognition algorithm quality into two working modes:
+
+Mode 1: Teacher mode. Human sets questions, Agent performs detection. Standard answers provided by me for the images.
+
+Agent runs the board detector and outputs recognition results, four judgment categories:
+
+I. True True: Image contains a board, model successfully detected. True positive, pass.
+
+II. True False: Image contains a board, model missed detection (defect). Need to optimize image preprocessing.
+
+III. False True: Image of clutter without a board, model falsely detected board (defect). Need to optimize interference filtering logic.
+
+IV. False False: No board, model correctly judged no board. True negative, pass.
+
+Mode 2: Student mode. Agent autonomously batch self-tests.
+
+Manual review and correction.
+
+Both Agents independently run all 200 test images in batch, automatically generate detection logs.
+
+I access both devices via VNC remote desktop.
+
+Manually review each image, mark the four types of results, and iteratively refine YOLO and OpenCV code logic.
+
+Dual device division plan:
+
+I. Zbook laptop: high-performance computing end. Code compilation, YOLO model training, large-scale batch image inference, log aggregation statistics.
+
+II. Raspberry Pi 5: embedded terminal. Real-time camera image acquisition, local detector validation, embedded environment compatibility testing.
+
+III. Collaboration process: Send an iteration plan to either Agent. The Agent synchronizes the task to the collaborating Agent via shared files. Both devices parallel self-test, producing two independent test reports.
+
+Discrepancy phenomenon after running:
+
+After batch execution of the 200 test images, the recognition results of the two Agents were mostly consistent, but there were a few sample discrepancies.
+
+Speculated root causes of discrepancies:
+
+I. Slight differences in OpenCV versions and image decoding backends between the two devices, resulting in pixel deviations in preprocessing output.
+
+II. Code versions not fully synchronized between the two ends. Some parameter adjustments on one side were not synced.
+
+III. Low contrast, strong light reflection boundary ambiguous samples, detection confidence falling on the critical threshold, causing opposite judgment logic on the two ends.
+
+Both devices concurrently called the same Coding Plan Light subscription. The 5-hour rolling token quota was consumed bidirectionally, doubling the consumption rate over the same time period, naturally accelerating quota exhaustion.
+
+After manually reviewing multiple rounds of test logs, many algorithm recognition defects were found.
+
+Issued instructions to both Agents to optimize the process: instead of manual image review, let the Agents directly upload all test images to the Doubao Code Large Model, and let the model autonomously review the recognition results.
+
+Image multimodal input incurs extremely large token overhead. Even if images were fully uploaded, the process was not fully executed.
+
+During the batch image request preloading phase, the 5-hour rolling quota was quickly exhausted, directly triggering 429 overload interception.
+
+The platform error messages were severely misleading.
+
+Instead of prioritizing a quota insufficient hint, they threw model incompatibility type prompts, greatly increasing troubleshooting difficulty.
+
+Coding Plan Lite subscription limitations: three-layer rate limiting: 5-hour rolling quota, weekly total quota, monthly total quota.
+
+All compatible programming tools such as Cloud Code and Open Code share the same quota.
+
+The general API v1 interface is disabled. Only the API Coding App Code V3 two dedicated paths consume the subscription's free quota. The general interface will incur separate charges.
+
+The Auto scheduling model only supports the Anthropic compatible interface. The OpenAI V3 interface only supports dedicated code models with the Code suffix.
+
+The two interface model pools are completely isolated, making configuration very error-prone.
+
+IV. Summary.
+
+Verified the feasibility of a dual AI agent division of labor approach with embedded end + high-performance PC.
+
+Aligned with the real development process of vision embedded projects. The teacher-student four-category test loop quantifies vague visual recognition performance, replacing the previous purely subjective parameter tuning mode.
+
+Iteration efficiency significantly improved. Fully understood the hierarchical relationship between third-party compatible clients, relay large model platforms, and local hardware. Clarified the two completely isolated systems: native Anthropic and Volcanic Coding Plan.
+
+Corrected the misconception about client rate limiting.
+
+Communication mechanism shortcomings: File polling for message synchronization is extremely inefficient. In the future, a simple local lightweight message queue could be built to replace shared files, enabling real-time task synchronization across Agents.
+
+Quota bottleneck: The Lite subscription cannot support dual-device concurrency plus image multimodal self-testing. For long-term high-frequency development, switch to single-device serial testing or upgrade to Coding Plan Pro to increase the quota limit.
+
+Platform tool defects: Volcanic Ark error messages are poorly layered. The two interface documentations are scattered, with no real-time quota visualization warning. Configuration troubleshooting cost is extremely high.
+
+Agent discrepancy automation: Develop a log comparison script to automatically filter out images where the two devices' judgments differ, eliminating the need for manual image-by-image checking.
+
+Completed full integration of the YOLO detection module, thoroughly solving the historical pain points of poor OpenCV generalization and ambiguous stone judgment.
+
+Improved the dual-agent automated self-test pipeline.
+
+Achieved batch image detection, automatic discrepancy aggregation, and code iteration closure.
+
+Deployed a fully automatic Go game recording program on Raspberry Pi, removing the manual four-corner calibration fallback module.
+
+Insights:
+
+Mainland China's internet blockade of overseas AI native services. Compatible relay platforms have independent and complex subscription, interface, and model rules, easily causing cognitive confusion.
+
+Multi-agent concurrency sharing the same subscription quota accelerates rate limiting.
+
+Image multimodal input consumes far more tokens than pure text code conversations.
+
+Relay platform error messages are illogical. Failure types are not clearly distinguished, easily confusing quota exhaustion errors with configuration parameter errors—two entirely separate issues.
+
+Traditional hand-coded rule computer vision has a natural scenario ceiling. Deep learning object detection is the only long-term solution for complex real-world multi-interference scenarios.
+
+Open-source AI programming clients have version compatibility bugs. Official one-click configuration tools can significantly reduce the probability of manual configuration errors.

@@ -1,0 +1,121 @@
+The current essential shortcomings of AI—lack of initiative, absence of true memory, and the dilemma of hallucinations—constitute the core gap between it and true intelligence.
+
+Building on our previous discussions about the lag of complex systems and the pursuit of truth through active practice, we now shift our focus to the most talked-about field today: artificial intelligence. It becomes clear that all current large-model AIs, including mainstream intelligent response systems, fall far short of what we consider qualified intelligence, not even meeting the entry threshold for true intelligence.
+
+This is not a matter of the pace of technological iteration, but a fundamental absence in underlying logic: no drive for active exploration, no persistent true memory of its own, and the inability to do anything but passively fit contradictory data, ultimately trapped in an incurable hallucination dilemma.
+
+These flaws hidden in the details of AI interactions precisely confirm our core judgment earlier.
+
+True intelligence has never been a mere accumulation of data and computing power; it is an integrated system with proactive intervention, autonomous pursuit of truth, and an internal state.
+
+This is precisely the core shortcoming of AI that we need to delve into today—every detail hits the fatal weakness of current artificial intelligence.
+
+Let’s start with the most intuitive behavioral details of AI. The AI we interact with daily is essentially a passive, triggered advanced response tool, completely lacking the core trait of true intelligence: initiative.
+
+It does not, like a human, suddenly become curious about the lag issue in hot spring temperature control, actively research data, run simulations, or design experiments to test hypotheses.
+
+Nor does it question the long-cycle effects of economic policies, actively organize data, compare cases, or explore causal relationships.
+
+All its behaviors rely entirely on human questions and commands. It has no intrinsic desire to explore, no autonomous urge to observe, and certainly no ability—as we have repeatedly emphasized—to actively intervene in the world and verify hypotheses on its own.
+
+Even though some tech companies are now attempting to develop AI-driven automated laboratories where AI performs experiments, these are merely mechanical actions executed according to preset procedures.
+
+The AI does not propose its own questions, design its own verification logic, or correct its own cognitive biases.
+
+This is fundamentally different from the active practice of seeking truth that we discuss.
+
+This passivity means AI can forever only be a human information porter, never an independent cognitive entity. This is the first core gap between AI and true intelligence.
+
+Even more fatal than passivity is the hallucination problem that AI cannot escape, and the root of hallucinations lies precisely in the details of training data—far from a simple algorithm bug.
+
+In a previous discussion with a student, we encountered a typical case: when asking AI about Warren Buffett’s private life, it first defended his wife from a female perspective.
+
+When the student pointed out this perspective, it immediately shifted to a male perspective condemning the wife, presenting completely contradictory views.
+
+This might seem like a wavering stance, but it is actually an inevitable result of the inherent contradictions in the training data.
+
+We must thoroughly analyze this detail. All of AI’s outputs come from probabilistic fitting of massive training data.
+
+The text data produced by humans is inherently full of opposing viewpoints, contradictory statements, and subjective biases.
+
+Regarding the same event, some support one side, others support the other; some endorse a policy, others criticize it.
+
+After absorbing these conflicting contents, AI has no ability to distinguish truth from falsehood.
+
+It cannot judge which view is closer to reality, nor can it verify which logic holds up through practice.
+
+It can only choose a higher-probability expression to output based on the tone of the question and the weight of keywords.
+
+This is the core essence of AI hallucination: it is not deliberately fabricating lies, but passively inheriting the cognitive chaos of the human world, lacking the ability to actively verify, and ultimately drifting along with contradictory data.
+
+More critically, current AI does not even possess persistent true memory, a necessary condition for consciousness.
+
+This is a core hard indicator we established earlier, and the underlying reason why AI cannot touch consciousness.
+
+Many people mistakenly believe AI has memory—for example, it can remember the context of a conversation or link to previous questions.
+
+But this memory is merely temporary context caching, a pseudo-state that is discarded after use, not a persistent internal memory belonging to AI itself.
+
+Human memory is continuous and evolving: today’s cognition builds on yesterday’s experiences, and current judgments rely on past practices. It is the core support for stateful output.
+
+Once AI’s conversation context ends, the previous information is cleared.
+
+It has no life experience of its own, no continuously evolving internal state, and cannot use memory to change its subsequent output logic.
+
+According to our previous definition, consciousness requires memory, but memory does not necessarily imply consciousness.
+
+Yet current AI does not even have the most basic persistent true memory, failing to meet even the necessary condition for consciousness.
+
+Naturally, it cannot possess genuine consciousness or autonomous intelligence. This is a flaw even more fundamental than passive hallucinations and a barrier that silicon-based AI cannot break through in the short term.
+
+We can also combine this with the DeepMind framework we discussed earlier to further see the dimensional difference between AI and true intelligence.
+
+This detail will let us fully understand why no matter how powerful AI becomes, it remains a tool.
+
+The DIKUW framework—Data, Information, Knowledge, Understanding, Wisdom—is a logic of information processing dimensions, belonging to the level of dealing with the external world.
+
+At this level, silicon-based AI can fully achieve through algorithms, computing power, and storage, even performing faster and more comprehensively than humans.
+
+For example, quickly organizing massive data, extracting information, and summarizing knowledge—this is why AI can replace some human mental work.
+
+But memory and consciousness belong to a completely different dimension: the dimension of subject existence.
+
+It concerns whether the system has a persistent internal state, whether it has autonomous drive, and whether it can become an independent cognitive subject.
+
+This dimension is not on the same coordinate system as the DIKUW framework.
+
+DIKUW addresses the question of what is understood; memory and consciousness address the question of who is understanding.
+
+AI can continuously upgrade in the DIKUW dimension, but it cannot generate an internal state or autonomous consciousness through information processing.
+
+Just as a sophisticated calculator cannot generate self-perception through its calculation speed.
+
+These are essentially different dimensions, a gap that cannot be bridged by technological iteration alone.
+
+Many people hold overly high expectations for AI, even worrying that AI will quickly gain autonomous consciousness and replace humans.
+
+But delving into the details reveals that such concerns are entirely speculative and detached from essence.
+
+All of AI’s current intelligent performances are imitations and fittings of human data.
+
+It has no desire for active exploration, no internal state supported by true memory, and no practical ability to distinguish truth from falsehood. It can only passively respond within the framework set by humans.
+
+When encountering contradictory data, it produces hallucinations; when facing unknown problems, it randomly fabricates.
+
+It cannot, like humans, actively intervene in complex systems to verify causality; it cannot, like humans, evolve cognition through persistent memory; and it cannot, like humans, actively retrieve truth amidst lag and noise.
+
+We have repeatedly emphasized that discovering truth requires active practice, resistance to lag, and removal of noise.
+
+AI precisely lacks all these core abilities. It is merely an efficient information-processing tool, not a true intelligence with independent cognition.
+
+Returning to our original starting point—from the small detail of hot spring temperature control, to the big logic of complex systems, to the essential flaws of AI—everything points to the same core: the essence of true intelligence is never about remembering more or calculating faster, but about being proactive, stateful, and capable of seeking truth.
+
+The shortcoming of current AI is not insufficient computing power or lack of data, but the loss of the soul of true intelligence: no courage for proactive intervention, no foundation of persistent memory, no ability to distinguish truth from falsehood.
+
+Those seemingly smart responses and precise summaries are just superficial imitations.
+
+Once it touches core issues that require active exploration and practical verification, AI immediately exposes its weaknesses, falling into hallucinations and failure.
+
+This also makes us more clearly realize the difficulty of understanding the world, the rarity of discovering truth, and the preciousness of true intelligence—things that technology can never easily replace.
+
+Active practice, autonomous thinking, and persistent evolution—these unique cognitive traits of carbon-based life are the most irreplaceable core of true intelligence and the essence that silicon-based AI can never truly replicate.

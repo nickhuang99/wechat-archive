@@ -1,0 +1,34 @@
+Enterprise-Level NLP SQL + Agent Domain Panoramic Scan and Core Insights.
+
+II. Technological Evolution: From RAG Dependence to OCR + VL Full-Context Breakthroughs
+
+The technological development of NLP SQL + Agent revolves around enabling models to precisely understand enterprise documents, table structures, and business terminology. Early approaches relied on RAG (Retrieval-Augmented Generation), while today, breakthroughs are achieved through OCR + VL (Visual Language Models). Each step lowers the barrier for enterprise adaptation, but the core synergy of models + Agent remains unchanged.
+
+I. Traditional Technical Approach: RAG-Dominated, Precise but Complex
+
+Early NLP SQL solutions were almost all centered on RAG. The logic is straightforward: the Agent retrieves enterprise table structure documents and business rule manuals via a vector database, splitting them into fragmented chunks. This provides precise context for the model, helping it understand enterprise-specific information such as association fields between user tables and order tables, GMV calculation rules, etc., before generating business-logic-compliant SQL.
+
+The advantage of this approach lies in precision: the vector database quickly locates key information, matching required table structures or business rules within one second. Additionally, granular control is high, allowing sensitive information to be filtered by chunk, making it suitable for scenarios with extreme data security requirements.
+
+However, its bottlenecks are clear: complex deployment—requiring vector database setup, chunk splitting strategy optimization, and retrieval parameter tuning. The adaptation threshold is high for enterprises; internal personnel without technical expertise cannot complete configuration. Moreover, there is a risk of misinterpretation due to missing key constraints during retrieval—for example, forgetting to filter out canceled orders in the order table would cause SQL errors.
+
+II. Next-Generation Approach: DeepSeek OCR + VL, Convenient and Efficient
+
+With the advent of visual language technologies like DeepSeek OCR and Gleif, the NL2SQL technical path has undergone a revolution. The Agent no longer relies on fragmented RAG retrieval; instead, it provides information via visualized full context, directly addressing the pain points of traditional solutions.
+
+Its core breakthroughs are threefold:
+1. High Compression with High Fidelity: DeepSeek OCR maintains 97% core semantic accuracy under 10x compression. A million-word enterprise document (including table structures and business rules) can be compressed to fit within the 128K context window of mainstream large models. The Agent provides complete information to the model without document splitting.
+2. Layered Adaptation: The Agent supports dynamic compression ratio adjustment. Enterprises can set low or no compression for core documents (e.g., table structure overviews, field constraint specifications) to ensure critical information is not lost. For general documents (e.g., historical troubleshooting records), 10–20x high compression removes redundant content.
+3. Full Compatibility: The Agent inherits RAG’s security logic, performing permission-based pre-scanning and classifying documents into three categories: visible to all, visible to departments, and visible to core personnel. When a user queries, the Agent verifies identity and loads the corresponding permission context package, preventing data leakage.
+
+The value of this approach is a game-changer: technical barriers are reduced to zero-code/low-code. Internal enterprise staff do not need to understand RAG or tune parameters—they only need to mark core documents and select compression ratios in the Agent’s configuration interface, completing deployment within half a day. Full context avoids misinterpretation, and the SQL generation accuracy assisted by the Agent improves by over 20% compared to traditional methods.
+
+III. Applicable Scenarios for the Two Approaches
+
+Although the OCR + VL approach has clear advantages, it does not completely replace RAG; each has its own applicable scenarios. The core of both is the Agent supplementing enterprise-specific information for the model.
+
+For medium-to-large enterprises with technical teams requiring extreme retrieval efficiency, the RAG approach remains preferred. The Agent uses the vector database to precisely call information, especially when handling tens of millions of documents, where retrieval speed is faster than full context.
+
+For small-to-medium enterprises without dedicated technical teams, the OCR + VL approach is more suitable. The Agent simplifies the configuration process, allowing business personnel to operate independently.
+
+In fields with high data security requirements, such as healthcare and finance, the Agent can adopt a hybrid approach: sensitive data uses RAG for precise retrieval and permission filtering, while general documents use OCR + VL for full context, balancing security and efficiency.

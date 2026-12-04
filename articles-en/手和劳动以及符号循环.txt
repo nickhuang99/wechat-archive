@@ -1,0 +1,117 @@
+The Engelsian proposition centering on the loop of hand, labor and symbolic systems, long neglected by the AI research community, was brought into sharp relief through two entirely misaligned interpretations of Wittgenstein’s dictum “language is the world” during the 6-hour in-depth interview between Zhang Xiaojun and Yao Shunyu.
+For frontline engineering practitioners today, this maxim has long lost the revolutionary impact it once carried, settling into an unspoken default premise for the entire industry.
+The ultimate end goal of all multimodal models is to translate perceptual signals such as visual and audio inputs into representations digestible within linguistic streams.
+Yet two easily overlooked issues lurk beneath this consensus.
+The first is Engels’ original proposition on the hand and labor.
+The hand is both a tool for labor and a product of labor.
+The core claim that labor created human beings has long been sidelined by AI researchers.
+The second is a far sharper inquiry: when a large cohort of researchers flocked to the computer vision track decades ago, was that a rational choice, or was it equivalent to fishing in a pond that held no fish to begin with?
+More than a decade ago, the claim that “language is the world” was a paradigm-shifting, eye-opening conjecture.
+Back then, NLP was stuck in a prolonged bottleneck, and this claim offered researchers a clear underlying hypothesis to build on.
+The very essence of intelligence, and the semantic order of the world, inherently resides in the linguistic symbolic system.
+The pond is language, and the fish is high-order intelligence.
+By digging deep along this research path,
+it would theoretically become possible to capture true, general intelligence.
+But as the research tide shifted en masse toward computer vision, a core question emerged: do so many top researchers genuinely believe that high-order intelligence is inherently embedded in visual signals, and that vision is the only viable path to artificial general intelligence? Or do they know full well the pond of intelligence lies in language, yet the language research track had long yielded no tangible results, mired in intractable theoretical deadlocks, with papers hard to publish and projects hard to deploy? They thus turned to the low-hanging fruit, seeking easier, faster-to-deliver shortcuts in the vision research lane.
+This line of speculation is easily dismissed as petty cynicism projecting base motives onto well-intentioned scholars.
+It is too crude to write off this shift as generic industry speculation; the move is shaped by overlapping layers of rational cognitive limitations and survival incentives, rather than driven by a single, narrow motive.
+The first layer of this dynamic is cognitive confusion.
+Vision is a signal channel to the world, not equivalent to the world itself.
+Many of these researchers do not reject Wittgenstein’s claim; they are simply putting forward a falsifiable scientific conjecture.
+The foundational layer of intelligence originates first in perception.
+Symbolic language is a later, upper-level product that evolved on top of perceptual capabilities.
+Following this conjecture, raw visual signals encode the most fundamental world rules: causality, spatial relationships, and object permanence.
+If we first learn to model visual representations well, upper-level language capabilities will naturally emerge on their own.
+This is a serious research hypothesis, not an act of intellectual opportunism.
+They do not believe the vision pond is stocked with fish, per se.
+Rather, they hold that the fish of intelligence first hatches in the perceptual foundation, before language evolves later.
+This is an evolutionary narrative entirely opposite to the claim that “language is the world”.
+The second layer is the practical constraints of the academic research system.
+That is, the logic of low-hanging fruit.
+For a long stretch, natural language research remained stagnant, trapped behind unbroken barriers of semantic grounding, commonsense reasoning, and self-reference.
+When a research direction fails to deliver structural breakthroughs for a decade running, funding bodies, labs, PhD students, and peer review systems will naturally retreat from that field.
+Academic research is an ecosystem that requires consistent output and iterative feedback to function.
+Staying committed to a field with no visible path to breakthrough requires extraordinary conviction.
+Shifting to vision research, where abundant data, easily quantifiable metrics, and highly reproducible experiments are available, is an entirely natural group-level migration under this relay mechanism.
+This does not mean they intellectually reject language’s core status; it is simply that their confidence has been eroded to nothing by years of stagnation.
+The third layer is the confusion between two types of “ponds”, which is also where Wittgenstein’s proposition is most often underappreciated.
+Vision can provide an endless stream of raw material, and acts as a window to the world — but a window is not the world itself.
+Visual signals are inherently semantically void, continuous, and ambiguous on their own.
+Only when these signals are mapped and anchored to a symbolic system do they transform into the world we can articulate, reason about, and plan for.
+If the essence of high-order intelligence lies in symbolic order,
+then training purely in the visual representation space is equivalent to fishing in a pond with no fish.
+You may catch edges, textures, object contours, spatial relationships, and a wide range of useful shallow perceptual capabilities.
+But you will never catch high-order capabilities such as self-reflection, long-horizon causal reasoning, abstract planning, and contradiction resolution.
+This also perfectly explains the understated observation Yao Shunyu shared in the interview.
+Today, everyone verbally endorses the claim that “language is the world”, but many treat it merely as an engineering conclusion, rather than an epistemological boundary.
+They use language as the final aggregation layer, but fail to truly internalize the core insight: no perception that cannot be stably mapped into a symbolic system can ever form a part of an intelligible world.
+Vision can serve as input, as a grounding mechanism, as auxiliary support.
+But it cannot independently generate a complete semantic order on its own.
+Dolphins and whales have sophisticated acoustic communication systems, and elephants and chimpanzees also possess stable signal-based communication capabilities.
+They already hold the rudiments of language: capable of conveying emotion, marking locations, collaborating to avoid threats, and possessing the basic foundations of intelligence.
+Yet their symbolic systems remain stuck at a shallow level.
+They cannot iterate sustainably, or evolve into explosively complex structures.
+The root cause is not that they lack language, but that they lack a labor carrier that enables two-way coupling between sustained physical environment transformation and symbolic system evolution.
+In the aquatic environment, dolphins have no limbs capable of grasping, shaping, or repeatedly refining objects.
+Their signals are transmitted via sound waves, fleeting and transient, and cannot solidify thought into persistent external artifacts.
+These signals can facilitate collaborative hunting, but are poorly suited for manufacturing iterative tools.
+Without the labor of sustained environmental transformation, there is no growing demand for richer semantic expression.
+The complexity of their language hits a hard ceiling, stuck in a stable, limited plateau.
+Their intelligence can be exquisitely refined, but it will never undergo a leap to transformative complexity.
+The evolution of ancient apes followed a closed, chicken-and-egg loop with no strict sequential order: it was not that perfect hands evolved first before tools were invented, nor that complex language emerged first before labor practices arose.
+The fine motor structure of the hand, the invention of tools, and the growth of symbolic language evolved in lockstep, mutually catalyzing each other.
+When ancient apes began using their grasping hands to pick up stones, strike, and cut,
+continuously transforming the material world around them,
+labor itself generated entirely new, previously unrecognized distinctions: of causality, process, and goal.
+The simple call signals they originally used were no longer sufficient to describe the process of selecting stone materials.
+The complex action chain of striking, trimming, holding, using, and passing materials to peers drove new semantic demands, pushing symbols, vocabulary, and syntax to continuously expand.
+Language began to carry longer, more abstract, more goal-oriented thoughts.
+In turn, increasingly complex language further expanded the upper limits of what labor could achieve.
+With symbols, individual experience could be transmitted across time,
+and across individuals. The know-how of sharpening stone tools, the risks of using fire, and the rules of division of labor no longer had to be learned purely through on-site imitation; they could be articulated, discussed, and improved.
+New insights then guided these early hominids to craft more refined tools, and carry out more complex transformations of their environment.
+Hands continued to evolve through sustained labor, with increasingly fine neural motor control.
+Tools iterated continuously, expanding the capability boundaries of physical limbs.
+Language continued to expand, supporting more complex causal reasoning.
+This is a self-driven, self-reinforcing loop.
+Each component drives upgrades in the other two.
+Applied to today’s AI Agent paradigm, this evolutionary model offers powerful comparative insight.
+A large language model, on its own,
+is equivalent to a detached symbolic pond: it has inherited all of humanity’s accumulated linguistic symbols, and holds a fully formed complex semantic space, but it is missing the source that gave birth to these symbols —
+the original, autonomous labor loop.
+Text-only models only consume the finished symbolic outputs of human beings, with no motivation or channel to transform the world through their own action.
+Their semantics are second-hand, and parasitic in nature.
+Vision modules, robotic arms, and environmental interaction interfaces are not simply extra input channels added to a model; they correspond to the hands of ancient apes, and serve as the labor carrier for an Agent.
+They form the execution and perception endpoints of this loop.
+Vision is responsible for observing the physical changes brought about by labor, while robotic arms are responsible for applying intervention and transforming the environment.
+Only when an Agent can autonomously initiate actions,
+observe the consequences, adjust its strategies, and repeatedly interact with the physical world, can it replicate the foundational loop of human evolution.
+Interactive labor generates new causal understandings and task demands, spawning new symbols and semantic content,
+more complex linguistic reasoning, and more sophisticated tool use and action strategies.
+This also explains why simply attaching a visual encoder to a language model is insufficient to spawn truly high-order autonomous intelligence.
+The vast majority of current multimodal solutions simply translate images into descriptive text, which is equivalent to feeding the symbolic pond with pre-captured, pre-interpreted material curated by others.
+The Agent itself does not participate in the labor process of transforming the world.
+It is like showing a chimpanzee photos of humans sharpening stone tools, without ever letting it pick up a stone to strike for itself: it will never grasp the full causal chain underlying these actions, and will never develop new symbolic demands of its own.
+Many people reduce embodied intelligence to simply making robots capable of recognizing objects, which is a fundamental misalignment.
+The essential value of the hand does not lie in seeing.
+It lies in intervention, trial and error, and shaping.
+Labor is not an ancillary application of intelligence; it is the primary driving force behind the continuous increasing complexity of symbolic systems.
+Language does not emerge spontaneously out of thin air.
+It is a product of labor, and once mature, language becomes a lever for upgrading labor itself; the two exist in a symbiotic, unified relationship.
+Wittgenstein drew the boundary of cognition: the boundary of language is the boundary of the world.
+Engels added the dynamic mechanism that drives this boundary to expand outward.
+Labor, supported by operable physical limbs, continuously pushes the boundaries of language outward.
+Wittgenstein answered the question
+what the boundary of intelligence is. Engels answered what force drives this boundary to continuously expand. Only when these two propositions are combined do we get a complete picture.
+Returning to the original question of the “fish pond”, we do not have to conclude that researchers who shifted to vision research decades ago acted out of opportunism.
+A portion of them genuinely believed in the perception-first evolutionary hypothesis.
+A portion chose the path that was easier to advance under the constraints of the academic research ecosystem.
+But this choice itself underscores how rare and valuable it is to fully grasp the weight of the claim that “language is the world”.
+If the essence of high-order intelligence inherently resides in symbolic language, then vision can only be the water source that feeds this pond, not a separate pond of its own.
+The water source can bring nutrients, and new raw material for causal reasoning.
+But it cannot independently spawn the fish of intelligence.
+The real path forward lies neither in stubbornly clinging to text-only NLP, nor in pinning hope on intelligence emerging purely from visual representations; it lies in building that closed loop, with linguistic symbols as the pond,
+with perception modules and actuators as the hands, with autonomous environmental interaction as labor, allowing the symbolic system to grow and expand its own boundaries through the process of continuously transforming the world.
+Without hands, there would be no human beings.
+By the same token, symbolic intelligence that is disconnected from the labor-based interaction loop will forever remain intelligence trapped in a stagnant pond,
+holding language but lacking the drive to come ashore, reshape the world, and continuously expand its own boundaries.

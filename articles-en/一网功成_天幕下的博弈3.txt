@@ -1,0 +1,32 @@
+The Game Under the Skynet Dome  
+Chapter 3: Sparks Across Borders  
+
+The meeting room of the NDRC's Environmental Engineering Department was filled with the scent of coffee and the smell of printed paper.  
+
+The test report pushed over by Zhao Gang was covered in dense curves, twisting like a group of snakes—attenuation rates of electromagnetic waves passing through the film at different frequencies.  
+
+Lin Ye's gaze locked onto the 15 GHz position, where the curve plummeted almost vertically. The number next to it read 92. *The polyimide substrate itself is non-conductive*, Zhao Gang pointed with a laser pen at the molecular structure diagram on the report, *but we applied an aluminum-based nano-coating on the surface, only 300 nanometers thick. It reflects sunlight while acting like a metal mesh to shield specific frequency bands. The 12–18 GHz range falls right into its resonance absorption zone—signals go in but can't get out.*  
+
+Lin Ye picked up the sample on the table—a palm-sized film as thin as a cicada's wing. Holding it up to the light, he could see a faint glow. He tried bending it, and the film curled flexibly under his fingers, yet remained flat when unfolded. *At an altitude of 350 kilometers, this thing can expand to 1.2 square kilometers. In theory, it works.*  
+
+Zhao Gang chuckled. *We've done ground tension tests. The fold ratio can reach 1:1000, deploying like an umbrella from the satellite. But there's a problem.* He shifted tone and pulled up an orbital parameter chart. *At 350 km, there's a thin atmosphere. Once deployed, the film will experience drag, causing the orbit to decay by 1.5 km per day. Our solution is to equip it with a small ion thruster, firing once a month to maintain orbit.*  
+
+Lin Ye's finger slid across the parameter table. Ion thruster power, fuel reserves, film radiation lifespan—all these pieces slowly assembled into a picture in his mind. *If we deploy it directly above Starlink's low-orbit satellites,* he suddenly spoke, his voice a bit tight, *the 350 km altitude can exactly cover the convex link between Starlink satellites and ground terminals. When a Starlink satellite passes over the Taiwan Strait, we expand the film and retract it after 15 minutes. It's like putting a cloth over the throat of signal transmission.*  
+
+Zhao Gang picked up the thread, his eyes behind his glasses lighting up. *You're not trying to destroy the satellite—just mute it in a specific area.* The air in the meeting room seemed to freeze. Lin Ye looked at Zhao Gang—this engineer who had spent ten years researching how to shade the Earth was now understanding his thoughts better than any military expert. *But there are three hurdles,* Zhao Gang tapped the table, his tone serious. *First, the timing of deployment. The Starlink satellite's window over the Taiwan Strait is only 10–15 minutes. It has to be precise to the second—deploy too early and waste fuel, too late and lose effectiveness.* He pulled up Starlink's orbit prediction model; dense red dots moved across the screen. *Second, selective shielding. Your military communications can't be blocked, right? We need to add frequency windows in the coating to let specific bands pass through. That requires redesigning the nano-structure of the layer. Third, cost.* Zhao Gang looked at Lin Ye. *The unit cost of the Tiantong Plan satellite is 8 million RMB—that's a civilian standard. If we add maneuverability and precision timing systems, the cost will at least double. Can you accept that?*  
+
+Lin Ye recalled the cost data for Starlink satellites in the general staff document: $500,000 each, about 3.5 million RMB. *Our 16 million each,* he quickly calculated. *80% cheaper than an anti-satellite missile, but our satellite is four times more expensive. We don't need to launch 20,000 of them—just 3, no, 5 will suffice.*  
+
+Zhao Gang was taken aback for a second, then laughed. *You military types sure are direct with numbers. But I should warn you—this is essentially a soft-space jamming device. The opponent could avoid it by adjusting satellite orbits. For example, lowering Starlink's orbit to 330 km or raising it to 360 km would bypass our film.*  
+
+*Then let our satellite chase them,* Lin Ye's tone was resolute. *Can your ion thruster be made more flexible? For instance, adjusting altitude daily based on Starlink's orbital changes.* Zhao Gang was silent for a moment, typed a formula into his computer, then looked up. *Yes, but fuel consumption will increase by 30%, reducing satellite lifespan from five years to three.*  
+
+*That's enough.* Lin Ye stood up. Sunlight streamed through the blinds, casting alternating light and shadow across his face. *Three years can change a lot.*  
+
+As he left the NDRC, Lin Ye clutched the test report, its edges crumpled in his hand. In the corridor, he overheard Zhao Gang's team discussing: *Let's try adjusting the nano-pore diameter to 0.1 microns. Maybe we can boost military-band penetration to 99%.*  
+
+He suddenly recalled Zhao Gang's parting words: *Captain Lin, you always talk about civil-military integration. Sometimes the ceiling of civilian technology is the starting line for military innovation. We study how to let sunlight in; you study how to keep certain light out. In essence, we're both playing the frequency game.*  
+
+Outside the car window, traffic on Chang'an Avenue crawled slowly. Lin Ye looked at the high-rises flashing by, replaying a scene in his mind: 350 kilometers above, a thin film unfurls in front of a Starlink satellite, like a hand precisely cupping a cicada's chirp. He pulled out his phone and sent a message to the General Staff Operations Department: *Found a breakthrough idea. Apply for cross-department project approval at the Environmental Engineering Consulting Office.*  
+
+When the "sent" notification popped up, Lin Ye leaned back in his seat and let out a long sigh. The boulder that had weighed on his chest for three days finally seemed to loosen. And he knew this was only the beginning—from a sunshield film to a space shielding net, countless technical chasms lay ahead, and a game destined to be anything but calm.

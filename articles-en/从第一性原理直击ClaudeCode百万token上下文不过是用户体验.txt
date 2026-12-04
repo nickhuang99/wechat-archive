@@ -1,0 +1,47 @@
+From the perspective of first principles, Claude 4's million-token context is merely an experiential gimmick, not a true representation of the model's capabilities.  
+Firmly concluding upfront, the so-called million-level native long context of closed-source AI is fundamentally about user experience, not verifiable model strength.  
+Looking solely at Claude's $200 monthly pricing, the official token rate limits, combined with the physical upper limit of GPU memory, in the worst case, even a high-end server cannot sustain two heavy-paying users.  
+From a business model perspective, a truly full million-token service will never be opened to subscription users.  
+
+I. Core Characterization: Hardware Physical Ceiling, Directly Blocking Native Million-Token Feasibility  
+First, the simplest, user-friendly hard conclusion:  
+A 70B-level model, with a true 1 million token full KV cache resident, weights plus cache, directly consumes the entire memory of an 8x H100 server.  
+Once running a native million-token long session, the entire server is locked down by the task, making concurrent multi-user operation impossible.  
+This is the physical law of Transformer + KV Cache—cannot be changed, cannot be optimized away.  
+
+II. Business Calculation: Official Rate Limits, Three Load Levels to Calculate Profitability  
+Combined with Claude Code's real subscription risk control: 5-hour sliding window, weekly token cap, converted to maximum GPU quota per month.  
+Effective time only counts the actual AI autonomous iteration time, excluding idle time when humans wait for results.  
+
+1. Worst-case heavy user: One server's high-liability computing per month cannot even sustain a single $200 user.  
+   Revenue far falls short of the hardware depreciation, electricity, and maintenance costs (over $1000 per server).  
+2. 50% moderate usage: Halve the consumption, one server supports less than two paying users, total revenue still slashed by half—still severely loss-making.  
+3. 25% light usage: Even using only 1/4 of the constant session quota, revenue still fails to cover hardware costs—no path to scalable profitability.  
+One-sentence summary: If they truly dared to open native million-token full service, regardless of whether the user is heavy, moderate, or light, they'd lose money on every subscription. Sell more, lose more. No normal business would ever do this.  
+
+III. Targeted Clarification: Why Can't Human Idle Time Save It?  
+Many say that humans use AI code intermittently—they look at results, space out, and during that time computing power could be shared.  
+This only applies to casual short Q&A, not to Claude Code's core money-making long-task mode.  
+With full-scale development tasks like debugging, refactoring, the AI iterates autonomously: checks code, fixes bugs, chains tool calls—all running in the background without human interruption. This is all real exclusive GPU time, with KV cache permanently resident in memory—cannot be freed, cannot be transferred, cannot be shared with other users.  
+Moreover, legitimate paid AI charges based on actual GPU compute time, not by counting idle login time.  
+Relying on human idle time to save computing costs cannot salvage a loss-making business model.  
+
+IV. Double Proof: Not Strong Compute, but Clever Engineering Cheats  
+1. Reverse proof first: hardware limit + pricing limit + rate limit calculation all kill it.  
+   Assume they open native million-token, then deduce inevitable massive losses—directly disproving the assumption.  
+2. Positive proof: leaked source code evidence.  
+   Claude Code's map file leak has already exposed the truth:  
+   It relies on a three-layer memory architecture + Memory MD lightweight indexing.  
+   Full code and conversation history are stored externally, only minimal directories and summaries are brought into the context.  
+   Details are sneakily fetched on demand—never touching a full million-token KV cache. In short, using advanced RAG + external memory to fake a ultra-long context experience.  
+3. Industry-wide uniform trick: Gemini and all major closed-source vendors play the same game.  
+   Large files are first chunked, summarized, indexed, stored externally, and segments fetched as needed.  
+   Only relatively pragmatic ones like Doubao directly cap file size without faking long-context packaging.  
+   Open-source shows real hyperparameters; closed-source relies entirely on storytelling.  
+   Million tokens are always a user experience, not a native model capability.  
+
+Final Takeaways:  
+1. True native million tokens: hardware cannot contain them, pricing cannot support scale, vendors cannot afford the losses.  
+2. The risk-control rules of the $200 subscription make it clear: heavy users simply cannot be served; the business model is inherently unworkable.  
+3. Claude Code's long-memory reputation is entirely propped up by a three-layer external engineering architecture, not by the model's own memory prowess.  
+4. All closed-source ultra-long-context marketing is a polished RAG-style experiential gimmick, not a genuine breakthrough in native AI compute.

@@ -1,0 +1,80 @@
+Why have AI's disruptive breakthroughs arrived first in mathematics rather than the natural sciences? Today, the most striking cutting-edge advances in the field of artificial intelligence are no longer the widely familiar applications such as image recognition, content generation,
+biological prediction, but pure mathematical formal proof, as represented by Anthropic’s claude code tackling the Riemann Hypothesis.
+AI is already capable of carrying out ultra-long logical deductions spanning hundreds of thousands of lines,
+to crack top-tier mathematical problems that the world’s leading mathematicians have failed to solve over a century of effort.
+This raises a core question of immense speculative value: among all disciplines spanning physics, chemistry, biology, humanities and the arts, why is mathematics the only field where AI has delivered paradigm-level, disruptive intelligent breakthroughs first? The widely known AlphaFold, for all its ability to accurately predict protein structures,
+has revolutionized life science research,
+but it remains fundamentally an auxiliary tool that cannot complete ultimate verification independently of real-world laboratory experiments.
+AI research applications in robotics, physics simulation, chemical modeling and similar domains
+all rely on real-world observation, experimentation, and data validation.
+Mathematical proof alone is forging a new scientific research paradigm of independent AI deduction, symbolically self-consistent closed loops, and autonomous machine verification.
+The root of all this lies in the cognitive misconceptions most people hold about mathematics, as well as the fundamental divide between applied mathematics and pure mathematics.
+We habitually subscribe to a Platonist view of mathematics,
+holding that mathematics is an objectively existing cosmic truth independent of human thought, the foundational language with which God wrote the universe, and that humans and AI alike only passively discover these pre-existing laws.
+But drawing on the core ideas of Wittgenstein’s research on the foundations of mathematics, we can reconstruct the true essence of mathematics.
+Mathematics is not purely an objective cosmic law.
+Its essence is a system of symbolic rules jointly agreed upon, recognized, and followed by humans: a highly rigorous thought-based language game, and a paradigm of logical practice.
+To clarify this core understanding, we must divide mathematics into two sharply distinct systems: applied mathematics and pure mathematics.
+The two have entirely different truth-value logics, verification methods, and real-world significance,
+which directly define the capability boundaries of AI.
+1. Applied Mathematics: Anchored to Reality, Falsifiable by the Physical World
+Applied mathematics is the tool humans use to interface with the natural world and quantify objective laws.
+It is also the sole source of the public’s misconception that mathematics is an objective truth.
+It always serves real-world scenarios, and its ultimate validity must be tested through physical world experiments.
+It follows the same real-world validation logic as natural sciences such as physics, chemistry and biology.
+Take a very common example: humans can theoretically derive the volume of an irregular container using calculus formulas.
+This deduction logic is self-consistent, compliant, and correct within the established mathematical rules.
+But if an ordinary person uses the most straightforward physical method — measuring volume directly by filling the container with water and transferring the water for measurement — to obtain volume data,
+and the measured result deviates from the calculus calculation, the real-world experiment will directly falsify this mathematical derivation.
+In this scenario, mathematics is no longer an absolute truth, but merely a theoretical method for measurement and calculation.
+Its validity and authenticity are entirely dependent on objective reality.
+This is the core trait of applied mathematics: all theoretical deductions must ultimately land in real-world scenarios and face the judgment of experiments.
+For a long time, it is precisely the deep binding of applied mathematics to the physical world that has solidified people’s Platonist cognitive bias, leading them to mistakenly believe that all mathematical laws are inherent objective laws of the universe.
+But this is only one part of mathematics: its tool attribute of adapting to reality and serving engineering, and by no means the full essence of mathematics.
+2. Pure Mathematics: Separated from Reality, Merely a Self-Consistent Closed Loop of Symbolic Logic
+In complete opposition to applied mathematics is pure mathematics, which is detached from all real-world applications and free from physical world validation.
+The Riemann Hypothesis is the most typical representative.
+The public often overestimates the real-world value of top-tier pure mathematical problems.
+Even if the Riemann Hypothesis is fully and rigorously proven, it cannot be applied to any engineering use case.
+It cannot accurately pin down the distribution of prime numbers, nor can it calculate the actual number of primes in a specific interval.
+It merely corrects deviations in prime number estimates and addresses logical gaps in the number theory system.
+From an engineering and practical perspective, this proof has no practical utility whatsoever.
+In real-world human production, cryptography, and computing power applications, we only need to use computers to sequentially verify prime number laws at the 10 trillion and 100 trillion level to meet all practical needs.
+There is no need in engineering for infinite-dimensional prime number application scenarios, nor do such scenarios exist.
+For infinite-dimensional mathematical propositions that cannot be validated by real-world experiments and will never be applied in practice, their truth or falsity, and their underlying laws, have no impact on the objective world.
+Humanity’s century-long pursuit of a proof for the Riemann Hypothesis is not, at its core, about transforming the world or serving production — it is only about consolidating human logical conviction and refining the symbolic rule system we ourselves agreed upon.
+The ultimate purpose of pure mathematics has never been to reveal cosmic truth.
+It is instead to achieve self-consistency, completion, and closed-loop operation of the logical system humans have built themselves.
+This is precisely the core essence of Wittgenstein’s philosophy of mathematics.
+Pure mathematics has no external truth value, only internal compliance.
+It does not need to connect to physical experiments, adapt to the objective world, or be judged by human subjective aesthetic standards.
+The only evaluation criterion is whether it conforms to the axiomatic definitions humans have established,
+and logical deduction rules.
+It is a language game entirely closed within the space of thought and symbols.
+Its rules are defined by humans, its logic is constructed by humans, and its closed loop operates entirely independently of the real universe.
+3. The Dual Mathematical Systems Explain AI’s Unique Breakthrough Logic
+At this point, the underlying logic of why AI has prioritized breakthroughs in mathematics becomes completely clear.
+The core barrier in natural sciences, including physics, chemistry and biology, is that truth value resides in the external world.
+AI can build models, carry out deductions, and generate hypotheses,
+but it cannot independently operate experiments, read real-world data, or counter the noise and uncertainty of the physical world. It can never achieve scientific breakthroughs independently of humans and real-world equipment.
+The core barrier in humanities and the arts is that truth value resides in human subjective consensus.
+For literature, aesthetics, and ethics, there are no unified, fixed, mechanizable evaluation rules.
+The quality of AI-generated content can only be subjectively determined by humans; there is no machine-self-consistent verification loop.
+Mathematics is the only exception, and both of its systems are fully conducive to AI.
+In applied mathematics, AI can efficiently fit real-world patterns, optimize computational models,
+assist engineering verification, and deliver the value of traditional mathematical tools.
+In pure mathematics, AI holds an overwhelming, absolute advantage over humans.
+The symbolic deduction in pure mathematics,
+ultra-long logical chains, and rule compliance checks are a perfect match for the core capabilities of large models paired with theorem provers.
+AI does not need to understand the cosmic significance of mathematics, nor does it need mathematical intuition.
+It only needs to strictly follow the symbolic rules established by humans, carry out massive path searches, lemma construction, and step verification, to complete ultra-long formal proofs that humans cannot achieve even with the full extent of their mental capacity.
+The misconception of Platonism is that it forces the trait of applied mathematics — adapting to the objective world — onto all branches of mathematics.
+The actual truth about mathematics is that applied mathematics is a tool for connecting to reality,
+while pure mathematics is a rule-based game of human thought.
+AI’s mathematical breakthroughs have precisely dismantled the traditional view of mathematical truth.
+They prove that mathematics is not a mapping of the universe’s objective laws,
+but rather a human symbolic logic system that can be replicated by machines, mechanically deduced, and self-proven to be self-consistent.
+In the future, it will be very difficult for AI to independently break through the ultimate barriers of the natural sciences,
+because it cannot control physical reality. It will also be unable to reach the core of the humanities and the arts, because it cannot replicate human subjective perception.
+But in the symbolic domain of pure mathematics — built by humans, with closed rules, and requiring no external validation —
+AI has already become the ultimate player that surpasses humans, ushering in a new era of logical deduction belonging to machines.

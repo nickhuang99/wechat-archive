@@ -1,0 +1,76 @@
+The hearing officer's script. The morning light of 2048 filtered through the synthetic glass of the low-rent apartment, shining into Luke's bloodshot eyes.  
+The terminal screen lit up automatically, popping up the day's list of research hearings. The red "fully booked" tags were as dense as needles, tightening his chest.  
+He pulled out the old research certificate from under his pillow. It was Luke's identity document as a researcher from ten years ago, now reduced to a mere decoration. The words "Institute of Materials Physics" printed on the back had become blurred under years of erosion.  
+Ten years ago, the scientific research circle was already a bubble of false prosperity.  
+In Luke's lab, more than half of the researchers were like him—no need to conduct experiments, no need to find breakthroughs. They just stared at databases, dismantled previous papers, reassembled them, rephrased them, adjusted a few irrelevant parameters, and paid to submit them to water journals that profited from page fees. And just like that, an academic result was freshly produced.  
+They relied on these cobbled-together papers to get professional titles and project funding, calling it "literature review and secondary innovation," but in reality, they were nothing more than academic movers of goods.  
+The collapse of this false prosperity began with the explosive emergence of the AI main research model.  
+In 2038, Qiming One went online, completing the integrated analysis of a million papers in just 0.3 seconds.  
+Data validation accuracy was a hundred times better than humans, even capable of automatically identifying logical flaws and data fabrication in papers.  
+Those pseudo-researchers who made a living by piecing together papers suddenly had no way out overnight.  
+AI could complete in seconds the workload that took them months, and produce more rigorous, more in-depth review reports. Even submissions could be precisely matched to core journals without the need to buy page space.  
+Luke remembered the scene in the lab that day.  
+Everyone gathered around the terminal, watching Qiming One generate a review on nanocoating applications in ten minutes, citing 327 references, with a complete logical chain, and even pointing out data deviations in three classic papers.  
+The director's face turned pale. The next day, layoffs were announced. The first to be cut were ordinary researchers like Luke, who could only summarize but not innovate.  
+The wave of unemployment swept through the entire research world.  
+According to statistics, in 2038 alone, over 8 million people globally lost their jobs in research-related fields.  
+Among them were many who had bluffed their way to titles like professor or associate professor through water papers.  
+They could neither code nor understand underlying algorithms. Apart from piecing together papers, they were useless at everything.  
+They couldn't even compete with AI for data entry jobs. AI had 100% accuracy and didn't need breaks.  
+Society fell into brief chaos. These unemployed, highly educated individuals became a new social problem.  
+They protested that AI had stolen their jobs, yet they could offer no reason to prove their irreplaceability.  
+It wasn't until 2040 that a global research illusion crisis erupted, shocking the world. During the derivation of a controlled nuclear fusion optimization plan, the AI main model Qiming Three, due to a hidden error in its training data, generated a theory that seemed perfect but had fatal flaws.  
+This led to three laboratories building experimental devices according to its plan, which then exploded, causing major casualties.  
+Investigation results showed that Qiming Three's error originated from a logical loop that could not be self-verified within the system.  
+At the time, the human researchers involved in the hearing, unable to understand the complex derivations, blindly pressed "no objection."  
+This crisis made humanity realize that no matter how powerful AI was, it could not escape the constraints of Gödel's incompleteness theorems.  
+A sufficiently complex system can never prove its own non-contradiction.  
+The AI Research Transparency Act was thus born.  
+The core requirement of the act was that all AI research results, regardless of field or complexity, must be reviewed and approved by human hearing officers before implementation.  
+Hearing officers did not need to have professional backgrounds, but must cover different knowledge levels to ensure diverse perspectives.  
+Hearings issued credits based on duration and number of questions asked, with a maximum reward of 10,000 credits.  
+In essence, this was a relief policy for unemployed researchers, and also a human-intuition safeguard added to AI.  
+But the relief wasn't easy to come by. Popular hearing sessions were monopolized by retired old professors and former research elites.  
+They could precisely pinpoint professional flaws in AI reports and fire off one question after another, leaving Luke no chance to interject.  
+He once tried to register for a session on basic applications of materials science, but could only sit through while others asked about lattice defect control and thermodynamic stability, unable to get a word in.  
+In the end, he only got 10 credits for perfect attendance, enough to buy two cheap nutrition pastes.  
+His rent was almost due. The terminal showed his credit balance was less than 50.  
+Luke gritted his teeth, swiped the screen, skipped the popular sessions that recommended professional backgrounds, and went straight to the end of the list—those obscure, neglected niche fields with uninviting titles.  
+Finally, his finger stopped on "String Theory Vacuum State Stability Verification." Registration: 2%. Only 10 minutes until the hearing started.  
+No professional background prompt, just one cold line of explanation: "AI main model derivation results involve cross-field theories such as 11-dimensional spacetime topology and noncommutative geometry."  
+Luke took a deep breath and clicked "Confirm Registration."  
+He didn't understand what string theory was, or what vacuum state meant, but he knew that if he didn't grab a question opportunity, he'd be sleeping on the street this month.  
+The virtual hearing room was empty. Aside from him, only two figures huddled in virtual seats in the corner, nodding off, clearly also holding on by a thread.  
+The huge screen in front lit up. The AI's electronic voice rang out, flat and emotionless.  
+"Topic of this report: String Theory Vacuum State Stability Verification.  
+Based on 120 million cross-dimensional simulations, the vacuum state decay probability is derived to be below 10^35, consistent with the premise of universe stability.  
+The following is the core derivation summary."  
+The screen began rolling dense formulas and topological diagrams. Luke's head spun.  
+He recognized a few of the symbols, but together they looked like alien script.  
+The other two hearing officers were already yawning, their fingers hovering over terminals, clearly waiting for the time to run out so they could press "no objection."  
+Luke panicked. He came here to grab questions and earn bonuses. If he also pressed "no objection," he wouldn't be able to make rent this month.  
+He remembered the tactics those old slick professors used in the lab ten years ago to deal with reviews.  
+He recalled a scene from the old series "Yes, Prime Minister" he had bought on the black market a few days ago, where bureaucrats used the question "How do you prove something doesn't exist?" to stump experts.  
+The AI had just said, "All known vacuum state decay paths have been eliminated," when Luke slammed the question button.  
+The electronic voice paused for a moment. The spotlight in the virtual venue suddenly fell on him. The other two hearing officers looked up in surprise.  
+"My question is," Luke's voice was a bit tight, but he forced himself to continue.  
+"You claim to have eliminated all known decay paths. Then, how do you prove that there are no unknown decay paths? Has the completeness of this elimination undergone a negative verification—that is, actively searching for undiscovered paths rather than merely verifying the safety of known ones?"  
+After saying this, Luke himself sighed with relief.  
+He had no clue what vacuum state decay paths were, but he knew enough to latch onto the key phrase "eliminated all known" and force the AI to prove that something doesn't exist.  
+The virtual venue fell into an eerie silence.  
+The formulas on the screen stopped scrolling. The AI's electronic voice carried a rare hint of hesitation.  
+"Hearing officer, regarding the proof that no unknown decay paths exist, it involves traversing the possibility of infinite dimensions.  
+The current model, based on the existing system of physical axioms, can prove non-contradiction within the known logical framework."  
+"I'm not asking about the known logical framework," Luke interrupted, mimicking the tone from the show.  
+"I'm asking: How do you prove that the existing system of physical axioms itself has no undiscovered flaws? If there is a deviation in the axioms, wouldn't the elimination verification based on them be fundamentally invalid?"  
+This time, the AI completely stalled. A spinning loading icon appeared on the screen. The electronic voice vanished.  
+The virtual venue's system notification suddenly popped up: "Question touches blind spot of model's self-verification logic. Determined to be effective inspiration. Reward: 10,000 credits."  
+Luke was stunned. The other two hearing officers jumped up from their seats, their eyes full of disbelief.  
+The credit balance on the terminal instantly jumped from single digits to five digits—enough to pay half a year's rent and nutrition pastes.  
+A few minutes later, the AI's electronic voice resumed, now with a hint of caution.  
+"After preliminary review, this question involves the completeness verification of the axiom system, requiring initiation of a cross-model joint review.  
+This hearing is adjourned without a conclusion. Thank you for the inspiration, hearing officer."  
+The hearing ended. Luke exited the virtual venue, his fingertips still trembling slightly.  
+He stared at the credit balance on the terminal and suddenly understood: in this AI-dominated research era, it didn't matter if you didn't understand professional knowledge or complex derivations. As long as you grasped the logic that "proving something doesn't exist is harder than proving it does," you could find your own way to survive in this relief-focused hearing game.  
+Outside the synthetic glass window stood row after row of low-rent apartments, housing thousands upon thousands of former researchers like him.  
+Luke smiled and began planning his next hearing—the more obscure, the less understood the field, the better the sanctuary for those academic rejects like him.

@@ -1,0 +1,94 @@
+From human outsourcing to AI insourcing, as tools iterate, the capabilities of programmers and the talent landscape are being reshuffled.  
+When programming agents complete the shift from cross-border outsourcing to in-house AI insourcing,  
+the production model of software development has undergone a critical leap.  
+However, the transformation of technical tools is never just about improving efficiency numbers; the deeper impact lies in human capabilities, talent structure, and workplace competition rules.  
+AI, as a new generation of productivity tool, is dismantling the traditional evaluation system of programming capabilities, hierarchical divisions, and talent competition patterns in the industry. A multi-year restructuring of industry capabilities has already begun.  
+
+**1. The logic of old and new tools differs; efficiency is no longer equivalent to coding proficiency.**  
+In the era of purely manual development, a programmer's core competitiveness was highly unified:  
+coding speed, syntax proficiency, logical implementation ability, and basic bug troubleshooting skills.  
+Being fast and steady at coding, with high output, made one an efficient backbone of the team.  
+This evaluation standard was simple and intuitive, supporting talent ratings in the software industry for decades.  
+But AI programming has completely rewritten this logic.  
+Now that the fundamental task of coding is handled by programming agents, the weight of traditional coding skills has significantly decreased.  
+Being good at writing code by hand no longer equates to being good at leveraging AI for development.  
+The efficiency gap between individuals is no longer determined by typing speed and code proficiency but has shifted to an entirely new set of capability dimensions.  
+Developers with different backgrounds and traits are once again experiencing a differentiation in their strengths.  
+
+**1.1 Task planning and instruction design capabilities.**  
+These individuals possess the ability to decompose projects, clarify logic, and translate requirements.  
+They don’t need to write code line by line but can break down complex business tasks into clear, precise instructions, using high-quality prompts and structured directives to drive AI code generation.  
+Essentially, they shift from executors to directors, leaning toward the mindset of traditional project managers or system analysts. This is also the core capability for managing multi-AI agent teams.  
+Many seasoned coders who focus solely on writing code without global planning may find themselves hitting a bottleneck at this stage.  
+
+**1.2 Code review and logical analysis capabilities.**  
+Many experienced senior programmers, limited by energy and memory, cannot write code as quickly as younger developers.  
+However, their years of accumulated engineering experience, sensitivity to code standards, hidden risks, and business logic are core advantages.  
+In the AI development model, this advantage is magnified infinitely.  
+They excel at quickly reading through code, identifying redundant logic, architectural flaws, and potential vulnerabilities, becoming the first checkpoint for AI outputs.  
+Code review ability has transformed from a supplementary skill to a core hard skill.  
+
+**1.3 Testing and risk prediction capabilities.**  
+Professionals with backgrounds in testing and quality control are also gaining new advantages.  
+A common flaw of AI-generated code is incomplete scenario coverage, missing boundary handling, and frequent hidden bugs.  
+Those adept at designing test cases, simulating extreme scenarios, and tracing problem sources can quickly verify the reliability of AI code, using testing systems to ensure quality.  
+In the AI insourcing model, finding problems is far more valuable than writing code.  
+
+**1.4 Architecture design and overall control capabilities.**  
+Whether in human outsourcing or AI outsourcing, high-value tasks such as underlying architecture, core modules, and technology selection remain irreplaceable.  
+Developers proficient in architecture are responsible for defining AI's working boundaries, establishing unified code standards, and building the overall technical framework, allowing scattered AI code to be pieced together into stable, maintainable systems.  
+This is the top-level design of the entire development system and the enduring moat of top-tier talent in the industry.  
+It’s clear that in the face of AI tools, the traditional single skill of coding is no longer a universal advantage.  
+Some excel at directing and scheduling, some at reviewing and correcting errors, and some at risk control.  
+Different people’s talents, experiences, and professional backgrounds lead to entirely different tracks.  
+The former notion that a strong coder equals a team core has completely collapsed.  
+
+**2. Restructuring of talent landscape, dismantling of hierarchical systems, and a new round of workplace turmoil.**  
+The hierarchical system used in the software industry for years was built around the manual development model.  
+From junior developer, mid-level developer, senior developer to technical expert, architect—promotion standards, salary grading, and job responsibilities were all centered on coding ability and project implementation capability.  
+When the production model shifts to a human-plus-AI combination, this hierarchy immediately appears mismatched.  
+In the past, job levels corresponded to individual coding output; now, the core value of a position has become scheduling AI, reviewing code, controlling quality, and coordinating projects.  
+A developer with average coding speed but outstanding review and planning skills may create far more value than a senior programmer who only focuses on writing code.  
+The original job levels and actual value are severely misaligned, forcing companies to overhaul their talent pipelines, compensation systems, and promotion rules.  
+This is like a traditional combat unit upgrading to new equipment: soldiers no longer simply compete on physical fitness and fighting skills; the roles of officers, soldier task divisions, and rank evaluation standards all change simultaneously.  
+The current software industry is in such a transitional period of old and new rules.  
+Senior employees need to rediscover their experiential advantages and complete capability transformation.  
+Younger developers can no longer stand out quickly through coding proficiency alone; they must cultivate planning, review, and collaboration skills in advance.  
+Corporate HR and technical management are also exploring new talent evaluation standards, with no mature, unified grading scheme yet.  
+In the short term, the industry will not have a standard answer.  
+Talent competition is no longer a single-dimensional contest but an all-around competition of comprehensive capabilities.  
+The once-stable talent landscape is broken, and everyone needs to reposition themselves.  
+
+**3. Industry transition period: a 3-5 year exploration phase leading to a standardized engineering system.**  
+Looking back at the development history of global software outsourcing, the early stage was also chaotic—lack of unified delivery standards, low communication efficiency, uneven quality, and messy collaboration models.  
+After years of trial and error, summarization, and iteration, the industry gradually established standardized processes, documentation norms, quality control systems, and cross-team collaboration rules, finally making outsourcing a mature industry model.  
+Today’s AI insourcing is at the initial exploration stage of the outsourcing industry.  
+We don’t need to hold AI to the artistic code standards of top hackers, nor should we obsess over whether AI can achieve extreme innovation.  
+From a software engineering project management perspective, this is essentially an engineering implementation issue, not a technical aesthetic one.  
+Combining industry patterns, the full implementation of this model will go through a complete 3-5 year transition period.  
+
+**3.1 Phase 1 (1-2 years): Trial and observation period—the current stage.**  
+Companies generally adopt conservative strategies, retaining original teams as risk backups.  
+They experiment with AI programming on a small scale, testing adaptability, risks, and costs in different scenarios.  
+Each company explores its own usage methods; there are no unified standards, and chaos and controversy coexist.  
+
+**3.2 Phase 2 (2-3 years): Process refinement period.**  
+Leading companies first achieve closed-loop operations and summarize workflows suitable for AI development.  
+Task decomposition norms, prompt standards, code review processes, layered testing systems, and version control rules begin to take shape, just as outsourcing once adopted Six Sigma and standardized documentation.  
+
+**3.3 Phase 3 (3-5 years): Full adoption period—industry-wide common standards form.**  
+AI insourcing becomes the mainstream development model. Job positions, hierarchical systems, and talent development programs all adapt accordingly. Human-machine collaboration becomes the norm, and initial controversy and anxiety gradually fade.  
+
+**4. Summary.**  
+Behind tool iteration is the re-selection of capability tracks.  
+From overseas human outsourcing to in-house AI insourcing, the productivity transformation of the software industry is a continuous thread.  
+The most profound impact of this round of change is not who writes the code, but how human capabilities are repositioned.  
+AI has leveled the gap in coding skills and exposed the flaws in traditional talent evaluation systems.  
+Some leverage their strengths in planning, review, testing, and architecture to achieve career upgrades.  
+Others cling to a single coding skill and fall into a passive position.  
+Industry job levels, talent competition, and role divisions are all in a reshuffling phase.  
+The next 3-5 years will be the critical window for establishing a new order.  
+Ultimately, AI is just a tool. Tools change the way we work, but they don’t change the underlying logic of software engineering: relying on processes to control quality, on division of labor to improve efficiency, and on comprehensive capabilities to create value.  
+For practitioners, instead of arguing whether AI code is good or bad, it’s better to recognize the shift in capability tracks.  
+For companies, instead of agonizing over whether to replace human labor, it’s better to focus on refining engineering processes to ensure a smooth adoption of the AI insourcing model.  
+New tools, new divisions of labor, new rules—these are shaping the next era of the software industry.

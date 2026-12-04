@@ -1,0 +1,67 @@
+The ultimate use of Page attention is the virtual memory cornerstone of the AI operating system.
+
+By linking all previous discussions into a complete logical chain, you will find that Page attention is not just an optimization point.
+
+It is the underlying foundation of the entire modern AI service ecosystem.
+
+Without it, long contexts, high concurrency, sliding windows, and multi-session scheduling would all be impossible to run.
+
+1. First, let's return to the starting point.
+Why does the native Transformer with traditional KV cache not work? Native inference has three fatal flaws:
+   - First: Attention must be computed in full. For every generated token, it must attend to all historical tokens. The KV cache must be loaded completely.
+   - Second: The KV cache must occupy a single contiguous block of GPU memory—no fragmentation, no gaps, and no arbitrary deletions.
+   - Third: The longer the context, the faster the memory explosion. When multiple users arrive, it immediately causes OOM or stutters like a slideshow.
+
+What’s worse: to implement a sliding window that forgets old content, you must copy the entire contiguous memory block forward—the longer the context, the slower this becomes. For multi-user concurrency, memory fragmentation runs rampant; even if total space is sufficient, it becomes unusable. For cold-hot separation and swap in/out, the entire KV block must be swapped in or out as a whole, blowing up bandwidth.
+
+This is why the traditional KV cache can only handle short dialogues and low concurrency—it simply cannot support commercial AI services.
+
+2. MIG hardware virtualization can only save small companies, not long contexts.
+NVIDIA MIG VGPU has a simple idea: partition the GPU into multiple independent VGPUs with hard isolation of compute and memory. Each user gets a fixed quota with no interference. If memory is exceeded, it immediately goes OOM.
+It does not support automatic page swapping, page fault interrupts, or soft fallback.
+It suits small teams that cannot develop their own scheduling engine, who just want stability, not high concurrency, and strictly cap context length.
+They dare not exceed the limits. But it cannot solve the fundamental problem. Hardware does not provide a virtual memory mechanism; GPU memory is the physical cap.
+To increase context length and improve utilization, MIG is completely useless.
+
+3. Page attention arrives and solves all the fatal flaws at once.
+Its core design is just one sentence: slice the KV cache into fixed-size pages and manage them via a page table—no longer requiring contiguous memory.
+With this single change, it unblocks all critical paths:
+   - Sliding windows and round-robin become possible from impossible.
+   - Old approach: deleting one old token required copying the entire memory block; Page attention simply marks the oldest page as invalid and writes new data into it—only the page table is updated, no copying, no moving, no bandwidth waste.
+   - Whether context is 128K or 1M: the cost of sliding window remains exactly the same. This is why, as you said, without Page attention there is no efficient round-robin sliding window.
+
+Second: it completely eliminates memory fragmentation, boosting concurrency dramatically.
+In traditional contiguous KV memory, even if space is free but not contiguous, OOM still occurs. With Page attention, as long as there is any free page, it can be used.
+Memory utilization jumps from 40–60% to over 95%—one GPU can serve hundreds of users instead of just a dozen.
+
+Third: it implements true software virtual memory—this is the ultimate core purpose of Page attention, corresponding to the AI operating system.
+It simulates a complete set of page tables and virtual address spaces in software on the GPU.
+   - On-demand paging, cold-hot page separation, swap in/out—the correspondence perfectly aligns.
+   - Traditional OS: user session = process; KV cache = virtual memory; GPU memory = physical memory; CPU memory or disk = swap partition; Page attention = MMU + memory management system.
+   - Cold pages are placed in CPU memory, hot pages stay in GPU memory; only the needed parts are loaded for computation each time.
+   - The logical context is infinitely long, but only a short segment is physically computed.
+
+Fourth: paired with Sparse Attention and Sliding Window to create locality.
+Native Transformer has global attention with no locality, making virtual memory useless.
+Page attention provides the structural foundation. Together with Sliding Window (only attending to the most recent N tokens) and Sparse Attention (computing only local and a few global points), locality is instantly achieved.
+The AI operating system can finally run as efficiently as a PC.
+
+4. The entire system is finally threaded together—the complete truth of the AI operating system.
+   1. User dialogue sessions = independent processes.
+   2. KV cache = virtual memory space of the process.
+   3. Page attention = virtual memory management system.
+   4. Sliding window, tree, sparse attention = enforced locality, ensuring computational efficiency.
+   5. Page swap in/out = multi-task time-sharing scheduling.
+   6. GPU memory quota or FIFO = system safety fallback.
+
+It follows a completely opposite path to MIG:
+   - MIG: hardware partitioning, spatial isolation, simple and stable, low utilization.
+   - Page attention: software takeover, time-division multiplexing, high concurrency, long context.
+   - Core of the AI operating system.
+
+The ultimate use of Page attention—the most refined summary:
+Page attention’s true mission is to build a complete virtual memory system purely in software on a GPU that lacks hardware MMU, GPU memory page fault interrupts, and virtual GPU memory.
+It makes sliding windows and round-robin efficient and feasible.
+It eliminates memory fragmentation, makes cold-hot page separation a reality, and enables multi-user high-concurrency scheduling.
+Without it, long context is a false premise, high concurrency is a disaster, and AI services would be stuck in the era of small models, short dialogues, and low concurrency.
+It is not an optimization; it is the foundational bedrock upon which the modern AI operating system depends.

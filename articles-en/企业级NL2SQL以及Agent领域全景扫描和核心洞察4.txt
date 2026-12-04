@@ -1,0 +1,71 @@
+Enterprise-level NLP SQL plus Agent domain panoramic scan and core insights.
+
+IV. Future Development Directions and Core Challenges.
+
+Although NLP SQL plus Agent can already address some pain points of enterprises, there are still many challenges to overcome in order to fully replace basic SQL work and assist in deep data mining.
+
+Future development directions will always revolve around strengthening the business adaptability of the Agent.
+
+1. Three core development directions. The first direction is to break through business adaptation in complex scenarios.
+
+Currently, the Agent performs well when handling join queries involving 2-3 tables.
+
+However, when faced with cross-analysis involving more than four dimensions or nested subqueries, it tends to miss dimensions and misuse aggregate functions.
+
+In the future, it is necessary to strengthen the Agent's ability to decompose business logic, enabling the Agent to automatically identify multi-dimensional correlations.
+
+For example, when querying average transaction value by region, user tier, and product category, it should correctly select grouping fields.
+
+It should also incorporate the enterprise's business weights, such as prioritizing repurchase rate over consumption amount, to adjust SQL logic.
+
+At the same time, the Agent needs to add a SQL performance optimization module that automatically recommends indexes, adjusts execution order, and reduces the time of complex queries from 1-5 minutes to within 30 seconds.
+
+The second direction is to deeply integrate industry-specific business semantics.
+
+Current Agents can only match explicit information such as field names and table join rules, and cannot understand industry-specific implicit rules.
+
+For example, in the financial domain, the non-performing loan ratio equals non-performing loan balance divided by total loan balance; in the medical domain, DRG codes correspond to disease groups.
+
+In the future, the Agent needs to accumulate industry-specific business templates, and by training on industry data, enable the Agent to accurately understand these terms, automatically load the corresponding calculation rules, and generate SQL that meets industry compliance requirements, without the need for manual configuration by the enterprise.
+
+The third direction is to reduce the lightweight deployment cost of the Agent.
+
+Currently, the initial investment for private deployment is still high, making it difficult for small and medium-sized enterprises to afford.
+
+In the future, it is necessary to optimize the hardware requirements of the Agent and launch a lightweight private deployment version, reducing the initial investment to within 50,000 yuan.
+
+At the same time, the Agent needs to add an intelligent recommendation configuration function to automatically identify core table structures and business rules in enterprise documents.
+
+It recommends appropriate compression ratios and full-table bucketing schemes, allowing the enterprise to complete deployment simply by confirming, further lowering the adaptation threshold.
+
+2. Core challenges to be solved. The biggest technical challenge is the Agent's understanding of implicit business rules.
+
+For example, the definition of high-value customers may vary across different enterprises.
+
+Some define by consumption amount, some by repurchase rate, and some by the number of new users referred.
+
+Moreover, these standards may be hidden in employee experience and not documented, making it difficult for the Agent to understand accurately.
+
+In addition, weight allocation in multi-dimensional analysis, such as the importance of repurchase rate being twice that of the number of new users referred.
+
+This also requires business experience; currently, the Agent cannot judge autonomously and relies on manual supplementary rules.
+
+On the business level, the key obstacle is the lack of trust in the Agent's black-box decision-making by enterprises.
+
+In sensitive scenarios such as financial risk control, although enterprises need the Agent to generate SQL,
+
+they worry about Agent errors without being able to trace the cause.
+
+For example, if SQL misses a filter condition leading to data errors, it is impossible to trace whether the problem occurred in the Agent's document parsing step or the model's syntax conversion step.
+
+In the future, the Agent needs to add end-to-end traceability, recording document parsing results, context loading content, and SQL generation logic.
+
+This allows enterprises to clearly see the processing steps, thereby increasing trust.
+
+On the compliance level, regulatory requirements in the medical and financial domains add difficulty to Agent deployment.
+
+For example, medical data must meet privacy protection requirements and must not disclose patient information.
+
+Financial data requires audit trails; every query must record the operator, time, and content.
+
+The Agent needs to adapt to these industry-specific compliance rules, such as automatically de-identifying sensitive fields (e.g., patient ID numbers, customer bank card numbers) and generating audit logs that meet regulatory requirements. This places higher demands on the Agent's customization capabilities.

@@ -1,0 +1,65 @@
+2084, Chapter 3: The Flaw in Dual-Brain Backup.  
+At 2:00 AM, Winston suddenly woke up.  
+Not awakened by the vibration of the half-brain, but by a faint hum from the chip behind his ear—an electric current sound as if two machines were switching.  
+He opened his eyes, and no push notifications appeared on his retina. Only a pitch-black standby interface greeted him—a situation he'd never encountered before.  
+He tentatively thought, "Retrieve today's tasks," but the half-brain gave no response.  
+He thought again, "Play the Hub's briefing," and still—silence.  
+Just as he was puzzled, the hum disappeared, and his retina lit up again—but not with the familiar task list. Instead, a line of pale gray text appeared: "Training brain in sleep mode. Reasoning brain running independently. Cloud synchronization paused. Remaining switch time: 3:21. Dual-brain backup."  
+Winston suddenly recalled fragments from old documents he had read.  
+The half-brain used a dual-system design: a training brain and a reasoning brain.  
+The training brain was responsible for real-time storage of sensory data and updating personal models.  
+The reasoning brain was responsible for executing commands and pushing information.  
+Every day, there was a 5-minute switching interval at dawn, during which cloud synchronization was temporarily interrupted.  
+He had never noticed this before—until tonight, when the half-brain's standby interface accidentally revealed this secret.  
+3:21 seconds, 3:20 seconds—the countdown on his retina decreased second by second.  
+Winston suddenly remembered Julia. Last night, he had secretly recorded in his private memory a reminder about the name "512." He immediately got up, walked to the vent, unscrewed the grille—the paper was still there.  
+Just as he reached for the paper, a faint knocking came from the other side of the vent—three short, two long, like a secret code.  
+He paused, then tapped the vent pipe with his fingertip, also three short, two long.  
+"It's me," Julia's lowered voice came through the vent. "The dual-brain switch only allows safe conversation during these five minutes."  
+"How do you know?" Winston's voice trembled slightly.  
+"I dismantled an old phone from the old era," Julia's voice carried a hint of a smile.  
+"Ten years ago at the literature disposal station, I found a phone with no internet function. It contained data on distributed systems.  
+The half-brain's dual-brain design is essentially a simplified distributed system—there's a security vulnerability during the switch."  
+From the vent, a small metal object was passed over. Winston reached out and caught it—an old phone slightly larger than a thumb, its body mottled but the screen still glowing.  
+"This is an offline communicator," Julia's voice continued. "No Bluetooth, no internet. It can only transmit information via sound waves. The half-brain can't detect it."  
+The countdown on his retina jumped to 1 minute 3 seconds.  
+"The annual deep calibration meeting is next week."  
+Julia's voice suddenly became urgent.  
+"They'll use brain-computer interfaces to read deep memories and clear all abnormal fragments.  
+The paper you hid, the old images you read—they'll all be found."  
+"Then what do we do?" Winston pressed.  
+"Before the calibration meeting, I'll find a chance to give you a shielding patch. Stick it on the half-brain chip—it can temporarily interfere with the brain-computer interface's signal."  
+From the vent, another thin silver patch was passed over.  
+"Remember, the switch happens exactly at 2:00 AM every day. If you need to talk, knock on the vent at that time—three short, two long."  
+The countdown jumped to 15 seconds. "I'm going," Julia's voice disappeared, and faint movement came from the vent.  
+Winston quickly hid the phone and the shielding patch inside his pillowcase and screwed the vent grille back on.  
+Just as he lay back down, the half-brain's hum sounded again, and his retina displayed the familiar early-hour prompt:  
+"Nighttime rest quality assessment: good. Four hours remaining before wake-up time. It is recommended to continue sleeping." As if the past five minutes had never existed.  
+
+The next day at work, Winston deliberately left a flaw in his old literature calibration report, writing the Hub's founding year as 2054 instead of 2055.  
+Normally, the half-brain would immediately detect the error and issue a warning, but until he submitted the report, no prompt appeared.  
+At lunch, Julia sat at the next table and silently mouthed a "success" with her lips.  
+Only then did he confirm that the vulnerability left during the dual-brain switch could not only be used for communication but also to evade the half-brain's real-time detection.  
+
+In the afternoon, a Thought Supervisor suddenly appeared in the office, walking straight to Winston's workstation.  
+"C739," the Supervisor's half-brain emitted a cold mechanical voice, "Your record of accessing encrypted-zone literature last week needs to be reviewed."  
+Winston's heart sank instantly, and his fingers gripped the old phone under the desk.  
+"Open your half-brain history log, starting from last Wednesday."  
+The Supervisor extended their hand, and the detector at their fingertip aimed at the chip behind Winston's ear.  
+Winston quickly recalled in his mind: last Wednesday, when he accessed the "1984" fragment, it was precisely during the reasoning brain's runtime after 2:00 AM.  
+That record should only exist in the reasoning brain's local cache, not synced to the cloud.  
+He took a deep breath, silently commanded "play last Wednesday's history," and his retina began playing records: morning—organizing documents; noon—eating nutrient paste; afternoon—attending thought meeting. But the encrypted-zone access fragment was absent.  
+The Supervisor stared at the data on the detector, frowned, then had him play Thursday's records—still no anomalies.  
+"Probably a system false alarm." The Supervisor put away the detector. "But remember, C739: the half-brain has no real vulnerabilities. Any abnormal behavior will be recorded—it's only a matter of time."  
+After the Supervisor left, Winston realized his palms were soaking with sweat.  
+He glanced at Julia's workstation; she was lowering her head, organizing documents, but quietly tapped the desk with her fingertip—three short, two long—a signal of reassurance.  
+
+Back in the dormitory that night, Winston used the old phone to send Julia his first offline message: "They're checking the encrypted-zone records. Luckily, it wasn't synced during the dual-brain switch."  
+The phone screen lit up, and Julia's reply came quickly:  
+"It wasn't luck. I modified your local cache.  
+The reasoning brain of the half-brain has no write protection—as long as you know the code, you can hide records."  
+Winston stared at the text on the screen and suddenly realized that Julia knew far more than he did. She wasn't discovering the vulnerability—she was exploiting it.  
+A prompt appeared on his retina: "Report to work one hour earlier tomorrow to attend the preparatory training for the deep calibration meeting."  
+Winston put away the phone and felt the shielding patch under his pillow. He knew that the real test would come next week.  
+And the flaw in the dual-brain backup was both their temporary safe zone and possibly the entrance to a trap.  
+After all, the designers of the half-brain couldn't possibly be unaware of this vulnerability.

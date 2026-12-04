@@ -1,0 +1,52 @@
+The Canopy: An Asymmetric Game in Low Earth Orbit  
+Chapter One: The Impregnable Wall of the Swarm  
+
+In the deep winter of 2042, the General Staff Operations Room was heated thoroughly, yet it could not dispel the chill in Lin Ye’s heart.  
+
+The large screen was covered with orbital simulation charts of Starlink—24,000 satellites scattered like silver sand on black velvet, clearly layered by orbital altitude. The dense low-Earth orbit cluster at 340 kilometers was like a wire mesh close to the ground; the medium-Earth orbit satellites at 600 kilometers were spaced slightly farther apart, yet they formed a second layer of protection. The few sentinels in high-Earth orbit at 1,200 kilometers hung like eyes above, silently overlooking this three-dimensional net.  
+
+“Take a look at the latest data from the Russia-Ukraine front.”  
+The Director of Operations pushed a report in front of Lin Ye. The edges of the paper were frayed from handling, and the red-pencil annotations were jarring.  
+
+The Russian military had used anti-satellite missiles to destroy three Starlink satellites in low Earth orbit, at the cost of three missiles each priced at 120 million yuan, while a single Starlink satellite cost only 500,000 yuan. Worse still, the Ukrainian drone swarm switched to medium-orbit satellite signals within 0.8 seconds, with an error margin of no more than 0.1 meters, as if nothing had happened.  
+
+Lin Ye’s fingertip traced a red area on the screen representing the Taiwan Strait. Here, five to eight Starlink satellites provided constant coverage, with 20 frequency bands working alternately like breathing.  
+
+“If you jam the 12 gigahertz band, it switches to 18 gigahertz within 0.3 seconds.”  
+“If you take out one low-orbit satellite, three in medium orbit immediately reconnect, and the signal strength won’t drop by even half a bar.”  
+“This isn’t a net—it’s a living, impregnable wall.”  
+Lin Ye muttered, his Adam’s apple bobbing.  
+
+He had calculated the cost of a saturation attack: it would require 60% of the active anti-satellite missiles to temporarily tear open a five-minute gap. And that cost would be enough for Starlink to launch another 2,000 satellites.  
+
+He had been pulling all-nighters for four days straight.  
+Lin Ye’s desk was piled with used coffee cups. He had listed every countermeasure he could think of on the whiteboard, then crossed them out one by one. Electronic warfare? Too many frequency bands to defend against. Laser blinding? Atmospheric scattering would attenuate the power to uselessness. Hacking? Starlink’s distributed encryption system had yet to be breached.  
+
+“We need an asymmetric approach,” the Director of Operations said, his voice weary.  
+“Not to break it, but to make it unreliable at the negotiating table.”  
+
+“Think about it—what happens to GPS when it encounters thick clouds?” Lin Ye’s head shot up. “GPS… Yes, those low-power ground devices are extremely sensitive to signal strength. If the signal attenuates by more than 30%, they’ll either drift in positioning or drop out entirely, just like GPS in heavy fog.”  
+
+His gaze swept over the documents on the desk again, and a blue-covered file suddenly caught his eye.  
+
+The *Canopy Project White Paper* was something he had borrowed from the National Development and Reform Commission last week. It was a civilian project using large-area films to shade and cool buildings. He had flipped through a few pages before tossing it aside, thinking it had nothing to do with military affairs.  
+
+On a whim, Lin Ye pulled it out.  
+As his finger traced the appendix on material properties, a single line of small print struck him like an electric shock:  
+
+“Polyimide-based composite film, when deployed, naturally attenuates electromagnetic waves in the 12–18 gigahertz band by approximately 70%.”  
+
+12–18 gigahertz—exactly the primary communication band for Starlink’s low-orbit satellites. Lin Ye’s heart raced. He grabbed a pen and sketched a diagram on scratch paper: Starlink’s high-, medium-, and low-orbit satellites emitted rays angling toward the Taiwan Strait from different altitudes.  
+
+But all those rays had to pass through one lowest intersection plane: the 200-kilometer orbit.  
+
+What if a large enough film were placed across the 200-kilometer orbit? It wouldn’t need to completely block the signal—just attenuate it by 30% to throw those low-power ground devices into chaos.  
+It wouldn’t need to block it forever—just drift over the Taiwan Strait for a few hours each day to turn Starlink’s absolute reliability into an intermittent, unreliable connection.  
+
+More importantly, the Canopy Project had already verified the feasibility of large-area films. 8,000 square kilometers would be just enough to cover the Taiwan Strait and surrounding key areas.  
+
+Lin Ye grabbed the phone, his fingers trembling with excitement.  
+“Connect me to the Environmental Engineering Division of the NDRC. I’m looking for Zhao Gang, the head of the Canopy Project.”  
+“Yes, right now.”  
+
+Outside the window, the sky was turning pale. On the operations room screen, Starlink’s orbits still glimmered. But Lin Ye knew that the seemingly impenetrable net might already have an invisible crack.

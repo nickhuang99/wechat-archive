@@ -1,0 +1,76 @@
+Buying the Casket and Returning the Pearl, the marketing trap of AI microphones, the cognitive pitfalls I have stepped into.
+I consider myself having a certain level of foundation in software and hardware, yet I still fell into the well-designed marketing trap of e-commerce AI USB microphones.
+After reviewing the whole incident afterwards, this matter is exactly a case of buying the casket and returning the pearl in the modern hardware field.
+At first glance at the product promotion, the product claims to have built-in NPU, and can perform offline speech-to-text once plugged into USB.
+I constructed a set of self-consistent technical imagination in my mind following the promotion.
+The USB device is equipped with an NPU chip internally, which collects audio and completes ASR.
+Automatic speech recognition, automatic speech recognition computation.
+After recognizing the text, it directly outputs Chinese to the cursor position on the computer via the USB hid keyboard protocol.
+The supporting Windows software only provides auxiliary functions such as parameter configuration adjustment and vad voice activity detection, and all core speech recognition capabilities run inside the USB peripheral.
+This assumption has a closed logical loop, so I did not carefully scrutinize it and directly accepted the promotion wording.
+Even when my deepseek agent reminded me that NPU was not enabled for continuous recognition, I thought it was a model hallucination, but the truth is completely different.
+The vast majority of these AI speech microphones are essentially just ordinary USB audio devices.
+There is almost no difference in the hardware core between these and the few-dollar USB microphones.
+It is mainly responsible for sound pickup and noise reduction on the device side, and only transmits the original audio stream to the host through the UVC audio protocol.
+ASR recognition computation is not done in the USB device at all, all of it is completed on the Windows host by the supporting desktop software.
+After the software obtains the audio, it calls the built-in lightweight offline ASR model to recognize the text, then inputs the text to the cursor position via methods such as system API and clipboard injection.
+Here lies the first layer of cognitive bias.
+I have always defaulted that offline ASR is a heavy task that can only be completed with the help of NPU.
+But the key here lies in the model size.
+The funasr Performer Large model I use daily is more than 900 MB.
+To ensure the recognition effect for long sentences, homophone ambiguities, noise and professional vocabulary, the computing power overhead is large during inference, and it will struggle running on CPU.
+It can only run smoothly with GPU acceleration, but the offline ASR model in the merchant's supporting software has been deeply cropped and quantized compressed, and is only 20 to 30 MB.
+After the model size is greatly reduced, the computing power demand also drops sharply.
+The CPU of an ordinary PC is enough to complete real-time inference, and no hardware NPU is needed at all.
+It is not that ASR must need NPU, but high-precision general continuous ASR requires higher computing power.
+Lightweight models can run on ordinary CPUs.
+Looking deeper into this matter from the perspective of hardware form factor constraints, for products on the market that advertise using chips such as CSK4002 and CSK6011A, many people will wonder: the chip obviously has a built-in NPU, why can't it be directly stuffed into the small USB microphone shell to achieve on-board general continuous ASR? The CSK series is essentially a complete SOC system-on-chip, not just a single NPU computing unit.
+To run an offline ASR model, it must have the following components at the same time.
+The RISC-V processor core is responsible for scheduling, business logic and protocol processing.
+NPU is responsible for model inference.
+Flash stores firmware and models.
+PSRAM is used as inference memory.
+It loads model weights, stores audio features and intermediate calculation tensors during inference.
+NPU cannot run independently without memory and storage. Even if the chip itself is small in packaging, the PCB still needs to add two external storage chips SRAM and Flash, plus power conversion chip, crystal oscillator and peripheral circuits, the whole set of hardware is an independent micro single board.
+It is not a single bare chip. Technically it is not absolutely impossible to compress the whole circuit into the size of a USB dongle, but the cost is very high, and the PCB design difficulty is high.
+BOM cost rises, heat dissipation is limited in the narrow casing, and more importantly, there is a huge software development cost.
+Many people will ask: why would manufacturers put a SOC with NPU in it and leave the NPU idle? Is it that they spent extra money to add an NPU just to leave it there as a decoration? This is exactly the core of buying the casket and returning the pearl.
+NPU is not an independent chip that is purchased and welded separately.
+When the whole CSK SOC wafer goes through tape-out and lithography, RISC-V, C P U,  N P U,  DSP audio,  ADC are all etched on the same silicon wafer at one time.
+The price of this SOC is fixed when purchased in large batches, and the hardware cost of the chip is completely the same regardless of whether you use NPU to run general ASR or not.
+There are multiple reasons why manufacturers choose the C S K solution.
+Turnkey solution is mature, audio front-end algorithms are ready-made, and supply is stable.
+At the same time, the built-in NPU of the chip can be used as a marketing selling point.
+Among them, the chip's built-in high-performance audio ADC, microphone array noise reduction and echo cancellation are also important considerations.
+Compared with the ordinary several-dollar USB sound card chip, its audio front-end pickup and noise reduction effect is better.
+And NPU is an IP integrated along with the silicon wafer, and the marginal cost at the hardware level is almost zero.
+It needs to be clarified that NPU is not completely idle.
+In many solutions, NPU will undertake lightweight tasks such as AI noise reduction, human voice enhancement, echo cancellation, wake-up word, and VAD voice activity detection, it is just not used to run general continuous ASR.
+This is also where the promotion copy is easily confusing.
+Using NPU does not mean that NPU completes speech-to-text, and the cost of using this NPU to run on-board general continuous ASR does not lie in hardware, but in engineering development.
+It requires model transplantation, operator adaptation, streaming VAD USB composite device firmware development, and long-term stability testing.
+Abnormal disconnection handling, the overall labor cost of development, testing and after-sales is extremely high.
+After a simple trade-off, manufacturers made the most labor-saving commercial choice: only enable the audio acquisition path of the chip, NPU is only used for audio pre-processing, and does not run continuous ASR. There is no increase in hardware cost, but the promotion copy can directly mark built-in NPU AI chip.
+To obtain product premium.
+There is a deeper truth here: even if manufacturers are willing to invest human resources to develop the firmware and use NPU to run continuous ASR, its upper limit of recognition capability is locked from the very beginning.
+At the same time, we need to correct a common misunderstanding: computing power does not only determine the speed of inference.
+Computing power not only determines whether real-time inference is possible, but also determines whether it can carry larger models, perform Beam Search language model re-scoring, and multi-channel microphone array processing.
+Memory determines the upper limit of the model's capability, and computing power determines whether you can use this upper limit under real-time constraints. Both are indispensable.
+And the core bottleneck of Chinese ASR is first of all memory capacity.
+CSK 4002 only has 8MB PSRAM as standard, model weights, audio features, and intermediate inference tensors all need to occupy this memory.
+Under such memory constraints, it can only run extremely small models from hundreds of KB to several MB, most of which are only suitable for wake-up words, command words, and limited short sentence recognition.
+The 20 to 30 MB offline ASR model on the PC side runs in the large-capacity memory of the computer, and cannot be loaded into the on-board P S R A M of C S K at all. Even if the computing power of C S K's N P U is increased by 10 times, as long as the memory capacity does not increase, large models cannot be loaded at all. No matter how strong the computing power is, it cannot be used.
+The most counter-intuitive part of the whole thing is here: it is not that the NPU hardware itself cannot work, but even if you spend a lot of effort to develop and enable it, limited by the storage upper limit, it can only run the cut-down micro recognition model, and the recognition effect is naturally far weaker than the large model on the PC side.
+Investing a lot of development manpower only results in a limited improvement in recognition capability, which is completely not cost-effective commercially.
+This pitfall did not cause huge economic losses, but it gave me a profound lesson.
+You should not only look at chip parameters when reading hardware promotion, you need to check what the firmware actually does.
+Hardware having the capability does not mean the current firmware uses that capability.
+A chip with NPU does not mean it is running general continuous ASR on board, and being able to do offline recognition does not mean the recognition happens inside the USB peripheral.
+Many so-called AI peripherals are essentially a case of buying the casket and returning the pearl.
+Manufacturers buy a SOC with a built-in NPU, mainly use its capability of audio acquisition and front-end processing.
+NPU is only used for lightweight tasks such as noise reduction and wake-up.
+It does not undertake the core speech-to-text task, and merchants market with the concept of built-in NPU.
+I filled in a complete self-consistent technical solution by myself following the promotion, ignoring that SOC is a complete set of microcomputer.
+Memory, storage, power supply, heat dissipation all impose hard constraints on the hardware form factor.
+Even if you have basic software and hardware knowledge, it is easy to be induced by this carefully packaged wording.
+To fill in a self-consistent technical story following the promotion.

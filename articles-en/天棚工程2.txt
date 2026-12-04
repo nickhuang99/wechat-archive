@@ -1,0 +1,79 @@
+Chapter 2: Extracting Parameters from the Impossible.
+
+When Zhao Gang retrieved the draft from the wastebasket, the edge of the paper was already stained with coffee.
+
+He stared at the line "10 million tons" for three days before finally understanding what Director Wang meant: the problem wasn't whether the sun could be blocked, but at what cost.
+
+The office light was on again into the small hours. He spun the globe and stopped his finger over low-latitude regions. A geosynchronous orbit was too high—like holding an umbrella on a rooftop to water flowers below.
+
+Better to lower the umbrella, have it orbit close to the windows. Even if it only blocks a little at a time, multiple passes would eventually cover everything.
+
+First correction: lower the orbit from the rooftop to the windowsill.
+
+He changed the first number in Excel: orbit altitude from 35,786 km to 800 km.
+
+Plugging it into the formula, the period went from 24 hours to 101 minutes, circling the Earth 14 times a day. The number of passes over the Yangtze River Delta increased from once to four times. How long would each overhead pass last? He measured on the map: at 800 km altitude, the satellite's ground projection has a diameter of about 4,000 km. Crossing the 1,000 km wide region of the delta requires a time T = (region width) / (satellite speed) = 1000 km / 7.5 km/s ≈ 133 seconds ≈ 2 minutes. Four times a day gives 116 minutes.
+
+Zhao Gang drew a timeline in his notebook: 7:00, 10:00, 13:00, 16:00—perfectly covering the high-radiation period from morning to evening.
+
+Second correction: change full canopy to half canopy.
+
+He pulled out weather reports from the Yangtze River Delta over the past decade and found a pattern: overcast days with 100% cloud cover only reduced temperature by 3–5°C compared to sunny days.
+
+This meant full coverage was wasteful. Blocking 60–70% of sunlight would lower the temperature by 1.5–2°C.
+
+The target area shrank from 100,000 km² to 10,000 km². Multiply by 65% shading ratio, the actual required shading area was 6,500 km², converted to square meters: 6.5×10⁹ m². This time, he deliberately added three zeros between square kilometers and square meters, afraid of making another mistake.
+
+The weight dropped from a Qinghai Lake to a truck. The most critical number was material density.
+
+Zhao Gang stared at a solar sail post on an aerospace forum, tapping his finger on 4.5 g/m². Commercial aluminum foil was 30 g/m², but NASA's LightSail 2 used polyimide film with aluminum coating, only 4.5 g/m². Could it be even lighter?
+
+He checked lab data: a 0.5 μm pure aluminum film had a density of only 1.35 g/m².
+
+When the total weight came out, he almost jumped out of his chair.
+
+6.5×10⁹ m² × 1.35 g/m² = 8.775×10⁶ g = 8,775 kg = 8.775 tons.
+
+Adding a carbon fiber framework and control mechanism, the total was 9.429 tons. A Long March 5 could carry 25 tons in one launch.
+
+That's enough, he thought, triple-checking the numbers before filling them into the report.
+
+A week after entering Director Wang's office, Zhao Gang stood at the door with the new report. Wang Lei was frowning at a new energy report and didn't even lift his pen when Zhao walked in. "Writing science fiction again?"
+
+"Director Wang, this time I calculated a low-orbit satellite time-segment coverage using ultra-thin aluminum film." Zhao Gang handed over the report, tapping his finger on the number 9.4 tons.
+
+Director Wang's gaze stopped on the number. His fingers tightened on the paper.
+
+He flipped to the appendix: orbital period formula, shading ratio comparison table, weight conversion table—all densely annotated, with even "1 km² = 10⁶ m²" marked in red.
+
+"9 tons," Wang looked up, his eyes less mocking. "Do you know how much it costs to launch 9 tons?"
+
+"Long March 5 single launch fee is 500 million RMB, plus material costs, total budget about 600 million," Zhao Gang had already checked.
+
+"The Yangtze River Delta loses over 80 billion RMB each year from power grid surges and agricultural losses due to high temperatures. If we can lower the temperature by 1.5°C, we'd save at least 10%."
+
+Director Wang didn't answer. He put the report in his drawer. "This number… I'll take another look." He paused, then added, "In your next report, clearly mark the source of the meteorological data."
+
+As Zhao Gang walked out, he heard the rustling of paper from the drawer.
+
+He patted the USB drive in his pocket, which held more detailed calculations—a sensitivity analysis of material density vs. launch cost he had worked on all night. When density drops below 1 g/m², the cost curve plummets like a cliff.
+
+Appendix 1: Including low-orbit period calculations, weight correction formulas, etc.
+
+Feasibility Study Report for the Canopy Project, Appendix 1: Corrected Parameters and Formulas.
+
+I. Corrected Orbital Parameters.
+Orbital period formula: T = 2π √( (R+H)³ / GM )
+H = 800 km, R+H = 7171 km.
+Calculation result: T ≈ 2 × 3.14 × √(7171.3³ / (3.986×10¹⁴)) ≈ 6048 s ≈ 101 minutes.
+
+II. Shading Area and Weight Formula: M = S × density (corrected parameters).
+1. Target area: Shanghai + Hangzhou core zone = 10,000 km² = 1×10¹⁰ m².
+2. Required shading ratio 65%, actual shading area S = 1×10¹⁰ m² × 65% = 6.5×10⁹ m².
+(Previous error used 10,000 km²; corrected here to square kilometers.)
+Material density ρ = 1.35 g/m² = 0.00135 kg/m².
+Total weight calculation: M = 6.5×10⁹ m² × 0.00135 kg/m² = 8,775 kg = 8.775 tons.
+
+III. Solar Radiation Reduction and Cooling: Linear formula abandoned; meteorological observation data used. Actual cooling corresponding to 65% shading rate example: 1.5°C corresponds to partly cloudy to overcast.
+
+IV. Launch Count Estimate: Single rocket payload capacity 25 tons; total weight 8.775 tons → required launches: one.

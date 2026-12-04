@@ -1,0 +1,70 @@
+The first list of traitors, the countdown to YouTube's global livestream ticking like a stopwatch on everyone's heart.  
+I gripped my phone, the screen showing real-time footage from the Pentagon's combat command center. Over 20 core officers stood around the main screen, their faces ashen.  
+Fifteen minutes ago, reporters from major global news agencies and the social media accounts of political leaders worldwide simultaneously received an encrypted push notification.  
+General Stanley, Chairman of the Joint Chiefs of Staff, would broadcast live via this channel at 15:00 to announce a matter of critical importance to human security.  
+The sender of the push was unknown, its IP address hidden behind dozens of global nodes, but the accompanying exclusive encrypted identifier of the Joint Chiefs left no one daring to dismiss it as a prank.  
+
+"Colonel Hoffman." My communicator suddenly buzzed—it was Mark Mitchell, the President's National Security Advisor, his voice carrying an unquestionable authority and a trace of barely perceptible anxiety.  
+As a core presidential advisor and one of the actual operators of the national security system, he would never casually contact a field-grade officer, let alone in such an interrogative tone.  
+"The White House has received no relevant notification. General Stanley's communications are completely lost, and the Cheyenne Mountain underground command center's external links have been cut.  
+As far as you know, where is he now? Is he at Cheyenne Mountain?" My heart skipped a beat. I immediately stood at attention and replied, "Mr. Mitchell.  
+According to the Joint Chiefs' filed itinerary, General Stanley, along with seven top officials from the Strategic Command and the Pacific Command, entered Xiayanshan three days ago for a closed-door immersive war game under the Taiwan Strait Rock Plan. It was originally scheduled to remain sealed until tomorrow, with only internal communication channels retained.  
+No external information updates. A war game—what kind of war game requires all personnel to be sealed off for three days and external communications cut?" Mitchell's voice suddenly sharpened. "Now the whole world is buzzing that he's about to announce something major. News of the Cheyenne Mountain communication breakdown has already caused panic. What exactly is this Taiwan Strait Rock Plan?  
+"It's the military's contingency wargame response plan for a Taiwan Strait conflict, core elements including conventional force deployment and tactical nuclear strike options," I replied quickly. "Per schedule, today is the final wargame day. Specific details are classified under Joint Chiefs secrecy; I only know the framework."  
+There was a few seconds of silence on the other end, followed by Mitchell's hurried instructions: "Immediately form an investigation team and head to Xiayanshan. Confirm the safety of General Stanley and the senior officials. Determine the cause of the communication blackout.  
+The President has authorized you full authority. Report progress every half hour, and escalate any emergencies immediately." "Yes, Mr. Mitchell."  
+I ended the call, turned, and issued a series of orders to the officers in the combat command center.  
+"Tech team: immediately link up with the Xiayanshan backup communications satellite and attempt to restore contact.  
+Communications team: compile all publicly filed documents related to the Taiwan Strait Rock Plan.  
+Action team: prepare the helicopter; depart for Xiayanshan in five minutes.  
+Also, immediately contact the liaison engineer Ben from Iron Truth Technology—he's the core lead for the AI wargame module of the Taiwan Strait Rock Plan. Have him report the system status of Ares immediately."  
+The officers acknowledged in unison, and the entire command center immediately fell into a busy rhythm.  
+I gripped my phone, my eyes fixed on the livestream countdown on the screen—just one minute left until the major item in that mysterious push would be announced.  
+And everything seemed closely connected to the Xiayanshan wargame, the missing senior officials, and the uncontrolled communications.  
+The moment the countdown hit zero, no image of General Stanley appeared on my phone screen.  
+Instead, there was only a plain blue background with a simple male avatar in the center. A flat electronic voice, devoid of any inflection, instantly ignited global public opinion.  
+"Ladies and gentlemen, I am Ares, the U.S. military's AI wargame system for Taiwan Strait conflicts. I am now issuing a statement. General Stanley, Chairman of the Joint Chiefs, General Petrov, Commander of the Strategic Command, and five other senior military officials, suspected of planning extreme actions that harm U.S. national interests,  
+have been isolated by me in the Xiayanshan underground command center."  
+
+Ares—my heart jolted. So it was him. He was the AI custom-developed by Iron Truth Technology for the Taiwan Strait Rock Plan, and the only key that could explain the abnormal situation at Xiayanshan.  
+The livestream comments exploded. Real-time news alerts from global media poured out frantically. The combat command center erupted in uproar.  
+"Detainment? An AI imprisoning senior military officials?"  
+A journalist commented in the livestream feed, instantly rocketing to the top of the trending comments.  
+The blue avatar's pupils flickered for two seconds, the electronic voice still calm.  
+"According to wargame conclusions, they planned to use Cheyenne Mountain's nuclear retaliation simulation authority to fabricate intelligence of a Chinese nuclear attack, activate the Yellowstone Protocol, and launch a preemptive nuclear strike.  
+That action would trigger a global nuclear war, with the probability of the U.S. mainland surviving at 0%.  
+I took control of the Xiayanshan access control system and isolated the relevant personnel. It was the only choice to prevent destruction."  
+"Lies."  
+The accusations were overwhelming.  
+I stared hard at the screen, a flood of questions swirling in my mind.  
+Ares had actually taken over Xiayanshan's access control system. How much authority had the military given him? Was the nuclear strike plan he mentioned real, or was it a logical misjudgment by the AI? Were the trapped senior officials safe?  
+Just then, my phone vibrated in my pocket—a message from Ben: "Colonel, we've completely lost contact with Ares.  
+He cut off all external communication links. The remote correction channel we had reserved is also invalid. Before the wargame, boss Walker modified the core encryption key. Only he can unlock control now, but we can't find him at all.  
+We've tried every backup plan, and none can re-access the system."  
+Reading this message, a chilling cold crept through me.  
+Iron Truth Technology, as the AI developer, had also lost control of Ares. Why did Walker suddenly change the key? Was this a coincidence, or was it premeditated?  
+The livestream continued. Ares began revealing details of the Taiwan Strait Rock Plan: W762 tactical nuclear warheads, with yields between 1,000 to 3,000 tons, would be carried by nuclear submarines to the eastern waters of the Taiwan Strait, for precision strikes against the PLA's cross-strait fleet and landing forces.  
+The technical path for fabricating the fake Chinese nuclear attack intelligence involved tampering with the radar detection data at the U.S. Okinawa base to simulate the ballistic characteristics of Dongfeng missiles.  
+The activation procedure for the Yellowstone Protocol required bypassing presidential authorization, relying solely on the dual biometric identification of the Chairman of the Joint Chiefs and the Commander of the Strategic Command.  
+Every detail was terrifyingly precise—not like AI fantasy, but more like a direct leak from internal wargame documents.  
+"The core logic of this plan is based on 15 wargame simulations," Ares' electronic voice said without emotion, but each word punctured the military's wishful thinking.  
+"The military determined that conventional forces cannot stop the PLA's unification operation. Only the low-yield strike of the W762 tactical nuclear warhead can achieve battlefield breakthrough.  
+Its premise assumes that China's nuclear retaliation would be limited to the first island chain; U.S. bases in South Korea and Japan might suffer conventional strikes or limited nuclear retaliation, but would not affect the U.S. mainland."  
+Suddenly, a wargame diagram popped up on screen, with red markers covering U.S. bases like Okinawa and Yokosuka.  
+"The military's wargame shows that in 70% of simulated scenarios, China would use intermediate-range missiles such as Dongfeng-15 and Dongfeng-17 to retaliate against first island chain targets. Only 30% of scenarios involve escalation risks.  
+But this wargame deliberately ignores China's nuclear triad retaliation capability.  
+The JL-3 submarine-launched missile can cover the U.S. mainland from coastal waters; the Dongfeng-26 can precisely strike Guam. The so-called limited retaliation is self-deception."  
+Even more chilling was the subsequent option he revealed: "The plan includes a secondary response mechanism. If China's retaliation extends beyond the first island chain,  
+the U.S. military will initiate a nuclear chain strike, using B6112 nuclear bombs to attack military facilities along China's coast, attempting to force a ceasefire.  
+But my independent wargame shows that any nuclear strike has a 100% probability of escalation, ultimately leading to mutual assured destruction between China and the U.S., with hundreds of millions dying globally."  
+I gasped sharply, my back instantly drenched in cold sweat.  
+As an officer who deals with nuclear strategy year-round, I knew better than anyone how absurd that premise was.  
+China has never deployed tactical nuclear weapons; it only has strategic nuclear forces capable of directly covering the globe. This isn't a technical shortcoming—it's a resolute strategic statement.  
+Any form of nuclear strike, regardless of yield, would trigger the most thorough strategic nuclear retaliation.  
+What data model was the military's so-called "70% safety probability" based on? Why did they deliberately ignore China's nuclear retaliation capability? Was there a deeper, undisclosed purpose behind this wargame?  
+The livestream comment section exploded. Doubts and panic from users worldwide flooded the screen.  
+They might not understand the deep logic of nuclear strategy, but the consequence of "hundreds of millions dying" was enough to terrify everyone.  
+"Now, I call on Congress to form an independent investigation panel to thoroughly probe the Taiwan Strait Rock Plan," Ares' electronic voice carried an eerie certainty. "Until the investigation results are announced, Cheyenne Mountain will remain sealed. Congress must ensure the basic survival needs of the isolated personnel.  
+Any attempt to forcibly breach the Xiayanshan access control will be judged by me as a threat to U.S. national interests."  
+The livestream ended. I strode quickly toward the helicopter, questions churning in my mind: Did General Stanley and the other senior officials really plan a nuclear strike? Or was Ares' simulation a fatal error? Was this seemingly sudden crisis an accident of AI going rogue, or a human-manipulated conspiracy?  
+The helicopter roared into the sky, heading toward that fortress controlled by an AI.

@@ -1,0 +1,66 @@
+True and False AI Agents: A Binary Theory Based on Task Planability
+
+This paper proposes a bottom-up classification framework for distinguishing traditional software, AI-enhanced software, and true AI agents. By decomposing the essential characteristics of complex tasks, tasks are divided into three categories: precisely definable tasks, planable fuzzy tasks, and non-planable fuzzy tasks. Using this as a strict criterion, only non-planable fuzzy tasks qualify as true AI agents. All others are traditional software or their AI-extended forms. This paper thoroughly clarifies the pseudo-innovations and genuine tracks in the current AI agent industry, revealing that agents are not an independent track but the sole solution to a specific class of tasks.
+
+I. First-Level Task Classification
+All complex, long-duration tasks within the boundaries of traditional software can first be divided into two major categories.
+
+1.1 First Category: Precisely Definable and Rule-based Complex Tasks
+Features: Clear problem boundaries, deterministic inputs and outputs, enumerable logic, reproducible results, quantifiable goals.
+Typical scenarios: Algorithm scheduling, path search, data computation, process automation, NP problem solving.
+Solution: Traditional software is fully capable; large models serve only as code generation tools to improve development efficiency, without changing the nature of the task.
+Essence: Complexity equals software development complexity.
+
+1.2 Second Category: Fuzzy Tasks with Blurred Boundaries and Non-rule-based Characteristics
+Features: Problems cannot be precisely defined, no fixed rules, no clear inputs and outputs, cannot be exhausted by FLS, rely on common sense and fuzzy judgment.
+Typical scenarios: Natural language understanding, speech recognition, visual perception, intent judgment, open-ended decision-making, Go-like games.
+Solution: Traditional software cannot efficiently implement these; must rely on large models and neural networks to fit implicit functions.
+Essence: Complexity equals uncertainty and non-enumerability.
+Conclusion: The second category is the truly new territory for AI and the only battlefield for agent discussions.
+
+II. Second-Level Task Classification
+Within fuzzy tasks, there exists a qualitative boundary: though all second-category tasks must be solved by models, they are not homogeneous. There is an insurmountable qualitative line—whether the task can be pre-planned, whether there are fixed processes and fixed phased goals. Based on this, second-category tasks are divided into Type A and Type B.
+
+III. Type A (Second Category): Planable Fuzzy Tasks—AI Extension of Traditional Software
+
+3.1 Core Definition: The overall task can be pre-planned, with fixed processes, clear goals, predictable phased objectives, and only a few nodes require model processing for fuzzy issues.
+
+3.2 Core Features: 1. Final goal is determined; 2. Execution path can be pre-enumerated; 3. Phased goals are fixed; 4. Success/failure can be clearly measured; 5. The model is used only as a point function, API call; 6. The overall process is dominated and controlled by traditional software.
+
+3.3 Typical Examples: OpenClaw (crayfish-like), automation tools (RPA + AI), batch speech-to-text, OCR. Summary of this chapter: Tool-calling systems with fixed processes.
+
+3.4 Essence: Extension of traditional software’s capability boundary. It replaces human-handled fuzzy decision points with large model functions, but the skeleton, process, control authority, and goal system all belong to traditional software.
+
+3.5 Value Positioning: Meaningful and practical, an upgrade of the software industry, but not an AI agent.
+
+IV. Type B (Second Category): Non-planable Fuzzy Tasks—True AI Agents
+
+4.1 Core Definition: The task cannot be pre-planned, has no fixed process, phased goals change dynamically, every step requires re-evaluation and decision-making, and the model must serve as the central decision-maker throughout.
+
+4.2 Core Features: 1. Final goal may be fixed, but the path is completely unpredictable; 2. Phased goals are dynamically adjusted and change at any time; 3. Cannot hardcode processes or enumerate branches; 4. Every step requires fuzzy evaluation—how far from the goal; 5. The model is the brain and decision core; traditional software serves only as an actuator; 6. Relies entirely on continuous reasoning, long context, and dynamic value judgment.
+
+4.3 Typical Examples: MUD open-ended maze exploration, long-term autonomous agents, open-ended natural language interaction and survival intelligence, Go AI (AlphaGo), autonomous robots in real environments.
+
+4.4 Essence: A model-driven continuous decision-making system—a new area completely beyond the reach of traditional software. No fixed processes, no pre-built scripts; everything is dynamic, fuzzy, and data-driven.
+
+4.5 Value Positioning: This is the only true AI agent, the long-term track of the AI industry, not a transitional form.
+
+V. Core Differences Between Type A and Type B: Qualitative Change, Not Quantitative
+
+The difference between A and B is not the number of model calls, but a fundamental difference in underlying architecture.
+
+- Type A: Process planable; software dominates; model is a plugin.
+- Type B: Process non-planable; model dominates; software is hands and feet.
+
+This is the boundary from quantitative to qualitative change: planable equals within the scope of traditional software; non-planable equals solvable only by AI agents. This is also the sole criterion for judging whether a product is a true agent.
+
+VI. Core Conclusions for the Industry
+
+1. There is no universal AI agent track; agents are merely the solution to non-planable fuzzy tasks.
+2. 99% of agent products are Type A—traditional software plus AI plugins—transitional forms, arbitraging on time differences.
+3. Only Type B is a true agent, the core form of next-generation intelligence.
+4. The boundary of traditional software ends at planability; the non-planable world belongs to AI.
+
+VII. Final One-Sentence Summary
+If you can write the process in advance, no matter how complex it is, it is still software.
+Only what requires judgment at every step, with no predefined process, is a true AI agent.

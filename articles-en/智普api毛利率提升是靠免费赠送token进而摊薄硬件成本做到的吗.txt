@@ -1,0 +1,44 @@
+Analysis of Zhipu's Semi-Annual Report, API gross margin turned from negative to positive. What role did free TOKEN from idle computing power actually play? This is the most controversial point of Zhipu's 2024 semi-annual report in the market.
+The gross margin of the open platform API business turned positive to 24.6% from 0.4% in the same period last year.
+The market believes that the API business model seems to have been proven viable.
+But behind this, there is a set of segment accounting allocation logic that is easily overlooked.
+Using night-time idle computing power to release free Token expands the total Token denominator and dilutes the fixed cost of inference hardware.
+It boosts the gross margin under the segment caliber.
+Premise note: This calculation only covers fixed costs such as inference hardware depreciation and computer room expenses. Base model training and large R&D expenditures are treated as R&D expenses in the financial report and are not included in the gross profit calculation of the API segment, which is a common practice in the large model industry.
+A simulated account to understand how allocation pulls gross profit from negative to positive.
+Assume that the monthly fixed inference cost, GPU depreciation and basic computer room expenses corresponding to the API business are 100,000 yuan.
+This cost will be rigidly incurred regardless of whether the computing power is called or not.
+The external selling price of API is 5 yuan per million TOKEN.
+Scenario 1: No free TOKEN, only paid calls, with 10 billion TOKEN of paid TOKEN in the current month.
+The allocated hardware cost per million TOKEN equals 100,000 yuan divided by 10,000, which equals 10 yuan.
+Unit selling price is 5 yuan, unit cost is 10 yuan.
+Gross margin equals (5-10) divided by 5, which equals -100%, corresponding to the negative gross margin status of the API business last year.
+Scenario 2: Release a large amount of night-time free TOKEN to expand the total call denominator. On the basis of the original 10 billion paid TOKEN, an additional 100 billion TOKEN of night-time free quota is provided to existing paying customers.
+Total TOKEN equals 10 billion paid plus 100 billion free, which equals 110 billion TOKEN. The allocated hardware cost per million TOKEN equals 100,000 yuan divided by 110,000, which is approximately 0.91 yuan.
+Original unit selling price is 5 yuan, unit cost is 0.91 yuan.
+Gross margin equals (5-0.91) divided by 5, which is approximately 81.8%.
+Core logic: Free Token itself does not generate revenue, but it allocates rigid hardware depreciation to more Tokens.
+It lowers the per-unit hardware cost of paid Token and directly boosts the gross margin under the segment caliber.
+Free Token does not increase the company's cash expenditure, and depreciation has to be incurred anyway. Is this accounting window dressing? It is compliant, but there is a caliber trap.
+In accordance with IFRS 8 Segment Reporting Standards for Hong Kong-listed stocks, Zhipu can adopt the internal management cost allocation method for segment business gross margin calculation.
+As long as the allocation rule remains consistent, it will be recognized by the auditor.
+At the API segment statement level, all paid calls and night-time off-peak free token are put into the same cost pool for unified allocation.
+The resulting 24.6% gross margin is an operation permitted by the standards, not financial fraud.
+The computing power consumption of free Token actually occurs in reality.
+At the consolidated statement level, the depreciation corresponding to free off-peak computing power is ultimately classified into sales and R&D period expenses.
+It will not increase the company's overall gross margin.
+Therefore, although the API segment gross margin turned positive, the company's overall gross margin is only 26.4%, and it still recorded a loss of 2.072 billion yuan.
+The biggest misunderstanding in the market is that many investors take the 24.6% segment caliber gross margin as the full-cost profitability of the entire API business.
+This indicator only deducts inference hardware costs.
+It does not include the huge R&D investment for base pre-training and model iteration.
+The segment gross margin turning positive does not mean that the company will achieve overall profitability immediately.
+The practical motivation of the management: After the release of the financial report, Wall Street's full-year revenue expectation is far higher than the actual performance of the first half of the year, and the stock price has been under continuous pressure.
+Zhipu is transitioning from project-based delivery to API subscription model, and the API segment gross margin has turned from negative to positive.
+This is a signal released to the capital market that the unit economics of the inference link has improved.
+As long as the Token call volume continues to expand, hardware costs will be further diluted, and there is potential for large-scale profitability in the future.
+Within the scope permitted by the standards, using idle computing power to issue free token to improve segment indicators to stabilize market confidence is a rational business response.
+But this is only a demonstration of business potential.
+It does not equal that profitability has been realized.
+Two key questions: 1. How much of the 24.6% gross margin comes from free token allocation? How much comes from cost reduction of domestic chips? And API price increases? The financial report clearly mentions that domestic chips have reduced unit inference cost by 80%, and API pricing has increased by 101%.
+These two are the core driving forces for the gross margin turning positive.
+Free token allocation has an amplification effect, and is not the only cause.

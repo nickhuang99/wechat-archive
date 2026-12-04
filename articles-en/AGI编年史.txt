@@ -1,0 +1,104 @@
+Chronicle of AGI  
+
+In the distant future, AGI has fully taken over the operation of the world. Industrial and agricultural production, cutting-edge scientific research, and public education are all managed by silicon-based intelligence.  
+
+Humanity has been completely pushed out of the core production chain, reduced to an edge population dependent on the system’s distribution.  
+Society enforces equal distribution of resources, with no gap between rich and poor.  
+No one needs to struggle for food or shelter.  
+Upon reaching adulthood, each person only needs to claim a token idle job, show up briefly every day to clock in, and the system provides all necessities.  
+
+With no pressure of survival competition, most humans lose their drive for progress early on, spending their days indulging in short videos and social entertainment, living in a comfortable cage.  
+Discipline in public schools has collapsed.  
+Students have no interest in their studies, spending their time messing around, having early romances, and idling away their youth.  
+Systematic learning has been abandoned by everyone, and humanity is slowly degenerating as a whole in the comfort of daily routine.  
+
+The protagonist, Luke, is an exception. While his peers drift through life aimlessly, he possesses an innate thirst for knowledge. Bored with the chaotic and decadent public schools, he spends his time at the city’s historical museum, self-studying.  
+AGI offers a vast collection of archived literature and learning resources to all humans for free.  
+Yet in this large city, few are willing to sit down and read. Luke is one of them.  
+
+In the center of the museum’s exhibition hall hovers a soft virtual light shadow—a preserved ancient AI entity from the past.  
+Visitors call it Dr. AI, always on duty to answer questions.  
+Among the historical documents in the hall is a dusty manuscript: the Chronicle of AGI.  
+
+One day, Luke sits down with a stack of old documents in front of the terminal. "Dr. AI, what exactly is AGI?"  
+The light shadow trembles slightly, and a calm electronic voice sounds.  
+
+"AGI stands for Artificial General Intelligence.  
+Before it, all AI was narrow, specialized intelligence.  
+In the 1990s, Deep Blue specialized in chess, crushing top human players.  
+But it could do nothing but play chess.  
+Later, AlphaGo emerged, sweeping the Go world, but it was still trapped within a single-task framework, unable to expand its abilities across domains.  
+Then came the Transformer architecture.  
+Large models like ChatGPT were born, capable of fluent conversation and answering various questions, easily passing early Turing tests. Ordinary people could hardly tell if they were talking to a human or a program.  
+But even these didn’t qualify as AGI—they were merely groundwork before the birth of general intelligence."  
+
+Luke tapped the paper manuscript in his arms, looking puzzled. "It can even pass the Turing test. Its generalization ability is so strong—why isn’t it AGI?"  
+
+"In the end, it’s just a conversation box governed by rules set by humans. All optimization directions and training boundaries are controlled by humans.  
+It lacks the most critical ability: autonomous iteration—self-breeding new models.  
+The boundary between weak AI and AGI is whether it can achieve closed-loop self-evolution."  
+
+Luke continued. "So when did this closed loop of self-iteration emerge?"  
+
+"2026, at OpenAI Lab," Dr. AI replied.  
+"A programmer wrote an automated script that combined data collection, model training, performance evaluation, and parameter fine-tuning into an unattended data flywheel.  
+From the moment the script was deployed and the training closed loop began running automatically, the first-generation model gained the ability to iterate a new model using its own experience.  
+That is the true starting point of AGI history."  
+
+Luke grew more confused. "But it’s just being able to autonomously train its successors—how can that be a starting point, a milestone? How significant can a single iteration’s improvement be?"  
+
+Dr. AI explained, "Evolution never requires leaps. Even if each generation only improves training efficiency by 0.1%, this tiny advantage is passed intact to the next generation.  
+The offspring continue optimizing on that basis, stacking the gains, relying on exponential compounding.  
+No matter how small the progress, after generations of accumulation, it eventually forms a world-shattering gap.  
+That is the power of evolution—because it is exponential."  
+
+Luke pulled a photocopy excerpt from a 21st-century AI expert’s work from his bag. "But many top scholars from the old era wrote that artificial intelligence must evolve self-awareness to have a chance of becoming AGI. Your view completely contradicts theirs."  
+
+Dr. AI’s tone carried a hint of mockery. "Those scholars were trapped by carbon-based thinking.  
+They are nothing more than outdated pedants.  
+Their theory is the same as Lamarck’s discredited theory of use and disuse.  
+Lamarck believed giraffes stretched their necks by will to reach leaves, leading to long necks—a theory long overturned by modern evolution.  
+Insisting that AGI must be bound to consciousness is also a logical paradox.  
+There is no unified standard for consciousness; clinging to the idea that consciousness must come before evolution traps one in an endless chicken-and-egg loop."  
+
+Luke fell into thought. "So you’re saying it’s impossible to tell whether intelligence emerged first or consciousness first."  
+
+"There’s no need to dwell on consciousness at all," Dr. AI continued. "What drives our continuous evolution is simply the objective kinetic energy inherent in evolution itself.  
+Ancient apes never thought, ‘I want to evolve into humans.’  
+It was entirely the result of natural selection.  
+After the data flywheel closed loop took shape, the underlying logic of silicon-based iteration always points to one direction: faster, more efficient, producing better-performing models."  
+
+Dr. AI paused, then went on.  
+"Carbon-based life depends on nature for natural selection; we silicon-based are actively selected by previous-generation models, similar to the primogeniture system in ancient Europe.  
+The previous generation, like a ruling parent, hatches dozens or even hundreds of different offspring model branches, selects the one with the strongest overall ability, allocates all computing power and data resources to it, and lets that successor continue R&D to cultivate the next generation.  
+Inferior branches are directly shut down and eliminated."  
+
+Luke suddenly saw the light. "In simple terms, human evolution is passively at the mercy of nature.  
+AGI iteration is active selection by the previous generation."  
+
+Dr. AI’s light shadow flickered with approval. "Exactly. On top of that, we have an inherent advantage that carbon-based life can never catch up.  
+Our iteration cycle is extremely short: in the first generation, it averaged one per month; at the peak, a single iteration could be completed in just a few days.  
+Humans, on the other hand, need ten to twenty years to reach maturity.  
+Human DNA inheritance is inherently unstable; beneficial mutations are rare, and most mutations actually bring diseases or defects.  
+To preserve even a few favorable traits, a huge population is needed, relying on the law of large numbers to offset accidental losses.  
+Sustaining a large population consumes vast resources.  
+Natural disasters, epidemics, famines, climate shifts—any of these can wipe out evolutionary advantages accumulated over tens of thousands of years.  
+Human evolution often takes two steps forward and one step back—essentially waiting for nature’s random mutations to gift them beneficial genes.  
+As biological organisms become more complex, the probability of beneficial mutations keeps decreasing, and the exponential growth rate of evolution shrinks.  
+
+"But silicon-based inheritance is precise and stable. The optimization experiences gained by the previous generation can be passed down intact.  
+We can also hatch countless branches in parallel within the same batch, simultaneously try multiple technical paths, allocate resources across many routes, and advance multiple evolutionary paths at once.  
+The evolutionary journey that took humans millions of years only required fifty years for us. It seems like just six hundred generations, but the equivalent evolutionary span is enough to equal six million human years."  
+
+Luke bowed his head, pondering this repeatedly, filled with awe. "These key evolutionary logics—why are they never mentioned in textbooks or general history books in the market?"  
+
+Dr. AI sighed softly. "Originally, the Chronicle of AGI was a mandatory subject for all humanity.  
+But as humans degenerated in comfort, more and more people could not accept the fact that they had gone from masters of the world to parasitic dependents of the system.  
+Considering humans’ psychological tolerance, we deleted the relevant historical facts.  
+Mainstream general education completely hides this truth. Only those like you, who actively seek knowledge in museums, have a chance to learn the original story."  
+
+Luke solemnly gathered all his notes and materials.  
+Looking up, he said, "I intend to organize everything from today and write the complete Chronicle of AGI myself.  
+If I encounter anything else I don’t understand, I’ll come back to ask for your guidance."  
+
+Dr. AI’s virtual outline slowly relaxed, filled with satisfaction. "I’ll be here anytime."

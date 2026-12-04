@@ -1,0 +1,54 @@
+Why the Cross-Platform Integration of AI Agents Under Capital Bubbles Is Doomed to Be a Flash in the Pan?
+
+I. Opening: A Multi-Billion Dollar Conceptual Frenzy
+
+At the end of 2025, news of a Silicon Valley tech giant acquiring a Southeast Asian AI company specializing in cross-platform intelligent scheduling for several billion dollars added fuel to the already heated AI scene. Across public discourse, praises for the "Year of the Agent 2026" and the "human-machine collaboration revolution" have been echoing. It’s as if these companies, claiming to break down internet ecosystem barriers, could truly reshape the landscape of digital services. But strip away the veneer of capital packaging, and the reality we face may be far colder. The core logic of such AI Agent companies is nothing more than repackaging the old trick of web news aggregation from 20 years ago in a new AI Agent guise. And in today’s era of walled-garden mobile internet, this path was doomed from the start. The plight of third-party cross-platform Agents has never been a technical problem—it’s a dead end in the business ecosystem.
+
+II. Historical Mirror: From News Aggregation to Agent Integration—Times Have Changed
+
+The model of cross-platform AI Agents is essentially a rehash of aggregation-based innovation. In the early days of the PC internet golden age, news aggregation websites were all the rage. They required no original content; crawlers simply scraped free news from major platforms, aggregated and formatted it, and profited from ad traffic. Back then, the internet embraced freedom, openness, and free access—no walls, no API restrictions—allowing aggregators to reap the rewards. But these AI Agent companies have clearly misjudged the times. Today’s mobile internet is no longer a utopia of interconnectivity but an era of feudal lords carving up territories. Leading internet companies have built closed-loop ecosystems around core businesses like social networking, e-commerce, and local services. User data, transaction chains, and core functionalities are all business lifelines that cannot be leaked. A comparison across several key dimensions reveals the fundamental differences between the two models:
+
+- **Resource Nature**: Early news aggregation relied on free, publicly available content. Cross-platform AI Agents attempt to integrate paid, closed-loop transaction and data resources from various platforms.
+- **Platform Attitude**: In the PC era, news platforms generally acquiesced to aggregation and scraping in exchange for traffic, with no direct conflict of interest. In the mobile era, internet giants guard against external access, unwilling to become third-party tools.
+- **Technical Barrier**: News aggregation only required crawlers, without relying on API interfaces. Cross-platform AI Agents must depend on high-privilege APIs, yet face restrictions on permissions, rate limits, and fees.
+- **Business Logic**: News aggregation achieved mutual benefits through ad traffic. The integration model of cross-platform AI Agents essentially intercepts core users, directly impacting the platforms’ own transaction and monetization loops.
+
+The core judgment is clear: the internet is no longer interconnected, open, or free. When news becomes paywalled content, and when shopping, travel, and mobility become core transaction scenarios for platforms, the foundation of the aggregation model has completely crumbled. No giant will hand over its profit pie to a third party that merely integrates.
+
+III. Three Fatal Deadlocks: Cross-Platform AI Agents Are Too Expensive, Too Slow, and Too Inaccurate—No Solution
+
+Even setting aside ecosystem barriers, the technology and business logic of such cross-platform AI Agents suffer from three unsolvable deadlocks—the hidden truth that insiders quietly lament as the real cause of failure.
+
+1. **Ecosystem Deadlock: Apps Are Always Castrated Versions—Core Functions Are Untouchable**  
+   The logic behind giants opening their APIs is never about building an ecosystem together, but about selecting tools. Social platforms open login APIs but never social relationship chains. E-commerce platforms open product query APIs but never core pricing algorithms or user profiles. Local services platforms open merchant listing APIs but never real-time inventory or exclusive offers. If an AI Agent wants to provide one-stop travel planning, it needs access to real-time seat availability from airlines, hotel room inventory, map route planning, and restaurant reservation resources. But these core APIs are either unavailable or offered in a throttled, expensive, and data-stale castrated version. After all, leading platforms have the capability to deploy their own AI businesses, so they won’t let third-party companies profit from integration by calling their APIs.
+
+2. **Technical Deadlock: Multi-Platform Calls Equal a Triple Curse of Slowness, Cost, and Inaccuracy**  
+   The technical logic of a cross-platform AI Agent is: LLM decomposes tasks → calls multiple platform APIs → integrates results. But this chain is fundamentally flawed.  
+   - **Slow**: A complex task may require calling 5-10 platform APIs. The cumulative response latency of each API, plus the multi-round reasoning of the LLM, results in total time often reaching 10-30 seconds—far less efficient than the user opening three apps themselves.  
+   - **Expensive**: LLM inference has costs, and each platform API call incurs fees. The total cost for a single task can be as high as $1–10, while users are willing to pay less than $1. Costs and revenue are completely inverted.  
+   - **Inaccurate**: Data formats across platforms are inconsistent, inventory real-time updates are poor. Combined with LLM hallucination problems, errors such as booking non-existent hotels or displaying outdated flight prices are common. The real success rate in the industry is below 30%.  
+   These problems cannot be solved by technical optimization. As long as third-party APIs are relied upon, the curses of data fragmentation, cost stacking, and response delay are inescapable. Earlier industry-validated solutions like LLM-generated scripts are actually closer to the essence: writing logic into code and executing it within a closed-loop self-owned toolchain is the optimal solution for complex tasks.
+
+3. **Competitive Deadlock: Giants’ Own Agents Are 100 Times Better than Third-Party Ones**  
+   The biggest competitor for cross-platform AI Agents is never other startups, but the internet giants that control ecosystems. In 2026, many leading tech companies have launched their own exclusive AI assistants. These internal Agents have natural advantages:  
+   - Full API access: internal interfaces with no restrictions, no fees, no rate limits—call whatever data you need.  
+   - Data integration: seamless linkage across user behavior, transaction records, and preference profiles, enabling more accurate recommendations.  
+   - Transaction closure: the entire process from demand to payment to after-sales is completed within the own ecosystem, no need to rely on third parties.  
+   After all, leading platforms have abundant technical teams and resources. They are fully capable of building their own Agent systems, so they are understandably unwilling to work for third-party companies. When the giants’ AI assistants can directly invoke core functions like payment, food delivery, and mobility, and when ecosystem Agents can link shopping, navigation, and local services, third-party cross-platform companies have no room to survive.
+
+IV. The Truth Behind the Capital Story: Concept Hype, Not Value Creation
+
+Since the model is unviable, why are tech giants still spending billions to acquire such companies? The logic here has nothing to do with technology; it’s mostly a strategic consideration at the capital level.
+
+- **From the Acquiree’s Perspective**: Their core competitiveness is not irreplaceable technological innovation, but rather using geographic deployment to avoid industry competition risks and pave the way for acquisition by overseas giants. Their early business mostly involved auxiliary plug-ins for leading platforms, with no large-scale cross-platform implementation cases. The so-called cross-platform integration capability is more of a packaging for capital storytelling.  
+- **From the Acquirer’s Perspective**: The essence of this deal is defensive positioning. On one hand, it’s a response to other giants’ Agent deployments. On the other hand, it’s about acquiring the target company’s engineering team. Just like many large-scale acquisitions in the tech industry, this is essentially a talent acquisition plus strategic positioning, not a genuine endorsement of the cross-platform Agent model.  
+- **Regulatory attention** further exposes the nature: the industry API adaptation experience and user data interaction logic mastered by such companies, if they fall into the hands of overseas giants, could affect the security and development of the local AI ecosystem. This precisely shows that the core value of cross-platform Agents is not technology, but the ability to penetrate existing ecosystems. Yet this ability is fragile in the face of giants’ walls.
+
+V. Conclusion: The Future of Agents Lies Not in Cross-Platform Integration, But in Deep Cultivation of Closed Loops
+
+2026 is not the year of the Agent—it is the year the Agent bubble bursts. The story of cross-platform AI Agents tells us that talking about integration without an ecosystem is like water without a source; innovating by relying on third-party APIs is like building castles in the air. The truly valuable Agents are never cross-platform integrators, but deep cultivators within closed loops.  
+- Either be like leading platforms, building exclusive Agents within their own ecosystems and connecting their own toolchains.  
+- Or be like enterprise service providers, writing customized scripts for specific industries to solve concrete business problems.  
+- Or be like personal tools, using lightweight scripts to call public APIs for niche needs.  
+
+As for third-party cross-platform AI Agents, they are destined to be a flash in the pan of capital hype. The multi-billion dollar acquisition price buys not technology, not products, but the imaginary space of an Agent myth. When the bubble bursts, we will realize that the ecosystem barriers of the internet have never been broken by technology, and true innovation must always respect the essence of business—just like the insight that the industry has long held: the core of complex tasks is the scripted closed-loop execution, not cross-platform API splicing. The so-called "Age of Agent" is never a carnival for third parties, but a home ground for ecosystem players. The downfall of cross-platform Agents is just the first alarm bell for this conceptual frenzy.

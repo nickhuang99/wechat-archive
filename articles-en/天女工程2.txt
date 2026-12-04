@@ -1,0 +1,42 @@
+Chapter 2 of the Tiannu Project: Breaking Through 1000G and an 11-Kilometer Trajectory  
+
+Xiao Li's report lay spread out on the desk. Old Zhang's finger paused at the line labeled "acceleration 40G," then suddenly tapped the table. "This number is wrong."  
+
+He picked up a pen and wrote a formula in the margin. For vertical projectile motion, ignoring air resistance, the maximum height H equals V squared divided by 2g. To reach 11 kilometers, V must be at least the square root of (2 × 9.8 × 11000), which is approximately 464 meters per second.  
+
+Sweat beaded on Xiao Li's forehead. He had miscalculated the velocity corresponding to the height, and now acceleration needed to be recalculated.  
+
+Old Zhang continued his derivation. The track length is 50 meters. Using V squared equals 2AL, A equals V squared divided by 2L, which is 464 squared divided by 100, approximately 2153 meters per second squared, roughly 220G. This number was more than five times the original 40G—220G.  
+
+"Titanium alloy projectiles can withstand it," Xiao Li said quickly, flipping through material test data. "Electromagnetic cannon shells can endure 5000G, so 220G is nothing."  
+
+But Old Zhang pointed to a more critical issue. "However, when the velocity reaches 464 meters per second, the air resistance on the projectile doubles. The actual required muzzle velocity needs to be close to 500 meters per second, and the acceleration must reach 2500 meters per second squared, which is 255G."  
+
+He crossed out the 40G in the report and wrote 255G. "This is the real value. We omitted air resistance earlier. Now it's corrected. The membrane compression structure and the canopy deployment device must be redesigned for 255G."  
+
+**First: Power Parameters**  
+Track length: 50 meters. Muzzle velocity: 500 meters per second. Acceleration: 2500 meters per second squared, approximately 255G. Titanium alloy casing deformation rate: less than 0.1%. Magnetic field strength: 2.5 Tesla. Launch current: 120,000 amperes.  
+
+**Second: Trajectory and Coverage**  
+Actual altitude: 11 kilometers. Projectile mass: 58 kilograms. Membrane deployment: Under 255G overload, the steel ball latch needs to be thickened by 0.5 millimeters, and spring tension increased by 20% to ensure 100% canopy deployment success. Drift range: At a stratospheric wind speed of 30 kilometers per hour, 24-hour drift is approximately 720 kilometers.  
+
+**Third: Cost and Efficiency**  
+Single projectile cost: 20,000 RMB. Additional structural reinforcement materials will increase the cost slightly from the original 20,000. Daily launch volume per device: still 1,000 rounds. With three devices, daily coverage: 1,000 × 3 × 0.3 = 90 square kilometers.  
+
+"The drift issue cannot be avoided," Old Zhang said, pointing to the stratospheric wind field map. "A drift of 720 kilometers per day means that a net deployed in the morning will drift out of the target area by afternoon."  
+
+"Then we use dynamic net patching," Xiao Li quickly adjusted the plan. "Launch a batch every 6 hours, predict the landing points in advance based on the drift direction—like patching holes in a fishing net."  
+
+Old Zhang nodded. "That's the practical approach. Don't boast about pinpoint stationary floating. Admit that drift exists, but we can patch the net quickly. That's more reliable than the orbital membrane plan of the Tianmu Project."  
+
+He instructed Xiao Li to contact the Northwest Group: First, retest the membrane compression structure under 255G overload, filling gaps with aluminum foam to absorb impact. Second, add two more sets of supercapacitors—8 units total—to offset the cooling time after the current boost. Third, control the cost within 25,000 RMB per round—no exceptions.  
+
+Just as Xiao Li was about to leave, Old Zhang called him back. "The latest promotion from the Tianpeng Project says their membrane has zero drift. Perfect. Let them boast about that. We'll quietly develop the patching method to solve the drift problem—that's our real advantage."  
+
+Under the fluorescent office light, the revised parameter table glared with the number 255G.  
+
+Suddenly, Xiao Li understood: The core of the Tiannu Project was never flawless technology, but the pragmatism of facing problems head-on. Knowing the stratosphere would drift, they used net patching. Knowing the overload would be high, they reinforced the structure. Knowing costs had to be controlled, they spent every cent where it mattered.  
+
+As he walked out of the office, a push notification from the Tianpeng Project kept popping up on his phone: *Precise control, membrane positioning error less than 1 kilometer.* Xiao Li smiled and sent the new test task to the Northwest Group: *Focus on testing the canopy deployment synchronization under 255G. Results needed by afternoon.*  
+
+Outside, the wind rustled through the treetops, as if reminding him that the stratosphere never stays still. But as long as the net is cast fast enough, no matter how far it drifts, it will still cover what needs to be covered.

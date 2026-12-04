@@ -1,0 +1,68 @@
+History does not simply repeat itself, but it often rhymes.
+AOL and MetaMuse: a 30-year giant bet on the internet gateway.
+If Apple had known that the App Store could generate sustained revenue from its commission cut, would Steve Jobs have chosen to give away iPhones for free? This question is the most straightforward explanation for today's MetaMuse bet.
+
+I. AOL in the Web 1.0 era
+A super gateway that almost went down in history as an all-time great.
+Many people tend to underestimate AOL's status back in the day.
+To ordinary Americans in the 1990s, AOL was the internet, not just a website on top of the internet.
+It was not simply an ISP dial-up service provider, but a complete walled garden that integrated dial-up access, email, chat rooms, news portals and shopping. All of ordinary people's internet needs started from this AOL gateway.
+AOL's most classic tactic was carpet-bombing with installation CDs — hundreds of millions of setup discs were mailed to households across the country.
+To acquire new users, AOL spared no expense on massive marketing spending, with total costs exceeding $300 million.
+At its peak, half of all CDs produced worldwide bore AOL's logo.
+### User Growth
+It only had 200,000 subscribers in 1992, and by its peak in 1999, it had more than 30 million users, with nearly half of all American internet users accessing the web via AOL.
+In 2002, it still had a high of 26.7 million subscribers, each paying around $23 a month in subscription fees.
+AOL was almost successful: it won public mind share. Ordinary people didn't even need to know what the World Wide Web was — opening AOL meant going online.
+It perfectly achieved its goal of monopolizing the public gateway to the internet, and even acquired Time Warner at the peak of the dot-com bubble, which was the most ambitious cross-media merger of that era.
+### Fatal Flaw
+AOL's victory was built on dial-up infrastructure. After the advent of the broadband era, users could access the open internet directly, no longer needing AOL as a mandatory gateway.
+This once-super gateway was directly bypassed by the underlying infrastructure, and the user base gained through massive upfront spending eroded rapidly.
+The key point is that AOL's CD was a one-time customer acquisition cost. After the CD was mailed out, as long as users stayed and kept paying subscription fees, the subsequent cost of dial-up servers was relatively controllable.
+Users paid AOL every month, so the cash flow model was front-loaded subsidies, with profits recouped through ongoing user subscriptions later.
+
+II. Thought Experiment
+If the App Store can generate steady commission revenue, why wouldn't Apple just give away iPhones for free to lock all users into the App Store ecosystem in one go?
+1. The iPhone itself is a high-margin product. Apple already makes money selling hardware, and the App Store is just the second growth curve, not the only channel to recoup costs.
+Hardware is a one-time delivery: once the phone is in the user's hands, the manufacturing cost is closed, and the incremental cost afterwards is extremely low.
+2. If Apple chose to give away iPhones for free, the entire business model would reverse instantly. It would take on massive upfront sunk costs, betting that future App Store commission revenue over the coming years would cover the cost of the free phones.
+If users don't generate enough in-app consumption after getting the phone, this huge investment directly becomes sunk cost. Apple's hardware is a profit center.
+If you give away phones for free, hardware instantly becomes a customer acquisition cost. What MetaMuse is doing is even more radical than giving away free iPhones. It's not giving away a one-time delivered hardware, but a virtual phone running 24/7 on the cloud that constantly consumes computing power every time it executes a task.
+AOL's CD was a one-time cost, and the iPhone's manufacturing cost is also a one-time expenditure. But every time a Muse user issues a shopping, query or planning instruction, Meta has to consume GPU computing power, and the marginal cost does not disappear as the user scale expands.
+
+III. MetaMuse: AOL of the Agent Era, Betting Again on the Super Gateway
+Meta's vision is almost an exact reproduction of AOL's original vision back in the day. The only difference is that the carrier has upgraded from dial-up CDs to AI personal agents.
+Meta envisions Muse as the mandatory gateway for the new generation of internet: in the future, users will no longer open websites one by one themselves. Instead, Agent will directly complete shopping, reservations, and information retrieval on behalf of users.
+Humans only need to issue high-level instructions, and all internet transaction traffic will pass through the Muse layer. Meta acts as an intermediate toll booth and extracts transaction commissions for monetization.
+Morgan Stanley estimates that the monthly computing cost per Muse user ranges from $3 to $130. The base case is $37 per month, which translates to $445 per user per year. Meanwhile, Meta's current average annual revenue per user globally is only around $70.
+1. In the small-scale test scenario, with 10 million active MUSE users in the US, a rough estimate based on the baseline of $37 per month gives 10 million × $37 × 12 months ≈ $4.44 billion per year. Just maintaining 10 million active users in the US would cost nearly $4.4 billion a year in computing power. If the number of active users expands to 100 million, the annual computing cost would directly jump to $44.4 billion.
+2. For the bet to pay off, Meta must meet all of the following preconditions:
+- Users must use MUSE frequently and consistently, not just download it once and leave it idle.
+- Transaction commissions generated by MUSE-assisted shopping must cover the ongoing computing overhead.
+- Amazon and major e-commerce platforms are willing to accept Meta as an intermediate agent that intercepts traffic and takes a cut.
+- Meta can significantly reduce the per-user computing cost over the next few years. Mark Zuckerberg has set a target of reducing the Agent's cost by 10 times.
+- Antitrust regulation will not restrict the expansion of this super gateway.
+3. User upper limit constraint: the US market naturally has a ceiling. The total population of the US determines that there is a hard cap on MUSE's user scale in the US. To dilute the huge computing cost, it must expand to the global market, which brings additional challenges of more geopolitical regulation and extra computing costs for multi-language support.
+
+### Meta's Advantages
+1. Meta already has billions of existing users across Facebook and Instagram. It doesn't need to educate users from scratch about what the internet is, like AOL did back in the day. It can quickly migrate existing users to its Agent product.
+2. It owns large-scale GPU computing clusters and develops its own large language models, so it can theoretically continuously optimize inference costs.
+3. It already has a mature advertising ecosystem. Once the Agent transaction ecosystem is up and running, it can quickly integrate into its existing commercial system.
+
+### Why MetaMuse's Bet Is Even More Dangerous Than AOL's
+1. Back in AOL's era, the internet was just emerging and users had no alternative gateway. Today internet infrastructure is mature, and major platforms will do everything possible to prevent their transaction traffic from being intercepted by Meta's agent.
+2. AOL had a one-time CD cost, while MUSE has ongoing computing overhead — it's a constant burn of cash flow.
+3. There are many more competitors in the gateway race in the Agent era. OpenAI, Google, and a host of other AI companies are all building personal agents. Users can switch Agent providers at any time, there is no near-exclusive choice like there was in AOL's time.
+
+IV. Three Core Risks of This Giant Bet
+1. **Gateway Bypass Risk**
+The biggest lesson from AOL's history is that the biggest enemy of any intermediate gateway is upgrades to underlying infrastructure, which can simply bypass your gateway. Back then, broadband bypassed AOL's dial-up. Will an open Agent protocol emerge in the future that lets merchants connect directly to users' agents, bypassing the MetaMuse toll booth? If that happens, all the huge upfront computing investment becomes sunk cost.
+2. **Lifetime Value (LTV) Fails to Cover Ongoing Computing Costs**
+AOL users paid monthly subscriptions, putting cash directly into the company. Muse is free at this stage, waiting to monetize through future transaction commissions. If the total revenue generated over a user's lifetime cannot cover the ongoing computing overhead, the larger the scale, the more severe the loss — economies of scale turn into a scale disaster.
+3. **User Mind Hallucination: Downloads Don't Equal a Real Gateway**
+Many users download MUSE just out of curiosity, and go back to their original apps after the novelty wears off. Just like how many people got AOL's CD for a trial back then and never became long-term paying users. Only when users delegate most of their online tasks to the Agent can Muse truly claim the gateway position; otherwise it will just be an add-on AI tool.
+
+V. Closing
+The story of AOL tells us that a company that first seizes the public gateway to the internet can rise to the top of the era. But once the underlying infrastructure evolves, even a once-super gateway can fall quickly.
+MetaMuse is reenacting this epic bet. Its core logic is exactly the thought experiment we discussed earlier: it bets that by providing a free cloud intelligent agent, all future internet transaction traffic will have to go through it.
+History does not simply repeat itself, but it often rhymes. AOL bet on the dial-up era, MetaMuse bets on the Agent era. The biggest question remains the same: can Meta prove before it runs out of cash flow that Muse is not just a nice-to-have AI toy, but an unavoidable mandatory gateway for the next generation of the internet?

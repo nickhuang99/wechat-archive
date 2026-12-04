@@ -1,0 +1,69 @@
+Chapter 7: The Sea of Questions and the Steel Stamp.
+
+Aming's caseload went from 20 to 30 per day. It wasn't a company requirement; the system assigned it automatically. The on-screen explanation read: "Due to Calibrator No. 73's recent exceptional stability score, high-priority cases have been increased for participation in core model iteration."
+
+These high-priority cases shared a common trait: their types were highly concentrated. It was always the same few types of disputes—emotional depreciation in inheritance, liability determination in insurance claims, and the balance between cost and obligation in corporate compliance. The signals were becoming increasingly direct, almost as if the preferences of the financial backers were plastered onto the case titles. Insurance cases labeled "AXA" would almost always emphasize rising fraud rates. Labor cases with "WLT" would invariably highlight operational pressure on enterprises.
+
+At first, Aming thought it was a coincidence, until he spotted a file marked "Internal Confidential" in the backend. He caught a glimpse of it while Sister Chen was away from her workstation, using temporary access permissions he had obtained.
+
+The file was titled "Generation Standards for Juror Qualification Exam Question Bank." It stated, "The question bank must cover 80% of high-frequency dispute types, with signal intensity increased by 30% over regular cases, ensuring that examinees form stable response patterns."
+
+"Stable response patterns." Those six words struck Aming's heart like a heavy hammer. He finally understood: these high-priority cases weren't for model iteration—they were samples for the exam question bank. Zhihe Corporation was preparing a vast sea of questions, and the purpose of this sea was to imprint ideological steel stamps on those who wanted to obtain a moral referee certificate—the ticket to becoming a juror.
+
+He remembered the advertisements on the community bulletin board: "Want to become a juror? Pass Zhihe's moral certification first. Pass rate: 91%. One-stop qualification acquisition." The ad featured a smiling young person in front of a flashing quiz interface.
+
+He hadn't paid attention before, but now he realized that behind that smile was a judgment numbed by immersion in the sea of questions.
+
+That afternoon, Sister Chen took him to the company's Certification Examination Center. It was a massive computer lab, with hundreds of cubicles where people sat taking tests. They were potential jurors taking the moral referee certificate exam. Everyone's screen scrolled with dense case files, highly similar to the ones Aming handled daily.
+
+"These people have to pass our model assessment," Sister Chen said, pointing at the screen in a flat tone. "The assessment standard is response stability. One thousand consecutive questions, with a deviation rate from the model's predicted values below 5% to be considered qualified."
+
+Aming followed her gaze. A young man in a blue shirt was working on an insurance case, typing rapidly on the keyboard almost without thinking. Three seconds after the case popped up, he selected "Support the insurance company's refusal to pay." The reasoning was almost identical to what Aming had written three days ago: "The policyholder has a duty of honest declaration; concealing information violates the principle of contractual good faith."
+
+"This is his third attempt," Sister Chen said. "The first two times, his deviation rate was too high. This time, he signed up for our special training class—200 questions a day. Now his deviation rate has dropped to 3%."
+
+Aming's breath caught. Two hundred questions a day in the special training class. This was using the tactics of a question sea to forcibly mold people's judgment patterns into what the model expected. It was like teaching a dog to shake hands: repeat it a hundred times, a thousand times, until hearing the command triggers a conditioned reflex to lift the paw.
+
+"Why be so strict?" Aming's voice trembled slightly. "Shouldn't jurors have independent judgment?" Sister Chen looked at him as if he were a child who didn't understand the world.
+
+"Independent judgment? What Congress wants is predictable independent judgment. If jurors' answers swing left and right, who would dare use the jury system? The financial backers need certainty—they need to know that if this case goes to this batch of jurors, roughly what outcome will result. Our certification gives them that certainty."
+
+He paused and added, "Many of the cases you handle will become their test questions. Your stable responses are one of the baselines for model prediction. In other words, the answers you write now will become whips that force them to form the same reactions as you."
+
+Aming stared sharply at the young man in the blue shirt. He had just finished another question, an inheritance case, selecting "support emotional depreciation" with reasoning as clear as a template. A green "Prediction Match 98%" popped up in the corner of the screen.
+
+This wasn't assessment—it was domestication. Using thousands upon thousands of questions loaded with signals to grind people's moral judgments into standardized parts, ensuring that when they encountered similar cases, they would immediately produce a preset answer. It was like stamping a steel mark on the mind: "See signal A, choose answer B—never make a mistake."
+
+He suddenly remembered the first digital twin case he had handled when he first started. Back then, he was still struggling with individual will versus family assets. Now, faced with the same type of question, he could produce an answer favoring the 65% inclination of low-income groups in ten seconds. Wasn't he himself being slowly stamped by this sea of questions?
+
+"These certified people will enter the juror talent pool," Sister Chen's voice pulled him back to reality. "When the courts select jurors, they prioritize the pool. Their judgment patterns are stable; the model can predict accurately. The financial backers prefer this too—nobody wants to gamble on an uncertain outcome."
+
+Aming looked at the people hunched over their screens in the lab, suddenly feeling they resembled rows of machines waiting to be shipped out. Their eyes fixed on the screens, fingers tapping keyboards, expressions numb, as if part of their souls had been extracted, leaving only response programs running. And what drove those programs were the answers he and his colleagues fed the model day by day.
+
+Leaving the certification center, Aming's steps felt as heavy as lead. The hallway propaganda poster read, "Use Standards to Guard Justice." Now, it seemed these standards were nothing more than predictable obedience, and this justice was just an answer that satisfied the financial backers.
+
+Back at his workstation, another high-priority case popped up on the screen. It was still an insurance dispute, the signal as blunt as a shout: "AXA Urgent Notice: Repeat Training Case."
+
+Aming's fingers hovered over the keyboard, not falling for a long time. He could almost see this question appearing on some examinee's screen in the future, and that examinee would conditionally write the exact same answer he was about to write. His answers were becoming someone else's ideological steel stamp.
+
+"What's wrong?" Old Zhou came over with a coffee cup and saw him frozen. "The signal on this question is so obvious, and you're still hesitating?" Aming looked up, his voice hoarse. "Brother Zhou, don't you think this is a bit terrifying? We're teaching them how to think."
+
+Old Zhou sighed and placed his coffee cup on the desk. "Terrifying, but that's the rule. Do you think the old-time jurors were truly independent? Their judgments were still influenced by newspapers, TV, gossip from neighbors. Now we've just replaced what influences them with our questions. At least now the influence is predictable."
+
+"Predictable doesn't mean right. But to this world, predictability is more important than being right." Old Zhou's eyes were calm. "When you're hungry, do you care about an expensive bowl of porridge or a bowl that fills your stomach? The people in this talent pool need certificates to make a living. The financial backers need certainty to avoid risks. The courts need efficiency to operate. We're just building a bridge in the middle."
+
+Aming said nothing. What Old Zhou said was true. This world needed certainty, just as he needed nutritional supplements. But was this certainty—bought with a sea of questions and steel stamps—really justice?
+
+He finally struck the keys. The answer matched the model's prediction exactly. The screen flashed "Match 100%" in glaring green.
+
+That night, Aming had a dream. In the dream, he stood in a massive workshop. Countless people who looked exactly like him sat at machines answering questions. Their movements were perfectly uniform, their answers identical as if printed from carbon paper. At the end of the workshop, a giant machine pressed those answers into steel stamps and stamped them onto the forehead of everyone leaving. He tried to run, but found his hands mechanically typing, producing answers identical to theirs.
+
+He woke with a start. The sky outside was just beginning to lighten. Aming sat on the bed, cold sweat soaking his back. He touched his forehead—smooth, no steel stamp. But he knew something had already been etched inside. Seeing "AXA" reminded him of the principle of contractual good faith; seeing "GRN" made him silently recite cost balance. These reactions were becoming faster, more natural, as instinctive as breathing.
+
+He got up, walked to the light screen, and called up today's case list: thirty high-priority cases, familiar types, clear signals. He took a deep breath and began answering. His fingers flew across the keyboard, the answers flowed out smoothly, without hesitation, without struggle—like a river that had been dredged, water flowing only in a fixed direction.
+
+When the last green checkmark lit up, Aming stared at the screen and felt a sudden strangeness. He looked at the answers he had written: clear logic, precise signals, perfectly meeting all standards. But were these truly his judgments? Or those of the new self—soaked in the sea of questions, stamped by the steel imprint? He didn't know.
+
+He only knew that in the certification center's lab, the young man in the blue shirt was still answering questions, and every character he wrote made that ideological steel stamp a little clearer.
+
+This world needed certainty, and he was becoming the tool that produced it. Perhaps that was how he fit in this era—but that fit always tasted faintly of rust.

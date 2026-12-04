@@ -1,0 +1,49 @@
+Get Rid of the Dilemma of Installing a Top-tier Engine on a Carriage: Discussing the Correct Implementation Ideas of AI Programming Tools from Practical Iteration
+Introduction: Zhou Hongyi recently proposed a highly realistic metaphor.
+At present, the biggest misunderstanding most enterprise developers have when implementing AI is that they rigidly install the high-performance engine of top-tier AI onto the carriage of traditional work processes.
+AI's computing power and code generation capabilities have entered a brand-new stage, but outdated collaboration models, manual intermediary processes, and restricted IDE plug-in architecture have forcibly capped the upper limit of AI's productivity.
+Combined with my more than one year of practical iteration in AI programming, starting from early manual interaction with gemini, vs code copilot plug-in, to today's sandboxed operation of claude autonomous agents.
+I have personally experienced all the pain points of three generations of tools, which just confirms this view, and I have also precipitated a set of ai programming implementation methodology that balances efficiency, security and cost.
+1. Iteration of Three Generations of Tools
+Step by step, I have clearly seen the core pain point of the carriage binding the engine.
+1. First-generation Gemini manual interaction: manual intermediation becomes the biggest efficiency shortboard.
+More than a year ago, developers could only manually call Gemini to complete code development, and the entire process completely relied on manual information transmission.
+After local code compilation reports an error, you need to manually intercept logs, take screenshots, copy text and upload them to the model.
+After the model gives the modification plan, you manually copy it back to the local environment for re-debugging.
+The entire process has a large amount of irreversible loss: missing log transmission, repeated uploading of files with the same name, the model cannot perceive file differences after code changes, information breaks often occur, and humans and AI talk past each other.
+The essential problem is that as the only intermediary bridge between AI and the local code environment, the manual speed of reading, copying, uploading and verifying is the performance ceiling of the entire link.
+The generation speed of top-tier AI is completely dragged down by manual operations.
+This is exactly a typical case of a powerful engine matched with an old-fashioned carriage.
+2. Second-generation: VS Code Copilot Chat plug-in connects local views, but is limited by outdated IDE architecture. The Copilot plug-in solves the trouble of manually transferring files.
+The model can directly read local files, paths, code changes and debugging logs, greatly improving the efficiency of information exchange.
+But new constraints follow.
+1. Inherent architectural flaw: it runs attached to traditional IDE plug-ins, resulting in frequent lagging, crashes and response delays.
+2. The security isolation mechanism limits its scope of activities.
+It is only allowed to operate within the currently opened folder, cross-directory files can only be copied manually and soft links need to be created, which frequently adds redundant operations.
+3. Multi-layer permission verification slows down the process.
+Microsoft has built-in multi-layer security verification logic, and every file read-write and external call has additional overhead.
+AI has gained the ability to view local code, but it is boxed in by layers of artificial restrictions of the outdated IDE framework.
+It still has not got rid of the constraints of traditional development processes, and the performance of the engine still cannot be fully released.
+3. Third-generation Claude autonomous agent full-execution: completely removes the manual bottleneck.
+After switching to Claude's autonomous programming mode, the core change is removing humans as the intermediary verification and operation hub.
+AI independently completes the entire process of reading code, modifying files, compiling and debugging, and troubleshooting iteration, no need to switch IDE repeatedly to manually synchronize files.
+Instead of humans passing error logs, AI independently controls the complete development link, and productivity achieves a qualitative leap.
+This also perfectly confirms Zhou Hongyi's core view: to release AI's advanced productivity, we cannot continue to use the old logic of human-led, AI-assisted, we must hand over the execution subject to AI, and abandon the traditional process framework that restricts computing power.
+2. Two Core Risks of Autonomous AI Programming and My Implementation Solution: Fully delegating authority to AI for autonomous operation will derive security hazards that cannot be ignored, as autonomous agents will conduct a large amount of trial and error.
+They will modify system files at will and execute high-risk commands. If they directly operate the main workstation, it is very easy to damage core projects and lose key data.
+I adopted a physical isolation solution and built a dedicated sandbox to solve the out-of-control risk at low cost.
+1. Hardware isolation: pre-install Ubuntu 22.04 on an idle old laptop as the dedicated operating environment for AI.
+2. Permission opening: grant AI full highest permissions in the sandbox, allowing free debugging and repeated trials.
+3. Asset isolation: completely block access permissions from the main workstation, so core code project assets are not affected.
+4. Fault tolerance backup: there is no need to worry about sandbox system crash or file damage, just reinstall the system, with zero loss of core assets.
+On the premise of not limiting AI's independent trial and error space, physical isolation is used to build a security bottom line, balancing productivity and risk control.
+3. The High token Cost Problem of Autonomous Agents: Solidify workflow with scripts to cut expenses. After allowing AI to iterate independently, another common industry pain point will be exposed.
+If the agent does not complete debugging, it will trial-and-error along multiple paths, conduct circular deduction and repeated review, leading to extremely fast Token consumption.
+My actual measurement data shows that using only the Deepseek service for 3 hours consumed 140 million Token and generated a cost of more than 40 RMB.
+If this intensity is maintained for a long time, the monthly computing power cost can easily exceed 10,000 RMB, which is completely unaffordable for individuals and small teams.
+Combined with engineering development thinking, I summarized a low-cost optimization idea.
+The core logic is equivalent to encapsulating and reusing functions in programming.
+1. Single AI inference for innovative tasks: for brand-new development requirements without standardized processes, allow the agent to think completely, generate code, debug and implement.
+2. Solidify repeated processes into scripts: after a single task is completed, force AI to encapsulate standardized and repetitive operations into locally independently operable scripts.
+3. Local programs replace repeated large model calls: for subsequent similar requirements, no need to call the large model for re-inference, directly run the prefabricated script to complete the task.
+By distinguishing between two types of work: those that require ai thinking and innovation, and those that are fixed processes requiring repeated execution, and only consume token in non-reusable scenarios, we compress computing power overhead from the source and solve the cost explosion problem of autonomous ai.

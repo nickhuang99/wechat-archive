@@ -1,0 +1,51 @@
+Full-text semantic retrieval vector fusion achieves the transition from form similarity to semantic similarity.  
+Traditional full-text retrieval in databases can only achieve keyword matching, such as form-based matching like pinyin similarity and spelling correction, but fails to capture the semantic associations behind the text, often returning irrelevant results where keywords are identical but meanings are unrelated.  
+OceanBase, by integrating RAG semantic vector technology, completely breaks through this limitation.  
+Through dual validation of keywords and semantics, it achieves semantic similarity matching.  
+Let's first look at the pain points of traditional full-text retrieval.  
+Assume the database stores two types of document paragraphs:  
+A fruit cultivation document: "Apples are temperate fruits, suitable for planting in loose, fertile soil, requiring sufficient light during the fruiting period."  
+An electronics document: "Apple Inc.'s mobile phone products support on-site repair, and non-human failures within the warranty period can have parts replaced free of charge."  
+When a user queries the after-sales policy for Apple products, traditional full-text retrieval can only match the keyword "Apple," returning both paragraphs 1 and 2. Although both contain "Apple," paragraph 1 is completely unrelated to after-sales policy, requiring manual filtering, resulting in extremely low efficiency.  
+OceanBase's semantic retrieval breakthrough:  
+1. Construction logic of semantic vectors.  
+For the two text paragraphs above, OceanBase first processes them offline in a single pass using an external Embedding model, converting them into semantic vectors.  
+The vector for paragraph 1 has core dimensions偏向 fruit, planting, soil, and light.  
+The vector for paragraph 2 has core dimensions偏向 electronics, after-sales, repair, and warranty. These vectors are stored in the database along with the original text, so subsequent queries no longer require external models.  
+2. Precise matching process of hybrid retrieval.  
+When the user queries "Apple product after-sales policy":  
+Step 1: Keyword matching (form similarity).  
+The ik tokenizer splits the query into "Apple," "product," "after-sales," and "policy."  
+It matches "Apple" in both paragraphs 1 and 2, initially filtering two candidate paragraphs.  
+Step 2: Semantic vector matching (semantic similarity).  
+The user query is converted into a vector with core dimensions偏向 product after-sales. The semantic similarity between the query vector and each paragraph's vector is calculated: paragraph 2's similarity is 0.85 (highly semantically relevant), while paragraph 1's similarity is only 0.12 (semantically irrelevant).  
+Step 3: RRF algorithm fusion scoring. The total score is calculated with weights: keyword score multiplied by 0.3 plus semantic similarity score multiplied by 0.7.  
+Paragraph 2's total score is far higher than paragraph 1's, so only paragraph 2 is returned as the result, completely filtering out invalid information.  
+Optimization and upgrade of traditional full-text retrieval: In addition to semantic fusion, OceanBase has also enhanced traditional keyword retrieval, supporting multilingual intelligent tokenization, such as Chinese, IK, English, Space tokenizers, and custom dictionaries, which can include specialized terms like "Apple Inc. after-sales policy."  
+Fuzzy matching for pinyin and glyphs, such as matching "ping guo" to "Apple," preserves the precision of traditional keyword retrieval while solving problems like missed matches for new words and spelling errors.  
+3. Ultimate value:  
+TP, AP, AI hybrid workload adaptation enables programmers to focus on business itself.  
+OceanBase's core goal in leveraging RAG technology is to equip the database itself with complex pattern matching and full-text semantic retrieval capabilities.  
+At the same time, it achieves native adaptation for TP (transaction processing), AP (analytical processing), and AI (intelligent retrieval) hybrid workloads, completely liberating business and database programmers. For enterprises, this means high-efficiency value across all scenarios.  
+Understanding specific scenarios makes it easier to grasp.  
+Hybrid workload adaptation: one database handles the entire process.  
+Taking bank anti-money laundering business as an example, OceanBase seamlessly supports the entire process from real-time transactions to risk analysis to intelligent retrieval.  
+TP scenario: real-time transactions. When a user initiates a single transfer of 800 yuan at midnight, the database completes the balance deduction and records the transaction in milliseconds, while simultaneously updating the user behavior vector's dimension for the proportion of midnight transactions.  
+AP scenario: batch analysis. When the risk control department queries the total transaction scale of users with high-frequency, small-amount transfers in the past three months, the database directly scans historical data to complete aggregation calculations without exporting to a separate data warehouse.  
+AI scenario: intelligent retrieval. When needing to match relevant clauses in anti-money laundering policies regarding high-frequency, small-amount deposits and withdrawals, the database uses semantic vector retrieval to quickly locate policy paragraphs, while matching user behaviors using pattern vectors, returning transaction data, risk pattern matching results, and policy basis in one go.  
+Technology transparency: programmers can handle everything by writing SQL without needing to understand AI.  
+For business programmers, the complex process above can be completed using familiar SQL.  
+Vector retrieval, clustering algorithms, and other underlying technologies are completely transparent.  
+No need to learn vector algorithms; only a small set of extended keywords like "approximate" is needed to achieve high-dimensional vector matching.  
+No need to coordinate multiple systems: structured data, vector data, and document data are stored in the same database, eliminating the need to interface with separate vector databases, data warehouses, or retrieval tools.  
+Focusing on business logic development: for example, implementing anti-money laundering full-process retrieval only requires associating transaction tables, risk pattern tables, and policy document tables, using a single composite SQL. There is no need to worry about technical implementation details, achieving both compliance and efficiency while completely avoiding risks associated with large models.  
+The entire retrieval process is traceable: similarity calculations for vector matching, weight allocation for keyword scores, and matching basis for policy clauses can all be quantified and verified, fully complying with financial industry regulatory requirements.  
+Millisecond-level response ensures business needs: all calculations are performed by the database's native engine. Even when handling TP, AP, and AI workloads simultaneously, query latency remains at the millisecond level, far outperforming large models' second-level responses.  
+Resource consumption is more controllable: no need to deploy expensive GPU clusters for large models. The database's native algorithms efficiently utilize hardware resources, reducing enterprise costs.  
+Conclusion: Database self-evolution, not reliance on large models.  
+The essence of OceanBase Power RAG is the database's self-upgrade.  
+It not only uses RAG technology to compensate for key shortcomings of traditional databases but also achieves native adaptation for TP, AP, and AI hybrid workloads, upgrading the database from a tool that can only perform precise queries to a versatile retrieval platform that understands patterns, semantics, and supports the entire process, rather than becoming a subordinate tool serving large models.  
+This breakthrough clearly defines the relationship between databases and AI technology.  
+AI technology is an enhancer for improving database capabilities, not a core dependency that determines database attributes.  
+In the future, database competition will focus on how to use AI technology to strengthen native capabilities and cover all scenario needs.  
+The path of native integration of RAG technology without reliance on large models, pioneered by OceanBase, is the core direction of this trend.

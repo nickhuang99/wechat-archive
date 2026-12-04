@@ -1,0 +1,70 @@
+The Misinterpreted Page Attention: The Myth and Truth of Virtual Memory in AI Operating Systems
+
+Introduction  
+The essence of modern large model services is an AI operating system running on GPUs.  
+The core of traditional operating systems consists of two things: process scheduling and virtual memory management.  
+The core of AI operating systems similarly consists of two things: multi-user session scheduling and KV cache management.  
+In the past few years, Paged Attention has been hailed as a revolution in long contexts, likened to a GPU version of virtual memory, claiming to give each session theoretically infinite context length.  
+However, in actual high-concurrency inference, it has never worked alone. It is merely an efficient transporter, not the savior that breaks the computational bottleneck.  
+What truly enables long contexts is a compromise solution that forcibly implants locality into Transformers.  
+
+1. Why Does Virtual Memory Work? Because Programs Inherently Have Locality.  
+The virtual memory of traditional operating systems allows a 32-bit process to have 4GB of space.  
+A 64-bit process has nearly unlimited addressing.  
+The core reliance is on the principle of locality: First, temporal locality—recently accessed data is likely to be accessed again in the short term.  
+Second, spatial locality—after accessing a memory block, nearby memory areas are likely to be accessed.  
+This means that even if a process occupies tens of GB of virtual space, only a tiny portion is actively involved in computation at any moment. Inactive memory pages can be swapped out to disk and swapped back in when needed.  
+Multiprocess switching moves only a small number of hot pages, not the entire dataset.  
+Virtual memory does not cram all data into memory; it expands capacity using slower storage and ensures efficiency through locality.  
+This is the underlying logic that has allowed multitasking OS to run for half a century.  
+
+2. The Native Transformer Completely Violates Locality, Rendering Virtual Memory Logic Useless.  
+In large model inference,  
+KV cache corresponds to process memory, and context length corresponds to virtual address space.  
+But the native Transformer has a fatal characteristic: every time a new token is generated, it must perform a complete global attention computation over all previous tokens.  
+In other words, for a context of 1K, it must compute 1K × 1K attention; for a context of 128K, all 128K KV entries must be loaded into GPU memory.  
+It computes 128K × 128K.  
+The entire context must be loaded, otherwise the matrix cannot be computed.  
+It has no locality whatsoever.  
+When it accesses, it accesses everything.  
+Under this structure, paging, swapping in and out are meaningless.  
+Multiuser switching means swapping out tens of GB of KV cache entirely,  
+then loading another user’s entire KV cache—instantly saturating GPU memory bandwidth, and throughput drops to zero.  
+This is why Page Attention alone cannot support long contexts.  
+
+3. What Does Page Attention Actually Solve? Only GPU Memory Fragmentation.  
+Page Attention comes from VLLM. Its real contribution is very clear:  
+1. It splits the KV cache into fixed-size pages, no longer requiring contiguous GPU memory.  
+2. It solves the severe fragmentation and low utilization of GPU memory in traditional inference.  
+3. It allows multiple users’ KV caches to be arranged more compactly, increasing concurrency.  
+It is a more efficient memory manager, but not a compute accelerator.  
+It does not change the scope of attention computation.  
+It does not reduce the number of tokens involved in computation, nor does it turn full computation into local computation.  
+In a word, Page Attention optimizes the way data is moved, but cannot reduce the mountain that needs to be moved.  
+
+4. The Truth Behind Making Long Contexts Feasible: Forcibly Implanting Locality.  
+For an AI operating system to work, Transformers must be made to have locality like ordinary programs.  
+The industry has adopted three most practical, straightforward, and effective approaches:  
+1. Sliding window attention: Keeps only the most recent N tokens (e.g., 4K, 8K, 16K) for attention computation. Earlier KV entries are simply not computed. The logical context can be very long, but the physical computation always looks only at a small recent window. Old KV can be safely stored in CPU memory or disk without needing to re-enter GPU memory.  
+2. Sparse attention: Instead of full pairwise computation, it retains only a local window plus a few global anchor tokens. Essentially, it reduces the number of KV entries that must participate in computation, creating locality.  
+3. Fixed quota plus FIFO truncation: Sets a hard GPU memory quota for each user session. When the context exceeds the limit, the oldest KV is discarded. This is the bottom-line safety lock, preventing any session from exhausting GPU memory and ensuring multiuser scheduling stability.  
+These three approaches together accomplish one thing: downgrading global attention to local attention.  
+Only then do Page Attention’s paging, swapping, and on-demand loading become valuable.  
+
+5. The Complete Truth of the AI Operating System: The Combination is the Soul.  
+Real commercial large model services,  
+without exception, follow this iron triangle architecture:  
+1. Page Attention provides virtual-memory-style paging management, improving GPU memory utilization.  
+2. Sliding window to sparse attention creates locality, controlling the scale of each computation.  
+3. Session scheduling plus KV swapping simulates process switching to achieve high concurrency.  
+It perfectly mirrors the traditional OS: User sessions = processes; KV cache = process memory; GPU memory = physical memory; CPU memory + disk = swap partition; sliding window = locality constraints; Page Attention = page table + memory manager.  
+The so-called million-token context, infinite context, in reality means that history can be stored logically, and historical data can reside in cold storage—not that all of it is computed.  
+Only local hot pages are ever involved in inference.  
+
+Conclusion: Page Attention is not a myth. It is the virtual memory foundation of the AI operating system.  
+But virtual memory works not because of paging technology itself, but because programs have locality.  
+Applied to large models,  
+without sliding window, sparse attention, and length quotas, Page Attention is worthless.  
+The long context of an AI operating system has never been about recomputing all history.  
+It is about remembering all history but computing only the most recent part.  
+This is not a technological compromise; it is the ultimate law of physical hardware.

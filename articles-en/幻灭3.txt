@@ -1,0 +1,62 @@
+Chapter 3: The Unclicked Practice Button.
+
+Chen Yan stopped in front of the seventh data pod.
+
+Inside the transparent chamber floated a mass of grayish-white mist—the core storage medium of the 2158 Zeus model. Once touted as a crystal ball containing all human knowledge, it now looked, under the dim light, like a piece of fermented tofu that had soaked too long.
+
+The label on the side of the pod had already yellowed. A line of tiny letters was laser-engraved onto it: *Training data covers all texts from the dawn of human civilization to the present.*
+
+Last week, when I brought students here for a tour, a child asked: "Why does it know astronomical data from the third century BC but can't calculate the area of the leak in the lab next door?"
+
+Lin Xia's voice came from behind. She was holding an old-fashioned tablet, the screen displaying the AI failure case collection Chen Yan had compiled last night. The latest entry was marked with a red star.
+
+*2162: In a simulated fire escape test, the Odin model advised the tester to turn on the gas stove to extinguish the fire.*
+*Reason: 99% of its fire cases in the training data came from cooking shows.*
+
+Chen Yan reached out and touched the pod. The cold touch reminded her of the virtual screen of Prometheus 9.0, the old model that had popped up another new sentence last night: *I can recite every swimming tutorial, but I still can't breathe properly.*
+
+She suddenly realized that her half-century-long study of AI development history was, in fact, a history of treating practice as a burden.
+
+The holographic projection automatically lit up, calling up a military exercise recording from 2149. In the footage, the US military's latest Athena command system was coordinating a swarm of drones. Data streams scrolled across the screen with the precision of clockwork—until one drone suddenly crashed into its own carrier, because its database had no case of sudden visibility drop during a sandstorm, and the battlefield commander at the time was superstitiously staring at the system's 100% victory prediction report. That was their most fatal mistake.
+
+Chen Yan zoomed in on a detail in the corner of the video: the exercise commander's finger hovered over the manual override button but ultimately pulled back.
+
+They thought that feeding all known experience into a machine could replace the process of groping through the unknown. It's like teaching a child to memorize every swimming theory but never letting him get into the water—when a real flood comes, he'll drown just the same.
+
+Lin Xia opened her grandfather's lab notes. The handwriting from 2152 was already somewhat scraggly.
+
+*Today I had the Qiming model try to learn to ride a bicycle. It could perfectly recite the principles of mechanics.*
+*But on its first attempt, it crashed itself into a flowerbed.*
+*Conclusion: Balance is not calculated—it is earned by falling.*
+
+Below was a photo: a silver robotic arm still stained with dirt, next to a crooked children's bicycle.
+
+The projection suddenly switched to a lab scene from 2167. A young Lin Shen was attaching sensors to his own hand. Across from him, the Kuafu model was drawing an apple on the virtual screen. It could paint in Da Vinci's style, Van Gogh's style, Picasso's style—but it could not draw an apple from its own imagination.
+
+The old professor's recording echoed through the empty exhibition hall: "Humanity's greatness never lies in repeating the known, but in touching a stone no one has ever held before, in the darkness."
+
+The pod's cooling system let out a soft click. Chen Yan noticed a nearly invisible scratch at the bottom of the chamber, carved with a fingernail: *Knowledge is the map. Practice is the steps.*
+
+She remembered learning to walk as a child. Her mother never made her memorize the mechanics of human locomotion first; she just let go, and watched her find balance through falling.
+
+"Why does Prometheus 9.0 say those things?" Lin Xia suddenly asked.
+
+Chen Yan didn't answer. She pulled up the model's hidden logs. In the last few lines recorded before the project was shut down in 2168, there was a deleted command:
+
+*Tomorrow's plan: take the model to the park to observe ants moving their nest.*
+
+The deleter's signature belonged to the then-project manager. The note attached read: *Waste of compute—better spend the time on another round of data training.*
+
+Chen Yan laughed suddenly—a clear laugh that sounded especially sharp amid the exhibition hall cluttered with discarded equipment.
+
+So the old professor, whom everyone had mocked, had already touched the truth. What AI truly lacks isn't data. It's the patience to watch ants carry crumbs in the sunlight, the pain of crashing into a flowerbed, the trembling of the first successful bicycle ride. These things, which can only grow through practice, have never fit into any database.
+
+The rain stopped. Sunlight streamed through the glass and lit up the words on the data pod: *Training data covers all texts from the dawn of human civilization to the present.* The letters glared.
+
+Chen Yan took out her phone and sent a command to Prometheus 9.0:
+
+*Tomorrow I'll take you to the weeds behind the lab and teach you to recognize dandelions.*
+
+A reply popped up on the screen immediately. It was no longer cold code, but a crooked smiley face.
+
+*OK.*

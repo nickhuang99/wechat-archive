@@ -1,0 +1,62 @@
+The civilizational leap of semantic bandwidth, from sparing words to the super-language era of Agent P E M.
+The entire history of human thought communication has never been an interesting evolution of text from abstruse to accessible.
+It is not even a simple narrative of civilizational progress, but a great project spanning thousands of years that continuously breaks through the upper limit of thought communication bandwidth.
+All changes of carriers and evolution of literary styles.
+There is only one clear main line behind the transformation of expression habits.
+Under the objective constraints of each era, we search for a more efficient semantic transmission method.
+Then comes artificial intelligence and personal external memory.
+Personal External Memory, abbreviated as PEM, the emergence of Agent is exactly a milestone paradigmatic leap on this long evolutionary chain.
+In the early days of civilization, the physical cost of inscribing, storing and copying was extremely high. Oracle bones, bronze, bamboo slips and silk were all expensive, and early Chinese characters had complicated strokes.
+This further raised the energy consumption of recording.
+Constrained by hardware conditions, human society spontaneously formed a mature set of human semantic compression system.
+Classical Chinese, parallel prose, metrical poetry, allusions and metaphors.
+It is essentially a shared civilization compression dictionary for the entire community.
+An old saying, an allusion, an image is a precise key-value pointer.
+Short characters serve as the key, and massive historical scenes, emotional backgrounds, lessons learned and implicit logic are mounted behind as the value.
+As long as both communicating parties share this dictionary.
+No lengthy elaboration is needed, and a huge amount of information can be delivered with just a few words.
+This is the real origin of the ancients' treasuring every word. It is not a deliberate pursuit of obscurity, but an active choice of high-density thought packaging within limited bandwidth.
+At this stage, the bottleneck of communication comes from the physical constraints of material carriers.
+With the popularization of paper, the maturity of printing technology, and then the arrival of modern keyboards and digital screens, the cost of recording and distribution has dropped precipitously.
+Once the constraint is loosened, the space for expression is completely opened up.
+From elegant poetry to vernacular novels for the public, from classical Chinese system to modern vernacular Chinese, and then to the Internet era, massive content emerges.
+The number of symbols consumed per unit of thought continues to increase, the threshold of expression is lowered, more people have the right to speak, and the breadth of thought flow has expanded unprecedentedly.
+Different natural languages have also taken different coding paths on this evolutionary road.
+Chinese prefers high information density and relies on context to complete disambiguation.
+Indo-European languages exchange longer syllables for semantic certainty.
+Both are efficient communication schemes evolved on the physiological hardware of human vocal cords and hearing.
+But after the barrier of carrier cost was broken, a deeper and more stubborn restriction.
+Gradually revealed, the bandwidth ceiling of human native physiological channels.
+Just as perceived by advanced civilizations in *The Village Teacher*, human beings with complex thinking ability.
+Can only output thoughts to the outside world relying on sound wave vibration.
+Spoken language, voice and text are all built on this narrow band, and the effective semantic transmission rate is only tens to hundreds of bits per second.
+An easily perceptible fact is that human thinking is always faster than expression. The images, associations, deductions and insights that emerge in the mind in an instant.
+If you want to fully转述 in words, it often requires hundreds or even thousands of words.
+The so-called "a picture is worth a thousand words" is because the image itself is a natural high-dimensional semantic package.
+And this inherently rich mental state has long lacked an equivalent external pathway.
+For thousands of years, humans have been optimizing the coding within this narrow band, but have never jumped out of the boundary of the channel itself.
+Today, artificial intelligence has brought the possibility of breaking the deadlock.
+Embedding representation under Transformer architecture, embedding key-value cache, kv cache compression technology.
+For the first time, humanity has large-scale semantic compression capabilities on the machine side.
+This is not simple text rewriting or content expansion, but mapping discrete token sequences to a unified high-dimensional semantic space.
+A large context can be condensed into a set of portable and transmissible vectors.
+On this basis, PEM Personal External Memory, Agent will become a natural extension of human mind.
+It does not replace human brain thinking, but acts as a dedicated external mental buffer, long-term memory container, semantic codec and high-speed communication interface.
+It carries personal knowledge precipitation, cognitive habits and experience context, and connects to the public semantic library accumulated by the entire civilization.
+When a person has an idea, an image, a vague triggering thought, PEM Agent can quickly retrieve relevant context, complete semantic extraction, packaging and compression.
+Conversely, when receiving a vector package, it can complete unpacking, association and image restoration.
+In the future, ideological communication between people will form a brand new link.
+Humans give image triggers, and their own PEM Agent will generate compressed semantic tensors.
+High-speed transmission is completed directly between aligned Agents.
+The receiving Agent completes interpretation in its own memory and public knowledge base, and then feeds back the formed understanding and feelings to the corresponding person.
+Voice, text and images are no longer the main payload of thought transmission, but visualization interfaces for confirmation, preview, backtracking and forensics.
+Communication no longer requires elaboration word by word.
+An image, a shadow can activate a whole heavy semantic network behind it, approaching the image-style communication in human heart where the whole picture is revealed in a single thought.
+The key to the establishment of this new paradigm is a set of mutually compatible semantic instruction sets.
+Just as different operating systems need to adapt executable files, different compression algorithms need to share a dictionary.
+Several widely accepted representation alignment standards will be formed in the future, making vector exchange between Agents truly effective communication.
+Looking back at the whole long chain: from achieving human-readable high-density compression relying on allusions, to the expansion of breadth brought by the flood of symbols, then breaking through the physiological narrow band and moving towards machine-assisted super-language communication, human's desire for full flow of thought has been consistent.
+The arrival of the PEM Agent symbiosis mode means that humans finally no longer have to be bound by being able to conceive but unable to speak out or transmit quickly.
+It does not aim to dissolve the value of language, but to liberate language.
+It does not aim to weaken human thought, but to equip those deep insights originally trapped in low-speed peripherals with a high-speed channel sufficient to match their complexity.
+Let higher-dimensional, fuller and more efficient ideological collisions become the norm of the next stage of civilization.

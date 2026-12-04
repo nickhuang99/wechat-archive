@@ -1,0 +1,55 @@
+Science fiction short film: The unfinished journey of evolutionary algorithms and fraud hunters.
+
+In 2025, inside the server room of the anti-fraud AI lab Zhuiguang, the hum of servers carried a hint of anxiety.
+
+Researcher Lu Ke stared at the parameter panel of EVO 09 on the screen. The progress bars of 12 branches were stuck in slow motion, while the results from the traditional model had long since frozen—92% recognition rate for Hong Kong warehouse scams with cash on delivery, completed in 0.3 seconds.
+
+"Stop it, Xiao Lu."
+
+Team leader Lao Zhou walked over, pausing his fingertip at EVO 09’s 68% recognition rate. Instead of criticizing directly, he brought up an old topic. "When you first joined the lab, you talked to me about breadth-first search, saying it could find the optimal solution fastest."
+
+"Do you remember what I said back then?" Lu Ke looked up. "You said breadth-first search has to open a dozen paths simultaneously, requiring over five times the memory and computing power of depth-first search."
+
+"Back then, we couldn’t even scrape together four H20 computing cards, so we had no choice but to go all the way with depth-first search."
+
+"It’s the same now." Lao Zhou patted his shoulder, his tone laced with helplessness. "This multi-branch evolutionary algorithm you’ve developed is essentially moving that breadth-first search approach into model parameter tuning."
+
+"Others use gradient descent, following the depth path of keyword matching and warehouse receipt format verification without splitting computing power. They can iterate a version in a week."
+
+"It’s a greedy algorithm, prone to falling into local optima, but at least it covers 80% of old scams and keeps up with the KPIs."
+
+"You, on the other hand, split into 12 branches every time you tune parameters. Three check warehouse receipt authenticity, two analyze conversational logic, and the remaining seven are still checking whether the warehouse phone number is registered to a food delivery account or analyzing the fluctuation in customer service speech speed. This round of testing alone consumed the computing power of six H20 cards. And the result? Recognition rate didn’t improve, and speed dropped by a factor of six."
+
+Lu Ke turned the mouse and pulled up EVO 09’s backend logs.
+
+"But look at this. During the test just now, its eighth branch detected that when the customer service representative mentioned ‘German patent,’ the speech speed was 1.8 times faster than when saying ‘American patent,’ and they refused to provide a patent search link."
+
+"This is a new feature the traditional model couldn’t capture with gradient descent."
+
+"If we had this branch monitoring last week’s Italian Brain-Heart Activator scam, we might have issued a warning in advance."
+
+"I know the benefits of breadth-first search." Lao Zhou sighed and opened the lab’s computing resource report, where the red deficit was glaring.
+
+"Do you think I don’t want to let you try? Last week I submitted a report requesting more computing power, but the higher-ups said we need to push out models that can be deployed first, then talk about exploration."
+
+"Scammers change their scripts daily. The traditional model chases them with gradient descent—slow but stable."
+
+"By the time your evolutionary algorithm finishes running its 12 branches, the scammers have already switched to a new disguise, like Korean health supplements."
+
+"It’s not that your thinking is wrong. It’s that we don’t have the resources to bet on the optimal solution. We have to settle for the basic solution first."
+
+He paused, pointing to the parameter curve of the traditional model on the screen. "Look at this segment—the residual is nearly bottoming out, and parameter tuning is about to hit a dead end. That’s the problem with depth-first search: it gets stuck when encountering new scam techniques."
+
+"But there’s no choice. Right now, we only have enough money for a bicycle, so we can only ride one path to the end. We can’t afford a car that can explore multiple roads at once."
+
+Lu Ke didn’t speak. Suddenly, he remembered a help request from the community yesterday: an elderly woman living alone, Aunt Zhang, had nearly paid for health supplements shipped directly from Hong Kong. The traditional model had let it through because the warehouse receipt format was compliant and no anomaly was detected. It was only stopped thanks to Aunt Zhang’s daughter calling in time.
+
+Silently, he copied EVO 09’s core data onto a USB drive.
+
+He didn’t expect this computationally expensive explorer to immediately save the day. He just felt that when the traditional model was trapped in a local optimum by gradient descent, these extra branches might be the key to breaking through.
+
+Lao Zhou watched his action without stopping him, only saying, "Don’t use too much of your personal computing power. If it really comes to it, I’ll help you apply for an idle nighttime resource pool next time." Lu Ke looked up and caught the light in Lao Zhou’s eyes.
+
+It was the obsession of a tech person with the optimal solution, but held back by real-world resource constraints, forced to lower their head for now.
+
+As he walked out of the server room, he plugged the USB into his self-assembled old server. The screen lit up, and EVO 09’s 12 branches restarted, like faint glimmers quietly feeling their way through the darkness.

@@ -1,0 +1,41 @@
+The core essence we thoroughly discussed today is that the underlying logic of AI technology selection always follows application demands.  
+It's not about choosing the most advanced technology, but about whether the technology can most efficiently meet the needs of the scenario.  
+We can distill these key insights into two clear core conclusions to help you internalize them more intuitively.  
+
+**Core Conclusion 1:** Why has GPU become a universal choice across multiple scenarios? Not because it is optimal for a single scenario, but because it offers the best overall cost-effectiveness.  
+When companies choose GPU, they are essentially balancing the avoidance of redundant investment with covering future needs.  
+For companies that need to handle both large language models (text) and multimodal images and videos—such as OpenAI, ByteDance, and Alibaba in China—  
+TPUs and NPUs are indeed more energy-efficient for pure text reasoning, but to additionally process images, they would need to purchase a dedicated image chip.  
+For example, NVIDIA’s A100 is already inherently good at image rendering.  
+Rather than buying two separate sets of hardware (a text chip plus an image chip), it’s more efficient to directly use a GPU. One set of hardware covers all needs, thereby saving hardware procurement and data center maintenance costs, resulting in higher overall cost-effectiveness.  
+
+For companies that focus purely on vision—such as Tesla in autonomous driving or Hikvision in security surveillance—  
+The image optimization capabilities of GPU (e.g., parallel pixel processing, rapid rendering of multi-perspective images) are inherently designed for vision, making them more suitable than TPUs or NPUs optimized for text.  
+Moreover, these scenarios do not require text semantics; they directly use GPU to process images,  
+thus saving the extra computational overhead tied to text, achieving more direct efficiency.  
+
+**Core Conclusion 2:** AI is divided into the pure perception school and the language-plus-perception school. The essence is whether the scenario requires abstract semantics.  
+There is no hierarchy between these two technical paths; they are simply suited to different scenarios.  
+
+The pure perception school skips language and works only with images and sound. It is suitable for scenarios that do not require understanding meaning but only need to recognize and generate perceptual patterns.  
+For example:  
+- Tesla’s autonomous driving only needs to recognize the visual features of vehicles, pedestrians, and traffic lights ahead, without understanding the semantics of the word "car."  
+- Security surveillance for catching fugitives only requires matching facial visual features, without binding the fugitive's name.  
+- Industrial quality inspection only needs to check whether a product has visual features like scratches, without understanding the textual definition of "scratch."  
+
+The advantage of such scenarios is a shorter pipeline and lower overhead. They do not require the abstract capabilities of large language models and can be implemented directly with vision models.  
+
+The language-plus-perception school binds text with images to achieve multimodality. It is suitable for scenarios that require abstract semantics to link perception, such as:  
+- Text-to-image generation: It must understand the textual semantics of "a flying pig" and then generate the corresponding image.  
+- Image-to-text generation: It must recognize an image of a cat chasing a mouse and then describe it in text.  
+- Intelligent customer service: It must simultaneously understand the user's text query and the attached faulty image, then provide a solution.  
+
+These scenarios require language as a bridge to achieve cross-modal linkage, so they must incorporate large language models, following a more complex but more intelligent path.  
+
+In short, the underlying logic we thoroughly discussed today boils down to one sentence: What technology and hardware AI chooses is never about how advanced the technology is, but about what the scenario requires.  
+- If cross-modal linkage is needed, go with language plus perception.  
+- If only perceptual patterns are needed, pure vision is the most direct.  
+- If multiple scenarios need to be covered, choose a general-purpose GPU.  
+- If only a single scenario is targeted, then choose a specialized chip.  
+
+These seemingly superficial conclusions are precisely the core judgment criteria used in the industry when implementing technology.

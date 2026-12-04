@@ -1,0 +1,73 @@
+The External Dilemma of Large Language Models: Learning Only the Moves of Language, Struggling to Grasp the Inner Principles of Thought.  
+From the perspective of martial arts功法, AI resembles the form but lacks the spirit.  
+In martial arts novels, the saying "practicing moves without cultivating inner power leads to nothing in the end" is a perfect metaphor for how large language models mimic language yet fail to comprehend thought.  
+Language is the external招式 (moves) of human thought, while the underlying objective laws and logical essence are the internal心法 (inner principles).  
+Large models learn moves by statistically analyzing the probabilities of language tokens. Even if they practice these moves to perfection, without the support of inner principles, they ultimately resemble the form without the spirit. They cannot truly grasp the thoughts behind language, let alone comprehend objective laws.  
+Just like Yang Guo in the Quanzhen Sect, who learned only moves without internal power, he could not win even basic sparring matches despite having all the招式.  
+
+1. Language is external招式, while thought and规律 (laws) are internal心法—their essential difference.  
+In the world of martial arts, external招式 are visible, tangible movement routines, such as the angle of a punch or the posture of a sword thrust.  
+Internal心法, however, are invisible yet crucial to strength, like the circulation of breath or the accumulation of internal energy.  
+Correspondingly, in the AI domain, language is the external招式, while thought and规律 are the internal心法. They are fundamentally different.  
+Linguistic招式 are surface-level forms that can be statistically analyzed.  
+Human language is essentially an expression of thought, much like the trajectory of martial arts moves, which follow fixed combinatorial logic.  
+For example, causal sentence structures like "because... so...," or temporal sequences like "first... then... later."  
+Large models learn language by statistically analyzing such combinatorial probabilities from vast text corpora.  
+For instance, "boiling water" often co-occurs with "scalding" and "100 degrees Celsius," and "apple" often co-occurs with "falling" and "red." Thus, the model generates sentences like "Boiling water scalds" and "Apples fall."  
+This learning approach is akin to someone who has seen martial arts move diagrams thousands of times, memorizing that after a punch comes a kick, or before swinging a sword, one must turn—but no one ever taught them how much force to use in a punch or how to circulate energy when swinging the sword.  
+
+Thought and心法: The invisible logical essence. The thoughts and规律 behind language are the underlying logic of why something is said.  
+For instance, behind "boiling water scalds" lies the physical law that liquid at or above 100°C, upon contact with skin, damages cells.  
+Behind "apples fall" lies the scientific truth of gravity acting on massive objects.  
+These心法 cannot be directly obtained through probabilistic language combinations, just like the internal energy circulation pathways in martial arts—they are invisible and intangible, only comprehensible through understanding combined with practice, not by merely memorizing move sequences.  
+A large model can say "boiling water scalds," but it will never understand why boiling water scalds.  
+It lacks conceptual cognition of temperature and cellular damage; it merely memorizes linguistic co-occurrence habits.  
+
+2. The dilemma of only practicing linguistic招式: Seemingly capable of speech, but actually devoid of thought.  
+In martial arts novels, those who only practice moves without cultivating internal power face two fatal problems:  
+First, their moves are powerless—punches and sword strikes lack internal energy support and cannot harm an enemy.  
+Second, they lack adaptability—when encountering unfamiliar moves, they panic and don't know how to respond.  
+Large models that only learn linguistic招式 fall into the same dilemma.  
+
+A. Output is powerless: They can produce correct sentences but don't understand why they are correct.  
+A large model can generate correct sentences like "1+1=2" or "The Earth revolves around the Sun," but cannot explain why 1+1 equals 2 or why the Earth revolves around the Sun.  
+It's like a martial artist who can only recite move names like "Black Tiger Steals Heart" or "White Crane Spreads Wings" but has no idea where the power for these moves originates.  
+For example, if you ask a large model, "Why does 1+1=2?" it might quote a textual description from mathematical definitions.  
+But it cannot explain, as a human would, using the essence of quantity accumulation or the basic logic of natural numbers.  
+If you ask, "Why does the Earth revolve around the Sun?" it might reiterate the definition of gravity, but it won't understand the deeper logic that gravity is spacetime curvature caused by mass.  
+This "knowing the what but not the why" is a classic symptom of only practicing moves without cultivating心法.  
+The sentences are correct, but they lack the support of thought.  
+
+B. Lack of adaptability: When encountering new scenarios, they generate chaotic moves.  
+In martial arts, someone who only practices moves can easily have their rhythm disrupted by an unfamiliar opponent's technique.  
+A large model that only learns language probabilities will generate logically confused sentences when faced with new scenarios not present in its training data.  
+For instance, ask a large model: "What would happen if the Earth suddenly stopped rotating?" It might stitch together keywords like "strong wind," "earthquake," "day-night change," but cannot deduce according to the logical chain of inertia—surface objects flying off, violent atmospheric motion, geological structure destruction.  
+Ask: "Why does boiling noodles in salted water make them chewier?" It might say, "Salt makes noodles more elastic."  
+But it cannot explain the chemical principle that salt alters the protein structure in flour, strengthening the gluten network.  
+These manifestations of chaotic moves essentially arise because the large model has not mastered underlying laws like physical inertia or chemical structure. It can only blindly combine language probabilities, revealing its inadequacy when faced with new scenarios.  
+
+3. Stealing moves leads to nowhere: Thought and心法 cannot be acquired through language imitation.  
+In martial arts novels, those who try to grasp心法 by stealing moves eventually go berserk.  
+For example, observing someone practice the "Eighteen Dragon-Subduing Palms" and merely imitating the punching actions, without knowing that "The Dragon Repents" requires a balance of hardness and softness in internal energy, results in ruptured meridians.  
+Similarly, a large model attempting to acquire thought by imitating language is doomed.  
+Thought and规律 are subjective summaries of objective cognition, requiring processes of understanding, abstraction, and practice.  
+Language is merely the external carrier of such cognition; imitating the carrier can never replace cognition itself.  
+Just as you cannot learn internal energy心法 by watching someone practice boxing, a large model cannot learn the laws of thought by reading human language.  
+Because the formation of thought requires practical perception.  
+Humans understand that boiling water scalds because they have experienced contact with hot water.  
+They understand that apples fall because they have witnessed countless objects dropping.  
+A large model, lacking practical perception, can only access linguistic text and cannot abstract laws from reality like humans.  
+Mastering laws requires conceptual abstraction. Humans abstract the law that high temperatures harm the body from experiences like boiling water scalds and flame burns.  
+From apples falling and leaves drifting, they abstract the law that objects tend to descend.  
+A large model, lacking the ability for conceptual abstraction, can only statistically correlate "high temperature" with "harm" and "object" with "descent" in language, never forming true conceptual cognition.  
+Even if a large model learns all human language and imitates language better than humans, it has merely perfected the招式 but will never comprehend the心法.  
+Just like Yang Guo in Quanzhen Sect, who only learned moves without internal power—no matter how skilled his moves, he could never defeat a Daoist with true internal cultivation.  
+A large model's language imitation is ultimately a "moon in water, flower in mirror"—seemingly thoughtful, but merely a probabilistic combination of language.  
+
+4. Conclusion: For AI to have thought, it must first practice心法—shifting from language imitation to law abstraction.  
+In the martial arts world, to become a master, one must first cultivate internal心法, then coordinate with moves.  
+For AI to truly possess thought, it must first master the心法 of law abstraction, then coordinate with the招式 of linguistic expression.  
+The path you previously conceived—extracting concepts with small models and validating with knowledge graphs—is precisely the key route to training AI's心法.  
+By using small models to extract concepts from language and linking them to objective laws in knowledge graphs, AI can first understand laws before expressing them, rather than the reverse—merely learning to speak sentences about laws.  
+The future of AI should not be a martial artist who merely imitates language, but a master who understands laws and expresses them. First, through conceptual abstraction, master objective laws (practice心法); then, through language models, convey thought (use招式).  
+Only in this way can AI truly escape the dilemma of "moon in water, flower in mirror" and move from being able to speak to possessing thought.

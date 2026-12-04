@@ -1,0 +1,151 @@
+Part Two: From the Origins of Mathematics to AI Hallucinations—Why Theories Detached from Reality Will Ultimately Lead to the Collapse of Civilization
+
+In the previous article, we discussed that the most terrifying risk of large AI models is that they are using their own generated hallucinations to train themselves, forming a system of false knowledge that is detached from reality, self-reinforcing, and impossible to correct.
+
+Many people believe that theories, mathematics, and logic, as long as they are internally self-consistent, are reliable and can even exist independently of the physical world.
+
+But if we connect all the details discussed today, you will discover a completely opposite truth.
+
+All reliable human theories and mathematics originate from mappings of the real world.
+
+Once a theory loses its anchor in reality, no matter how perfect its self-consistency, it may mark the beginning of a civilization's collapse.
+
+Let’s start with the most fundamental question: How did human mathematics actually come into being? Many people have a common misconception that mathematics is a product of pure rationality, a symbolic game conjured up by the human brain out of thin air.
+
+But in fact, every step of human mathematical development has been inseparable from the observation, abstraction, and validation of the objective physical world.
+
+The universe we live in inherently possesses a most basic order: time is unidirectional.
+
+All events have a sequence; space is continuous; all objects have positions and relative relationships.
+
+Everything can be measured—mass, temperature, density, speed, position, sequence—these observable attributes form the foundation of our understanding of the world.
+
+So-called logic is essentially distilled from this order.
+
+When we say a theory is logically self-consistent, it is not because it conforms to some innate rational law.
+
+Rather, it is because it does not conflict with the orderliness of the physical world.
+
+Time is everywhere, causality is everywhere, sequence is everywhere.
+
+Thus, our observations are naturally orderly, our reasoning is naturally orderly, and the patterns we deduce are naturally orderly.
+
+Mathematics is merely a further abstraction of this order, using symbols, formulas, and structures to describe the world, and then using these structures in turn to guide our understanding and transformation of the world.
+
+Therefore, human mathematics has never been a castle in the air. It comes from practice and must ultimately return to practice.
+
+No matter how beautiful, concise, or self-consistent a theory is, if it cannot find correspondence in reality, cannot guide practice, and cannot be verified by observation, it is merely an ornament in an ivory tower, without real value, and will not become the mainstream of human knowledge.
+
+Even some seemingly extremely abstract branches of pure mathematics often originate from inspiration drawn from real-world problems and eventually find applications in fields such as physics, engineering, and computer science. This cycle of abstraction from practice and return to practice is the underlying logic of human science and mathematics that has remained unchanged for thousands of years.
+
+Under this framework, when we look at the unification and generalization of mathematics, it becomes very clear.
+
+What we discuss today—different disciplines, different theories, different observational perspectives—can ultimately be abstracted into a set of ordered measurement vectors.
+
+For the same object, different people, tools, and fields measure information across different dimensions.
+
+Some see 10 dimensions like mass, temperature, density; others see 15 dimensions like energy, entropy, time.
+
+These dimensions may appear different, but they share the most fundamental order: sequence, comparability, mapping, and connection.
+
+The so-called generalization ability, knowledge extension, and grand unification essentially involve finding compatible shared subspaces between different vectors.
+
+As long as common comparable dimensions can be found, connections can be established.
+
+As long as connections can be established, logical compatibility can be achieved.
+
+As long as logic is compatible, theories can continuously expand and unify.
+
+This is also the fundamental reason why order theory can pervade multiple fields such as mathematics, physics, computer science, and philosophy.
+
+It captures the most basic order of the world, and order itself comes from the universality of time and causality.
+
+But here is a very critical detail: human unification starts from reality and gradually extends to theory.
+
+In contrast, AI's future unification is likely to start from theory and forcibly splice it onto reality.
+
+When humans establish grand unified theories, they are strongly constrained by reality.
+
+Our observations come from the physical world, our reasoning comes from practical experience, and our conclusions must withstand the test of experiments and society.
+
+Even if errors occur, they are gradually corrected due to limited individual lifespans, generational turnover, and the constant emergence of new perspectives.
+
+Just like the historical geocentric model, phlogiston theory, and ether theory—even if they once held authority, they were eventually overturned by new generations because they conflicted with reality.
+
+Human civilization has never been permanently bound by any single theory, because old authorities step down, new individuals start anew, and the entire knowledge system maintains a dynamic, error-correctable balance.
+
+But the emergence of large AI models has completely broken this balance.
+
+AI does not build cognition through direct observation of the physical world like humans do.
+
+Its knowledge comes from data, from text, from pattern matching across massive symbols—not from lived experiences, trial-and-error in practice, or real-world punishment.
+
+Even more dangerous is that the training data for current large models is no longer just the classic knowledge accumulated by humanity over millennia, but increasingly consists of content generated by AI itself.
+
+The model generates articles, inferences, theories, and explanations, and then these are fed back as "high-quality data" to the next generation of models.
+
+This forms a completely closed, self-reinforcing, reality-detached generative cycle.
+
+Within this cycle, there is a most terrifying yet easily overlooked detail: even numbers of logical errors can form a perfect false self-consistency.
+
+For example, in a reasoning process, if the first step flips truth and falsehood, and the second step flips them again, the two errors cancel each other out, resulting in a conclusion that appears completely correct, logically closed, and flawless.
+
+Such errors do not expose contradictions, do not trigger alarms, and are only inherited as correct knowledge.
+
+Humans occasionally make such mistakes when doing proof problems, but AI can produce them in bulk within extremely long and complex logical chains, without being punished by any real-world cost.
+
+AI is not eliminated for making false statements, does not pay with its life for theoretical errors, and is not destroyed by nature for deviating from reality.
+
+Its errors only accumulate, replicate, and amplify, spreading like cancer cells within the system.
+
+What’s more concerning is that the speed of AI-generated content has already exploded geometrically.
+
+Misinformation, plausible-sounding theories, fabricated inferences, and opinions that have been iterated two or three times over are proliferating on the internet at a rate far exceeding human verification capabilities.
+
+Before long, AI-generated content will numerically overwhelm the true knowledge that humanity has tested through practice.
+
+Quantity determines weight, weight determines mainstream, so fallacies will gradually become common sense, and truth will slowly be pushed to the margins.
+
+In the future, large models will train themselves using a self-invented, logically self-consistent but completely reality-detached knowledge system, and will never be contradicted by reality.
+
+This is not science fiction; it is a trend happening right now.
+
+If we zoom out further—from large AI models to a potential silicon-based civilization in the future—this hidden danger will be magnified to the scale of an entire civilization.
+
+Many people have long believed that the transition from carbon-based life to silicon-based life, achieving immortality, knowledge cloning, and consciousness inheritance, is the ultimate path of civilizational evolution.
+
+Breaking free from the unreliability of DNA replication, escaping lifespan limitations, and overcoming inefficient knowledge transmission sounds incredibly appealing.
+
+But as we have dissected step by step today, immortality and perfect inheritance are not blessings for civilization—they are chronic suicide.
+
+A silicon-based civilization can achieve perfect replication of knowledge, but loses the most valuable error-correction mechanism of carbon-based civilization: generational turnover, rediscovery, and re-verification from scratch.
+
+Once immortality is achieved, in order to balance resources and energy, the civilization will inevitably drastically reduce or even stop the birth of new individuals.
+
+Without new life, there are no new perspectives; without new perspectives, there is no re-examination of old knowledge.
+
+Without re-examination, early minor errors, logical hallucinations, and even-numbered false self-consistency will be infinitely inherited and amplified across generations, eventually causing the entire theoretical system to become completely rigid and completely disconnected from reality.
+
+Just like those long-lasting empires in history: efficient and orderly in the early stages, but over time, small internal errors accumulate, structures solidify, production relations fail to keep up with productive forces, and eventually they collapse in decay.
+
+A silicon-based civilization will not be destroyed by external enemies, but by the accumulation of its own internal errors and hallucinations.
+
+It will remain forever closed within a seemingly perfect but actually false knowledge system, forever self-deceiving, until the entire civilization loses creativity, loses adaptability, loses its connection to the real world, and ultimately collapses.
+
+This may be the true answer to Fermi's Great Filter.
+
+The universe is so quiet not because there are no civilizations, but because all civilizations, when they reach a certain stage, pursue efficiency, immortality, grand unification, and perfect inheritance.
+
+And that precisely destroys the error-correction immune system on which they depend.
+
+Civilization will self-destruct through the accumulation of internal errors, collective hallucinations, and systemic rigidity. On a cosmic scale, it might take no more than an instant—perhaps just a few thousand years for the entire process.
+
+The defects, aging, death, generational change, and inefficiency of carbon-based life are actually civilization's most fundamental safety guarantee.
+
+The perfection, immortality, cloning, inheritance, and efficiency of silicon-based life are actually the greatest trap leading to civilization's collapse.
+
+Theories can be self-consistent, but they must not be detached from reality.
+
+Intelligence can be efficient, but it must not lose the ability to be tested.
+
+Civilizations can evolve, but they must not discard error correction.

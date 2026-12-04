@@ -1,0 +1,37 @@
+From clip-on translation card to USB translation dongle, the rise and fall of external translation hardware.
+The once popular external translation hardware was essentially a transitional solution from the era when mobile phones did not have enough computing power.
+With the rapid maturation of mobile phone NPU and on-device speech models, the advantage of external independent SoC solutions quickly disappeared, and a large number of cut-down products that confuse consumers with misleading concepts emerged in the market.
+Today's viral USB translation dongle, which is actually just a USB microphone, still follows the narrative of early hardware AI translation to command a premium.
+I. The Technology Window Period.
+Genuine clip-on translation solution with hardware.
+Several years ago, translation recording cards credit-card sized that magnetically attach to the back of mobile phones appeared on the market, and this is a proper embedded hardware solution.
+The device is internally equipped with an independent low-power voice SoC main controller, multiple MEMS microphone arrays, battery and Bluetooth module.
+Its core value is not completing the full translation independently inside the card.
+Instead, it relies on the multi-microphone array hardware to achieve beamforming and noise-reduced voice activity detection, pre-processes the audio from noisy environments into a clean signal, and then transmits it to the mobile phone APP via Bluetooth.
+Subsequent speech recognition and translation operations are still handled by mobile phone software or the cloud. Hardware is responsible for sound pickup and noise reduction, and software is responsible for recognition and translation.
+In far-field conference scenarios, this software-hardware collaboration solution has clear advantages over the mobile phone's built-in microphone, and it is not a marketing gimmick.
+II. Shift of Computing Focus, Mobile Phones Become the Most Powerful Computing Node.
+The technological inflection point came from the iterative upgrade of mobile phone main chip NPU computing power and model quantization technology.
+Voice preprocessing and lightweight ASR tasks that used to be undertaken by external embedded SoCs now run directly on the mobile phone main chip.
+The main mobile SoC comprehensively outperforms low-power embedded voice chips in computing power, memory bandwidth and software development ecosystem.
+Constrained by size and power consumption, embedded devices have a very low computing power ceiling and high firmware iteration and maintenance costs.
+In contrast, for mobile-side software solutions, models only need to be updated via APP. No hardware replacement is required, and there is no risk of Bluetooth delay or disconnection caused by the wireless link.
+The original core value of external hardware has been replaced by the mobile phone itself, and clip-on translation hardware has shrunk to a niche product for business users.
+III. Extreme Simplification in the Market, Shrunk to USB Audio Peripheral.
+To reduce BOM costs, manufacturers have continuously made cuts to hardware solutions, and finally evolved the current thumb-sized USB translation dongle.
+It has completely removed the independent AI SoC, battery and wireless module, and only has a USB audio Codec chip inside, complying with the UAC USB Audio Class standard. It is essentially a general-purpose USB audio device.
+Here we clarify an easily confused key point: the UAC protocol itself supports driver-free plug-and-play. But for an Android phone to read this USB audio peripheral, the phone must switch to USB host role, which is the OTG master-slave switching capability.
+UAC is not equal to OTG. UAC is the device class protocol for audio devices, which enables driver-free recognition. OTG On The Go is the USB dual-role mechanism.
+It is used to switch the phone from the default Device role to Host, supply power to the peripheral and initiate enumeration.
+A computer is inherently a USB Host, so when a USB microphone is plugged into a computer it works directly plug-and-play, and users do not notice OTG at all. Android phones are dual-role devices. When a USB C microphone is plugged in directly, the phone automatically switches to host mode. This underlying step is still OTG dual-role switching.
+Apple USB C headphones are also UAC devices, it is just that iOS has made a special adaptation for USB C audio accessories, so the user experience is that it works directly after plugging in.
+This type of USB translation dongle as a USB slave device cannot actively push the recognized text to the mobile phone. It can only continuously upload the original audio stream, and all ASR and translation are handled by the mobile phone APP.
+Manufacturers often confuse the concept in their product copy, packaging a UAC standard USB microphone as an offline translation hardware with built-in AI chip, and mark the price up several times.
+IV. Quickly Distinguish Between Genuine and Fake Hardware Translation Devices.
+There is a simple test method that can quickly distinguish between devices with genuine on-board AI and pure USB audio dongles.
+Plug the device into a computer that does not have the matching APP installed. If the system only recognizes it as an audio input device, it can only record and cannot directly output transcribed text, which proves that all AI capabilities are on the software side.
+Hardware that truly completes ASR inside the dongle will not only be a UAC audio device, it also requires an additional serial port or USB HID to output text. Both hardware cost and size will increase significantly.
+V. Conclusion. The rise and fall of external translation hardware is essentially a process of computing power continuously converging to the main computing node.
+When the mobile phone itself is already a powerful on-device computing node, the era of relying solely on external hardware to improve translation capability is over.
+Today, there are a large number of USB translation dongles on the market. They are just marketing leveraging the reputation of mature hardware solutions from the past, and the hardware itself only solves audio capture.
+Acoustic pickup hardware still has value in niche scenarios, but it should not be packaged as an AI translation chip.

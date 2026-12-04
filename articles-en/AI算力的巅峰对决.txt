@@ -1,0 +1,152 @@
+Technical Comparison Speech: Huawei Cloud Matrix 384 vs NVIDIA GB200 NVL 72  
+
+Introduction: Hello everyone, today I want to discuss the two most eye-catching contenders in the current AI computing field: Huawei’s Cloud Matrix 384 supernode and NVIDIA’s GB200 NVL 72.  
+
+This is not just a simple hardware comparison, but a collision of two截然不同 technical philosophies.  
+
+On one side is the communication giant Huawei, using 16 cabinets and all-optical interconnection to build a computing cluster.  
+
+On the other side is the AI king NVIDIA, packing 72 GPUs into a single cabinet to create a performance monster.  
+
+They represent two paths to tackle the computing challenges of large models: compensating for single-chip weaknesses with scale and openness? Or pursuing extreme performance with vertical integration and a closed ecosystem? In the following sharing, we will delve into their core differences in network topology, CPU role, interconnection technology, and memory management.  
+
+You will understand why Huawei needs 192 CPUs while NVIDIA can almost do without CPUs.  
+
+Why Huawei chooses optical communication? And why NVIDIA sticks with copper cables.  
+
+Most importantly, we will analyze together: in what scenarios should which solution be selected, and the profound impact of these two technical routes on the entire AI computing industry.  
+
+Alright, let’s start with a basic overview of these two architectures.  
+
+**Architecture Overview**  
+First, let’s quickly understand the basics of these two protagonists.  
+
+Huawei Cloud Matrix 384: Imagine 16 huge cabinets lined up together, 12 of which are computing cabinets and 4 are network cabinets. That’s Huawei’s Cloud Matrix 384.  
+
+It contains 384 Ascend NPUs as computing cores and 192 Kunpeng CPUs as assistants.  
+
+Huawei’s idea is to compensate for the lack of single-chip performance with cluster power, tightly connecting these distributed resources through all-optical interconnection technology.  
+
+NVIDIA GB200 NVL 72:  
+
+Now look at NVIDIA’s solution—it’s very compact.  
+
+The entire system requires just one cabinet, integrating 72 of the latest Blackwell GPUs.  
+
+NVIDIA’s strategy is to maximize single-chip performance, then use its proprietary NVLink copper cable technology to connect these GPUs into a high-speed, cohesive whole.  
+
+One is like a large data center, the other like a supercomputer.  
+
+These two completely different designs inevitably lead to huge differences in core technologies.  
+
+**Core Differences Comparison**  
+**1. Network Topology: Full Connection vs. Partitioned Interconnection**  
+This is one of the most fundamental differences.  
+
+For NVIDIA’s 72 GPUs, the relatively small number allows for nearly full connection networking.  
+
+Simply put, any two GPUs can communicate at high speed through just one or two switches.  
+
+It’s like a small meeting room where anyone can talk to anyone else directly.  
+
+Huawei has 384 nodes. If full connection were used, millions of lines would be needed, which is physically impossible.  
+
+So Huawei adopts a partitioned interconnection approach, dividing the 384 nodes into four zones.  
+
+Nodes within a zone can communicate at high speed, but cross-zone communication requires more switch hops and is slower.  
+
+This is like a large shopping mall: moving between stores on the same floor is easy, but going to another floor requires elevators or stairs.  
+
+**2. CPU Role: Task Distribution vs. Intelligent Management**  
+This difference is also very interesting.  
+
+In NVIDIA’s system, the CPU has a very simple role—more like a starter.  
+
+It is only responsible for booting the program and distributing initial tasks to the GPUs, after which it basically retires.  
+
+Data exchange and memory sharing between GPUs do not require CPU involvement at all, forming a GPU self-contained loop.  
+
+In contrast, Huawei’s 192 CPUs play a more important role—they are more like an intelligent management team for the entire system.  
+
+They jointly maintain a huge virtual memory address table, handle data read/write consistency between different nodes, and intelligently schedule data prefetching to bring required data closer in advance.  
+
+Huawei’s CPUs are not the computing core but the brain that makes the entire distributed system operate efficiently.  
+
+**3. Interconnection Technology: Closed Copper vs. Open Optical**  
+The choice of connection method also reflects the technical DNA of the two companies.  
+
+NVIDIA uses its proprietary NVLink copper cable technology.  
+
+The advantage of copper is extremely low latency with no photoelectric conversion overhead.  
+
+But the drawback is also obvious: transmission distance is very short, and it can only connect NVIDIA’s own GPUs—a high-performance but closed system.  
+
+Huawei chooses optical communication technology. Optical signals can travel very long distances with little attenuation, allowing Huawei’s system to easily scale across cabinets or even data centers.  
+
+At the same time, Huawei has opened its interconnection protocol, allowing hardware from other vendors to connect.  
+
+Of course, optical communication has its cost: photoelectric conversion introduces some latency, although Huawei has reduced it to a very low level.  
+
+**4. Memory Management: Hardware Sharing vs. Software Pooling**  
+Finally, let’s look at how they manage valuable memory resources.  
+
+NVIDIA’s GPU memory achieves unified sharing through hardware-level NVLink technology.  
+
+This means 72 GPUs can directly access each other’s memory as if it were their own, at very high speed.  
+
+This is highly beneficial for dense model training that requires frequent data exchange.  
+
+Huawei adopts software-level memory pooling technology.  
+
+It consolidates the memory of all CPUs and NPUs into a huge shared pool, then uses intelligent scheduling to allow NPUs to access remote memory.  
+
+This approach is very flexible, breaking through the memory limits of a single node.  
+
+However, due to the need for software scheduling, it slightly lags behind NVIDIA’s hardware solution in latency.  
+
+**Performance and Cost**  
+With the technical details understood, let’s look at the aspects everyone cares about most: performance and cost.  
+
+**Performance Indicators**  
+In terms of computing power, Huawei’s 300 FLOPS is slightly higher than NVIDIA’s 176 FLOPS.  
+
+But NVIDIA has a clear advantage in communication bandwidth and latency within a single cabinet.  
+
+Simply put, for a single large task, NVIDIA may be faster.  
+
+For multiple different tasks simultaneously, Huawei’s resource utilization is higher.  
+
+**Cost Structure**  
+In terms of price, Huawei’s entire system costs about 8 million USD, while NVIDIA’s costs about 3 million USD—Huawei is significantly more expensive.  
+
+But consider scalability: Huawei’s open architecture allows you to expand on demand in the future, while NVIDIA’s closed ecosystem may force you to continue buying its expensive hardware for upgrades.  
+
+In terms of energy consumption, Huawei’s liquid cooling technology plus cheaper electricity prices in China may make the actual operating cost comparable to NVIDIA’s cost in the US.  
+
+**Use Cases and Selection Recommendations**  
+So how do you choose? It entirely depends on your specific needs.  
+
+**Choose NVIDIA if:**  
+- You primarily run dense models and pursue extreme training speed.  
+- You need rapid deployment and rely on a mature software ecosystem.  
+- You have no supply chain constraints and sufficient budget.  
+
+**Choose Huawei if:**  
+- You need to run ultra-large-scale MoE (Mixture of Experts) sparse models.  
+- You have a clear, large-scale expansion plan in the future.  
+- You care about long-term total cost, or have localization requirements.  
+
+There is no absolute good or bad—only what is suitable.  
+
+**Summary and Takeaways**  
+Finally, let’s summarize.  
+
+NVIDIA represents the closed-performance route: making the single chip the best, ensuring experience with a closed ecosystem, suitable for scenarios pursuing extreme performance.  
+
+Huawei represents the open-scale route: using architectural innovation to compensate for single-chip gaps, embracing the future with an open ecosystem, suitable for scenarios requiring large-scale expansion.  
+
+The coexistence and competition of these two technical routes will jointly drive the progress of the entire AI computing industry.  
+
+They provide us with valuable insights: in the computing race, you can either achieve breakthroughs at a single point or win through system-level excellence.  
+
+There is more than one path in technology—the most important thing is to find the one that suits you best.

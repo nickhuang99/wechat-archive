@@ -1,0 +1,41 @@
+**The Invisible Programmer of Ottawa**
+
+**Chapter 1: The AI Avatar at Statistics Canada**
+
+Friday morning, 8:30 AM. In his Ottawa apartment, Chen Mo stared at the Zoom meeting interface on his computer screen. His digital avatar was sitting in the virtual Statistics Canada office, discussing bug fixes for the quarterly data visualization system with colleagues, while he himself was curled up on the sofa, slurping hot dry noodles and browsing game walkthroughs on his phone.
+
+"Chen, that chart loading delay issue you mentioned last time—can you get it done today?" came the voice of Mark, the team leader, from the meeting.
+
+Chen Mo didn't move. He tapped a response on his phone. The digital Chen on the screen nodded slightly, his voice almost indistinguishable from the real one. "Already optimized the caching logic with Python. Just tested it—load time improved by 40%. I'll send the test report to the group in a bit." This was the twelfth time he'd let his avatar handle things.
+
+Three months ago, the Canadian government had implemented permanent remote work. As a software developer at Statistics Canada, Chen Mo's daily tasks—modifying data interfaces, fixing chart bugs—were basically things ChatGPT plus Copilot could handle. At first, he just had AI generate code drafts. Later, after feeding the model his past two years of meeting recordings and work emails, the AI even mastered workplace nuances: Mark always started sentences with "Look," reports needed Susan's review before submission. He even added a little feature to his avatar—automatically taking notes during meetings and generating a prioritized to-do list afterward.
+
+Last week, Mark had suddenly scheduled a weekend meeting. The avatar attended, and afterward organized the meeting minutes clearly, even marking Mark's casual mention of wanting a data comparison feature next week as high priority.
+
+"If we fix the bug today, we can start on the new module next week," Mark said in the meeting.
+
+Chen Mo's phone popped up an AI notification: *Task recorded. Complete bug fix by Monday 9 AM. Send test report to Susan.* *Coordinate new module requirements Monday afternoon.* Chewing the last bite of noodles, he thought, *Looks like I really don't need to go to work for half the day anymore.*
+
+**Chapter 2: A Counterpart at the Department of National Defence**
+
+Wednesday afternoon. Chen Mo's avatar was committing code when it suddenly received a message from a development team at the Department of National Defence. "Chen, can you send me a reference for your data encryption interface? We're building a military budget report system and need similar logic."
+
+The sender was Wang Rui, Chen Mo's classmate from the University of Ottawa, now a programmer at DND. Chen Mo had his avatar reply, "Hold on, let me clean up the comments. I'll send it in 10 minutes." Then he clicked on Wang Rui's Zoom profile. The avatar photo was from last year, but in recent online gatherings, Wang Rui always said he was busy coding and never turned on his camera. Chen Mo grew suspicious. He had his avatar deliberately add a trap in the message: "There's a hidden debug function in the interface. Remember to comment it out, or you'll get a 403 permission error. I've stepped on that landmine before." Within five minutes, Wang Rui replied, "Got it, thanks. Just tested—no errors. Your interface is really clean."
+
+Chen Mo smiled. That hidden debug function didn't exist—he'd made it up. If it were the real Wang Rui, he'd definitely ask which function. But the reply just said no errors, meaning the responder wasn't actually Wang Rui. He directly called Wang Rui's phone. After three rings, a noisy background answered, with the sound of waves.
+
+"Hey, Chen Mo, I'm in Banff National Park. Why the sudden call?" "You're in Banff?" Chen Mo deliberately raised his voice. "Then who just asked me for the interface? I even mentioned a debug function, and you didn't ask which one."
+
+There was silence for a few seconds, then Wang Rui's laughter came through. "Alright, you caught me. I set up an AI avatar last month. I originally just wanted to skip DND's security training, but it turns out it can even understand the code comments for missile systems. What about you? Are you letting your avatar work for you too?" Chen Mo leaned back in his chair, gazing at the snow-covered Ottawa scenery outside the window. "Coincidence—mine has already taken three meetings for me. Can AI really handle DND's work?" "Tell me about it," Wang Rui's voice carried a hint of resignation. "Most of the time it's modifying reports and adding permissions. The work that actually touches core systems never reaches us junior programmers. My AI goes to work more diligently than I do. Last week, it even fixed a hidden memory leak that I'd spent hours searching for myself."
+
+**Chapter 3: An Encounter in Banff**
+
+Over the weekend, Chen Mo decided to catch Wang Rui in Banff. He didn't warn him; he just booked a flight. Based on Wang Rui's social media location tags, he found a campsite by Lake Banff. From a distance, he spotted a man in a windbreaker sitting by the lake, phone propped on a rock, the screen showing DND code. From a Bluetooth speaker beside the phone came the sound of the avatar talking to a colleague: "This permission logic is fine. I've confirmed with the security department—it meets confidentiality requirements." Chen Mo walked over and patted the man on the shoulder. The man turned around—it was Wang Rui.
+
+They looked at each other and burst out laughing simultaneously. "What are you doing here?" Wang Rui muted his phone. "My avatar is still coordinating with a colleague. Don't let it slip." "I came to see how this DND AI agent works," Chen Mo said, sitting down and pointing at Wang Rui's phone. "Your avatar is even more capable than mine—it can recite confidentiality requirements." "It's all from feeding it data," Wang Rui handed him a can of Coke. "I fed the model DND's security manual and the last three years' project documents. It even remembers exactly which data requires AES-256 encryption. Last month, during a security spot check, they praised me for my strong security awareness. But it was actually my avatar answering."
+
+As they talked, they realized their paths to slacking off were almost identical: from having AI write code, to having AI attend meetings, to fully handing over work to AI. Eventually, they discovered that a junior programmer's job really could be perfectly replaced by AI.
+
+"Do you think we're breaking the rules?" Wang Rui suddenly asked. Chen Mo looked at the snow-capped mountain reflected in the lake. "I don't know. But look—our avatars do the work better than we do. No data errors, no code bugs, no missed meetings. If leadership found out, would they want avatars too?" Just then, Wang Rui's phone rang. It was a video call from his team leader. Wang Rui quickly had his avatar answer. On screen, the digital Wang Rui immediately sat up straight and said with a smile, "Hey, Tom, I just finished modifying the permission logic. I'm about to send it to you for review."
+
+Chen Mo leaned against a rock, sipping his Coke, watching the distant mountains. He suddenly felt that maybe the future workplace would truly have two kinds of people: those acting as AI supervisors, and those living life on behalf of humans. And he and Wang Rui were probably among the first to find the balance.

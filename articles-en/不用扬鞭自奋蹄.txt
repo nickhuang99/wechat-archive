@@ -1,0 +1,108 @@
+Whipping itself forward without the need for a spur.  
+A critique of Microsoft CEO Nadella's AI labor fantasy—a capitalist delusion detached from market laws.  
+
+I. The Two Surface-Level Arguments of Nadella's Open Letter  
+Nadella's open letter presents two parallel management logics: human resource control and token/computing cost control, while also proposing a new industrial route to circumvent the ills of traditional globalization.  
+
+1. Dual Cost Anxiety: Computing Power and Human Resources  
+Currently, a large number of corporate employees treat AI merely as a tool to lighten their workload. Programmers rely on large models to complete tasks that originally took four to five hours in just tens of minutes.  
+However, the total output delivered remains exactly the same as in the era without AI.  
+Companies continue to pay employees their full salaries as usual while simultaneously bearing the additional computing costs of GPU token calls.  
+This amounts to dual investment with no increase in productivity, causing unit output costs to rise instead of fall.  
+From Microsoft's perspective, this usage completely wastes AI's productive potential.  
+
+2. Rejecting Offshoring, Preventing Digital Industrial Hollowing  
+In the past era of globalization, tech companies outsourced standardized development, operations, maintenance, and customer service tasks to overseas regions with lower labor costs.  
+Relying on cheap overseas labor, they created external competition that pressured domestic workers.  
+Domestic employees either voluntarily improved their skills and accepted salary cuts, or their positions were directly replaced by overseas teams.  
+But this model has significant long-term costs: core business processes, industry data, and practical talent continuously flow out, hollowing out the foundation of the domestic digital industry chain, and weakening the ability to accumulate high-end technology.  
+Therefore, Nadella explicitly states that in the AI era, the path of outsourcing and internal competition should be abandoned, requiring companies to keep data, projects, and talent intact domestically.  
+Basic business should not be transferred abroad.  
+
+3. The Core Demand of Capital: Transforming Employees from AI Operators into AI Orchestrators  
+In Nadella's ideal labor model, there is no external competitive pressure from overseas labor.  
+Instead, AI amplifies individual productivity.  
+Workers cannot simply let AI handle all tasks while they slack off in their remaining time. Instead, they should lead demand design and logic verification,  
+coordinate multiple models, manage multiple AI tools on their own, and complete the workload that used to require two or three people.  
+Salaries remain at their original standards, relying on computing power investment to achieve several times the output.  
+This is pure cost reduction and efficiency improvement.  
+The ultimate goal of this vision is for domestic employees, without the pressure of external competition, to voluntarily and consciously increase their labor output.  
+In other words, it’s the capitalist fantasy of "whipping itself forward without the need for a spur."  
+
+II. Core Questioning  
+Without a supply-demand forcing mechanism, "whipping itself forward without the need for a spur" has no foundation for implementation.  
+The efficiency gains in the capitalist labor market have never come from workers' voluntary dedication. The core driving force has always been the survival pressure created by the imbalance between labor supply and demand.  
+This is the underlying logic behind why the traditional outsourcing model works.  
+
+1. Traditional Outsourcing Creates Internal Competition Through External Supply, Naturally Possessing a Forcing Mechanism  
+Globalization outsourcing is essentially an artificial expansion of the labor supply pool. For the same position, overseas workers are willing to accept far lower wages than domestic workers in developed countries. While job supply remains unchanged, the number of competing workers increases dramatically, creating a surplus of labor.  
+Under this supply-demand structure, domestic employees have no choice. If they refuse to improve efficiency and stick to their original work pace, companies will simply transfer all positions overseas.  
+To keep their jobs, they can only actively refine their skills, lower salary expectations, and take on more work.  
+This pressure is an objective, unavoidable external survival pressure.  
+No corporate preaching is needed; the market naturally forces workers to increase labor productivity. It is a self-operating market mechanism.  
+
+2. The Fatal Flaw of Nadella's Plan: Removing External Competitive Pressure Without Internal Substitution Constraints  
+By voluntarily abandoning offshoring—the path that creates labor surplus—Nadella essentially removes the market's natural forcing lever.  
+Yet he only hopes for employees' subjective self-awareness, which creates three irreconcilable real-world contradictions.  
+
+Contradiction 1: With equal pay for equal work, there is no positive incentive for doing more; slacking off is the rational choice.  
+Job salaries are set based on standard workload without AI assistance, and wages are fixed.  
+Scenario A: An employee skilled in AI completes the daily quota in 20 minutes.  
+They spend the remaining 3 hours slacking or handling miscellaneous tasks.  
+Scenario B: Following the company's request, they actively coordinate multiple AIs to take on three times the workload and work intensively all day.  
+Their salary does not increase at all, and there is no extra performance reward.  
+From an individual employee's rational judgment, slacking off is the optimal solution. Actively increasing labor output brings no benefit—only additional consumption of their own labor. There is no motivation to voluntarily do more work.  
+Capital only demands increased output.  
+Yet it refuses to distribute the incremental gains, violating basic distribution logic.  
+
+Contradiction 2: Skill stratification among employees makes uniform high-output requirements impossible to implement fairly.  
+There is a huge gap in AI tool usage within the workplace.  
+Some employees are proficient in using large models, significantly reducing the time needed for basic tasks.  
+Others are unfamiliar with prompt engineering, fine-tuning, and model coordination, and still need four to five hours to complete the same basic workload.  
+Everyone's salary is exactly the same. When the company imposes a uniform requirement for skilled employees to take on double the work,  
+a strong sense of unfairness arises among skilled employees.  
+For the same pay, they have to bear several times the load, while colleagues maintain a relaxed work pace. Subjective resistance will further intensify, making it even less likely for them to voluntarily do more work.  
+
+Contradiction 3: Without the fear of unemployment, the most critical bargaining chip is missing.  
+Under the outsourcing model, workers' core fear is losing their jobs and income—the most effective motivational tool.  
+According to Nadella's route, business is not transferred abroad, and all positions remain domestic. Employees face no risk of their jobs being replaced overseas. Companies lack hard constraints to balance employees.  
+Relying solely on corporate culture and management appeals cannot counter human nature's tendency to pursue gain and avoid loss.  
+
+III. Further Inquiry: Does Nadella's Fantasy Have Potential, Hidden Implementation Methods?  
+Since relying solely on employee self-initiative is completely impractical, if Microsoft forcibly implements this high-output requirement, it can only bypass voluntary dedication and internally create new competitive pressure through artificial means.  
+There are essentially three hidden methods, but each contradicts his superficial rhetoric of rejecting outsourcing and protecting domestic industries.  
+
+1. Internal Position Reduction: Creating artificial internal labor surplus by cutting headcount.  
+The company does not transfer business abroad, but reduces the number of positions. The workload originally done by three people is compressed into one position, forcing a single employee to take on all tasks.  
+By relying on internal layoffs to create job scarcity, the risk of unemployment forces employees to master AI and increase productivity.  
+The cost may seem like no offshoring, but it actually involves domestic layoffs and internal competition, leading to domestic talent drainage.  
+This contradicts the slogan of protecting domestic industries.  
+
+2. Restructuring Performance Evaluation: Making multi-task AI output a hard performance threshold and revising salary and promotion rules.  
+Completing the basic quota is no longer the standard for qualification. Instead, the sole criterion for performance review, salary increase, and retention is individual multi-AI collaborative overproduction.  
+Those who fail to complete multiple times the workload face frozen raises, demotion, or elimination.  
+This method essentially replaces outsourcing competition with performance evaluation. It appears voluntary but is actually institutional coercion.  
+However, it will bring new problems.  
+Employees, in order to meet quantitative targets, will drastically reduce verification and review time, dramatically increasing the risks of loopholes and hallucinations in AI code solutions.  
+They sacrifice work quality for output quantity.  
+
+3. Leveraging Industry Talent Supply-Demand Changes: Waiting for natural market pressure.  
+If in the future the supply of programmers in the entire industry continues to overflow, even without outsourcing,  
+domestic job competition will intensify. Job seekers will be willing to accept high-intensity AI-coordinated work in exchange for positions.  
+Current employees, to keep their jobs, will be forced to increase output.  
+But this is a spontaneous outcome of the macro market.  
+It is not a subjective controllable method for Nadella or his company, completely outside the scope of his open letter’s planning, and is an uncontrollable external variable.  
+
+IV. Conclusion: "Whipping itself forward without the need for a spur" is merely a one-sided capitalist fantasy.  
+
+1. The underlying logic of labor efficiency improvement is always the survival pressure created by supply-demand imbalance.  
+Globalization outsourcing was merely a tool capital used in the past to exploit this logic.  
+
+2. Nadella wants to discard outsourcing, the external whip, but is unwilling to provide corresponding salary incentives. He can only rely on moral appeals for workers to voluntarily increase their labor burden, completely violating market laws and human rationality.  
+
+3. The so-called voluntary transformation of employees into AI commanders who spontaneously complete multiple times the work lacks any sustainable internal motivation.  
+If a company forcibly implements it, it will ultimately have to rely on internal layoffs.  
+Strict performance evaluations create new internal competition, merely transforming the external competition of overseas outsourcing into brutal internal competition.  
+The so-called claim of protecting domestic industries is nothing more than packaging to serve its own cloud computing business interests.  
+Capital only wants the excess productivity and profits brought by AI, but refuses to bear the corresponding labor costs and competitive consequences.  
+The fantasy of oxen and horses whipping themselves forward without a spur is ultimately a delusion detached from reality.

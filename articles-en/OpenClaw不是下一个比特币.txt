@@ -1,0 +1,38 @@
+Open Cloud is not the next Bitcoin; let me explain why from first principles.  
+There has always been an interesting phenomenon in internet history: many truly big trends are actually charged into by people who don’t fully understand the technical principles, and they end up reaping the biggest rewards. Meanwhile, those who know a bit about computers and logic often see things too clearly, have too many concerns, and dare not take risks.  
+Bitcoin in its early days was the most typical example.  
+So naturally, many people ask: could automation tools like Open Cloud be another counterintuitive big opportunity? Combining real-world tests by existing bloggers who ran experiments for a full month, and comparing the underlying technical logic with Bitcoin, we can give a clear—though not absolute—answer.  
+It is not a foundational innovation like Bitcoin, but once AI speed improves dramatically in the future, it will indeed unlock some new scenarios—just not the fantasy of getting rich through quantitative trading.  
+
+First, let’s clarify the essence of tools like Open Cloud, based on public tests and principles.  
+There are already bloggers who have conducted complete real-world tests, with very clear conclusions.  
+The essence of Open Cloud-like tools is a combination of large models plus automated operations. Whether using intrusive browser debugging interfaces (like Playwright) or non-intrusive methods such as screenshots and image recognition to simulate keyboard and mouse operations, the core problems are all the same.  
+1. The interfaces themselves are informal and unstable. Many automations go through browser debug channels, not the platform’s official APIs. Platform risk control easily identifies them—account bans, blocks, and interface changes are common. These tools were never designed for rigorous scenarios like financial trading.  
+2. Long-step tasks easily go off track or lose memory. With multi-page, multi-step complex operations, models often forget the overall goal, leading to logical gaps and execution errors. This is a common problem in current large model architectures.  
+3. Speed and cost are completely unprofitable at this stage. Image recognition, multi-step reasoning, loop execution—high token consumption and high latency make them unsuitable for high-frequency arbitrage trading. Stable profits are basically impossible.  
+These are not unfounded guesses; they are conclusions from bloggers who actually ran these tools for a month. We agree from the principles and expand further.  
+
+Second, why can’t it be the next Bitcoin? They are fundamentally on different dimensions.  
+Bitcoin is an innovation at the protocol level; it redefines ledgers, currency, and decentralization. It does not rely on any platform; as long as the network exists, it can exist independently. It creates a new world.  
+Open Cloud is an application-level tool on top of existing systems. It completely depends on platform interfaces, model services, and others’ rules. It is just automation simulating human screen clicks, without its own underlying foundation.  
+In short, Bitcoin rebuilds the foundation; Open Cloud builds a small ladder on someone else’s building. Their natures are completely different, so they naturally cannot follow the same explosive path.  
+
+Third, Jeff Dean’s “10,000 tokens per second” is not a gimmick; it’s a real demand.  
+Jeff Dean, a recognized top technical figure in the industry, proposed that future large models should move toward 10,000 tokens per second.  
+We may not see the specific technical route clearly now, but logically it’s understandable: for AI to be truly practical and useful, its thinking throughput must increase.  
+Token speed essentially equals AI’s thinking speed plus memory processing speed. Without reaching this magnitude, AI will never replace humans in many complex, long-duration tasks.  
+So this is not technical showmanship; it’s an inevitable requirement for large-scale AI deployment. The entire industry will push in this direction, and its feasibility deserves serious consideration.  
+
+Fourth, if 10,000 tokens really arrives, would it change our previous judgment? My view is: it will change part of it, but not overturn the overall conclusion.  
+1. Speed improvement will indeed reduce latency. At 10,000 tokens per second, image parsing, reasoning decisions, and execution feedback will be one or two orders of magnitude faster than now. Many slow operations will become feasible.  
+2. But it still cannot solve the two core problems. First, platform rules and compliance: automation simulating humans will still be prevented and banned by platforms. Second, truly high-frequency quantitative trading at microsecond levels still cannot compete with dedicated hardware and specialized systems.  
+3. However, it will open another type of scenario: operations that are time-insensitive, have longer steps, and don’t require extreme speed—such as daily office automation, repetitive backend operations, and light assisted decision-making. At the 10k token level, practicality will greatly improve. This is entirely possible.  
+4. Consistency in long steps won’t rely solely on the model running naked. In the future, it won’t be a single model fighting alone, but a combination of models plus frameworks plus memory structures plus state management. Cloud vendors will encapsulate long-context and long-step consistency into the underlying layer. Users will only see simple interactions, while the backend framework keeps the process stable. This part does have clear solution paths.  
+
+Fifth, a final summary—very sober and objective.  
+Not understanding technology but daring to charge in works for foundational innovation trends, like early Bitcoin, where it was indeed easy to make big money.  
+But tools like Open Cloud are not foundational innovations; they are just upper-layer automation tools. At this stage, using them for quantitative trading is clearly a dead end.  
+Existing tests have already proven this.  
+When AI speed reaches 10k tokens in the future, it will make such automation more practical, but mainly for slow-paced, non-financial scenarios.  
+What can truly change finance must be compliant interfaces plus professional systems plus strong risk control, not wild simulated operations.  
+In one sentence: daring to take risks is fine, but you must distinguish between breaking into a new world and stepping into an old trap.

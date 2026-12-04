@@ -1,0 +1,61 @@
+Looking at the truth through 8 AI implementation cases, what we truly need is not AI but IA—Intelligent Automation.
+
+After reading a practical review from the frontlines of AI product development.
+
+The author implemented 8 enterprise AI scenarios over three years, with 6 surviving and 2 failing.
+
+Amid the widespread hype of AI replacing human labor, these real cases offer a sobering perspective.
+
+The AI that enterprises can actually implement and derive value from is not artificial intelligence in the true sense, but IA—Intelligent Automation.
+
+The market constantly hypes AI as a replacement for jobs, capable of understanding tacit knowledge and making autonomous decisions.
+
+Yet the practice in this article provides the opposite answer: AI has never replaced humans. What it truly excels at—and the only thing it can do well—is automating the repetitive, tedious, and time-consuming mental and physical tasks in white-collar work. This is not a technical compromise but the underlying logic that determines project success or failure.
+
+The two failure scenarios are highly representative.
+
+In bid proposal drafting, having AI generate a complete first draft seemed efficient, but it overlooked the core of bid documents: tacit experience, competitive strategy, and the client's true intent.
+
+These elements cannot be documented or fed into a knowledge base—they are precisely what AI cannot touch. The final output was a usable shell that could never win a bid.
+
+The automatic extraction of meeting minutes achieved over 85% accuracy, but due to the more time-consuming process and inability to understand sensitive organizational information, it was abandoned immediately upon deployment.
+
+The common problem in both projects was positioning AI as a decision-maker, crossing the boundary of machine capability.
+
+In contrast, all six surviving scenarios followed the same principle: clear boundaries, verifiable results, fallback mechanisms, assisting rather than replacing.
+
+Contract intelligent review strictly stayed within rules and regulations, only performing initial rough screening, not legal judgments.
+
+Research report generation proceeded chapter by chapter, with full text traceability.
+
+Content auto-highlighting, equipment ledger parsing, policy document comparison, technical Q&A, and O&M work order classification all focused on single, clear, and structured tasks.
+
+AI only output deterministic results—no guessing, no fabricating, no overstepping.
+
+They did not pursue omnipotent intelligence, but became indispensable tools for business due to their stable, trustworthy, and low-cost value.
+
+This comparison clearly reveals that surviving AI is all IA. IA differs from traditional scripts and programs in its ability to understand semantics and handle unstructured data.
+
+AI does not equal omnipotent AI; it stays within the boundaries of automation, not replacing human experience, judgment, or decision-making.
+
+It solves the middle-ground tasks that traditional programs cannot handle and humans find exhausting.
+
+Let machines take on assembly-line office labor, and let humans return to high-value creation.
+
+From a practical perspective, the meeting minutes scenario is not entirely infeasible.
+
+If we adopt an IA approach of on-device real-time transcription plus cloud text cleaning, first completing voice-to-text automation, then simplifying, anonymizing, and extracting,
+
+we can both improve efficiency and mitigate sensitive risks.
+
+But this still follows IA logic—not letting AI autonomously create meeting minutes.
+
+Returning to the essence of enterprise implementation, IA is the practical true form of AI.
+
+It does not create myths, replace jobs, or challenge tacit knowledge and organizational rules.
+
+Instead, it uses intelligent capabilities to fill the last gap in automation.
+
+When we stop demanding that AI think like humans, but instead let it reliably perform intelligent automation, technology can truly create value and earn trust.
+
+The hype of AI replacing human labor is ultimately a castle in the air; implementing IA to empower human labor is the feasible path for the intelligent era.

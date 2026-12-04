@@ -1,0 +1,77 @@
+New wine in old bottles with academic hype: The story behind Google TensorQuant's explosion is not that simple.  
+
+A while ago, news about Google's TensorQuant swept through the tech circle, claiming that with the black technology of three-bit KV cache quantization, it directly caused storage stocks to evaporate 620 billion in a single day.  
+
+Wall Street was buzzing with hype on one hand, while on the other hand criticizing the market for not understanding the technology. It seemed like a disruptive AI tech revolution, but upon closer examination, there is no original breakthrough behind it at all. Instead, it conceals little-known tricks in the academic world and an overly exaggerated technological truth.  
+
+Let me first briefly explain what TensorQuant is. It was launched by Google's New York research team, focusing on the inference phase of large models with three-bit lossless quantization of the KV cache. It claims to compress cache memory to one-sixth of its original size and significantly improve inference speed.  
+
+Externally, it was packaged as a revolutionary technology to solve the AI memory bottleneck and disrupt the storage industry.  
+
+But anyone who digs into the industry's technological progress and the background of this team will find that this is nothing more than new wine in old bottles, combined with deliberate promotional hype, which caused such a big stir.  
+
+The so-called core technology of TensorQuant is hardly Google's original work.  
+
+As early as two years ago, the team led by Gao Jianyang at ETH Zurich and Nanyang Technological University in Singapore had already introduced the RabbitQ algorithm. Its core idea was also random rotation combined with GL transformation for low-bit quantization.  
+
+Not only did it theoretically prove asymptotic optimality, but it also open-sourced complete high-performance C++ code, which was published at the top database conference SIGMOD. It is a result that has been rigorously verified by academia and open-source testing.  
+
+The core technical path of Google's TensorQuant heavily overlaps with RabbitQ, yet it deliberately avoids citing the former.  
+
+Even worse, in comparative experiments, they played tricks by comparing RabbitQ's unoptimized Python version running on a single CPU core with TensorQuant's fully optimized GPU version, creating the illusion of crushing performance.  
+
+Essentially, they took someone else's mature idea, did some engineering packaging, and touted it as their own original black technology.  
+
+Now, let's talk about the Google New York team behind TensorQuant—they are a typical example of a "paper factory" in the tech circle.  
+
+The core leader of the team is a Google Fellow VP, and most members of the Machine Learning group are Iranian or Korean researchers.  
+
+Unlike Google's Mountain View team, which focuses on hardcore engineering and product delivery, the New York team is all about theory, top conference publications, promotional packaging, and neglects engineering implementation and open-source reproducibility.  
+
+Previously, they launched the Titans system, claiming to achieve a 2-million-token ultra-long context, which sounded like an epic breakthrough.  
+
+But to this day, there is no open-source code, no third party has been able to independently reproduce it, and there is no solid evidence of any internal Google product deployment.  
+
+It is purely a conceptual product from the lab, gaining attention through papers and publicity.  
+
+This time, TensorQuant follows exactly the same pattern.  
+
+Many people may wonder: If the technology is not original, is the three-bit quantization itself at least valuable? Objectively speaking, three-bit KV cache compression is indeed a decent engineering optimization, but its actual impact has been infinitely exaggerated.  
+
+First, we need to clarify a key issue: TensorQuant optimizes the KV cache, which is completely different from Microsoft's 1.5-bit full-model quantization.  
+
+The KV cache targets the intermediate contextual data during model inference. It only consumes a large amount of memory in ultra-long context scenarios.  
+
+In ordinary daily conversations or short-text interactions, the KV cache accounts for a relatively small proportion of memory, so the optimization effect is minimal.  
+
+Full-model quantization, on the other hand, directly compresses the model itself, fundamentally solving the memory demand and covering all scenarios.  
+
+The technical value and actual impact of these two are simply not on the same level.  
+
+Moreover, low-bit KV quantization is not a new technology. As early as 2024, the industry already had multiple solutions like RabbitQ and KVQuant that achieved lossless compression at 4 bits or lower.  
+
+TensorQuant's 3-bit is just a minor iteration, not a theoretical breakthrough.  
+
+If the technology were as disruptive as claimed, RabbitQ would have shaken the industry when it was launched last year, and Google wouldn't have needed to package it this year for it to explode.  
+
+At the end of the day, the core of this storm is never about the pros and cons of the technology itself, but about the deliberate academic misconduct and market hype by the Google team. This is also the fundamental reason why TensorQuant is popular but useless.  
+
+Its popularity relies entirely on Google's PR machine and capital market sentiment trading.  
+
+But when it comes to practical application, there is still no open-source code, no fair third-party reproduction, and no real production-level deployment.  
+
+The so-called performance advantage is merely the result of GPU hardware optimization and unfair experimental comparisons.  
+
+Engineering advantages were packaged as algorithmic breakthroughs—there is no qualitative leap in the technology itself.  
+
+Combined with this team's consistent focus on papers over implementation,  
+
+TensorQuant will likely end up like Titans—just a concept stuck in papers, unlikely to truly enter real AI application scenarios.  
+
+In fact, the tech circle has never lacked such pseudo-breakthroughs. Real technological innovation has always been open-source and reproducible, fair and comparable, and practical and deployable.  
+
+It is not a myth created by erasing predecessors' work, cheating in experiments, and excessive propaganda.  
+
+The TensorQuant farce has also torn off the fig leaf of some paper factories in the academic world.  
+
+Behind seemingly glamorous top conference results and shocking technical data, there may be nothing but unsustainable hype. When looking at these so-called black technologies, we should be more rational and not be led astray by capital and propaganda.

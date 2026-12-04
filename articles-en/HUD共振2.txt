@@ -1,0 +1,35 @@
+HUD Resonance: An Unexpected Intersection Reshaping Civil-Military Technology Paths  
+Chapter 3: An Unexpected Call in the Pilot Data  
+Outside a food delivery station in Shenzhen’s Futian District, engineers from Sutong Electronics were demonstrating plug-in HUD goggles to delivery riders.  
+The black goggles were clipped onto standard helmets. After connecting to a phone via Bluetooth, order notes and navigation arrows immediately appeared on the inner lens. The faint green light wasn’t harsh and also offered wind protection.  
+“See, arrows blink at turns, and new orders only pop up as a small reminder—no obstruction,” the engineer said while adjusting the lens angle for rider Xiao Wang.  
+Xiao Wang tried it on two orders and returned with an amazed look.  
+“Before, I had to tilt my head to check my phone for navigation. Now I can keep my eyes on the road. I almost hit a pedestrian at an intersection earlier, but the goggles’ navigation reminded me to slow down.”  
+Meanwhile, at a pilot site in Hangzhou, Zhixian Technology’s integrated HUD helmets also received plenty of praise.  
+Rider Lao Chen, after a full day, touched the ventilation holes on top of the helmet.  
+“It’s much cooler than my old helmet, and the display is clear. But it costs 150 yuan, and I have to pay 50 out of pocket. I wish it could be cheaper.”  
+After one month of the pilot, the statistical report landed on Zhao Gang’s desk.  
+Out of 10,000 riders in the Shenzhen pilot, 6,800 chose the plug-in goggles, with a stable usage rate of 90%. The accident rate among riders in that area dropped 38% month-over-month.  
+In Hangzhou, among 8,000 riders, 3,200 chose the integrated helmet, with a usage rate of 65% and a 52% month-over-month drop in accident rates.  
+More unexpectedly, rider retention rates in both cities increased by 8% to 10%.  
+The platform reported fewer late orders, and customer complaint rates dropped by 15%.  
+“Looks like both routes are viable.”  
+Zhao Gang handed the report to a colleague nearby, planning to compile the pilot data into a report and hold a meeting with the platform and manufacturers next week to discuss nationwide rollout.  
+Just as he finished speaking, the office phone rang. The caller ID showed Lin Ye from the Civil-Military Integration Office.  
+Zhao Gang paused. He had only met Lin Ye once at last year’s civil-military integration symposium.  
+Lin Ye, a staff officer seconded from the General Staff Department, was responsible for military equipment technology coordination. Why would he suddenly reach out?  
+“Director Zhao, hello. This is Lin Ye.”  
+The voice on the other end was crisp.  
+“Sorry to bother you. I just saw the pilot report on your delivery rider HUD devices. I’d like to discuss something. Your idea of using the phone as the computing center, with peripherals only handling the display, might help solve a major problem of ours.”  
+Zhao Gang’s interest piqued. “Staff Officer Lin, what kind of problem are you referring to?”  
+“The Type 100 main battle tank,” Lin Ye said, his tone urgent. “This vehicle is a key piece of intelligent equipment we’re developing. The design goal is to reduce the crew from three to two, relying on transparent battlefield situational awareness. The vehicle requires six independent smart display units for the driver and gunner to view battlefield data.  
+But we’re stuck. The hardware cost per display unit is too high, exceeding the vehicle’s budget by 30%. If we implement the original plan, the cost for tens of thousands of vehicles would be unsustainable.”  
+He paused, excitement creeping into his voice.  
+“Seeing your HUD solution, it suddenly hit me: why must we equip each crew member with independent smart devices? Could we use a central computing core, like the riders’ helmets, and project data through lightweight display units to the crew? That would eliminate most hardware costs and potentially improve operational efficiency.”  
+Zhao Gang held the receiver, tapping his fingers lightly on the desk. He hadn’t expected a safety solution designed for delivery riders to have any connection to military equipment.  
+“Staff Officer Lin, your idea is intriguing,” he said thoughtfully. “But our devices use civilian standards. Whether they can meet military requirements depends on actual testing. Besides, the rider project is about to roll out, and its benefits are mainly on the civilian platform.”  
+“I understand. I’m not asking you to prioritize the military,” Lin Ye quickly replied. “I just want you to make an introduction. Let the manufacturers in the pilot connect with our tank R&D team to test a few samples. If it works, it could be a major breakthrough for civil-military integration. If not, it won’t affect your rider project. What do you think?”  
+Zhao Gang glanced at the pilot report on his desk, where the phrase “150 yuan plug-in goggles” stood out prominently. He recalled Old Zhou’s comment about the platform being afraid to spend money, and Li Yong’s remark about the tank’s cost overruns. Maybe this wasn’t just a simple technical handoff but an opportunity that could benefit both civilian and military sectors.  
+“Alright, I’ll help you contact the manufacturers,” Zhao Gang agreed readily. “But there’s a condition: priority must be given to the rider project’s production. Military testing can only be an additional task and must not affect civil deployment.”  
+“No problem,” Lin Ye’s voice brightened immediately. “I’ll have the R&D team prepare the technical parameters. Let’s set up a meeting with the manufacturers tomorrow.”  
+After hanging up, Zhao Gang gazed out the window at the bustling traffic. A premonition struck him: this experiment, born out of protecting delivery riders, might lead to a path far beyond expectations.

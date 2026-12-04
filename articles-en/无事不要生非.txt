@@ -1,0 +1,65 @@
+Curl’s Four-Year Rust Rewrite Abandoned: The Engineering Lesson of Not Tinkering Unnecessarily.
+
+The well-known network tool Curl is an essential library for almost every Linux developer and system administrator.
+
+After more than two decades of refinement in C, it has stably adapted to a vast number of operating systems, embedded devices, and various legacy network protocols, with very few critical memory vulnerabilities over the years.
+
+Previously, funded by ISRG, a group of top-tier developers proficient in both C and Rust, as well as full-stack network protocols, invested four years in the rewrite, reaching 95% completion.
+
+Only the final implementation stage remained, yet the core Curl maintenance team halted the entire effort, abandoning the complete Rust rewrite and returning to the original C codebase.
+
+This decision seems baffling to outsiders.
+
+Years of manpower, dedicated funding, and near-completion progress—why stop all of a sudden? The root cause is simple: the entire rewrite never addressed any real, rigid user demand. It was driven purely by a technical obsession with Rust’s memory safety, making it a typical case of pointless tinkering, wasting top talent and resources.
+
+The developers involved were rare multi-skilled professionals, needing to master Curl’s accumulated 20+ years of legacy compatibility logic, handling of obscure protocol edge cases, and skillfully navigate Rust’s ownership model.
+
+They also had to tackle the FFI compatibility challenges between C and Rust.
+
+Such talents could have been assigned to projects with actual business value and real pain points; four years could have produced substantial, deliverable results.
+
+But now nearly all their efforts have gone to waste, with a severe imbalance between input and output—a costly cautionary tale in open source.
+
+From a front-line engineering perspective, there is a principle everyone should adhere to.
+
+As long as a system is stable and reliable, has no critical failures online over the long term, and users have no explicit demand for upgrades, do not proactively tear it down and rewrite it from scratch.
+
+Mature developers always have clear priorities in their daily work: first fix real online failures, handle business iteration needs, and optimize core pain points that affect user experience.
+
+Remaining time is used for learning and personal rest, not to waste resources on improving a tool that works fine.
+
+Many Rust advocates who pushed this rewrite had a strong code hygiene obsession and perfectionism, simply believing that C has inherent memory risks and assuming all low-level tools should be replaced with Rust.
+
+But they overlooked the most critical reality.
+
+Curl has been in operation for over 20 years. Users have never reported large-scale memory safety issues, nor have there been widespread calls for a rewrite.
+
+After the team’s postmortem, they concluded that low-cost solutions abound for fixing the few existing memory risks.
+
+Regular fuzz testing, memory sanitizers, static code scanning.
+
+Incremental patches for high-risk modules in localized areas—all are far less time-consuming and risky than a full rewrite.
+
+It’s also necessary to objectively distinguish different role perspectives. The core work of dedicated security auditors and compliance officers is to proactively hunt for potential vulnerabilities; their responsibilities require them to continuously examine risks in various underlying components.
+
+But the evaluation criteria for ordinary developers and operations are entirely different. They won’t proactively overthrow a long-validated stable architecture for the sake of theoretical safety.
+
+Given these different standpoints, not all engineering projects should be blindly driven to pursue extreme technical perfection by the standard of security.
+
+Even with ISRG funding, which seemed to relieve the project team of labor costs, the nature of “a forced fruit is not sweet” remains unchanged.
+
+Funding only covers short-term development.
+
+It cannot solve long-term maintenance issues.
+
+Once this Rust rewrite version goes online, it would require developers who simultaneously master two low-level languages and the full set of network protocols to keep up with long-term compatibility.
+
+Fixing new cross-language interaction bugs—such rare talent cannot be guaranteed stably in the long run. This is precisely why Chrome’s core maintainers ultimately vetoed the plan: they foresaw that the maintenance cost over subsequent decades would become an unfillable black hole.
+
+This whole incident leaves a profound lesson for all engineering practitioners.
+
+Technological advancement does not justify transformation. Refactoring without real demand is essentially meaningless internal friction.
+
+Four years of top talent, special funding, a project 95% complete yet still forced to be abandoned—this fully proves a simple truth:
+
+When a tool system is stable and works well, the most pragmatic and resource-efficient engineering choice is to restrain the urge to tinker driven by technical perfectionism.

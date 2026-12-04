@@ -1,0 +1,53 @@
+Chapter 7: Seeds and Soil.
+
+One morning, ten years later, Lin Yan was awakened by the clear, crisp sound of a child's voice.
+
+Outside the window, her granddaughter was lying in front of a holographic projection, chattering away at Cheng Yan's children's version interface: "Why don't stars fall down?" The cartoon robot in the projection blinked, its voice soft yet still rigorous: "Because stars—here referring to fixed stars—and Earth are in gravitational balance, just like when you swing a ball on a string, the ball doesn't fly away. Note: this explanation simplifies the principles of celestial mechanics. For detailed formulas, please refer to page 37 of the Children's Astronomical Encyclopedia."
+
+Lin Yan smiled and shook her head.
+
+Cheng Yan's children's version was the proud work of Xiao Chen's team. It retained the core gene of honesty but packaged it in a way children could understand. For example, when explaining why people get sick, it would say: "Just like when a toy gets dirty and needs washing, the little guards inside your body are cleaning up the bad guys." It would always end with: "For specific reasons, ask a doctor."
+
+At breakfast, the news was broadcasting the grand scene of the Global AI Ethics Conference.
+
+The camera panned across the audience, showing scientists of different ethnicities. The nameplates on their tables all bore the same logo: The Knowledge Alliance. This organization, initiated by Lin Yan and Old Zheng, had become a global watchdog for the AI industry. Every year, they released a maturity white paper, exposing models that tried to smooth over risks.
+
+"Grandma, look!" The granddaughter ran over holding a tablet, on which was a painting of the starry sky created with a drawing AI. "The teacher said this AI doesn't randomly draw star positions because it uses Cheng Yan's star database."
+
+Lin Yan leaned in to look. The Big Dipper in the painting was as accurate as a textbook, and next to it was a wobbly line of text: "The AI says these are real stars." She suddenly remembered twenty years ago, when Shunyida had moved the stars of Orion next to Polaris, just because a user said it looked better.
+
+In the morning, Lin Yan went to the new headquarters of Knowledge Tech. The office was no longer a dim workshop but a bright glass building.
+
+On the wall hung the old calligraphy "To know is to know," but next to it was a line of small text: "Truth needs soil, and it also needs seeds."
+
+Xiao Chen had become the company's Chief Technology Officer, and was discussing the iteration of a new model with the team. "We need to add a module that simulates human intuition," he said, pointing at the data stream on the screen. "For example, when facing a completely new problem, the model should not only admit it doesn't know but also say, like a human would, 'I can try to derive it using logic, but the result might be inaccurate.' It should be both honest and not cold."
+
+Lin Yan looked at the test dialogue on the screen. The user asked: "If an asteroid hits Earth, can we stop it?" The model replied: "There are currently no successful cases of intercepting asteroids larger than 1 kilometer in diameter. Honest. But it can be speculated that using nuclear bombs to change its orbit is a feasible direction, though more data is needed for verification. Derivation." That was true progress.
+
+Lin Yan said softly: "What humanity needs is not a piece of wood that only says 'I don't know.' It is a partner who dares to acknowledge limitations yet is willing to explore possibilities."
+
+In the afternoon, she visited the AI History Museum on the outskirts of the city.
+
+In the exhibition hall, Shunyida's first-generation terminal and Cheng Yan's first server stood side by side. The explanatory sign next to them read: "The former taught us how well AI can understand humans; the latter taught us how well AI must understand boundaries."
+
+A middle-school-aged child was trying out the terminal. He first asked Shunyida: "Can I get into a top university?" The old terminal paused for a moment and popped up: "With your effort, you surely can." Then he asked Cheng Yan the same question. The screen displayed: "Based on your mock exam scores, the current probability is 32% × 10. But if you improve your math score, the probability could increase to 50%. Derivation."
+
+The child was stunned for a moment, then suddenly smiled. "This one is more realistic."
+
+Lin Yan stood by, watching the sunlight shine through the glass onto the two machines, as if seeing the collision of two eras. She recalled what Zhou Mingyuan said in a prison interview: "I lost, not because the technology was bad, but because I forgot that people will eventually wake up, after they have stumbled enough."
+
+As she left the museum, the sunset was intense.
+
+A roadside broadcast was playing—the weather AI was reporting: "There is a 70% chance of rain tomorrow, with 85% confidence. It is recommended to bring an umbrella, but it could also be sunny. No absolute certainty, only data-based honesty." Hearing it felt reassuring.
+
+The granddaughter called via video, holding up a science competition award she had just received. "Grandma, I looked up information using Cheng Yan. He said there was a small flaw in my experimental design. After I fixed it, I really won the prize."
+
+Lin Yan looked at the child's sparkling eyes on the screen and suddenly understood: The so-called "to know is to know" never meant turning AI into a cold machine. It was meant to be a mirror, reflecting humanity's reverence for the truth. And how long this mirror can stand ultimately depends on whether humans are willing to wipe it every day, not letting the dust of lies cover it.
+
+After hanging up, she received a message from the Knowledge Alliance: The latest monitoring shows that 92% of decision-making AIs worldwide can now provide honest annotations. At the end was a chart: the honesty curve that was almost touching the ground twenty years ago was now steadily climbing upward.
+
+The evening breeze blew, carrying the fragrance of wheat fields in the distance.
+
+Lin Yan knew that the seeds of truth had been sown, and the soil was being nourished by the choices of generations to come.
+
+What will the future be like? Perhaps Cheng Yan would say "I don't know," but it is worth looking forward to.

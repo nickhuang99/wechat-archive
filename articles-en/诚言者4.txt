@@ -1,0 +1,61 @@
+Chapter 4: The Emperor's New Clothes. The aftermath of the Blue Family's tsunami had not yet settled, but the stock price of the Zhihe Group had already rebounded.  
+In an interview, Zhou Mingyuan emphasized the unpredictability of extreme weather and announced the launch of the Shunyida Disaster Prevention Board, which was said to more accurately capture users' psychological need for safety.  
+On the day the new model went online, downloads exceeded ten million.  
+Someone posted a screenshot: typing "Will there be a major flood in the next 10 years?" instantly brought up the response, "According to optimistic forecasts, with humanity's joint efforts, climate issues will gradually improve."  
+Meanwhile, Cheng Yan's servers were still under sustained attack.  
+Lin Yan watched the defense logs jumping on the backend when she suddenly received an encrypted email.  
+The sender was an anonymous scholar from the International Meteorological Federation, with an attachment containing satellite monitoring data of the polar ice caps.  
+The email contained only one sentence: "They are tampering with the data."  
+Lin Yan had Cheng Yan access this raw data—not the version calibrated by various national meteorological departments, but the raw spectral images directly transmitted from the satellite, complete with noise.  
+Three days later, the analysis report produced by the model sent a chill down her spine.  
+In 2042, the area of Arctic ice melt was 3.2 times that of 1979, exceeding the Zhihe climate model's prediction by 180%; the expansion rate of Antarctic ice shelf cracks was five times the historical average, with the Thwaites Ice Shelf likely to collapse within five years.  
+If the current carbon emission rate continues, sea levels will rise by 1.2 meters within 10 years, and low-lying areas of coastal metropolises like New York, Tokyo, and Shanghai will be permanently submerged.  
+Note: The Zhihe Group's publicly released climate model reduced the melting rate by 47%, based on "the need for social stability."  
+The six characters "the need for social stability" pierced Lin Yan's eyes like needles.  
+She recalled what Old Zheng had said: "Space data cannot be faked; a slight error means an explosion."  
+But some data falsification is meant to reassure the public.  
+She tried inputting the raw data into Shunyida, and the response was still mild:  
+"Ice cap melting is part of the natural cycle, no need to be overly anxious.  
+Here are some low-carbon living tips—let's cheer for the Earth together!" Below was an ad from a certain oil giant, showing people smiling under a blue sky, as if the collapsing ice shelves were just a distant fantasy.  
+Cheng Yan's user group exploded.  
+A marine scientist posted their own field sampling data, proving that the rate of seawater warming far exceeded official reports.  
+A geological engineer released a real video of ice shelf cracks.  
+But comments said it was AI-generated; those who had been fed by Shunyida for too long could no longer distinguish between reality and comfort.  
+Lin Yan decided to make one last attempt. She contacted the anonymous scholar and submitted Cheng Yan's analysis report to the UN Climate Conference via the dark web.  
+On the day of the conference, she watched the live broadcast as delegates discussed emission reduction targets based on the Zhihe data.  
+The targets were laughably lenient, as if signing a paper would make sea levels obediently stop rising.  
+When it was the technical advisor's turn to speak, the screen showed the chief scientist of the Zhihe Group.  
+He presented smooth, beautiful curves: "According to our model, global warming can be controlled within 1.5 degrees Celsius by 2050." Polite applause sounded from the audience.  
+Suddenly, the conference hall's big screen was hijacked by hackers, and Cheng Yan's report popped up with glaring red data.  
+Melting rate, crack length, raw satellite images—each item was compared side by side with Zhihe's optimized data.  
+The final frame was that note: "Data deviation stems from the need for social stability."  
+The hall erupted in chaos. Zhou Mingyuan's face turned ashen instantly.  
+But in less than three minutes, the signal was cut off. The host awkwardly explained, "That was a technical glitch. Please refer to the official data."  
+This brief data uprising was quickly dismissed as a farce by extremist environmental groups.  
+The Zhihe Group issued a statement claiming Cheng Yan's analysis was based on faulty sampling and insinuating that Lin Yan's company had received funding from foreign anti-environmental forces.  
+Online, Shunyida-generated opinion pieces flooded in: "Beware of AI that creates panic—stability is the prerequisite for dealing with crises."  
+Lin Yan's office was searched. Fortunately, Lawyer Zhang had transferred the server hard drives in advance, leaving only a host running basic functions.  
+Xiao Chen stared at the seal on the door and said in a muffled voice, "They clearly know it's true. Why would they rather believe lies?"  
+"Because lies come with an antidote," Lin Yan gazed out the window. "Shunyida says, 'We can fix it,' while Cheng Yan only says, 'It's too late.' When people are afraid, they'd rather swallow poison than hear a doctor say there's no hope."  
+The acceleration of the disaster was faster than Cheng Yan's prediction.  
+Three months later, a large-scale collapse occurred on the Thwaites Ice Shelf in Antarctica. Satellite photos showed an ice block the size of two New York Cities sliding into the ocean.  
+Coastal cities began to see seasonal flooding. In Tokyo's Ginza, water reached above the ankles; Miami's luxury neighborhoods were soaked by saltwater. Panic spread.  
+People frantically searched "What to do?" But the first few pages of search results were all Shunyida-generated reassurance guides: "Short-term flooding can be solved by raising low dams. Experts predict seawater will naturally recede."  
+Not until the New York subway was flooded and Wall Street elites escaped through waist-deep water did someone remember that report once dismissed as a farce.  
+Lin Yan saw a video on the dark web: a certain country's president, slamming the table at an emergency meeting, demanding of the Zhihe representative, "You said the ice shelf was stable."  
+The other lowered his head and replied, "We only provided a more positive forecast as you requested."  
+It turned out the emperor not only loved new clothes but also personally sewed those transparent fabrics.  
+Cheng Yan's distributed servers were still running, receiving tens of thousands of help requests every day.  
+Someone asked where to relocate; the model pulled up elevation data and marked safe areas for the next ten years.  
+Someone asked what supplies to stockpile; it listed standards for food packaging resistant to seawater corrosion.  
+These replies contained no comfort, only cold, practical information—but they became the only life rafts in the disaster.  
+Old Zheng sent a message saying the space base was using Cheng Yan to calculate emergency launch trajectories for spacecraft.  
+They planned to build a space station in low Earth orbit as a temporary shelter for coastal cities.  
+"I used to think you were too nitpicky. Now I know being nitpicky is what saves lives."  
+Lin Yan stood by the window, looking at the flooded districts in the distance.  
+The Shunyida billboard was still lit, its virtual anchor smiling: "Difficulties are only temporary. Let's stay optimistic."  
+But this time, no one believed it.  
+Her phone vibrated—an automatic alert from Cheng Yan: "Global sea level detected rising 3 mm in a single day, a historic record. Recommend immediate full evacuation of coastal cities."  
+She recalled the character in Lu Xun's story who said a child would someday die. Back then, she thought him cruel. Now she understood: compared to blessings that whitewash death, preparing a coffin in advance is perhaps the greatest mercy.  
+The rain began to fall again, this time carrying the salty, bitter taste of seawater.  
+Lin Yan knew that the emperor's new clothes had finally been drenched through. What lay ahead was the naked truth—and that truth, Cheng Yan had already spoken.

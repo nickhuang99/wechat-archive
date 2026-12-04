@@ -1,0 +1,69 @@
+Use a dinner party and WeChat friend requests to understand KV cache in large models. Many people who work with large models encounter a common confusion: what exactly is KV cache? Why does inference start slowly and then speed up when generating text?
+
+Technical jargon and computational formulas often make this concept obscure and hard to grasp.
+
+Actually, without complex technical principles, we can explain the essence of KV cache clearly using a relatable everyday scenario.
+
+Let’s imagine a common situation.
+
+A group of old classmates who haven’t seen each other for years organizes a dinner party. Since they’ve lost touch, the first thing everyone does is exchange WeChat contacts to keep in touch later.
+
+This seemingly ordinary social scenario almost perfectly mirrors the operational logic of KV cache in large models.
+
+Step one: Adding everyone for the first time—time-consuming and laborious, just as the dinner party starts.
+
+There are N old classmates present. Because they haven’t connected for years, none of them have each other’s WeChat contacts.
+
+The most straightforward way is for everyone to add each other as friends pairwise.
+
+Mathematically, the workload of this operation is n * (n - 1) / 2.
+
+In simple terms, each person must send friend requests to the other n - 1 people. So n people would perform n * (n - 1) operations, but since “you add me and I add you” is a duplicate action, we divide by 2 to remove redundancy.
+
+Even so, the overall complexity remains at the n² level. The more classmates present, the more steps needed to add WeChat contacts, growing exponentially.
+
+The scene becomes very busy and time-consuming; everyone spends a lot of time on this step.
+
+Corresponding to large model inference, this is the computation process for the initial context when KV cache is not enabled.
+
+When we ask a question to a large model, we input a problem text—this is the model’s initial context.
+
+During the early stage of inference, the model needs to process this complete context, calculating the associations between every token (character) and all other tokens.
+
+Just like classmates adding each other pairwise, all tokens must undergo a full interaction computation.
+
+This requires enormous computational power—this is the fundamental reason why large models output text very slowly at the beginning.
+
+Step two: A latecomer arrives—just incremental friend-adding. After everyone has added each other, one classmate arrives late.
+
+He enters the dinner party and likewise needs to add the WeChat contacts of all classmates present.
+
+But now the operation becomes incredibly simple. He doesn’t need to make all the n classmates re-add each other.
+
+He simply takes the initiative to add each classmate one by one. The total operation is just n times—the complexity drops from n² to n (linear complexity).
+
+Time consumption is greatly reduced, and it can be completed almost instantly.
+
+If another latecomer arrives, the logic is exactly the same: he only needs to add each of the current n+1 classmates once.
+
+Again, it’s a linear amount of work—easy and fast.
+
+This is the core role of KV cache.
+
+After the large model completes the full computation of the initial context, it caches the computed results of all tokens—this is the KV cache (key-value cache).
+
+When the model later generates a new token, it’s like a latecomer arriving. There’s no need to redo the full association calculation with all tokens. Instead, only an incremental computation between the new token and the already cached tokens is needed.
+
+Historical computation results are already cached and don’t need to be repeated. Only the simple increment for the new part is required. The computational load is drastically reduced, and inference speed naturally increases.
+
+In summary, KV cache eliminates redundant friend-adding actions.
+
+Ultimately, KV cache is essentially a computational optimization tool for large model inference.
+
+At the initial stage: processing the complete user input context, all tokens undergo pairwise association computation—complexity n², slow, high computational cost. Corresponds to the pairwise friend-adding for all classmates.
+
+During the subsequent generation stage: caching historical computation results. Each new token only does incremental computation with historical tokens—complexity n, very fast. Corresponds to the single incremental friend-adding for a latecomer.
+
+Thanks to KV cache, large models don’t have to repeat the full complex computation every time they generate a character. This saves computational power and greatly speeds up text generation, allowing us to see the model output text fluently, word by word.
+
+Many seemingly profound large model technologies, when broken down, can find simple corresponding logic in daily life. KV cache is the most typical example.

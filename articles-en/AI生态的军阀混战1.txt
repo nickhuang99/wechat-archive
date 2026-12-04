@@ -1,0 +1,105 @@
+The Warlord Turmoil of the AI Ecosystem: Starting with the Permission Dilemma of an AI Phone  
+
+"Your own turf, your own rules; your own child, your own care." This straightforward business logic is now playing out as a full-scale ecological turf war in the AI era.  
+
+Tech giants are deploying their own AI models—such as Alibaba's Qwen, Tencent's Yuanbao, and ByteDance's Doubao—to build exclusive agents that fully take over the app services within their own ecosystems.  
+
+Internally, they open up core permissions to create closed loops.  
+Externally, they impose strict rate limits and block external agents from intruding, forming a warlord-style structure where each faction operates independently and incompatibly.  
+
+The origin of all this lies in an engineering prototype called the Nubia M153 and an unavoidable technical deadlock: the Inject Events permission.  
+
+**I. The Permission Deadlock: The Dead End for Super Agents**  
+
+The Nubia M153 engineering prototype, a collaboration between ByteDance and ZTE, comes equipped with the Doubao AI assistant and aims to build a super agent that integrates services across apps by simulating user clicks, jumps, and other operations.  
+
+However, this vision hit a brick wall from the start. The key to making it all work is Android's Inject Events permission.  
+
+How hard is it to obtain this key? From technology to compliance, every layer is a deadlock.  
+
+On the technical side, this permission is at the highest system security level. To prevent malicious attacks, phone manufacturers typically lock down the channel.  
+
+Even if a manufacturer opens it up through deep collaboration, strict operation logs and risk control restrictions remain.  
+
+On the compliance side, the U.S. CFAA, the EU DSA, China's Cybersecurity Law, and others clearly state that unauthorized automated access is a violation.  
+
+If account theft or financial loss occurs, liability becomes impossible to untangle.  
+
+Tech giants have also set up a dragnet: WeChat, Alipay, bank apps, etc., detect system permission lists and operational behavior patterns. Once Inject Events permission is enabled, they immediately force a crash, block accounts, or even restrict downloads.  
+
+App stores can even mark a device as high-risk and block the installation channel for core apps.  
+
+Essentially, the giants have fundamentally denied the possibility of an external super agent accessing their apps by simulating user events.  
+
+With this path completely blocked, the industry had to pivot to another approach: each territory handles its own agent.  
+
+**II. The Root of the Turf War: The Logic of the Giants' Private Land**  
+
+Why are the giants so defensive against external agents? The core reason is dual exclusivity in risk and profit.  
+
+Risk is not shared. Even with compliant and authorized AI operations, if a security incident occurs, users will only blame WeChat for being unsafe or Alipay for having vulnerabilities—not the phone manufacturer or the AI developer.  
+
+For the giants, blocking all abnormal entry points is far cheaper than proving who should be held responsible.  
+
+Profit is not shared. Alibaba, Tencent, ByteDance, and others have already deployed their own large models—Qwen, Yuanbao, Doubao—designed specifically to take over the service chains within their own ecosystems.  
+
+WeChat's social data, Taobao's consumption preferences, and Douyin's content chain are all core assets of these giants.  
+
+Just like private farmland, why would they let someone else's agent come and harvest the benefits?  
+
+So the giants have started building closed loops. Within their own ecosystems, AI agents have unimpeded permissions.  
+
+Tencent's Yuanbao can freely invoke the core functions of WeChat and Tencent Meeting.  
+Alibaba's Qwen can deeply connect to the operation interfaces of Taobao and Alipay.  
+ByteDance's Doubao can smoothly control Douyin and Amap.  
+
+But externally, they build high walls, leaving only a few superficial interfaces for jumps and sharing, while never opening up core permissions.  
+
+**III. The Battlefield: The Seven Warring States of the AI Era**  
+
+Today's AI ecosystem has already become a Warring States period of warlord turf wars.  
+
+The giants each occupy their own mountain strongholds, forming alliances and counter-alliances.  
+
+The Tencent camp, with Yuanbao at the center, uses WeChat as its stronghold, controlling social, office, e-commerce, and the JD.com ecosystem.  
+Yuanbao's agent can handle WeChat group message sorting, Tencent Meeting hosting, and JD.com product recommendations in a closed loop.  
+But it completely blocks ByteDance agents from accessing WeChat operations.  
+
+The Alibaba camp, with Qwen, dominates e-commerce, finance, local services, Ele.me, and Fliggy.  
+Qwen's agent can perform full-process operations such as searching for similar products on Taobao, analyzing Alipay bills, and ordering food delivery, while strictly controlling external access to transaction data and merchant operation permissions.  
+
+The ByteDance camp, with Doubao, holds content, Douyin, transportation, Amap, office, and Feishu.  
+Doubao's agent can integrate Douyin food recommendations, Amap route planning, and Feishu schedule syncing, but cannot cross the Rubicon of WeChat and Alipay.  
+
+Other warlords: Baidu's ERNIE Bot is tied to Baidu Maps and Baidu Search; Huawei's Pangu large model is deeply rooted in the HarmonyOS ecosystem.  
+
+Smaller startups can only make superficial connections in the gaps between giants—for example, syncing Douyin favorites to Amap—but cannot perform deep operations like automatic ordering.  
+
+In this chaos, alliances and counter-alliances occur from time to time.  
+
+ByteDance partners with ZTE phones; Tencent binds with phone manufacturers to push ecosystem services.  
+Alibaba collaborates with local service providers, but they all adhere to the principle of opening internally and restricting externally.  
+
+Collaboration between agents remains at a shallow, non-core functional level; real core data and operational permissions are never lent out.  
+
+**IV. Future Direction: Balancing Closedness and Openness**  
+
+In the short term, the warlord turmoil will continue. Giants will keep tightening their closed loops to protect their core ecosystem interests.  
+
+But in the long run, complete closure is not a viable path.  
+
+Users need a full-scenario, convenient experience. No one wants to switch phones just to use WeChat or change agents just to order food delivery.  
+
+Regulators will also push for the opening of basic functions to prevent monopolies.  
+
+Eventually, the AI ecosystem may move toward a balance of core closed loops plus basic openness.  
+
+Giants will guard their core data and high-level permissions while opening a few standardized interfaces—such as information syncing and cross-app jumps.  
+
+This would allow users to switch between different agents rather than being locked into a single giant.  
+
+Just as the Warring States period eventually led to unification after division and integration, the warlord turmoil of the AI ecosystem is a necessary path to a mature ecosystem.  
+
+And at the root of it all, the dilemma of Inject Events permission has already revealed the core truth:  
+
+In the AI era, the control of the ecosystem always remains in the hands of the territory owner.

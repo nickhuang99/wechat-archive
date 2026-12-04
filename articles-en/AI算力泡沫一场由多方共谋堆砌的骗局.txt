@@ -1,0 +1,59 @@
+The collusion behind the compute power narrative: a GPU price bubble jointly maintained by multiple parties.
+The widely circulated narrative of permanent compute shortage today is not driven purely by genuine, rigid business demand.
+Instead, it is a chain of interests jointly upheld by NVIDIA, middlemen, speculative capital, and large tech firms that have already secured compute assets.
+Vested interest groups have sufficient incentive to keep inflating the bubble.
+They raise industry entry barriers to protect the value of the compute assets they already hold.
+1. Moutai’s mirror image: a channel reservoir creates artificial demand.
+For a long time, Moutai’s strong sales did not rest on real, mass-market consumer drinking demand. Distributors and scalpers formed a massive inventory reservoir: huge volumes of liquor were never opened for consumption, but hoarded in anticipation of price hikes.
+Channel hoarding generated orders far exceeding end-user drinking demand, allowing the manufacturer to continuously expand production capacity, with the entire chain operating on expectations of long-term value retention.
+The high-end GPU market is replicating this exact logic.
+Yet there is a fundamental hidden difference.
+Baijiu gains more collectible value the longer it is aged, but GPUs are semiconductor assets subject to extremely fast depreciation, with a product iteration cycle of only 2~3 years.
+In theory, as new generations of chips launch, the value of older cards will drop off a cliff.
+But the market has artificially imparted Moutai-like financial attributes to GPUs. When middlemen purchase graphics cards, their purpose is not to build server rooms to run AI operations, but to lock positions, hoard inventory, and sell at a premium.
+A large number of purchased compute chips simply gather dust in warehouses, never deployed for model training or inference tasks.
+The orders from these middlemen represent speculative demand separate from rigid AI business needs, artificially inflating total market order volume and cultivating the market perception of a severe global compute shortage.
+NVIDIA could not be happier with this arrangement.
+Middlemen’s hoarding directly drives up NVIDIA’s revenue; the continuously rising spot prices in the secondary market cement the image of top-tier chip scarcity, further amplifying customers’ panic-driven rush to purchase.
+The hype ecosystem around graphics cards follows exactly the same logic as the scalper hoarding and price gouging seen when new iPhone models launched in earlier years.
+2. Terminal users that have already secured their market position also want graphics card prices to rise.
+Many people take for granted that enterprises which have acquired GPUs only care about whether available compute can support their business operations.
+In reality, terminal users that have already purchased cards also have strong incentives to keep GPU prices high.
+First, protection of asset valuations.
+GPUs are fixed assets that depreciate very quickly by nature.
+If secondary market graphics card prices keep rising, the book valuation of enterprises’ compute assets is supported, and the assets become more liquid.
+Even if returns from compute leasing or in-house large model development fall short of expectations, enterprises can still offset losses by reselling their assets.
+Second, building industry moats.
+Players that secured compute resources first want to raise the entry cost for future competitors.
+New market entrants can only purchase graphics cards at bubble-inflated high prices, driving their project costs sharply upward.
+Their profitability is squeezed, making it difficult for them to compete on equal footing with established players that hold low-cost compute resources.
+Compute premiums become a barrier first-movers use to fend off new rivals.
+Third, room for financial engineering in financial reporting.
+Michael Burry, the famed investor profiled in *The Big Short*, has long noted that leading tech giants including Meta and Google reduce annual accrued depreciation expenses by extending the service life timeline for servers and GPUs.
+This directly polishes reported book profits.
+Hardware depreciates extremely fast on its own. If high GPU prices are sustained in the secondary market, enterprises can cite the trend of robust market value for these assets to support the accounting assumption of extended depreciation cycles, reduce reported liabilities, and polish financial report figures.
+Compute leasing services also benefit from this high-price narrative.
+When compute service providers lease out compute capacity, they can set rental prices directly by referencing the current bubble-level spot market quotes.
+This allows them to earn higher rental premiums.
+To put it simply, as long as you have already acquired compute assets, rising graphics card prices bring more benefits than downsides.
+3. The gray arbitrage chain.
+Beneath the bubble narrative of swapped collateral and front projects lies an even more brazen arbitrage scheme.
+Companies raise funds under the name of compute projects to purchase equipment, then secretly sell the collateral to pocket arbitrage profits.
+Enterprises mortgage GPU servers to secure loans, then privately resell the equipment for cash, and even replace high-performance new units with low-spec older cards to create the illusion that equipment in the server room is fully intact.
+This is done to pass regular bank inventory audits.
+As long as there are gaps in on-site post-loan inspections, shell companies running these projects have arbitrage room to voluntarily default and sell collateral to earn the price difference.
+A large number of overseas AI compute center projects claimed to be located in Malaysia and the Middle East are also suspected of being front purchases.
+These projects submit declarations to build large compute bases; once they secure purchase quotas and clear customs, the chips are diverted and split, never deployed for the declared compute operations, and instead flow into the global gray spot market.
+These projects further expand speculative supply in the market, continuously pushing up spot price levels.
+Export controls here are characterized by selective enforcement, making it difficult for regulators to conduct full-lifecycle tracking of the end use of every single chip.
+The long-term existence of certain gray diversion channels objectively provides fertile ground for the entire hype chain.
+4. High prices with thin actual trading: Rigid demand is the ultimate test of this narrative.
+This compute scarcity narrative, jointly maintained by multiple parties, has a fatal litmus test: can real end customers afford the high cost of compute? The current compute market displays classic characteristics of high prices with thin actual trading.
+Spot quotes remain at sky-high levels, but many customers with rigid demand find after cost calculations that large model and AI operations cannot possibly cover compute expenses, so they ultimately choose to abandon procurement.
+They can only look at the exorbitant card prices and sigh in resignation.
+Price is the most rigorous test for any bubble.
+The essence of a bubble is that narrow, small-scale trading between existing players pushes up quotes, while downstream business operators that actually need compute cannot afford to take on the assets.
+This is highly similar to the real estate market in many cities: listing prices are very high, but actual transaction volumes are scarce, with prices sustained solely by the expectations of existing asset holders.
+5. The bubble will not crash overnight, but will go through structural clearing.
+This compute bubble narrative is unlikely to lead to an overnight price collapse.
+Vested interest groups have ample motivation to maintain this scarcity narrative, delay the bubble’s burst as much as possible, and protect the value of the compute assets they hold.

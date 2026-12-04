@@ -1,0 +1,87 @@
+From gym arbitrage to mass production in Token factories: The end of AI's closed-book era and the rise of the open-book paradigm.
+Right now, a underlying paradigm revolution that most capital and practitioners have not yet seen through is taking place in the AI industry.
+The subscription-based business model that OpenAI and Anthropic rely on to generate profits and support their hundreds of billions of valuation seems to have impressive financial reports and strong growth, but it actually hides a fatal structural flaw.
+With the full-blown outbreak of the Agent automation track, this old system that relies on statistical arbitrage from human users has completely lost its sustainability.
+The new forces represented by Deepseek are not just low-price disrupters, but paradigm breakers that completely upend industry rules.
+This revolution has two layers of core logic: at the surface level, it is the economic restructuring of computing power sales from the oversubscription arbitrage of gyms to the industrial mass production of Token factories; at the deep level, it is the cognitive restructuring of AI's intelligent generation logic from the closed-book exam-style model to the open-book exploration system.
+It has completely ended the era of talent premium for leading overseas models.
+
+I. The cornerstone of the old era: AI subscription system is essentially an oversubscription gym business for computing power.
+OpenAI and Anthropic's initial business logic has never been a proper industrial business that matches computing power costs by volume, but a statistical arbitrage game that perfectly replicates the profit model of gyms.
+This is also the core secret that allowed them to achieve rapid profitability in the early stage and support high valuations.
+The survival axiom of traditional gyms is extremely simple: the instantaneous physical capacity of venues and equipment is limited, but membership cards can be oversubscribed indefinitely.
+Operators are certain of a probabilistic fact: most users are casual light users, with scattered schedules and random time.
+Not all users will come to the gym at the same time and occupy resources around the clock.
+Among the users corresponding to 1000 monthly membership cards, only a few dozen may actually come to the gym at the same time on a daily basis, leaving a large amount of idle venues and equipment.
+This is the no-cost profit space for the platform.
+Occasional short-term crowding, queuing delays, and service degradation have minimal impact on ordinary users' experience, and will not affect overall revenue at all.
+The subscription model of leading overseas AI completely copies this logic.
+Monthly subscription products such as ChatGPT Plus and Cloud Pro sell fixed low-price rights and interests uniformly to global users.
+But they have never reserved exclusive computing power, KV cache and inference slots for any user.
+The core dividend the platform relies on comes from the natural behavioral characteristics of human users.
+Ordinary people's use of AI is mainly fragmented chat, simple queries, short-time coding, and information browsing, with sparse requests and extremely long intervals. There is a tens of seconds of blank period while users type, read, and think, which will automatically release model inference resources and KV cache, allowing the computing pool to be reused infinitely in cycles.
+This model forms a self-consistent steady-state balance: a large number of light human users share the fixed hardware cost.
+The scattered idle computing power surplus can also undertake a small number of enterprise batch tasks at low prices to maximize resource utilization.
+More crucially, the core profit of this model does not lie in the efficient output of computing power, but in the probabilistic sparsity of user behavior.
+The platform is not betting that computing power will be sufficient, but that users will not use it at full load continuously at the same time.
+Because of this, this business model has not been scalable from the very beginning.
+The 8 billion global user growth story that OpenAI told Wall Street is essentially a false proposition.
+The 20-dollar monthly subscription cost is a low-cost tool expense for high-income American users, but it is a high fixed expenditure for the vast majority of users in developing countries around the world.
+Superimposed with geopolitical compliance and regional permission restrictions, light users in the United States have long been approaching saturation.
+The growth rate of new overseas users continues to plummet, and the oversubscription dividend that originally relied on global incremental growth has hit the growth ceiling first.
+
+II. Fatal Collapse
+The Agent wave has completely broken through the statistical arbitrage foundation of the subscription system.
+If there was no outbreak of Agent automation scenarios, OpenAI and Anthropic could have continued to optimize, adjust prices slightly, secure long-term volume-based contracts, and continue to maintain this arbitrage model to steadily harvest market profits.
+What really overturned the old order is not excess computing power, but that Agent has completely rewritten the user liability form and resource occupation logic of AI.
+Human users are intermittent casual customers, while Agent is an all-weather permanent tenant.
+There is an essential physical difference between the two in their occupation of computing power resources.
+Humans have short single conversation rounds, limited context, and extremely large request intervals. KV cache can be released quickly and reused, which is perfectly compatible with the probabilistic logic of the oversubscription system.
+In contrast, the core work of automated Agent is continuous iteration, multi-round closed-loop, and long-link task scheduling. Once the workflow is started, it will lock KV cache and inference slots for a long time, with no dormancy, no intervals, and no window period for resource release.
+More crucially, Agent is not a heavy tool for a small number of developers, but an automated productivity carrier that can be replicated infinitely in batches. However, the daily computing power consumption of an Agent is dozens or even hundreds of times that of an ordinary human user.
+Anthropic has long confirmed through actual testing that the daily computing power cost of a heavy Agent instance can reach thousands of US dollars, far exceeding the monthly subscription fee paid by users.
+This directly leads to an irreversible result: the user sparsity dividend that originally supported the profitability of the subscription system has been completely cleared to zero.
+In the past, the platform could balance computing power costs through scattered usage by thousands of users at different times. Today, Agent brings deterministic all-weather, full-domain full-load liabilities, the law of large numbers that the oversubscription model relies on for survival has completely failed, and the computing pool has changed from controllable idleness to continuous overload.
+This is the core reason why Anthropic urgently banned third-party Agent frameworks, enforced traffic limiting, split volume-based billing pools, and fully switched enterprise contracts to usage-based billing.
+The underlying mathematical axiom of the subscription system has been completely overturned by Agent.
+Many people mistakenly believe that overseas vendors can solve the crisis by fully switching to pay-as-you-go, which is a huge cognitive misunderstanding. Even if they abandon the subscription system and fully implement pay-as-you-go, their business model still has no solution.
+Because their hundreds of billions of dollars of computing power investment, huge training and R&D costs, and huge team expenses are all built on the basis of model talent premium, and their pricing is far higher than the marginal cost of hardware.
+More ironically, OpenAI itself has long been aware of this dilemma. Its latest GPT 6 with Astro architecture abandoned the idea of providing top-tier services for all users, and adopted intelligent routing scheduling for large and small models: it uses small models to pre-judge task difficulty, simple and lightweight tasks are undertaken by small and medium models, and only ultra-high complexity tasks call the sky-high priced top-tier large model.
+The essence of this operation is to use engineering patches to make up for the underlying defects of the business model, trying to dilute costs through hierarchical computing power scheduling. But this solution is completely ineffective for Agent automation scenarios, the largest incremental market. Because the core demand of Agent has never been the native superpower of top-tier models.
+
+III. Paradigm Breaking: From Closed-book Prodigy to Open-book System, Completely Eliminating Model Premium
+This is the deepest and most underestimated core logic of the entire industrial change.
+The high premium of OpenAI and Anthropic is essentially the prodigy dividend of the closed-book exam, while Agent plus Harness architecture has created a general working paradigm for open-book exams, directly eliminating the scarcity and pricing power of top-tier models from the root.
+1. Old Paradigm: IID Closed-book Examination, the Locked Talent Model
+The training, evaluation, and commercialization of traditional large models all follow the closed-book paradigm of IID independent identical distribution, which was also the unified standard of the early AI industry.
+The so-called closed-book means that all the knowledge, reasoning ability, and cognitive logic of the model are all solidified once and for all during the training stage. Training has a clear cutoff date. After training, the model cannot learn independently, cannot obtain new real-time knowledge, and cannot connect to dynamic information in the real world.
+It is like a prodigy with extraordinary talent: all his knowledge and ability come from a one-time intensive training in childhood. He has extremely high talent and full on-the-spot test ability, but no external assistance or reference materials, and no one can match him in the closed-book scenario of pure native reasoning.
+The high pricing of OpenAI and Anthropic is essentially selling this pre-trained solidified exclusive talent, top native complex reasoning, massive stock knowledge, and high-precision complex logic deduction. This scarcity is the core confidence that allows them to charge a 100-fold premium.
+But this closed-book model has an inherent fatal flaw: static talent cannot adapt to the dynamic world, and pre-training data is always lagging behind the real world. New code, new APIs, new open source projects, new technical documents can never be recorded into model weights in time. The prodigy has top-tier talent but no postnatal learning ability. As the real world continues to iterate and update, stock knowledge will quickly age and become invalid. The seemingly powerful native ability is increasingly difficult to adapt to complex and changing productivity scenarios.
+2. New Paradigm: Harness Open-book Exploration, A Low-cost Postnatal Evolution System
+New models represented by Deepseek have taken a completely opposite path: abandoning the obsession with extreme native talent, and building a real-time evolvable open-book system relying on the Harness task orchestration architecture. This is its core breaking ability that subverts the industry.
+The so-called open-book means completely getting rid of the old logic of single model retraining for examination, and transferring AI's intelligent generation from the static talent built into weights to the dynamic exploration of external systems.
+The core value of the Harness architecture is to reduce dependence on the native ability of the model. It can automatically split super-long, super-complex closed-loop tasks with high reasoning difficulty into countless fine, simple, low-threshold short-step tasks. Through real-time document retrieval, source code traversal, iterative trial and error, cross-validation, and multi-round calibration, it makes up for the shortcomings of the model such as insufficient native knowledge, unstable long-distance reasoning, and lagging stock knowledge.
+In plain terms, it does not require a top-talented prodigy, only an ordinary learner with stable basic ability, extremely high cost-performance, and unlimited callability. Although its single-round ability is not as good as the closed-book prodigy, it can complete most productivity tasks through reading reference materials, step-by-step exploration, repeated error correction, and real-time learning.
+This open-book paradigm has three overwhelming advantages:
+First, no knowledge cutoff date: it does not rely on training stock data, can connect to the latest code, documents, and industry trends in real time, and its timeliness is far better than closed-book top-tier models.
+Second, extremely controllable costs: it sacrifices single inference efficiency, in exchange for extremely low unit cost at the cost of more Token consumption and longer running time. Users only need to pay 1% of the price of a closed-book model to achieve more than 80% of the practical performance, and the cost-performance advantage is irreplaceable.
+Third, it natively adapts to Agent needs: the core of Agent automation is stable iteration, batch execution, and high-frequency scheduling. It does not require the extreme native reasoning ability of top-tier models such as GPT 6 and Fable, only basic computing power capacity with high throughput, low cost, and mass producibility.
+
+IV. Endgame Differentiation: Two AI Business Tracks That Never Intersect
+The emergence of Deepseek is not a simple price war, but it has completely locked in two differentiated tracks in the mid-game of the industry with the industrial mass production model of Token factories plus the intelligent paradigm of open-book exploration. The logic of the two is completely opposite and never compatible.
+Track 1: High-price Niche Closed-book Talent Track
+OpenAI and Anthropic rely on the native reasoning ability of top pre-trained models, brand barriers, enterprise-level SLA services, and compliance guarantees, and lock in high-end scenarios with ultra-high complexity, low frequency, and strong professionalism, such as top scientific research deduction, complex strategic decision-making, and ultra-high-precision creation.
+This track can maintain high gross margin and stable profitability, but it inherently has a scale ceiling, scarce scenarios, and limited usage. It is completely unable to undertake the explosively growing demand for Agent automation computing power, and completely misses the largest incremental market in the AI industry. Its profit essence is still the royalty premium of scarce talent, not large-scale industrial income.
+Track 2: Low-price Massive Open-book Mass Production Track, The Deepseek New Paradigm
+It completely abandons statistical arbitrage and talent premium, takes marginal cost pricing of standardized computing power factories and Harness open-book empowerment as the core, and adapts to all automated, high-frequency, large-batch continuous Agent productivity scenarios.
+The core competitiveness of this model is not the native ability of the model, but engineering mass production efficiency and scene adaptability. Through replication of standardized data centers, improved computing power turnover, and dynamic learning at runtime, it achieves unlimited large-scale expansion. It can recover hardware costs in 10 months, and continue to generate pure free cash flow thereafter. It is the only scalable business model that adapts to the future increment of AI.
+
+V. Conclusion
+The loopholes of the old paradigm will eventually break out, and the mass production era of the new order has arrived.
+Looking at the change logic of the entire AI industry, the decline of OpenAI and Anthropic has never been due to backward technology, but the double obsolescence of business model and intelligent paradigm.
+Their subscription arbitrage is a short-term window dividend under a specific era and specific user structure, not a long-term replicable industrial norm.
+Their closed-book prodigy model was the optimal solution in the early stage of AI technology, but it is completely unable to adapt to the era of automated productivity dominated by Agent.
+In the past, there was no alternative in the market, and the loopholes in their model could be covered up. The emergence of Deepseek has completely pierced this layer of window paper and become the paradigm breaker that rewrites industry rules.
+Future AI competition is no longer about who has higher model talent, but who has higher computing power mass production efficiency.
+Who has an open-book system that is more adapted to automation scenarios? Who has a lower cost per unit Token? From probabilistic arbitrage in gyms to industrial mass production in Token factories, from closed-book static talent to open-book dynamic evolution, the AI industry has officially bid farewell to the era of high premium scarcity and fully entered a new era of low-cost, replicable, evolvable, large-scale industrial mass production.

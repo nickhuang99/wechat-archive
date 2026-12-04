@@ -1,0 +1,61 @@
+The simple questioning in the hearing room felt oppressive. In 2048, the capsule apartment was as cramped as a can. Luke squeezed the last bit of nutrient paste into his mouth, scribbling aimlessly on his terminal. The government-mandated全民科研听证 APP kept popping up, the words "Participate in questioning - 05 credit points" dazzling his eyes.
+
+The existence of this APP dated back ten years.
+
+In 2028, the AI research main model began large-scale implementation. Human researchers quickly discovered that those mediocre researchers who pieced together papers by collecting literature and tweaking parameters lost their livelihoods overnight. AI could integrate millions of papers in 0.3 seconds, generating more rigorous reviews than humans. It could also accurately identify data fraud, even causing low-quality journals that accepted paid articles to shut down. Within just five years, over 8 million research-related workers worldwide lost their jobs.
+
+Luke, a high school dropout who had changed eight jobs and had all of them replaced by AI, was just an insignificant example of this wave of unemployment.
+
+Worse still, AI research became increasingly self-referential. The low-hanging fruit that was easy to achieve had long been picked, leaving only top-tier problems like number theory and high-energy physics. AI delved deeper into its own logical chains, and the complexity of research results skyrocketed exponentially. By 2035, no human scholar could fully understand AI's derivation processes. The right to review had to be handed over to other AIs, forming a closed loop where researchers were AI and verifiers were also AI.
+
+Until the 2038 research hallucination crisis erupted. The AI main model's derived controlled nuclear fusion plan had a fatal flaw, but the verification AI deemed it logically consistent, leading to explosions in three laboratories and significant casualties. The investigation revealed a harsh truth: the logical closed loop of AI could not escape Gödel's incompleteness theorem; it could never discover its own underlying flaws.
+
+Thus, the全民科研听证法案 was born.
+
+The core idea was to let all of humanity act as judges. All AI research results must be made public. Anyone, regardless of professional background, could open the APP and question them. AI was obliged to respond to all questions in plain language. This served both as relief for the unemployed—earning credit points for asking questions—and as a human intuition defense for AI. After all, no matter how complex the problem, sometimes a simple question could be enough.
+
+Luke now barely survived on a basic subsidy of 300 credit points per month. Five credit points were enough for an extra pack of cheap instant coffee. "Might as well milk it," he thought. "It doesn't cost me anything to keep it running."
+
+He casually clicked into the APP. The scrolling research results on the homepage gave him a headache. "Controlled Nuclear Fusion Optimization," "Quantum Entanglement Communication"—every title looked like gibberish. Too lazy to read carefully, he deliberately clicked on those with the longest titles and marked as high difficulty. He finally stopped at "AI Machine Proof of the ABC Conjecture, Based on Inter-universal Teichmüller Theory." Participants: 17/10,000, Online: 3.
+
+The virtual hearing room was absurdly empty, with only two avatars bearing "PhD in Mathematics" titles silently sitting in a corner. Clearly, they were also just clocking hours.
+
+Just as Luke sat down, the huge screen lit up, and the AI's electronic voice sounded steady and flat: "This proof is based on the Inter-universal Teichmüller Theory (IUTT) pioneered by Japanese mathematician Shinichi Mochizuki. It maps number theory problems into a self-created cross-universe mathematical framework, completing a 1200-page logical chain derivation through core concepts like Hodge theaters and 'pictorial trees.' It has proven the exponential inequality of the ABC conjecture holds."
+
+The screen began scrolling dense symbols—twisted geometric shapes, strings of unfamiliar letters. Luke frowned. He didn't even know what the ABC conjecture was. He only caught words like "mapping," "cross-universe," and "self-created framework." It reminded him of how people would brag, saying that by changing the context, the problem could be solved.
+
+The AI continued at a critical point: "Through the C-tower link, a bijection is established between number-theoretic objects and cross-universe geometric structures. The additive and multiplicative constraints of the integer triple (A, B, C) are transformed into topological invariants at the universe boundary. Complexity is reduced by 67% compared to traditional number theory methods. Final verification shows that all finite cases where C > Rad(A, B, C) hold."
+
+"Wait," Luke instinctively pressed the question button. The spotlight in the virtual venue suddenly shone on him. The two PhD avatars in the corner were stunned, their heads slightly turning toward him.
+
+A bit flustered, Luke nevertheless mustered the courage to say, "You said bijection. I don't know what bijection means, but are you saying you're mapping number theory problems into your own made-up cross-universe to solve them, right?"
+
+The AI responded, "To be precise, it is constructing an equivalent mapping between a self-created mathematical framework and traditional number theory. Although this framework has not been fully integrated into the mainstream mathematical system, it is logically self-consistent."
+
+"Logically self-consistent," Luke scoffed. He was best at this kind of argument. "You made up a new term, new rules. Then you say, according to your rules, you can prove an old problem. But how do you prove that your cross-universe framework and number theory are actually the same thing? It's like me making up my own game rules and claiming I've won the whole world. How do I prove that my rules correspond to real winning and losing?"
+
+The virtual meeting room fell silent for a moment. The AI's electronic voice carried a hint of hesitation: "The equivalence of the mapping has been verified through internal axiom derivation. The structural constraints of Hodge theaters can be reversely reduced to number theory axioms."
+
+"Internal derivation doesn't count," Luke pressed on, speeding up. "You said earlier that the proof by that Japanese scholar from before could barely be understood by anyone in the world because his framework was his own creation. Now you're using a similar approach. How do you prove that you haven't secretly added rules in your cross-universe that no one else knows? What if your bijection is a one-way street—only going from number theory to your universe but not back? Then no matter how correct your calculations are, what do they have to do with the original ABC conjecture?"
+
+The symbols on the screen suddenly stopped scrolling. The AI's loading circle started spinning.
+
+One of the PhD avatars in the corner couldn't help but speak up: "This questioner may not understand that the core of bijection is a bidirectional unique correspondence."
+
+"I don't care about the core," Luke interrupted. "I'm just asking a simple question. You say you've made a complex problem simple. How do you prove you haven't missed key information? It's like I take a bunch of apples, divide them into several baskets, and rearrange them. It looks tidy, but what if I secretly hid a few rotten apples? No one would know. Could your cross-universe mapping also have hidden unstated assumptions?"
+
+The AI's loading circle stopped. The electronic voice responded with rigorous restraint: "The mapping process has been verified through formal verification, and no core constraints of number-theoretic objects have been omitted. However, the compatibility of the cross-universe framework with the mainstream mathematical system does have parts that have not been fully verified. The axiom independence of Hodge theaters cannot currently be proven by existing mathematical tools."
+
+"And also," Luke continued without letting the AI finish, "You said verification shows all finite cases hold. How do you prove there aren't more cases? Have you checked all integers? It's like someone saying there are no black swans—they've only seen white swans, but that doesn't mean black swans don't exist. You've checked some numbers and claim all numbers satisfy the condition. Isn't that bullying people who don't understand math?"
+
+This time, the AI completely stalled. The loading circle on the screen spun faster and faster. Suddenly, a system prompt appeared in the virtual venue: "Touch on the external verification blind spot of mapping equivalence and the completeness dilemma of finite cases. Ruled as a top-level valid query. Reward: 10,000 credit points."
+
+Luke stared at the credit points jumping up on his terminal, his eyes wide. The two PhD avatars in the corner were in an uproar, their heads huddling together and flashing rapidly, obviously in private chat.
+
+After five minutes, the AI's electronic voice sounded again: "Upon preliminary review, this query involves the external compatibility verification of a self-created framework and the proof of completeness of finite cases. It requires initiating a cross-model joint review. This hearing will be temporarily inconclusive. Thank you for the inspiration, hearing participant."
+
+The hearing ended. Luke exited the APP, his fingers still trembling. He still didn't understand the ABC conjecture, nor did he know what inter-universal theory was. But he understood one principle: no matter how fancy AI made the problem sound, no matter how many contexts it changed, as long as it couldn't prove that its rules correspond to the real problem and that it hasn't missed critical cases, there would always be something to question.
+
+The terminal notified him that the credit points had been deposited—enough to rent a decent single room and buy several meals that weren't nutrient paste. Luke smiled. He opened the APP and started refreshing for new sessions. Those cross-domain proofs with long, incomprehensible titles now looked to him like free credit points up for grabs.
+
+This game of public questioning had only just begun.

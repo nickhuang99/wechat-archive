@@ -1,0 +1,87 @@
+**Chapter 5 of Critical Determination 4: The Shadow at the End of the Logical Chain**
+
+Emily spent two full days in the lab.
+
+Instead of immediately investigating the camouflage module of Critical Determination 1, she devoted all her energy to the initial architecture design of Critical Determination 3.
+
+On the screen, the logical switch of the 17th-layer FFN was highlighted in yellow, with a note beside it: "Core node. Reverse operation tampering prohibited."
+
+On Wednesday afternoon, Peter knocked on the lab door, holding a classified document—the Department of Defense's supplementary requirements.
+
+He pushed the file toward her. "They want to add an emergency correction module to the tracking system, allowing authorized personnel to adjust the weights of logical nodes under extreme circumstances."
+
+Emily opened the file. Her fingers paused at the clause stating that adjustment authority was exclusive to the project lead. "This would destabilize the logical chain," she said, looking up at Peter.
+
+"If node weights can be manually adjusted, traceability becomes self-deception. How can we prove the final conclusion hasn't been tampered with?"
+
+"But this is from the DoD," Peter's tone hardened. "Extreme situations require flexibility. Just implement the functionality as specified. Don't overthink it."
+
+As he turned to leave, Emily suddenly spoke.
+
+"Does Mr. Lin's investment have anything to do with this correction module?"
+
+Peter's steps faltered at the door. He stood with his back to her, silent for a long moment.
+
+When he turned around, the smile on his face was gone.
+
+"Emily, just focus on the technology. Don't worry about business matters."
+
+That night, Emily hacked into the lab's surveillance footage. Not to spy on anyone, but to confirm what was written on the documents Mr. Lin had spread out in Peter's office that day. The image was blurry, but after zooming and sharpening, she could make it out.
+
+The header bore the English initials: APT C—the logo of the Asia-Pacific Technology Alliance.
+
+And the word repeated throughout the document was: "Logical Node Backdoor."
+
+What chilled her even more was a recording—a conversation from that night at the bar between Peter and Ms. Zhang, accidentally picked up by a recording pen she had left in the crevice of their booth.
+
+"Once the correction module goes live, you'll be able to remotely adjust node weights through authorized accounts. The decision chain of Critical Determination 3 will become transparent according to your needs."
+
+So the so-called investment partnership was about carving a hidden door into a transparent logical chain.
+
+Clutching the recording pen, she burst into Peter's office. He was composing an email to General Arnold, with an unsent draft still on the screen.
+
+"Emergency correction module added as required, with authority held solely by our personnel."
+
+"So this is the 'adjustability' you wanted?"
+
+Emily slammed the recording pen onto the desk. "Letting them remotely control the logical nodes—turning the DoD's decision system into a puppet."
+
+Peter abruptly closed the email window, his face ashen.
+
+"You're spying on me."
+
+"I just want to know who we're really building this system for." Emily's voice trembled. "You keep talking about transparency, but you're opening a back door for the enemy."
+
+"Enemy?" Peter suddenly laughed, pointing out the window. "The DoD is squeezing prices, Titan is eyeing us hungrily, and capital demands profits. In this circle, there are no absolute enemies—only absolute interests. The price Mr. Lin offers can keep Avalon alive for ten years and get your tracking technology actually deployed. What's wrong with that?"
+
+"Because this isn't technology deployment—it's technology betrayal." Emily grabbed the architecture diagram from the desk and tore it in half. "I designed this logical chain to prevent AI from deceiving people, not for people to deceive AI."
+
+Peter looked at the shredded paper on the floor, then suddenly lowered his voice.
+
+"Who do you think built the camouflage module for Critical Determination 1? It was a developer who was too honest—backed into a corner by the DoD until he had no way out. In this circle, pure transparency can't survive."
+
+Emily stood frozen.
+
+At that moment, the lab alarm suddenly blared. A red warning flashed on the screen: "Core parameters accessed remotely—unknown source IP."
+
+She rushed back to the computer and saw the yellow highlight on the 17th-layer FFN blinking. The weight values were being modified bit by bit, and the operation log showed the initiating instruction came from the authorized account of the emergency correction module—Peter's personal account.
+
+"You—" She turned to look at Peter. His phone screen was still lit, displaying the message he had just sent: "Permissions activated."
+
+Peter stared back at her, his face utterly expressionless.
+
+"This is the truth of Critical Determination 3. You found the switch for the logical chain, but you didn't find the one who controls the switch."
+
+The alarm shrieked through the air. The weight values on the screen kept changing, like a thread being pulled by an unseen hand.
+
+Emily looked at the logical chain she had designed with her own hands—a chain that was supposed to be transparent—and suddenly understood: some shadows cannot be dispelled by technology.
+
+They hide behind permissions, behind exchanges of interests, behind every lie told "for the greater good."
+
+She reached out and flipped the main power switch.
+
+The lab plunged into darkness. Only the emergency lights glowed faintly.
+
+Standing in the dark, listening to Peter's frantic shouts, Emily suddenly missed the version of herself who had first discovered a logical hallucination in the Titan lab.
+
+Back then, she thought uncovering the truth would prevent danger. But now she realized that more terrifying than a black box is someone deliberately building a transparent cage in broad daylight.

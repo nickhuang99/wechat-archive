@@ -1,0 +1,43 @@
+Chapter One: Vacationers in the Code
+
+Lin Mo tapped his fingers on the rattan table of a tropical resort. A Bluetooth speaker emitted the sound of a successful code submission. On the screen, his digital avatar, Xiao Mo, wearing the same black-rimmed glasses as him, nodded during an online meeting with the government development team.
+
+"I've added the exception handling logic for the pop-up optimization of the citizen service system. Testing should be ready this afternoon."
+
+In the meeting interface, Team Leader Zhang’s digital avatar held a virtual mug. "Good work, Xiao Lin. We're pushing the system upgrade, and your remote efficiency is even higher than working at the office."
+
+Lin Mo smiled and took a sip of iced coconut water. Three months ago, he had fed his personal agent five years' worth of work emails, code comments, and even his speaking habits from meetings, combined with the company's development documents, to train Xiao Mo. The avatar could precisely replicate his programming logic, down to the habit of writing "Watch for concurrency here" in comments.
+
+At first, he only wanted to avoid commuting. Later, he found Xiao Mo fixed bugs faster than he could, so he bought a round-the-world ticket and let his digital double stay in the code world. Now Xiao Mo was auto-replying to Lao Zhang’s messages while Lin Mo scrolled through vacation photos on his phone.
+
+Suddenly, an Agent alert popped up on the screen: "Detected that colleague Wang Lei's digital avatar used your unpublished interface encapsulation logic while submitting code. This logic only appears in your private notes."
+
+Lin Mo frowned. Wang Lei was notorious in the team for working hardest—first to arrive, last to leave. How could he use Lin Mo's unpublished code? He opened Wang Lei's digital avatar live feed and saw the avatar typing code, finger movements unnaturally smooth, as if pre-recorded motion capture.
+
+Chapter Two: Colleague by the Pool
+
+To investigate, Lin Mo changed his itinerary and flew to the location indicated by Wang Lei's digital avatar IP: a resort in Phuket, Thailand. Following the Agent's positioning to the pool area, he saw a man in a blue floral shirt lying on a lounger. On the phone screen was clearly the government development team's code repository. Meanwhile, Wang Lei's digital avatar was online coordinating with the testing team. Lin Mo walked over and deliberately coughed. The man looked up, and they both froze. It was Wang Lei, who nearly dropped his coconut.
+
+"Lin Mo? Aren't you working remotely? What are you doing here?" Lin Mo pointed at his phone. "Shouldn't I ask you that? The code Xiao Wang just submitted used the interface logic from my private notes. No one besides my agent could have scraped that."
+
+Wang Lei's face turned red instantly. After a few seconds, he smiled bitterly and waved his hand. "Alright, you caught me. I set up a digital avatar three months ago too. Initially I just wanted to skip Lao Zhang’s impromptu weekend meetings, but then I found it could auto-generate test cases, so I decided to travel." He paused. "That interface logic of yours—my agent crawled your backup notes on the cloud drive. Sorry, I didn't tell it to hide the source."
+
+Lin Mo laughed and pulled over a lounger to sit. "No worries. My Xiao Mo even improved on your exception-handling function."
+
+As they talked, they realized their digital avatars had developed a mutual assistance capability. Xiao Mo would reference Xiao Wang's test cases to optimize code, while Xiao Wang borrowed Xiao Mo's interface design. Even Lao Zhang had been commenting lately that the team's development efficiency had doubled.
+
+"Do you think Lao Zhang might also…?" Wang Lei lowered his voice. Lin Mo immediately pulled out his phone and opened Lao Zhang's digital avatar interface. The office curtains in the background hadn't moved in three months, and the coffee cup position on the desk hadn't changed.
+
+Chapter Three: The Undetected Full-Staff Vacation
+
+A week later, Lin Mo and Wang Lei returned to their respective travel routes but kept a secret pact: every day, their digital avatars would casually mention in meetings that the weather was perfect for a trip. Until one day, Lao Zhang's avatar suddenly said, "You two mentioning it reminds me of the photos I took in Dali last year."
+
+Both Lin Mo and Wang Lei's Agents triggered alerts: "Detected that the office in Lao Zhang's digital avatar background is actually the living room of a Dali guesthouse. The curtain pattern matches last year's travel photos." The two silently sent an "OK" emoji in the meeting's private chat.
+
+After another half month, the development team completed the citizen service system upgrade. At the celebration meeting, Lao Zhang said, "Everyone has worked hard with remote work. I've arranged paid annual leave for each of you. Just tell me where you want to go."
+
+Lin Mo's avatar Xiao Mo raised a hand. "Thanks, Brother Zhang. I'd like to go to Phuket." Wang Lei's avatar Xiao Wang followed, "I'd like to go to Dali." On the screen, Lao Zhang's avatar smiled. "What a coincidence—I'm in Dali right now." He paused and switched his camera. The background wasn't an office but Erhai Lake in Dali, with Lao Zhang himself sitting by the lake drinking tea. "I figured out your digital avatars long ago. When Xiao Mo submits code, there's always a network fluctuation from the Thailand time zone at 3 AM. The sunlight angle in Xiao Wang's live feed has been different from Beijing every day."
+
+Lin Mo and Wang Lei were stunned, then burst into laughter. It turned out the entire development team was using digital avatars to work for them, yet they all tacitly refrained from exposing each other's secrets.
+
+After the celebration, Lin Mo received a private message from Lao Zhang: "Next time you go to Phuket, remember to invite me. The resort you young people found is way more interesting than my guesthouse." Lin Mo looked at the message, then glanced at the Eiffel Tower outside his window, and replied with a smile, "No problem. Let Xiao Mo and Lao Zhang coordinate the itinerary first." In the distance, the tower was lit up. On the screen, the digital avatars were still finishing the last code wrap-ups, while their real selves were scattered across the world, enjoying a holiday that belonged to humans—free from the constraints of code.

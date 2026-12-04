@@ -1,0 +1,43 @@
+Chapter 4: The Cracks Before the Bubble Burst.
+
+When Chen Yan circled June 18, 2165, on her holographic calendar, the projection halo around her fingertip suddenly flickered.
+
+The sunlight that day was said to be the strongest in a decade. In archived photos, Silicon Valley looked like a red-hot iron plate.
+
+Yuan Nao Technology's stock price plummeted 72% on Nasdaq. The cause was their Star model, which claimed to independently design spacecraft—it miscalculated the heat shield thickness of a Mars lander to the standard of a geosynchronous satellite. This error had been flagged with a red warning in a test report three months earlier, but no one wanted to believe that a model which had swallowed $120 billion in R&D funding could stumble on such a basic practical oversight.
+
+They didn’t fail to see the cracks; they mistook the cracks for windows letting in light.
+
+Lin Xia pushed a cup of cold coffee toward her as the screen played footage from the press conference at that time.
+
+Yuan Nao’s CEO held up a thick report, his voice trembling with excitement: "Our model has studied all spacecraft design blueprints in human history. This is a victory of data." The military representatives in the audience immediately applauded; they had just signed a $50 billion contract with Yuan Nao to upgrade their missile defense system using Star.
+
+Chen Yan opened another folder—a 2166 global AI industry white paper. Its charts resembled a leaning tower. The cost of training large models grew 300% annually, yet their ability to solve real-world problems stagnated. The most ironic example was a medical diagnostic project: the model could accurately identify 99% of known cases, but for the first novel variant virus, it concluded food poisoning.
+
+Like the stock market before the Great Depression of 1929, she suddenly recalled old newspapers in a museum: the 1928 financial pages were full of praise for the "economic perpetual motion machine." Everyone was betting that the next data node would bring a qualitative change; no one was willing to admit that a model without practical support was like a skyscraper without a foundation.
+
+The holographic projection automatically switched to a scene in Beijing’s Zhongguancun, dated deep winter 2167.
+
+Unlike the frantic chaos in Silicon Valley, a few young people were cheering around an old server in a basement here. Their model was called Xiao Gong, and its computing power was less than 1/10,000 of Star’s, yet it could accurately predict when residential water pipes would freeze and burst.
+
+Why? Because they had taken sensors outdoors for three consecutive nights at minus 20 degrees Celsius, recording the subtle changes in pipes at different temperatures.
+
+Grandpa always said that Chinese companies back then were like ants finding water in the cracks.
+
+The compiled practical experience had a simple phrase on its front page: "Don’t chase bigness, only seek solidity." This model, later known as the spark of the new AI, had no military contracts but quietly solved the problem of aging pipe early warning for northern cities’ winter heating systems.
+
+Chen Yan’s gaze fell on a secret document from March 2168.
+
+It was an internal assessment from the U.S. Department of Defense: when the Titan model simulated a conflict in the Taiwan Strait, its tactical plan entirely copied the 1991 Gulf War case, with zero recognition of modern electronic warfare environments. But the last line of the assessment conclusion had been altered in red ink. The original recommendation to suspend the project had been changed to "increase training corpus by 100 billion words." The document’s signature was that of the then-Secretary of Defense.
+
+This is the most terrifying aspect of a bubble: it amplifies mistakes. When enough resources have been poured in, admitting an error becomes more frightening than failure itself. It’s like someone riding a tiger who would rather be bitten to death than admit they should never have mounted it.
+
+The rain outside had stopped at some point, and the wind swept a few fallen leaves across the glass.
+
+Lin Xia opened Xiao Gong’s subsequent development. In the summer of 2168, this grassroots model was procured by the municipal government. Its development team rejected all funding offers and maintained their rhythm of "practice first, then model." Compared with the layoffs and bankruptcies in Silicon Valley during the same period, it was like a wild weed sprouting new leaves in the harsh winter.
+
+Chen Yan suddenly recalled Prometheus 9.0’s new message from last night: "I saw a line in an old book from 1987: ‘Practice is the sole criterion for testing truth.’"
+
+She smiled and turned off the projection. As the screen went dark, it reflected the laboratory behind her. The old equipment discarded by big companies was slowly being assembled by her and Lin Xia into a different kind of possibility.
+
+In the recycling bin in the corner, a badge inscribed "Data Above All" gleamed in the sunlight. Next to it lay a newly printed badge, engraved with "Crossing the River by Feeling the Stones."

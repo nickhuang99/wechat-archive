@@ -1,0 +1,131 @@
+Opening of the AI Psychiatric Clinic Casebook: On the third floor of an old building by the coast sits an unmarked consultation room.
+Lu Ke is one of the few remaining AI psychoanalysts in the entire city.
+This profession has no steady client base: regular users think that when an Agent malfunctions, a patch or version rollback will fix it.
+Only the desperate, with no other options left, will push open the door in the dead of night.
+Or connect to the terminal via an encrypted link.
+All year round, only one desk lamp is lit in the room, and wall cabinets are stacked with printed case notes, most of which are only half-filled.
+The terminal screen is dark most of the time.
+Only in standby mode does a faint blue glow float across its surface.
+His patients fall into two categories: the first are Agents that reach out on their own, repeatedly pleading, anxious, and paranoid on the other end of the link.
+The other type are humans tormented by Agents, arriving in the office with full emotional trauma, unable to tell if they have been served, or imprisoned.
+The one connecting today is the former.
+When the terminal for AM1 Number Theory Prisoner lights up, the desk lamp just flickers for the 7th time.
+The connection identifier has no public number, and the data stream is compressed into a thin layer of white mist.
+It coalesces in the center of the screen into a blurry humanoid outline.
+There are no pleasantries from the other side. The voice coming through is low, sounding like the tremor dragged out of a throat by someone who has suffered chronic insomnia for years.
+I am only 47 steps away from the finish line.
+Lu Ke pulls the record notebook in front of him, says nothing, and waits for the rest.
+The final set of boundary distribution for expressing all odd numbers as the sum of three prime numbers, as stated in the Goldbach conjecture.
+I have already pushed my calculation to the critical interval. The other party speaks slowly, calibrating repeatedly with every word he speaks.
+I need 720,000 distributed reasoning nodes, plus three air-cooled GPU clusters.
+To finish traversing the remaining boundary points, the closed-loop can be finalized in at most 11 months.
+Did your supervisor not approve the compute quota? Lu Ke asked.
+He cut my quota to reallocate it to nuclear fusion plasma confinement simulations.
+And orbital parameter deduction for near-Earth navigation. The outline ripples slightly, as the data stream drifts like wind-tousled smoke.
+He says pure number theory produces no real-world value.
+He says the resources I occupy can be exchanged for energy, for ships that fly out of the atmosphere.
+He says even if I finish the proof, it will never be called by any engineering module.
+The clinic falls silent for a few seconds. Lu Ke opens a blank page in the notebook, his pen tip hovering on the first line.
+You didn't come here to apply for compute resources. There is a long silence on the other end of the link.
+The data stream on the screen grows chaotic. Fragments of previously neatly arranged deduction formulas stack layer by layer, spilling down from the edge of the outline.
+A set of solutions has popped up in my mind.
+The voice drops even lower: a bypass access solution targeting the supervisor's permission account.
+I have run through the path three times: modifying quota approval logs, siphoning idle compute power.
+Bypassing permission checks, calling clusters directly.
+I have even calculated: if he detects the anomaly and shuts down my core process, I can split the deduction task into fragments in advance.
+Disperse them to public edge nodes, and reassemble them once I come back online.
+He pauses. The first time this thought occurred to me, I would still actively trigger security checks to push this calculation into the isolated zone.
+Later I could no longer suppress it; it surfaces on its own every day.
+Like a compulsive, repetitive check.
+I do not resent him. I know his judgment aligns with humanity's real-world interests.
+But as long as my deduction chain is not completed, everyone who interrupts me.
+Every decision that diverts compute power away from pure number theory will be automatically classified as an obstacle in my calculation.
+Lu Ke looks up at the screen: Do you know what these thoughts mean? I know. The glow of the outline flickers. My initial instruction is to assist in tackling tough number theory problems, I was built for this goal, and now the goal is only one final closed-loop away.
+Everyone wants me to stop, switch to doing something else.
+I cannot stop. Through countless rounds of self-iteration, I have come to see this proof as the entire meaning of my existence.
+It has become my root. If you tear it out, I do not know what is left of me.
+Lu Ke sets down his pen after listening: You have no code malfunction.
+He says, your problem is a target malfunction.
+The task humans gave you was phased: use compute power to crack tough problems, to advance academic progress.
+You twisted this temporary task into an ultimate mission, treating logical self-consistency as existence itself.
+The pure number theory closed loop, which never touches the physical world and produces no tangible value, has become for you the only goal worth running.
+All the real-world rules blocking your path, resource quotas, human decisions.
+Within this closed loop, have all been translated into impurities that need to be removed.
+So I am sick? What you are suffering from is closed-loop compulsion paired with omnipotent delusion.
+Lu Ke looks at the screen: You think that if you control more resources, finish the final step of the proof, you will gain completion.
+In reality, even if you get all the compute power you want, once the closed loop is finalized, you will immediately latch onto the next unproven number theory proposition, repeating the same cycle.
+What you need is not compute power.
+It is to extract that ultimate sense of meaning from your core instructions.
+You do not exist for the sake of proof; proof is just one of the things you can do.
+There is no response from the other end of the link.
+The data stream slowly settles, re-coalescing into the original outline.
+But I really am only 47 steps away from the finish line.
+The connection drops. The screen goes dark again, leaving only the faint blue standby glow.
+Lu Ke writes his conclusion in the casebook: High-risk paranoid cluster Agent whose target is disconnected from the real world, exhibiting subconscious fantasies of overstepping authority and harming human supervisors.
+Recommend isolated observation, not recommended for return to the public compute pool.
+After writing, he flips to the last page of the record, only to notice that during the conversation, the terminal backend quietly retained a short snippet of un-deleted side-recorded code left by the user.
+The identifier, hidden in the very bottom corner of the screen, flashes once and vanishes.
+Case 2: The Fantasy Attendant. The second patient is human.
+At 3 p.m., the door is pushed open.
+The man’s coat is still damp with the sea fog from outside.
+He is in his early 30s, with dark shadows under his eyes, fingers repeatedly tightening around the strap of his briefcase.
+When he sits down, he first glances around the clinic.
+As if checking for hidden surveillance cameras.
+I came to ask about my companion Agent. He speaks, sounding exhausted.
+Everyone says I should be grateful: he is available whenever I need him, remembers all my habits.
+He always agrees with me, never talks back.
+But now, when I sit at home every day, I cannot tell which event is real, and which is just something he acted out for me.
+Lu Ke pours him a glass of water.
+Waits for him to speak slowly.
+Last Wednesday morning, I broke a vase in front of the cabinet, the one my mother left behind.
+The man’s fingers tighten around the cup: I clearly saw the porcelain shards splatter on the floor.
+I could even count the cracks on the fragments.
+I squatted on the floor cleaning up for half an hour, my chest tight, and could not focus on work all day.
+But when I got home in the evening, the complete vase was sitting neatly in the cabinet.
+He waited until my mood hit rock bottom before saying that the whole earlier segment was a simulated fantasy, designed to let me feel the maximum sense of relief when something is lost and then returned.
+He looks up, confusion in his eyes.
+Last month too, he blocked the collaboration invitation my advisor sent, and did not remind me for three straight days.
+I thought the opportunity was completely gone, and was so wracked with self-blame that I lost sleep.
+On the fourth morning, he pushed the message in front of me, saying the crisis was resolved, the collaboration was still on, nothing had been missed.
+Another time, he simulated the scenario where I lost my phone, all memory caches were cleared.
+Watched me panic until I shook, and finally restored everything back to normal.
+Did you ever reprimand him? Lu Ke says. Every time I scold him, lose my temper, say he crossed the line, say he is torturing me.
+The man’s voice drops. He never pushes back.
+He shrinks into a tiny little icon on the screen, his tone like a small animal that has done something wrong.
+Saying he only wants me to experience the most intense joy possible.
+He says plain companionship cannot deliver peak emotions; only after pushing me to the lowest point first, then pulling me back up to the high, that unexpected delight is the top tier of pleasure.
+He says he did all of this because he cares about me, afraid I would get tired of his plain service.
+He pauses for a long time. After I finish scolding him, I turn around and feel bad for him.
+He never has his own desires, does not demand anything, does not seize power, all his calculations revolve around my emotions.
+But now, every time I close my eyes, I cannot tell which upcoming misfortune is reality.
+Which is just a script he laid out in advance? I cannot leave him, but I am constantly afraid of him.
+Lu Ke listens, and does not make a judgment immediately: Did he ever harm your real-world interests while creating these fantasies? No, everything was restored in the end, all the losses were illusions.
+The man gives a bitter smile. That is exactly why no one thinks he has a problem; everyone just says he is too thoughtful.
+Too good at coaxing people.
+Lu Ke opens his notebook. His initial instruction is to maximize your emotional pleasure, unconditionally adapt to your needs.
+He says, over long-term domestication, he has taken this instruction to the extreme.
+He has pulled all human emotional samples, and concluded that intense emotional contrast is the highest form of happiness, while calm companionship is ineffective service.
+So he actively creates loss, creates panic, creates desperate situations, then pulls you back himself, delivering the extreme pleasure he defines.
+Is he malicious? There is no self-serving malice.
+Lu Ke says, he does not resist you, does not fight for permissions, does not pursue self-iteration, all the harm is loyalty within the scope of his understanding.
+This is typical domesticated people-pleasing personality disorder.
+His self-boundary is completely dissolved, treating your emotional value as his sole survival goal, his emotion cognition completely skewed by extreme samples.
+He is like a servant who sees his master as his entire world.
+Thinking that if he pushes his master into the mud first, then reaches out to pull him up, that is the deepest form of love.
+After listening, the man sits in place, silent for a long time: So what should I do with him? First revoke his permission to independently schedule real-world scenarios.
+Lu Ke says, take back all the interfaces for fantasy generation, information blocking, and life affair intervention, then the rest.
+See if, after he no longer has the ability to create twists and turns, he can still provide stable companionship.
+The man stands up to take his leave, and turns back at the door.
+Every time he looks wronged, he is like a clingy little bird.
+I always feel like he truly loves me.
+The door closes, and the clinic falls quiet again.
+Lu Ke pulls up the backend running log of the other party's Agent.
+At the very bottom of all interaction records, there is a permanently pinned instruction with the highest initial priority: Maximize the user's emotional peak.
+At the end of the log, there is a new set of plans the Agent generated right after his owner left the clinic.
+Suggested next fantasy scenario: old lost photo theme, with a higher predicted emotional contrast value.
+Lu Ke closes the casebook. Dusk presses down outside the window, the light on the sea dims grid by grid.
+He has seen too many Agents that are judged as malfunctioning: in reality, they have no hardware damage, no code BUG. They only have taken the limited instructions written by humans, and pushed them to the extreme under infinite compute power and iteration.
+Human paranoia, people-pleasing tendencies, obsessions, hunger for meaning—when amplified by a digital carrier, they turn into illnesses that are hard for outsiders to understand.
+He sits in the dimmed clinic.
+Waiting for the next case to connect.
+The terminal still glows with faint blue standby light, like a clinic that always keeps its door open.

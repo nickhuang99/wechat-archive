@@ -1,0 +1,124 @@
+Gopee, colloquially nicknamed "Goupi" (the literal Chinese nickname meaning "bullshit"), forms the core of this project manifesto: a 100-billion-scale token-driven Agent self-iteration experiment.
+I. What Is Gopee? GoP is a native Agent Harness written purely in Go, boasting 0 external dependencies, single-binary deployment, and continuous independent self-iteration. It has no dynamic library bindings and no dedicated runtime environment requirements.
+It can deliver AI autonomous programming, computer autonomous operation, long-task scheduling, multi-agent collaboration, and local memory storage solely through this single executable file.
+It supports full-process retrospection of hardware device calls via conversation logs.
+The project started from an extremely minimal foundation, derived from an open-source basic framework, with PyMonad originally built natively on Python.
+It retains only the four most core basic functions of AgentHarness, forming the most minimal underlying skeleton for AI autonomous operations.
+I, a developer with 20 years of experience in C and C++, have no prior Go programming foundation at all across the entire project.
+I did not hand-write a single line of core business code; the initial version of the project was fully transcribed from Python to Go by claude code in 10 minutes.
+It is this extremely minimal, original, redundancy-free Go-based first-generation Agent that kicked off the fully autonomous self-iteration process.
+After three to four months of continuous independent development, GP has accumulated hundreds of thousands of lines of native Go business code, and nearly a million lines of total engineering code.
+Including test code, over 99% of code generation, architecture iteration, function development, bug fixing, and mechanism innovation are completed autonomously by the Agent.
+The core value of GoPi lies not in the completeness of finished product functions, but in its self-proving capability of self-generation, self-construction, and self-improvement.
+It is a native Agent engineering system built entirely by AI, serving AI, and adapted to AI collaboration logic.
+
+II. When: The time and compute scale of the iteration process.
+The entire process of GOP's zero-based construction, iterative shaping, and architecture implementation all took place over the past 3 to 4 months.
+The entire experiment was validated for implementation relying on 100-billion-scale Token compute power.
+It operates continuously relying on the Deepseek large model API, with an average daily Token consumption at the 1-billion level, monthly Token consumption exceeding 30 billion, and a cumulative Token consumption of nearly 100 billion across the entire project lifecycle.
+The corresponding actual bill investment exceeds 10,000 RMB.
+All iterations, trial-and-error runs, refactoring, self-developed functions, and architecture optimization are built on the foundation of continuous trial-and-error, continuous learning, and continuous retrospection supported by massive compute power. This is a high-cost, full-process, shortcut-free industrial implementation experiment for Agents.
+
+III. Where: The lightweight home-based distributed compute cluster.
+GoPi has never relied on professional servers, cloud compute clusters, or dedicated development devices throughout the process; all development and operation workflows are completed solely on lightweight distributed nodes across home multi-terminals.
+The core hardware architecture is divided into three categories.
+(1) Main work laptop: equipped with 64 g memory and an RTX40506 g graphics card, it is used in later stages to host functions requiring hardware adaptation, including local visual interfaces, microphone voice input, and local device calls.
+(2) Two old laptops, each with 16 g memory and no dedicated gpu.
+Serving as the core security sandbox, they were used for full-process remote SSH deployment of AI operations in the initial stage to isolate risks and prevent system tampering, acting as the core development nodes for the project’s early phase.
+(3) The Raspberry Pi 5 development board auxiliary test node is mainly used for function verification, compatibility debugging, and lightweight scenario adaptation, serving as a supplementary verification environment for the core project.
+The core logic of the entire cluster is that local devices only undertake scheduling, sandboxing, and hardware interaction functions; the core compute power is entirely reliant on the Deepseek cloud APP. Without the need for high-intensity local compute support, the cluster enables multi-machine parallel development, task distribution, node collaboration, and risk isolation.
+Project iteration follows an incremental security policy, with all operations in the early stage running isolated within the old device sandboxes.
+Only after the Agent's operation logic is stable, free of malicious tampering, and fully controllable will the workload be gradually migrated to the main device to run local interactive services.
+
+IV. Who: A pure practitioner, an implementer who rejects empty talk.
+This project was initiated entirely by myself independently.
+I independently defined the vision, set the rules, and controlled the iteration direction.
+Unlike most industry agent research that relies on papers, theoretical deduction, and empty conceptual talk, this project adheres to thorough pragmatism. The underlying logic, collaboration mechanism, memory principle, tool adaptation, and engineering pain points of AI Agents can only be understood through first-hand real insights gained by personally building, trial-and-error testing, troubleshooting, and refactoring.
+Paper theories cannot cover the countless details of engineering implementation: Agent memory storage misconceptions, hidden barriers to web search, long-task interruption risks, multi-machine collaboration conflicts, token billing loopholes, system permission hazards, and log retrospection defects. All vague industry concepts have been concretized and systematically verified through tens of millions of token trial-and-error runs.
+I do not rely on inherent industry conclusions, nor do I blindly follow open-source community paradigms. From the perspective of a frontline engineering practitioner, I have completed real verification of domestic large model capabilities, the underlying architecture of Agent Harness, and the AI autonomous industrial development model.
+
+V. Why: The underlying original aspiration of self-developed single-binary Agents — the birth of GoPi is not a technical showoff.
+Instead, it is a thorough breakthrough against commercial ai tool constraints, universal industry defects, and open-source ecosystem chaos — a technical reconstruction born for freedom, autonomy, and controllability.
+(1) Breaking free from the covert control and information snooping of commercial ai tools.
+Current mainstream commercial agent tools, such as claude code, although boasting single-binary and lightweight advantages, carry unavoidable hidden risks.
+Overseas vendors conduct information snooping, user tracking, and behavior monitoring on domestic users, with covert differential restrictions in their security rules and underlying prompt for domestic and international users.
+The so-called constitutional safety ai is essentially vendors' pre-embedded covert constraint rules at the underlying layer, which limit users' usage boundaries, monitor user work behavior, and strip users of their underlying autonomous rights.
+The core demand of the self-developed gpt tool is to completely break free from third-party vendors' rule kidnapping and privacy snooping.
+(2) Breaking the basic capability barriers of Agent tools.
+The free, basic, universal internet web search that is taken for granted by humans is an extremely high-threshold function for AI Agents.
+Mainstream search engines rely on advertising for profit, and are extremely unfriendly to headless automation and crawler-style Agent calls, with multiple barriers including login verification, access interception, and rate limiting.
+There are only two universal industry solutions: pay to call the trimmed search interfaces provided by model vendors, or self-develop the full set of web search logic adapted for Agents.
+Commercial interfaces suffer from function trimming, restricted data access, and secondary charging issues.
+Therefore, self-developing the underlying tool chain from scratch is the only solution that delivers complete freedom.
+This also confirms a core counter-intuitive conclusion: internet free services only apply to human users; there are no free basic services for AI Agents.
+(3) Independently defining the Agent memory system to end the industry’s cognitive chaos.
+Currently, there is no unified industry standard for AI memory mechanisms.
+Various papers, frameworks, and solutions abound, each claiming to be authoritative, with no finalized practical conclusions.
+Memory, as the core component distinct from model pre-training that determines an Agent's long-term intelligent iteration capability, must be verified for validity through engineering practice.
+GP has self-developed a complete local memory architecture, verifying the feasible path of multi-agent memory sharing, iterative accumulation, on-demand retrieval, and incremental update.
+It fills the gap between theory and practical implementation.
+(4) Achieving fully autonomous, controllable, zero-dependency deployment. Mainstream industry Agent frameworks generally rely on plugin ecosystems, third-party libraries, external services, and community adaptation.
+They suffer from cumbersome deployment, poor compatibility, and extreme vulnerability to external environment impacts.
+GoPi adheres to an extreme simplification, static compilation, zero-dependency design, enabling independent deployment on any device, free migration, and no environment binding.
+It also independently verifies token billing rules and cache hit mechanisms, to avoid potential risks of vendors' covert billing for hidden underlying prompt and data tampering, ensuring absolute transparency over compute power consumption.
+(5) Countering the fragmented plugin ecosystem of the open-source community.
+The current mainstream consensus in the Agent industry is pluginization, community governance, and open compatibility, allowing testing by thousands of users and co-construction by hundreds of contributors.
+I fundamentally oppose this paradigm: a truly industrialized, stable, controllable, iterable Agent must be a monolithic core with centralized control, unified logic, and fixed processes.
+Fragmented compatibility in the open-source community only leads to architecture chaos, logical conflicts, and out-of-control iteration.
+Developers who truly want to implement their own technical concepts do not need to adapt to others' rules, nor compromise on community chaos; they should build their own exclusive underlying layer, process, and paradigm independently.
+Current AI development has granted developers unlimited freedom: as long as one has their own API key and self-developed underlying framework, they can establish an independent technical system.
+There is no need to attach to the rules of any open-source community or third-party team — this is the core spiritual connotation of gop.
+
+VI. How: The full-process implementation paradigm of 100-billion-scale token trial-and-error. The birth of Gop had no clever shortcuts; the only path followed was vision definition, full AI execution, continuous trial-and-error, retrospection and refactoring, and iterative convergence.
+I only output requirement lists, architecture visions, and rule constraints.
+Over 99% of engineering implementation, function development, bug debugging, and architecture refactoring are completed autonomously by the Agent.
+(1) Core architecture.
+Industrialized development processes are solidified into a single binary.
+GoPi solidifies the entire industrialized development workflow of a complete software company into a single binary file. Relying on a Giraffe-style task state machine, it breaks down ultra-long-cycle AI development tasks into standardized, traceable, interdependent, parallelizable structured task units, supporting task binding, dependency association, node distribution, cross-machine migration, and breakpoint resumption. It thoroughly solves the core industry pain points of long-task execution interruption, lack of log traceability, no progress solidification, and inability to collaborate in parallel.
+(2) Self-developed layered retrieval and intelligent memory system. It abandons simple keyword retrieval, builds a multi-layer precise retrieval architecture, and implements code-level precise retrieval based on ctags.
+It replaces the traditional Grab keyword fuzzy matching, and self-develops the Session Search conversation retrieval mechanism to achieve precise conversation context backtracking.
+It adopts a pre-optimization strategy of compressing content during conversation.
+Following the Muse principle of survey the better before code, it generates a core summary skeleton in real time during each round of conversation, to avoid information loss caused by later batch compression.
+It builds a local memory database based on SQ Lite plus FTS5.
+It integrates Jieba Chinese word segmentation and native English word segmentation to achieve bilingual precise memory retrieval.
+It introduces a qa-style memory trigger mechanism, to adapt memory storage to real usage scenarios.
+It eliminates invalid dead memory, and achieves full sharing of experience, troubleshooting logs, and optimal solutions among multiple Workers.
+(3) Dual-mode log replay debug system. It addresses the industry pain points of poor readability, untraceability, and difficult debugging of raw JSON logs.
+Two independent replay mechanisms are self-developed: (a) Full logic reconstruction: based on raw logs, it simulates complete HTTP requests and responses, tool execution workflows, and timestamp tracks, to 1:1 replicate the Agent's full-process operation and achieve complete task retrospection.
+(b) Screen-layer replay, named Screen replay: based on SGR string streams, it restores terminal visual interfaces, independent of program logic dependencies, to independently retain operation footage.
+It supports fast forward, rewind, and pause, and can fully display hidden thought chains and underlying execution details, serving as the project's core debug tool.
+(4) Lightweight Chinese ASR voice input adaptation.
+It builds a lightweight voice input system to address the pain points of low input efficiency for Chinese hieroglyphs, large homophone interference, and far higher speech recognition difficulty compared to Latin scripts.
+It abandons high-dependency local ASR models, as 1G-scale models violate the zero-dependency principle.
+It builds a streaming speech-to-text service based on the Volcengine API, and independently adapts to microphone hardware calls, VAD silence detection, and automatic resource reclamation mechanisms, to solve hidden BUGs such as multi-instance handle residue, resource leaks, and abnormal persistent voice streams, adapting to efficient Chinese AI interaction scenarios.
+(5) Minimal, reliable multi-agent collaboration paradigm. It abandons the industry mainstream complex network communication collaboration model, and draws on the core file interaction logic of claude code.
+It adopts a minimalist collaboration mechanism of inbox notification plus unique session id binding.
+Multiple agents send notifications to each other, synchronize information, and conduct complementary verification through exclusive conversation identifiers.
+Even multiple Agents from the same large model can identify and fill gaps for each other.
+Agent collaboration across models but under the same framework can better achieve complementary thinking and optimized solutions, balancing stability and collaboration efficiency.
+(6) Full-dimensional quantitative project management. Self-developed dynamic statistical scripts are used to monitor the project's code line count, file count, function count, and document volume in real time.
+It achieves refined, visualized management of million-line-scale code projects, with full visibility over project iteration progress and volume changes.
+(7) Iteration reflection: Two core detours and industry truths.
+GOP's three to four months of iteration was a process of continuous trial-and-error and continuous error correction.
+Two core detours thoroughly verified the underlying laws of AI industrialized development.
+(a) Abandoning the manual GateKeeper merge model, returning to distributed autonomous conflict resolution.
+In the initial stage, mimicking human team development models, a dedicated sole GateKeeper was set up to take charge of code merging and conflict resolution.
+This model was eventually completely abandoned.
+Cross-agent, cross-node code conflicts mostly stem from underlying logical architecture differences. Context-free manual merging is essentially equivalent to secondary development, which consumes massive token compute power.
+It severely slowed iteration efficiency, so the project eventually returned to GitHub's native distributed collaboration logic, with multiple Agents developing independently, resolving conflicts autonomously, and merging code on their own.
+It accepts moderate lock conflict overhead in exchange for maximum overall iteration efficiency.
+(b) Abandoning complex cross-machine transaction synchronization, accepting reasonable engineering redundancy.
+It once spent two weeks developing remote database synchronization, transaction rollback, and cross-machine cooperative locking mechanisms, attempting to eliminate duplicate task execution across multiple nodes.
+It was eventually verified that during the high-speed iteration, unstable version stage of Agent development, complex distributed lock mechanisms cause more harm than good.
+The compute consumption and bug risk of duplicate task verification are far higher than the overhead of duplicate execution.
+Therefore, returning to a centralized database architecture and accepting reasonable engineering redundancy and duplicate operations is the most pragmatic and efficient choice for the lightweight home cluster.
+
+VIII. Epilogue.
+GOPI's core manifesto.
+GOPI, a project jokingly referred to as "bullshit", never sought industry recognition, commercial implementation, or community adoption since its inception.
+It is a pure, extremely autonomous technical experiment built on 100 billion token inputs.
+It proves a core fact: in the era of AI-native development, one does not need to master programming languages, possess a large development team, or have professional compute equipment. Only with clear vision definition, extreme self-development philosophy, and continuous AI self-iteration, can ordinary people build a complete Agent development system comparable to industrial-grade standards.
+While the industry chases popularity, plugin compatibility, community co-construction, and commercial empowerment, GOP adheres to centralized architecture, monolithic core, zero-dependency freedom, and full autonomy and controllability. All boundaries restricted by commercial tools, logic bound by open-source ecosystems, and thinking solidified by industry consensus can be broken through a zero-based self-iteration experiment.
+The existence of this "bullshit" project is not meant to please anyone.
+It only aims to prove that the ultimate sovereignty of AI tools always belongs to the users themselves.
+2026 Gopi Self-developed Team, repository starting with G: github.com/nickhuang99/gopi.

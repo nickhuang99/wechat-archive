@@ -1,0 +1,104 @@
+Comprehensive Scan of the Current State of Deep Reasoning Capabilities in Large Models: Technical Paths, Current Status, and Issues on the Reasoning Side and Training Side
+
+The essence of deep reasoning in large models is to simulate the logical chains humans use to solve complex problems, such as mathematical calculations, causal analysis, and multi-step decision-making.
+
+The industry is currently making breakthroughs in two major directions: optimization on the reasoning side, which uses external guidance to enable models to utilize their abilities, and optimization on the training side, which endows models with inherent capabilities through technology.
+
+Each direction has its own paths, current status, and bottlenecks. Specifically:  
+I. Reasoning Side Optimization: Activating Model Reasoning through External Guidance  
+
+The core lies in Prompt Engineering and collaboration frameworks.  
+The reasoning side does not change the model’s parameters. Instead, it designs guidance strategies or multi-agent collaboration processes to make the model output logical chains in a more orderly and accurate manner based on its existing capabilities, avoiding direct leaps or irrelevant answers.  
+The key is to address the adaptability issue: for simple problems, complex processes should not be used; for complex problems, no steps should be missed.
+
+I. Core Technical Paths and Industry Current Status  
+The technological evolution on the reasoning side is essentially an upgrade from single prompts to dynamic collaboration.  
+Three mainstream paths have been formed, covering reasoning scenarios from simple to complex.  
+
+Path 1: Basic Prompt Engineering – Single-turn prompts, suitable for simple reasoning.  
+Core logic: Use instruction templates or chain-of-thought examples (Few-Shot COT) to directly tell the model to think step by step, without the need for additional tools or multi-turn interactions.  
+Applicable to problems with fixed steps that do not require external information, such as elementary math problems or simple causal analysis.  
+Specific approach: For problems requiring steps, add in the prompt: "Please analyze in three steps: 1. Clarify the given conditions. 2. Calculate key data. 3. Derive the conclusion." For problems prone to skipping steps, add examples (e.g., "Given A=3, B=5, find A+B×2. Step 1: B×2=10, Step 2: A+10=13. Your solution steps").  
+Representative models: All large models with basic logical capabilities, such as GPT-3.5, Claude 2, ERNIE Bot, Tongyi Qianwen. This is the most common reasoning method, requiring no additional configuration—just prompts to activate.
+
+Path 2: Tool-Augmented Reasoning – Multi-turn calls, suitable for reasoning requiring external information.  
+Core logic: When reasoning requires real-time data, private knowledge, or precise calculations (e.g., "What was the GDP growth rate of a certain city in 2024?" or "Is a certain clause legal according to internal company contracts?"), the model autonomously determines the need to call tools and completes reasoning through multi-turn interactions. First, call a search/RAG tool to obtain data, then derive conclusions based on the data.  
+Specific approach:  
+1. The model first analyzes the user’s question to determine if external information is needed (e.g., "Is Confucius alive?" – no tool needed; "GDP of a certain city in 2024" – tool needed).  
+2. If a tool is needed, call a specified tool (e.g., search engine, vector database), obtain data, and then output the reasoning conclusion combined with the data.  
+3. If the data returned is incomplete, the model can initiate a second tool call (e.g., "Search results did not include data for a certain district; please supplement the query for that region's GDP").  
+Representative models and products: GPT-4 + plugins (e.g., Browse with Bing, Code Interpreter) can autonomously call search and calculation tools to solve reasoning problems requiring real-time professional data. Alibaba Cloud’s Tongyi Qianwen tool chain supports calls to internal enterprise RAG knowledge bases and calculators, suitable for enterprise reasoning scenarios (e.g., interpreting financial reimbursement rules, comparing product parameters). iFlytek’s Spark multi-turn tool calling: in mathematical calculations, it can automatically call a calculator to avoid calculation errors, then derive answers based on the results.
+
+Path 3: Multi-Agent Collaborative Reasoning – Division of labor, suitable for ultra-complex reasoning.  
+Core logic: Break down complex reasoning tasks into multiple subtasks, with different role models working on them. For example, a small model handles problem decomposition, a retrieval model handles data searching, and a large model integrates conclusions. This simulates human team collaboration to solve problems that a single model cannot cover end-to-end, such as business plan writing or scientific paper analysis.  
+Specific approach:  
+1. Task decomposition agent (usually a lightweight model, e.g., LLaMA 7B): Decomposes user requirements into subtasks (e.g., writing a market analysis report for a product: breakdown into (a) competitor sales data query, (b) target user profile analysis, (c) market size estimation).  
+2. Tool-calling agent: Calls corresponding tools based on subtasks (e.g., calls e-commerce platform API to query competitor sales, calls survey database to query user profiles).  
+3. Conclusion integration agent (large model, e.g., GPT-4, DeepMind): Integrates subtask results into a complete logical chain and outputs the final answer.  
+Representative cases: Meta’s Toolformer trains models to learn when to call tools and collaborate with other models. Domestically, Zhipu’s ChatGLM multi-agent supports custom roles (e.g., analyst, data source, editor) to complete complex tasks (e.g., analyst decomposes market task, data source queries data, editor polishes report). Open-source project AutoGPT completes long-cycle reasoning tasks autonomously through a closed loop of goal setting, subtask decomposition, tool calling, and result feedback (e.g., "Plan a European trip for me, including visa process, itinerary, and budget calculation").
+
+II. Core Problems and Bottlenecks on the Reasoning Side  
+Problem 1: Judging when to use processes relies on external frameworks; the model’s autonomous decision-making is weak. Currently, most scenarios require manually preset rules (e.g., all questions involving real-time data must call search), rather than the model autonomously deciding. For example, without preset rules, the model might output outdated data for 2024 GDP based on training knowledge instead of actively calling a tool.  
+Problem 2: Multi-turn collaboration has poor fault tolerance. If one link fails (e.g., tool returns incorrect data, subtask decomposition misses something), subsequent reasoning will chain-react with errors, and the model struggles to self-correct. For example, if it searches for incorrect GDP data, it will derive conclusions based on that wrong data without recognizing the error.  
+Problem 3: Efficiency versus cost contradiction. Complex collaboration processes (e.g., multiple tool calls plus multi-agent division) lead to slower response times and increased costs for large model calls, making them unsuitable for real-time scenarios like customer service conversations.
+
+Comprehensive Scan of the Current State of Deep Reasoning Capabilities in Large Models: Technical Paths, Current Status, and Issues on the Reasoning Side and Training Side
+
+II. Training Side Optimization: Endowing Models with Inherent Reasoning Capabilities  
+
+Core: From data-driven to mechanism optimization.  
+The training side modifies model structure, optimizes training objectives, or improves data methods so that the model masters reasoning logic during pre-training or fine-tuning, enabling it to autonomously output chain-of-thought without relying on external prompts. Currently, the industry is still in a transitional phase from imitative reasoning (SFT) to autonomous reasoning algorithm optimization, and a one-size-fits-all solution has not yet been achieved.
+
+I. Core Technical Paths and Industry Current Status  
+The technological evolution on the training side is a breakthrough from using data as templates to changing mechanisms through algorithms. Currently, there are four key paths.
+
+Path 1: Supervised Fine-Tuning (SFT) – Letting the model imitate reasoning steps; currently the most mature.  
+Core logic: Use annotated data with chain-of-thought (e.g., problem-solving steps + answers, analysis logic + conclusions) to fine-tune the model, teaching it to output step by step. Essentially, it is copying reasoning like drawing a tiger according to a cat.  
+Specific approach: Build a dataset (collect a large number of problems with detailed reasoning processes and answers, such as math problem solution steps, legal case analysis logic) and fine-tune pre-trained models (e.g., LLaMA 2, GPT-3) to learn the mapping from input problem to output reasoning chain and answer.  
+Representative models: DeepSeek-Math – fine-tuned with 2M+ math problems and solution steps; can autonomously output reasoning steps for primary/secondary school math contest problems without prompting “step by step.” Baidu’s ERNIE Bot V4 – fine-tuned with Chinese chain-of-thought datasets; can output analysis processes for Chinese causal analysis and logical reasoning tasks without additional prompts. Anthropic’s Claude 2 – fine-tuned with long-text reasoning datasets (e.g., novel plot analysis, paper logic decomposition); supports autonomous long-chain reasoning.  
+Limitations: Depends on high-quality annotated data and has poor generalization. A model fine-tuned on math data may fail on legal reasoning tasks. Also, the model only imitates reasoning templates in the data; encountering new scenarios not in the data (e.g., cross-domain problems) can still lead to skipping steps or errors, lacking true autonomous reasoning.
+
+Path 2: Chain-of-Thought Pre-training (CoT Pre-training) – Having the model learn reasoning during the pre-training phase; exploratory.  
+Core logic: During pre-training (not fine-tuning), incorporate chain-of-thought-like data (e.g., logical explanations in encyclopedia entries, derivation processes in academic papers) so that the model upgrades from learning language patterns to learning logical patterns, acquiring reasoning ability at the source.  
+Specific approach: Expand pre-training data: add logic-chain texts (e.g., principle explanations in Wikipedia, experimental design and derivation sections in academic papers) to traditional text (news, books). Adjust pre-training objectives: besides predicting the next token, add objectives to predict the coherence of reasoning chains (e.g., judging whether step A and step B are logically consistent).  
+Representative models: Google PaLM 2 – included math derivation, code logic, and scientific principle chain-of-thought data in pre-training; outperformed previous generations in multilingual reasoning tasks. Huawei Pangu large model (reasoning version) – incorporated engineering calculations and physics formula derivation data in pre-training; can autonomously output analysis chains in industrial scenario reasoning (e.g., equipment fault diagnosis logic).  
+Limitations: Scarcity of chain-of-thought domain training data (high-quality logic chain texts are far fewer than ordinary texts) and extremely high training costs (requires retraining models with hundreds of billions of parameters). Currently, only a few giants (Google, Huawei) can attempt this.
+
+Path 3: Reinforcement Learning with Human/Machine Feedback (RLHF/RALF) – Letting the model correct reasoning errors; assists optimization.  
+Core logic: Through human or machine feedback, the model learns where it went wrong during training and corrects its reasoning logic. Essentially learning from mistakes.  
+Specific approach:  
+1. Generate reasoning results: model outputs a reasoning chain for a problem (e.g., solution steps).  
+2. Feedback scoring: human or judge model scores the reasoning chain (e.g., step completeness, logical correctness).  
+3. Reinforcement training: Optimize the model using scores to favor high-scoring reasoning chains and reduce error steps.  
+Representative models: GPT-4 – trained with RLHF where human annotators scored reasoning chains; reduces reasoning leaps and logical contradictions (e.g., previously incorrect math problems can be corrected after training). SenseTime’s SenseNova – uses a machine judge model (trained on high-quality reasoning data) to automatically score reasoning chains, reducing human annotation costs and improving training efficiency.  
+Limitations: The quality of feedback determines effectiveness. If human annotators have inconsistent judgments on reasoning logic (e.g., different interpretations of legal cases), the model becomes confused. Also, RL training tends to overfit feedback data, leading to errors on new problems.
+
+Path 4: Algorithm Mechanism Optimization – From statistical prediction to logical reasoning; fundamental breakthrough direction.  
+Core logic: Instead of relying on data, modify the Transformer architecture or training objectives to solve the fundamental problem that models predict tokens by probability rather than logical deduction, enabling the model to autonomously explore reasoning paths. The most critical current technology is Multi-Path Reasoning.  
+Specific approach (taking multi-path reasoning as an example):  
+1. Multi-path generation: For the same problem, generate multiple different reasoning paths (e.g., three different solution ideas for a math problem).  
+2. Path evaluation: Use logical consistency checks or result verification to select the correct reasoning path (e.g., which of the three solution paths has no contradictions and yields the correct result).  
+3. Reinforcement learning: Train the model to favor generating correct paths, gradually mastering the ability to autonomously choose reasonable reasoning directions.  
+Representative technologies and models:  
+- Google’s COVE (Chain-of-Thought Verification): Model first outputs reasoning chain, then goes back to check each step; if a contradiction is found, it corrects the path. Reduces hallucinations in factual reasoning (e.g., timeline of events).  
+- Open-source model MiniCPM-2B: Achieves autonomous reasoning in a small parameter model (2B parameters) through multi-path sampling plus logic scoring, without relying on large models.  
+- Microsoft’s ResNet in Transformers: Adds reasoning state tracking modules to record completed reasoning steps, avoiding repetition or omission, suitable for long-chain reasoning (e.g., scientific paper derivation).  
+Current status: These technologies are still in the laboratory stage and have not been widely deployed. Multi-path generation increases training and inference costs. The accuracy of path evaluation relies on complex logic judgment models. Currently effective only in deterministic scenarios like mathematical calculations and simple logical reasoning; performs poorly in fuzzy problems like business decision analysis.
+
+II. Core Problems and Bottlenecks on the Training Side  
+
+Problem 1: Autonomous reasoning has not yet been achieved; still relies on data templates or local optimization. The most mature SFT and RLHF are essentially data-driven; models only imitate known reasoning patterns and cannot autonomously explore reasoning paths for entirely new problems like humans (e.g., AlphaGo Zero learning solely from rules).
+
+Problem 2: There is a contradiction between the probabilistic nature of the Transformer architecture and reasoning logic. The core of the model is predicting the probability of the next token, not logical deduction. Even if the model outputs a correct reasoning chain, it may be the most probable sequence rather than the logically most correct one, leading to seemingly logical but actually lucky hallucinations.
+
+Problem 3: Difficulty balancing training cost and effectiveness. Fundamental mechanism optimizations (e.g., multi-path reasoning, chain-of-thought training) require models with hundreds of billions of parameters, massive high-quality data, and ultra-high computing resources, affordable only by a few giants. Small and medium companies cannot keep up. Moreover, the improvement in effectiveness is not proportional to cost input: some technologies (e.g., multi-path reasoning) increase cost by 10 times while improving effectiveness by only 5%.
+
+Comprehensive Scan of the Current State of Deep Reasoning Capabilities in Large Models: Technical Paths, Current Status, and Issues on the Reasoning Side and Training Side
+
+III. Summary: Key Conclusions on Current Large Model Reasoning  
+
+1. The hybrid model (reasoning side + training side) is mainstream; a pure training-side one-shot solution has not yet been achieved. The current industry generally adopts a pattern: training side as the foundation (SFT + basic RLHF) plus reasoning side optimization (prompts + tool calling). Training gives the model basic reasoning awareness; the reasoning side compensates for insufficient generalization through guidance and tools. For example, GPT-4 and DeepSeek R1 both use this pattern.
+
+2. The core breakthrough point on the reasoning side is autonomous decision-making; on the training side, it is mechanism optimization. In the future, the reasoning side needs to solve the problem of the model autonomously deciding whether to use tools or collaborate, without manual preset rules. The training side needs to resolve the contradiction between the probabilistic nature of Transformers and logical reasoning, e.g., through multi-path reasoning, embedding logic modules, to achieve autonomous, accurate, and efficient reasoning.
+
+3. In the short term, the hybrid model is sufficient; in the long term, breakthroughs on the pure training side are key. For most scenarios (customer service, office work, education), training-side SFT plus reasoning-side tool calling can meet requirements. However, for high-reliability scenarios (medical diagnosis, legal judgments, autonomous driving decisions), fundamental breakthroughs on the training side are necessary to equip models with explainable, hallucination-free, and self-correcting reasoning abilities. This is the core direction for the industry over the next 3–5 years.

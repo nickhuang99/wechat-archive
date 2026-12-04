@@ -1,0 +1,31 @@
+Project Net, the Game Under the Sky: Chapter Seven, Rules of the Sky.
+
+The Spring Festival of 2043, snow fell quietly over Beijing.
+
+Lin Ye stood in the new exhibition area of the Aerospace Museum, looking at the Net Star model in the glass case. The silver-gray film was frozen mid-unfurl, like a metal feather suspended in a vacuum. The plaque beside it read: Weight 200 kg, deployed area 1 km², cost 16 million RMB. Commissioned in 2042, marking the dawn of the era of soft confrontation in space.
+
+Footsteps came from behind. Zhao Gang, wrapped in a thick coat, held two tickets in his hand. "The civilian satellite of the Canopy Project has deployed its first sunshade membrane over the Yangtze River Delta today. The cooling effect met expectations. Want to go see it?" Lin Ye shook his head, pointing to the star chart beside the model. "Look, Starlink has reduced its satellite presence over the Taiwan Strait by 40%. The deployment cost of high-orbit satellites is ten times that of low-orbit ones. They can't sustain it."
+
+On the screen, the West's newly released space policy white paper stated: "We will gradually scale back military communication satellites in low Earth orbit and shift to high-orbit encrypted systems."
+
+This was the third month after the seventh Net Star of Project Net entered orbit. Six Net Stars had formed a dynamic shielding belt at altitudes of 340–360 km, creating a six-hour communication blackout over the Taiwan Strait airspace daily. Starlink's military communication reliability dropped below 40%. The Raven drone swarm was withdrawn from Guam back to its home base, and the Western unmanned combat system in the Western Pacific fell into semi-paralysis.
+
+"In truth, they lost on logic," Zhao Gang said, looking at the model. "Our idea was to use the fewest nodes to break the links in their net. It's like two people fighting—one desperately puts on more armor, while the other only needs a small knife that can precisely pierce the gaps in the armor."
+
+Lin Ye recalled the final orbital game. The West had tried to use high-orbit satellites as relay signals to bypass the Net Heart's shielding, but high-orbit signals suffered severe attenuation passing through the atmosphere, requiring ground stations to receive them at higher power—which in turn gave ground countermeasures an opening. In one military exercise, the Net Heart, working with ground jamming stations, increased the latency of high-orbit signals from 0.3 seconds to 3 seconds—enough to cause drones to lose control. "They only now understand," Lin Ye said softly, "that space isn't about who has more satellites. It's about who understands the rules better."
+
+The museum's broadcast announced closing time. As Lin Ye and Zhao Gang reached the exit, they encountered a group of children surrounding a guide, pointing at the Net Star model and asking, "Can this net catch stars?" The guide laughed and replied, "It doesn't catch stars. It just tells certain stars that here, our rules apply."
+
+Stepping out of the museum, it was still snowing. Zhao Gang suddenly said, "The next batch of Canopy Project satellites will add bidirectional shielding functions—can block sunlight and, in an emergency, help you expand the shielding range. The civilian tech upgrade will also serve as a backup for you."
+
+Lin Ye stopped, looking up at the sky. The clouds were thick; he couldn't see the Net Stars 350 km above, but he knew those films were rotating in sync. When Starlink satellites tried to approach the Taiwan Strait, they would close like alert eyelids, blocking light that shouldn't enter. And when their own communication satellites passed by, they would silently open, clearing a channel.
+
+His phone vibrated—a message from the Operations Chief: "The West has proposed space arms control negotiations, hoping to limit low-orbit shielding technology." Lin Ye replied, "First, tell them to withdraw their Starlink satellites from the Taiwan Strait."
+
+As he sent the message, he recalled the moment when Net Star One was launched via electromagnetic rail. There was no deafening roar, only the low hum of electromagnetic acceleration—like a whisper before the birth of a new rule. That sound carried a resolve stronger than any missile: not destruction, but demarcation; not confrontation, but making the other side understand that some zones and some rules must be respected.
+
+Snow fell on Zhao Gang's shoulder. He patted Lin Ye's arm. "Let's go back. Next year, the Canopy Project will have an upgraded electronic launch system. Maybe we can help send your satellites even farther."
+
+Lin Ye nodded and turned toward the subway station. Under the streetlights, his shadow stretched long, like an extending track. In the distant night sky, occasional glimmers flickered through gaps in the clouds—perhaps the film of a Net Heart reflecting sunlight, like a mirror suspended in the sky, reflecting the myriad lights of the earth below, and also reflecting that silent but already settled game in space.
+
+Some victories need not be earth-shattering. Just like that thin film, quietly hanging there, yet enough to make all ghosts that try to cross the line learn to stop.

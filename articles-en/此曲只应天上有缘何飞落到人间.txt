@@ -1,0 +1,58 @@
+This melody should only exist in heaven—why has it descended to the mortal world? Where did the AI Agent path of Doubao Phone go wrong? This melody should only exist in heaven, rarely heard in the mortal world.  
+This poem is an apt description of the ecological closed-loop construction of AI Agents.  
+True cross-application AI collaboration should be rooted in the technological heavens of the cloud, rather than clinging to the shortcuts of the mortal world on the mobile end.  
+Doubao Phone attempts to achieve the superpowers of an AI Agent by simulating user operations through the client.  
+From the underlying logic to the technical implementation, this is entirely putting the cart before the horse. What seems like a quick and easy path is, in reality, a dead end blocked by triple barriers of permissions, data, and ecosystem.  
+
+**1. Mismatched Underlying Logic: The Cloud-Based Nature of AI Agents vs. the Inherent Limitations of the Mobile End**  
+The core value of an AI Agent lies in cross-application full-chain collaboration, and this collaboration has carried a cloud-based gene from its inception.  
+It requires access to core data and underlying functions scattered across various platforms, not pixel-level operations on a mobile screen.  
+Doubao Phone's mistake lies in trying to replace cloud-based collaboration with client-side simulation, violating the fundamental design principles of an AI Agent.  
+
+**1. The Agent's Brain Is Not on the Mobile End**  
+AI large models like Doubao Yuanbao, Qianwen, etc., are essentially intelligent hubs in the cloud. They rely on massive data training and supercomputing power to achieve cross-application logical reasoning and functional scheduling. The mobile end simply cannot support such massive model size and computational consumption.  
+What is called a local Agent on Doubao Phone is merely a remote control for the cloud model, not a true intelligent core—how can it independently achieve cross-application integration?  
+
+**2. The Core of Cross-Application Collaboration Is Data Interoperability, Not Interface Imitation**  
+What users need from an AI Agent is a full-process service that can read travel needs from WeChat chats, automatically call Gaode to plan routes, and synchronize itineraries using Feishu.  
+They do not need mechanical operations like simulating clicks on WeChat, copying addresses, opening Gaode, pasting, and searching on the mobile screen.  
+The former requires data integration at the cloud level; the latter is just a substitute for manual operation. The technical difficulty and value of the two are vastly different.  
+
+**2. Technical Dead End: The Triple Insurmountable Barriers of Mobile-End Simulated Operations**  
+Doubao Phone attempts to achieve simulated user operations throughout via Injected Events.  
+This path was blocked from the start. Operating systems, major APP companies, and data architectures have jointly woven an inescapable net. Even giants cannot break through.  
+
+**1. Permission Barriers: Dual Blockade by Operating Systems and APPs**  
+- **System-Level Permission Lockdown:** Android and iOS have taken extreme precautions against third-party simulated operations. Inject events, as the highest system-level security permission, are only open to system-built-in applications and require vendor signature verification. Even if Doubao Phone obtains permission through cooperation with manufacturers, it remains in a gray area. Once other APPs report it or the system upgrades, the permission may be revoked at any time, instantly paralyzing the entire Agent's functionality.  
+- **APP and Risk Control Interception:** APPs like WeChat, Alipay, and banking apps have long deployed abnormal operation detection systems. By analyzing click frequency, swipe speed, device fingerprints, and other data, they accurately identify non-human operations. The frequent crashes of WeChat during Doubao Phone testing are the best evidence. Even compliantly authorized simulated operations can be deemed security risks, resulting in direct account bans or functional restrictions.  
+
+**2. Data Barriers: The Mobile End Is Only a Display Window, Not a Data Warehouse**  
+Users' core data—WeChat chat records, Taobao orders, Gaode itineraries—are never actually stored on the mobile end. Instead, they are scattered across the cloud servers of various APPs. What the mobile end can see is only encrypted interface data, like looking through frosted glass. The Agent can neither penetrate this glass to obtain raw data nor synchronize real-time cloud updates.  
+For example, if the Agent wants to integrate a WeChat friend's dinner location and reserve a seat via Meituan, it can only see the text address sent by the friend on the mobile end, but cannot directly access Meituan's restaurant inventory database. If it wants to recommend Ele.me takeout based on Taobao purchase history, it can only see the order amount, not specific consumption preferences. This kind of collaboration under data castration is worthless.  
+
+**3. Ecological Barriers: The Territory Defense War of Major APP Companies**  
+Giants like WeChat and Alipay have long regarded the mobile end as their core territory and will never allow external Agents to meddle with core functions. They not only intercept simulated operations through technical means but also set obstacles at the app market level. Once they detect that an Agent on a certain phone model attempts to invade their ecosystem, they directly restrict APP downloads or functional usage for that model. For giants, blocking is simpler and safer than adapting.  
+
+**3. The Cloud Is the Only Solution: The Correct Way to Open an AI Agent**  
+When the mobile-end path is completely blocked, the AI closed-loop construction of giants has long locked onto a cloud-dominated route.  
+This is not only a technical necessity but also the core carrier of ecological barriers.  
+
+**1. Internal APIs: The Golden Key to Cross-Application Integration**  
+Giants' internal APPs—such as WeChat, Gaode, JD.com—open private internal APIs to their own cloud Agents. These interfaces allow the Agent to directly call core data and functions without going through the mobile-end interface.  
+For example, Tencent Yuanbao Agent reads addresses from WeChat chats via internal APIs in the cloud, synchronizes them to Gaode's cloud planning module, and then pushes the route back to the user through WeChat. This bypasses the mobile-end permission restrictions entirely, being both safe and efficient.  
+
+**2. Sub-Agent Architecture: The Neural Network Within the Ecosystem**  
+Giants will build a tree structure of a core Agent plus sub-Agents within their ecosystem. WeChat has a dedicated sub-Agent responsible for extracting social needs, Gaode has a sub-Agent for travel planning, and JD.com has a sub-Agent for e-commerce conversion. All sub-Agents are uniformly connected to the core Agent (e.g., Yuanbao, Qianwen), achieving data interoperability through private communication protocols.  
+This architecture ensures smooth cross-application collaboration while shielding interfaces externally, building a solid ecological barrier.  
+
+**3. Data Security: Dual Guarantees of Cloud-Based Management and Control**  
+Placing the Agent in the cloud enables secure management and control of data without it leaving the ecosystem, while also avoiding the risk of data leakage from the mobile end.  
+For example, Alibaba's Qianwen Agent integrates data from Taobao, Alipay, and Ele.me in the cloud to recommend personalized services to users. All data flows within Alibaba's security system, complying with regulations and giving users peace of mind.  
+
+**4. Conclusion: Shortcuts Don't Work; Returning to the Cloud Is the Right Path**  
+Doubao Phone's attempt is essentially to take a quick and easy shortcut—replacing cloud-based collaboration with client-side simulated operations, and masking technical shortcomings with surface-level features.  
+But there has never been a shortcut in the development of AI Agents. What is needed is the architectural reconstruction, API openness, and data collaboration at the cloud level among giants. It requires long-term technical accumulation and ecological磨合, not a phone that is more hype than utility.  
+This melody should only exist in heaven. True AI Agents are destined to be rooted in the technological heavens of the cloud, achieving seamless cross-application integration through cloud-based collaboration.  
+Trying to drag them down to the mortal world, forcing them to land via simulated operations on the mobile end, will only trap them in the triple predicament of permissions, data, and ecosystem, ultimately becoming water without a source, a tree without roots.  
+For Doubao, instead of obsessively creating an AI phone, it would be better to deepen the collaborative capabilities of cloud-based Agents and promote the internal integration of the ByteDance ecosystem.  
+This is the correct development direction for AI Agents. After all, what users need is an intelligent assistant that can solve problems, not a phone toy that can only simulate clicks.

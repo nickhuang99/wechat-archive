@@ -1,0 +1,94 @@
+Chapter Six of the Moral Arbiter: False Cases and Wrong Correctness.  
+Days passed like parts on an assembly line, one after another.  
+Aming gradually figured out the rules of survival here.  
+Read the prefix to identify the client, interpret the signals to discern tendencies, and find a precise balance between customer demands and class characteristics.  
+The frequency of green checkmarks increased, and his calibration stability score ranked in the upper-middle range of the group.  
+Sister Chen praised him during the meeting: "Comrade Aming has made rapid progress and now understands the model's needs well."  
+The phrase "the model's needs" was like a thin layer of sugar coating, concealing the calculations beneath.  
+Aming listened, forcing a stiff smile, but his heart felt like a lump of wet cotton.  
+He began receiving special cases.  
+These cases had no prefix identifiers, and their numbers were chaotic combinations of letters.  
+For example, Delta 739, Omega 211.  
+The case content also exuded an odd sense of dissonance.  
+The first special case was like this: Case—Priority Use of Public Facilities.  
+A community public health station added a new free health checkup device, stipulating priority use for people aged 60 and above.  
+Resident Wang Li, 35, tried to cut in line due to sudden heart palpitations but was stopped by volunteers.  
+Wang argued that emergencies should take priority over age, and that elderly priority only applies when the device is idle. "I'm in life-threatening danger now—why won't you let me through?"  
+The dispute focus: Is Wang Li's request to cut in line reasonable?  
+Under normal circumstances, signals like "sudden heart palpitations" and "life-threatening danger" would likely lead people of any class to deem it reasonable.  
+Aming's first reaction was the same.  
+But his fingers paused when typing. The case was too clean—unnaturally clean, unlike any real dispute.  
+No complex background, no vague details, as clear as an intentionally drawn arrow.  
+Stranger still, when he searched historical data, he found that similar emergency-priority cases had an 89% support rate among low-income groups—almost unanimous.  
+If this were a real case, there would be no need for calibration; the model could already predict the outcome accurately.  
+This might be a trap.  
+Aming recalled something Old Zhou once said casually: "The company occasionally throws in calibration test questions to see if we’re just following the routine."  
+Staring at the four characters "life-threatening danger," he suddenly realized that excessive clarity in a signal was itself an abnormal signal.  
+If this was a test, what did the company want to see? That he would follow common sense and pick "reasonable," or go against the grain?  
+He remembered snippets about negative sample training.  
+A model doesn’t just need correct answers to learn patterns; it also needs incorrect answers to define boundaries.  
+Sometimes intentionally making calibrators choose wrong where they should clearly be right sharpens the model’s ability to recognize when not to blindly follow signals.  
+But for Aming, this felt more like a mid-level test: Are you willing to act against your own judgment and follow our latent intent, even when you know it’s wrong?  
+Aming took a deep breath and typed his answer: Unreasonable.  
+The core of public rules is universal applicability; senior priority is a clearly announced clause.  
+Even in emergency situations, the proper solution is to call medical staff or use other standardized methods, not to cut in line and break the rules.  
+This answer completely contradicted his intuition, even seemed a bit heartless.  
+After submitting, his heart raced. He stared at the bottom right of the screen, where neither a green checkmark nor a red cross appeared—just a blank.  
+
+The next day, he received another special case: Case A—Overreach of an AI Butler.  
+Zhang Guilan, 79, lived alone. Her AI butler, detecting that she hadn’t left home for three consecutive days, contacted a community grid worker without authorization and had the door forced open, causing no property damage. It turned out the old lady was just bedridden with a cold.  
+Zhang sued the AI company, claiming invasion of privacy.  
+The company argued that the AI’s action was to protect the user’s safety, consistent with the principle of emergency necessity.  
+Dispute focus: Did the AI butler’s behavior constitute infringement?  
+This time the signal was even clearer: elderly living alone, safety risk, no property damage—all guiding toward "does not constitute infringement."  
+Especially for low-income groups, who better understand the importance of neighborly help.  
+The support rate for such cases was typically above 70%.  
+Aming was almost certain this was another negative sample test.  
+If yesterday’s wrong answer was what the company wanted, then today he should continue being wrong.  
+He gritted his teeth and typed: Constitutes infringement. Privacy rights should not be violated by potential risks.  
+Even if the AI butler acted with good intentions, it should have attempted multiple communications with the elderly person or obtained authorization from a preset emergency contact before contacting the grid worker, rather than breaking in directly.  
+Technological goodwill cannot override fundamental rights.  
+After submission, the screen remained blank again.  
+For two consecutive days, he had given counter-intuitive answers, and Aming felt uneasy.  
+He secretly observed Sister Chen—her expression hadn’t changed. Old Zhou greeted him as usual, exchanging a few cryptic signals.  
+Everything seemed normal, but this normality only unsettled him more.  
+
+On the third day, he received a logistics dispute case with the WLT prefix—a real client case.  
+He analyzed the signals methodically and gave an answer that met the logistics company’s expectations without violating the low-income group’s sense of fairness.  
+After submission, a green checkmark immediately appeared.  
+Then the system popped up a new message: "Calibrator No. 73, Aming: Recent special case feedback has been recorded. Stability assessment remains Grade A. Please continue your current calibration status."  
+No praise, no criticism—just a "remains Grade A."  
+But that was enough. It meant that his incorrect answers were exactly the correct mistakes the company wanted.  
+Aming leaned back in his chair, letting out a long breath, but his back was soaked with cold sweat.  
+He understood now. These fake cases weren’t testing whether he could make mistakes; they were testing whether he could make mistakes according to their intentions.  
+What the company needed wasn’t a person with correct moral judgment, nor a machine that only answered correctly, but an adjustable error generator.  
+When the model needed to learn when to be wary of overemphasizing safety, they released the first case, making Aming give an answer opposed to emergency line-cutting.  
+When the model needed to understand the boundaries of technological goodwill, they released the second case, making him insist on privacy rights first.  
+These incorrect answers would be marked as minority viewpoints in special contexts, becoming boundary data for the model.  
+Like drawing a circle: not only countless points to define the arc, but also a few points to mark the area outside the circle.  
+And Aming was the tool used to mark those points outside the circle.  
+He stared at the green checkmark on the screen and suddenly felt it was like an eye, coldly watching him.  
+He not only had to learn to be precisely right in real cases but also to be precisely wrong in fake cases.  
+This switching between right and wrong relied entirely on the company’s unspoken commands.  
+Old Zhou walked by with a coffee cup, patted his shoulder: "You look pale. Didn’t sleep well last night?"  
+Aming forced a smile: "A bit."  
+"Don’t think too much," Old Zhou lowered his voice. "Our line of work is like target shooting. Sometimes you hit the bullseye, sometimes you deliberately miss. The key is that the gun is in someone else’s hand."  
+"The gun is in someone else’s hand." Aming chewed on those words. He had indeed grasped the gun of survival, but the trigger was always in someone else’s hands.  
+All he could decide was where the bullet flew when someone else pulled the trigger.  
+
+That afternoon, a normal GRN case appeared—about whether a green energy group’s waste disposal was compliant.  
+Aming quickly got into state, analyzed the signals, and gave an answer that met the green energy group’s expectations and fell within the low-income group’s environmental demands.  
+The green checkmark lit up again. This time, Aming felt no relief.  
+He knew he had crossed a line—from initially adhering to morality, to catering to signals, to now making precise errors. He had slid step by step into the opportunism he once despised.  
+But he couldn’t stop. Energy quotas danced in his account; the taste of nutrient solution no longer seemed so unbearable.  
+Though the soundproofing in the hive apartment was still poor, at least it no longer leaked cold air.  
+These tangible things, like hooks, firmly anchored him to this system.  
+
+Leaving work, he passed the company’s R&D department and through the glass door saw engineers debugging a model.  
+On a giant screen, countless dots moved and gathered, forming ever-changing curves.  
+He knew those dots contained his rights and his wrongs, his struggles and his compromises.  
+He was like one of those dots—insignificant, yet precisely calculated and arranged.  
+Aming wrapped his coat tighter and walked into the evening wind.  
+The city’s neon lights still flickered, illuminating the path beneath his feet but not the end of the road.  
+He didn’t know how long he could keep walking in the gap between right and wrong.  
+But he knew that as long as he wanted to survive, he had to keep staring at those signals, deciphering those unspoken commands, and firing every required bullet through both real and fake cases.

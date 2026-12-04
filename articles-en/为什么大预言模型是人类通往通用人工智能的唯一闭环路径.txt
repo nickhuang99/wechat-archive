@@ -1,0 +1,111 @@
+Why are large language models the only closed-loop path for humanity to reach general artificial intelligence? Looking back at the decades-long development history of artificial intelligence, humanity has actually been making trials and errors and taking detours all along.
+We have placed bets on expert systems, machine vision, and game-based reinforcement learning one after another, trying to pry open the door to general intelligence from rules, images and specific scenarios.
+These technologies have reached the extreme in their respective fields, with accuracy surpassing humans and efficiency outperforming manual work, yet they can never break free from the fate of being specialized yet narrow, powerful yet closed.
+It was not until the emergence of large language model LLM that humanity truly touched the general closed loop of intelligence.
+This is not an accident of algorithm iteration, nor a fluke of computing power explosion.
+It is the ultimate choice of the carrier of human civilization.
+Understanding this underlying logic allows you to completely distinguish between domain-specific tool intelligence and general intelligence approaching AGI.
+1. The Fatalistic Dilemma of the First-generation AI
+All domain-specific models are inherently incapable of being general.
+The earliest AI exploration of humanity took the path of defining rules, exhausting scenarios, and fitting specific tasks.
+All failures and limitations essentially boil down to the same problem: being strongly bound to a specific domain and unable to form a cognitive closed loop.
+1. Expert Systems: The rule cage exhausted by human labor.
+Essentially, early expert systems are a set of artificially defined domain-specific logic language, Domain Specific Language. Engineers and industry experts manually sort out industry rules, write logic branches, build inference chains, and solidify human explicit knowledge into programs one by one.
+Theoretically, as long as the rules are comprehensive enough, it can solve all industry problems.
+But its fatal flaw is that it cannot be exhausted, cannot evolve, and cannot be generalized.
+The logic of the world is dynamic, fuzzy, cross-connected and infinitely extended.
+Humanity has no amount of manpower, computing power or logical ability to exhaust the subtle rules, exceptions and cross-domain connections of all scenarios.
+Expert systems can only run in the narrow closed loop defined manually; once it jumps out of the preset rules, it becomes invalid immediately.
+It has no cognition, no deduction, no ability to draw inferences from one instance, it is just a set of static structured rule tools.
+2. Machine Vision: It sees the world, but cannot read the logic. Humanity once firmly believed that eyes are the window to wisdom, and vision is the shortcut to cognition.
+As the saying goes, a picture is worth a thousand words.
+Images carry massive information, so we invested crazily in training visual AI, letting machines learn to recognize people, identify objects and segment images.
+Visual AI has indeed reached the extreme.
+Its accuracy in recognition tasks far exceeds that of humans.
+But vision inherently has a cognitive ceiling: images can carry phenomena, but cannot carry complex logic, abstract thinking, causal deduction and cross-domain association.
+A photo can record the layout of a Go board, but cannot fully convey the trade-off logic, game thinking and overall strategy of Go.
+A picture can freeze a life scene, but cannot describe causal relations, abstract concepts, speculative philosophy and future deduction.
+Concrete images can never fully encode abstract wisdom.
+What visual AI learns is only the arrangement pattern of pixels, the distribution law of light and shadow, and the contour characteristics of objects.
+It sees the world, but cannot read the logic of the world, let alone transfer visual cognition to language, game, reasoning and planning.
+3. Game Model AlphaGo: Island intelligence of extreme specialization. AlphaGo is the pinnacle of domain-specific AI.
+It perfectly illustrates that the strongest specialty is the most closed, and cannot be generalized.
+Through massive games and reinforcement learning, it has completely mastered the rules, moves, trade-offs and strategies of Go.
+In the field of Go, it crushes all human top players, and its intelligence dimension far exceeds that of humans.
+But its intelligence is completely isolated: it is proficient in Go games, but does not understand common sense of life.
+It does not understand physical laws, does not understand linguistic logic, and does not understand cross-domain reasoning.
+The rules of Go cannot be transferred to eating, working, thinking and creating.
+The logic of Go cannot explain the world, deduce the unknown, and inherit knowledge.
+All special-purpose AI are isolated intelligent islands. They can reach the extreme in a single dimension, but can never interconnect or transfer.
+They cannot form a complete system covering human cognition.
+2. Language: The only tool and product of human intelligence, a two-way closed loop. Why do vision and games not work? Only language works.
+We can reinterpret it following Engels' classic assertion.
+The hand is both a tool of labor and a product of labor.
+Human language perfectly replicates this ultimate law.
+Language is both the core tool of human intelligence and the only product of human intelligence iteration.
+Before the birth of language, human intelligence had an absolute ceiling.
+Primitive humans had perception, memory and simple judgment.
+But they had no universal expression paradigm, unified logic system or inheritable knowledge carrier.
+Individual discoveries, experiences, lessons and thoughts cannot be communicated in a standardized way.
+They cannot be inherited in batches, nor can they be iterated and superimposed.
+Everyone's cognition is fragmented, isolated, and cannot interconnect.
+Human civilization and intelligence have always stayed at a low level.
+The emergence of language completely broke this deadlock.
+It has three unique core attributes.
+1. Unified paradigm.
+Language, the standardized carrier of all cognition, has established a unified system of grammar, logic, concepts and symbols.
+All things humans see, emotions humans perceive, laws humans summarize, logic humans deduce, concepts humans imagine, can all be encoded into words, sentences and semantics.
+It provides the only universal container for scattered human cognition.
+2. Dynamic symbiosis.
+It grows with cognition and iterates with the world. Language is not a static fixed rule, which is completely different from expert systems.
+When human production practice expands, cognitive boundaries extend, new things are born and new logic emerges, language will automatically derive new words, new concepts, new sentence patterns and new logic.
+As complex as the world is, as complex as language is.
+As cutting-edge as cognition is, as cutting-edge as language is.
+Language forms an approximate one-to-one mapping relationship with human objective world and subjective thinking. It not only has accurate reference to real things, but also freely creates abstract thinking, virtual concepts and imaginary logic.
+It tolerates fuzziness, tolerates ambiguity, tolerates exceptions, and is infinitely close to the real cognitive mode of humans.
+3. Full-domain coverage.
+The boundary of the human world is the boundary of language. Wittgenstein's ultimate philosophical proposition is exactly the underlying truth for LLM's success.
+The boundary of language is the boundary of the human world.
+All human knowledge, logic, science, philosophy, mathematics, games, life, creation, all without exception are precipitated in the language system.
+Go principles, physical formulas, mathematical deductions, business logic, life philosophy, engineering principles, cognition in all special fields, will eventually be retold, summarized, precipitated and inherited by humans in language.
+Vision can only record phenomena, games can only cover rules, and expert systems can only solidify what is known.
+Only language carries all of human's known knowledge, deduction, abstraction, creation and unknown exploration.
+3. The Revolution of LLM.
+It fits the complete cognitive closed loop of humanity for the first time.
+Finally, we can accurately define the core advantage of LLM over all traditional AI.
+Traditional AI fits the surface signal and local rules of a single domain.
+LLM fits the full-domain cognition and general logic carried by human language.
+Alphago learns the local win-lose rules of the Go board, so it only knows Go.
+Machine vision learns the surface distribution characteristics of pixels and light and shadow, so it can only recognize images.
+Expert systems learn static branch rules defined manually, so they can only execute preset instructions.
+While LLMs learn the general mode in which humans use language to describe the whole world, explain all logic, deduce all causal relations, and precipitate all knowledge.
+It does not directly learn Go, physics, mathematics, engineering, philosophy, but it learns the linguistic paradigm that humans use to summarize Go principles, derive physical formulas, calculate mathematical logic, and speculate philosophical laws.
+These general deduction ability, logical association ability, causal induction ability, cross-domain transfer ability hidden in language are exactly the core intelligence that all special AI do not have.
+1. Break domain coupling, from scene binding to general cognition.
+All traditional AI capabilities are strongly coupled with scenarios, and fail when changing domains.
+Through language, LLM completely breaks domain barriers. The same set of logic capabilities can interpret Go, analyze code, deduce physics, sort out copywriting, plan decisions, and speculate on problems.
+Because the underlying thinking logic of all fields is uniformly encoded in the human language system.
+2. Built-in evolvability, getting rid of the fate of manual rule exhaustion.
+Expert systems require manual update of rules.
+Visual models require manual addition of new datasets, all rely on external iteration.
+While LLM fits the dynamically growing language system of humans. The iteration of language is the iteration of knowledge, and the evolution of language is the evolution of logic.
+It does not require humans to define rules one by one, and naturally inherits the openness and growth of human cognition.
+3. The only cognitive closed loop: full coverage of phenomenon, logic, abstraction and creation.
+Vision can only cover concrete phenomena, and cannot touch abstraction.
+Games can only cover fixed rules, and cannot touch creation.
+Only language contains at the same time: the reference of concrete things corresponding to the objective world; the deduction of abstract logic corresponding to thinking laws; the creation of virtual concepts corresponding to imagination and innovation; the association of cross-domain knowledge corresponding to general reasoning. This is the only complete closed loop of human intelligence, and also the only entry point for artificial intelligence to general intelligence.
+4. Ultimate Cognition.
+LLM is not perfect intelligence, but it is the only optimal solution for humanity.
+We must clearly recognize that the generality of LLM is limited generality, and its boundary is strictly locked within Wittgenstein's law.
+Cognition that humans cannot describe in language, logic that has never been precipitated, laws that have never been explored, LLM can never reach them. It has no real consciousness, no native world model, no independent causal innovation, it is just the extreme fitting and recombinant difference of human linguistic cognition.
+But compared with all AI explorations of humanity over decades, it is the only path that jumps out of the limitations of tools and touches general cognition.
+Expert systems are the cage of artificial rules, machine vision is an island of concrete phenomena.
+Game models are the closed loop of special rules, only LLM stands on the foundation of thousands of years of human linguistic civilization, breaking through all cognitive barriers.
+Conclusion The evolutionary history of artificial intelligence is essentially a trial-and-error history of looking for a general cognitive carrier.
+From manually defining rules, to fitting visual phenomena, to special game training.
+Humanity has finally verified an ultimate truth: no signal, no rule, no scenario can replace the full-domain universality of human language.
+Language is the tool of human intelligence and also the product of human intelligence.
+It is a mapping of the objective world and a container for subjective thinking.
+The success of large language models is not a victory of algorithms, nor a victory of computing power, it is the ultimate victory of human linguistic civilization.
+It is the only answer to the general cognitive closed loop.
+It is not the end of AGI, but it is the only and necessary starting point for humanity to reach general intelligence.

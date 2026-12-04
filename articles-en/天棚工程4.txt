@@ -1,0 +1,48 @@
+Chapter 4: The Unspoken Understanding at the Wasteland Test Range.
+
+The day the evaluation report from the Institute of Aerospace Technology came back, Zhao Gang was weighing film samples.  
+The red stamp on the report stung his eyes.  
+"Long-term space environment adaptability of materials to be verified; micro-meteoroid impact risk requires further assessment; ground-based simulation tests recommended as a priority."  
+In plain terms, the idea was novel but lacked practical cases—no one dared to make the final call.  
+He slapped the report onto the table.  
+The 9.4-ton weight and the 4.38 million yuan material cost—no matter how precisely these numbers were calculated, without a suitable launch method, they remained mere theoretical exercises.  
+
+Director Wang glanced at the report, tapping his fingers on the desk.  
+"Look for another way."  
+His tone had lost its earlier impatience, replaced by a hint of anticipation—as if to say, "Let's see what else you can come up with."  
+
+Zhao Gang began scouring various industry publications: proposals for retrofitting old launch vehicles, high-altitude balloon payload tests, even price lists from foreign commercial space companies.  
+Then one day, he came across a short article in a technical briefing marked "Internal Exchange." The title was straightforward:  
+"Experimental Study on High-Power Electromagnetic Propulsion Technology for Payload Delivery." The author's affiliation was simply listed as "A Comprehensive Test Range in the Northwest."  
+The article mentioned a critical set of data: a 10-kilometer test track, instantaneous acceleration of 20 g, terminal velocity of 2 km/s, and a maximum payload of 30 tons.  
+Zhao Gang's heart skipped a beat. Wasn't this exactly the alternative first-stage propulsion solution he had envisioned?  
+He contacted alumni and eventually got in touch with an engineer at the test range. Over the phone, the engineer was cautious: "This is a technology verification project. We're not open to external cooperation for now."  
+It wasn't until Zhao Gang mentioned an 8-ton non-precision payload for a joint test that the engineer paused and then revealed an address deep in the wasteland.  
+
+A week later, Zhao Gang stood in the test range, sand swirling around him, gazing at the silver-gray track embedded in the barren landscape.  
+A 10-kilometer-long maglev guideway, its end hidden in the dust on the horizon, like a metal dragon crouching on the earth.  
+The track was designed for 300 tests; only 120 had been completed so far, all no-load tests. Mr. Chen, the project lead, was wearing work clothes, thick calluses on his knuckles. "The higher-ups are pushing for real payload data, and we've been struggling to find suitable test objects—too hard and the track gets damaged, too light and we can't measure the limit parameters."  
+Zhao Gang opened the sample case. "Aluminum-based composite film, 0.5 microns thick, total weight 8 tons. Simple structure, vibration-resistant, and even if damaged, it won't affect the test data."  
+Chen picked up a piece of film and held it up to the light, then laughed. "This thing is thinner than cigarette paper. Can it really provide shade?"  
+"Whether it works or not, we'll find out by sending it up," Zhao Gang replied.  
+He opened his notebook. "We need three deliveries, 2.8 tons each, which perfectly covers your testing gradient from 10 to 30 tons. You provide the track and the second-stage propulsion, and we cover the payload cost and part of the losses. As for the delivery fee per launch—"  
+"Forget the fee," Chen cut him off, pointing at the control center at the end of the track. "What we lack is a real-world application case—a test that turns this track from a testing facility into a practical platform. That will make our future budget proposals much more convincing."  
+Zhao Gang was stunned. He had prepared a whole negotiation speech, but Chen was even more eager for this collaboration than he was.  
+"But there's one condition," Chen said, his tone turning serious.  
+"The first three deliveries allow for technical deviations. All test data belongs to us. If successful, your film must operate in orbit for six months to help us collect space environment impact data."  
+"No problem!" Zhao Gang almost slammed the table. "Even if there's a deviation, we'll send up new material. We can afford the cost."  
+
+On the flight back, Zhao Gang looked out the window at the clouds and recalled Director Wang's words: "Turn a vague idea into a solid ledger."  
+Now, the "delivery cost" line on the budget sheet could finally be filled with a credible number.  
+Track usage fee: 0 yuan.  
+Second-stage propulsion cost: 120 million yuan per launch.  
+Total for three launches: 120 million × 3 = 360 million yuan.  
+Adding materials and ground control, the total cost would be kept under 400 million yuan.  
+He sent a message to Director Wang: "Found a delivery channel. Total cost within 400 million."  
+The reply came quickly—just two words: "Proceed."  
+
+The wind still blew across the wasteland. Zhao Gang touched the film sample in his pocket and suddenly felt that within that 0.5-micron thickness lay something more precious than the sky—those so-called "wild ideas" could truly take root and sprout, as long as they found the right soil.  
+
+Attachment: Supplementary to Chapter 4 — Wasteland Delivery Cost Breakdown Table  
+1. Track operation and maintenance fee: 2 million yuan per launch × 3 launches = 6 million yuan.  
+2. Second-stage propulsion cost: 120 million yuan per launch × 3 launches = 360 million yuan.

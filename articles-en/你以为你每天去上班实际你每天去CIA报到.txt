@@ -1,0 +1,39 @@
+You think you're going to work every day, but in reality, you're reporting to the CIA.
+
+Today, I suddenly figured something out. No matter how different the interfaces of enterprise management tools like WeCom, DingTalk, or Feishu look, and no matter how impressive their features are, all enterprise collaboration and office management platforms boil down to three things at their core.
+
+I laughed when I saw the initials—it's nothing but a CIA system, isn't it? C stands for Communication, I stands for Identification, and A stands for Authorization.
+
+Anything that can be called an enterprise platform is essentially about doing these three things well.
+
+Who are you? What can you do? How do you communicate? It's that simple.
+
+First, for foreign enterprises, the backbone of CIA is Email.
+
+The real hub in their organizations is not chat software, but Email.
+
+Logging in depends on email, identity relies on email, permissions are granted via email. Approvals, workflows, calendars, password recovery, code submissions, document sharing—everything is tied to email. Email is their ID card, identifier, pass, OAS, message center, and communication tool.
+
+One email system equals a full CIA suite.
+
+Work is work, personal is personal—boundaries are very clear.
+
+Second, for domestic enterprises, the backbone of CIA has shifted to IM (instant messaging) tools.
+
+In China, it's different. We don't have the habit of using email as the core. Our CIA backbone has directly become chat software.
+
+Thus, three distinct paths emerged.
+
+First, WeCom.
+
+It directly uses WeChat as the CIA.
+
+Identity I: your WeChat is your identity.
+
+Communication C: WeChat chat, groups, voice, video.
+
+Authorization A: within the WeChat ecosystem, granting permissions has the advantage that everyone knows how to do it without learning, enabling seamless integration.
+
+But this also brings a very China-specific phenomenon: the blurring of work and personal life. You use WeChat for work, and you also use WeChat after work—work and life are completely intertwined.
+
+Second, DingTalk creates its own system—a strong management-oriented CIA.

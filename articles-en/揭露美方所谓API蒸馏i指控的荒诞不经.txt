@@ -1,0 +1,68 @@
+The so-called API distillation theft is a bandit narrative that contradicts common sense and industrial reality.
+Technology Essay.
+Recently, there has been discussion equating tens of billions of token calls with stealing and distilling models.
+Most discussions linger on trivial technical textual research, yet few tear open the complete logical closed loop behind this claim.
+In my view, it is essentially not a rigorous technical accusation.
+It is a very typical bandit logic that has long played out in other technology fields.
+Whoever reaches the finish line first naturally monopolizes the track.
+As long as a latecomer achieves decent results,
+no solid evidence is needed — only a seemingly intimidating number is enough to directly declare that the other party cut corners.
+This narrative is not unfamiliar to us at all.
+Back when Huawei achieved a breakthrough in communication technology,
+it was accused out of thin air of stealing from Cisco.
+But the reality is that Cisco had not even rolled out a complete solution for the so-called next-generation standard yet.
+Even earlier, China independently developed atomic bombs,
+artificial satellites and carrier rockets. According to this logic, should these technologies also be presumed to be stolen from the United States? The basic common sense of science and engineering clearly tells us that the same objective law and the same set of mathematical systems
+can be derived, tested and realized by completely independent teams along their own paths.
+Being the first to succeed only represents priority in time, not permanent exclusive rights to this technical route.
+You cannot, just because you solved a complex equation first, assert that everyone else who solved the same problem must have peeked at your draft.
+Equating first-mover status directly with property monopoly, and presupposing latecomer progress as of improper origin, this in itself is the most fundamental insult to the scientific spirit.
+The second layer of absurdity is that it deliberately blurs the commodity attribute of public commercial API.
+Vendors list Token inference services publicly with clear pricing, which makes it a standardized purchasable commodity in itself.
+What an API delivers is exactly the service of receiving input and returning model inference text.
+Contracts and product design have accepted usage scenarios such as automated calling, Agent batch experiments, and large-scale benchmarking from the very beginning.
+In today's engineering practice,
+even an amateur enthusiast running one or two long-chain Agents can easily consume hundreds of millions of TOKEN in a single day, and a small engineering team can consume tens of billions of TOKEN in a month.
+This is completely within the normal range of use, and requires no special means at all.
+If just because a user paid for and frequently consumed this public service, you can retroactively presume that the user used the output to secretly clone the model,
+this is completely turning the tables upside down in business logic.
+The service was sold by your own initiative, and the traffic channel was opened by yourself.
+If you believe that anyone who buys a large amount of your inference service
+will definitely steal your core assets,
+the most self-consistent choice should be to tighten quotas and close interfaces, instead of continuing to sell the service while later using call logs
+to directly label normal consumption as suspected theft.
+You can stipulate data usage in your terms of service, and you can fully audit a user's data flow afterwards, but you cannot skip the evidence chain and convict based on prejudice just from the fact that they bought a large amount.
+Call volume is just a traffic record, and a traffic record is not equal to a training log.
+Getting a large amount of output text
+and successfully replicating a model with these texts — there is an entire unproven causal chain between these two things.
+Forcibly equating the two is a deliberately constructed cognitive trap.
+The third and most solid industrial reductio ad absurdum.
+If tens of billions of TOKEN of public API calls are enough to distill a first-class general large model, then the pattern of the entire global AI industry would have been completely rewritten long ago.
+But reality is nothing like that.
+From Microsoft, Amazon, XAI to hundreds of AI startups in Silicon Valley, all are heavy paying users of top-tier APIs.
+They have sufficient capital, professional algorithm teams, continuous TOKEN quotas, and have carried out large-scale calls and experiments year after year.
+According to the logic of the accusation,
+as long as you spend money to pile up call volume, you can get a model close to the first tier at low cost.
+But after so many years, is there any company that has publicly proven it can stably distill a general base comparable to the level of OpenAI Anthropic only through black-box calls? Not a single one.
+The few instruction distillation cases available on the market can at most imitate style and replicate wording on some common tasks.
+Once it comes to deep reasoning, long-range factual consistency, out-of-distribution problems, the shortcomings of imitations are immediately fully exposed.
+Furthermore, a number of mainstream large models in China today have open-sourced their weights and opened evaluations, anyone can download and run a full set of benchmarks, and clearly see that there is still an objective clear gap between them and overseas top-tier models.
+Here is an unavoidable contradiction.
+Distillation as a technical method, by definition, aims to replicate the capabilities of the teacher model as much as possible.
+If a so-called distillation product never catches up with the target model at all,
+and still has a clear measurable gap in a large number of tasks, what exactly did it distill? If it does not rely on distillation, and does pre-training and iteration from scratch on its own, it is entirely possible to reach this position.
+So why forcefully attribute this result to capabilities stolen from API? Black-box distillation has never been anything but a cutting-edge research topic with many boundary conditions and extremely uncertain success rates in academic literature.
+Rigorous experiments all admit that with only the final text returned by the API, you cannot get the internal logits probability distribution or complete intermediate hidden states, so you lack the soft label material that is the most critical part of traditional knowledge distillation.
+The high-dimensional model weight space cannot be completely reconstructed relying only on limited sampling points either.
+It is not an assembly line that automatically completes the work once you flip a switch and pile up enough tokens.
+Packaging a research direction full of uncertainty and without large-scale industrial success cases as a mature and feasible routine that can steal models in batches,
+then using the intimidating number of tens of billions of TOKEN to label late-developing enterprises,
+this ignores both the technical boundaries of machine learning and the tangible reality of the entire industry.
+In the end, technological competition should return to technology itself.
+What we compete on is massive free corpora, long-term pre-training engineering, alignment systems, computing power scheduling, and countless iterations of trial and error after failure.
+It is not about presupposing guilt through geopolitical narratives, or manufacturing public conviction by amplifying an isolated indicator.
+It has no basis in fact, no basis in law.
+From a technical perspective, it neither has a complete evidence chain connecting all links from API calling to successful model cloning, nor can it make the premise of this accusation self-consistent at the level of industrial common sense and scientific principles.
+Science allows questioning, business allows rights protection, and the market allows competition.
+But we should not use a bandit logic of drawing a conclusion first then looking for numbers to deny the solid engineering exploration of an entire group.
+After all, humanity's path to the unknown has never belonged to someone forever just because they stepped on it first.

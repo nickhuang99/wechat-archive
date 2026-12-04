@@ -1,0 +1,91 @@
+The big model dilemma: when piling up data reaches its limit, human analogy might be the key to breaking the deadlock.
+
+When you open your phone while waiting for the elevator, have you ever encountered this odd situation? The elevator, clearly showing that it is coming up from the first floor and seemingly close, arrives late because it stops at every floor along the way.
+
+Meanwhile, the elevator that was heading downward earlier, after reaching the first floor and turning around, arrives before you without any delays.
+
+This coincidence of "latecomers surpassing the early starters" surprisingly recalls the Battle of Eastern Henan during the War of Liberation.
+
+When Su Yu surrounded the troops of District Shounian, the nearby troops of Qiu Qingquan were blocked by heavy resistance from the People's Liberation Army and could not move an inch.
+
+The troops of Huang Baitao, which had initially seemed to head in the opposite direction toward Yanzhou, turned around upon receiving orders to reinforce and became the first rescue force to approach the battlefield.
+
+Why can two seemingly unrelated scenarios be easily linked by humans? Behind this lies the core secret of human learning, and it also precisely points to the deep dilemma that large language models (LLMs) are currently facing.
+
+The dilemma: the brute-force approach of big models is hitting the infinite wall of information. Current LLM training seems to be stuck in a path dependency of piling up data and parameters.
+
+To make the model smarter, researchers continuously feed it massive amounts of text—from books and papers to online conversations—trying to cover all scenarios by exhaustively listing cases.
+
+But this path is becoming narrower and narrower.
+
+On one hand, the speed of information generation has long surpassed the possibility of exhaustive coverage.
+
+The daily increase in news, articles, conversations grows by billions of items. By the time a model completes a round of training, new information has already emerged, making it impossible to keep up with the latest cases.
+
+On the other hand, piling up data inevitably brings noise.
+
+While the model memorizes useful information, it also ingests a large amount of redundant, repetitive, or even contradictory content.
+
+As a result, it answers glibly but lacks logic; as the parameter size grows, efficiency actually declines.
+
+This is like a person trying to memorize every math problem in the world, but still being helpless when faced with a new type of problem. Memorizing cases alone can never solve unknown problems.
+
+And humans, through thousands of years of learning experience, have proven that truly efficient intelligence is not about remembering more, but about understanding deeply.
+
+Clues to breaking the deadlock: how can humans use one case to replace 100 cases? Going back to the elevator and the Battle of Eastern Henan: humans can link the two not because they remember the floor numbers or troop designations, but because they have completed a process of abstraction from the concrete to the general, and then transfer from the general back to the concrete.
+
+This ability is exactly what large models lack most: the ability to draw inferences from one example.
+
+When we were children, after hearing the story of the "Wolf Grandmother," the teacher always asked, "What did you learn?" Nobody dwelled on the wolf's fur color or the grandmother's age; instead, they extracted the abstract logic of disguising identity, lowering vigilance, and inflicting harm.
+
+When learning math, the teacher taught not the answer to a specific problem, but universal paradigms like the Pythagorean theorem or the idea of equations.
+
+This process of discarding the dross and extracting the essence is essentially compressing concrete cases into symbolic logical frameworks.
+
+It's like compressing a thick book into a mind map: discarding irrelevant details while keeping the core rules.
+
+It is because of this ability to abstract that humans can use one paradigm to handle 100 scenarios.
+
+From the "Wolf Grandmother's" lesson on guarding against disguise, they transfer to checking for counterfeits when shopping or discerning sincerity in friendships.
+
+From the elevator and the Battle of Eastern Henan's rule of "resistance leads to overtaking by later starters," they associate with traffic jams: the short route is congested while the long route is clear; in queues, the adjacent line is slow while the line one away is fast.
+
+We don't need to remember every specific case; we only need to invoke the abstracted logical paradigm to quickly understand new scenarios.
+
+This is not only human wisdom in coping with limited memory but also the essence of efficient learning. The future of large models: from piling data to "ruminating" data, replicating the human cognitive loop.
+
+Since the human path of abstraction and transfer is so efficient, why can't large models borrow from it? The answer is clear: future LLM training should not only focus on adding more data but should shift to digging deeper into existing data.
+
+Like a cow chewing its cud, the model should chew up, refine, and condense the texts it has already learned, replicating the human cognitive loop from concrete to abstract and back to concrete.
+
+Step one: let the model learn to extract paradigms. When faced with the text of the Battle of Eastern Henan, the model should not merely count the frequency of terms like Qiu Qingquan or Huang Baitao; it should actively strip away details such as troop numbers and train speeds, and extract the core logic: a nearby target with strong resistance stagnates, while a distant target in the opposite direction with no resistance catches up after a command adjustment.
+
+When faced with the description of elevator movement, it should also abstract a general framework: the target with an initially favorable direction is delayed by intermediate interruptions, while the target with an initially unfavorable direction overtakes due to no interruptions.
+
+This step upgrades the model from "remembering stories" to "understanding rules."
+
+Step two: let the model build a paradigm library and validate it. Store all extracted logical paradigms by category, such as resistance, overtaking, disguise, vigilance, causal reasoning, etc.
+
+At the same time, add logical consistency checks. When the model tries to associate elevator overtaking with stock price fluctuations, it should actively verify whether the sources of resistance are of the same type and whether the result necessarily follows from the cause.
+
+This prevents falling into absurd associations based on superficial similarities.
+
+This step upgrades the model from "random associations" to "reasoning."
+
+Step three: let the model achieve paradigm transfer. When the model encounters a new scenario, it first abstracts it into a logical paradigm, then matches it in the paradigm library.
+
+When seeing a traffic jam (short route congested, long route clear), it quickly associates the "resistance-overtaking" paradigm from the elevator and the Battle of Eastern Henan, thereby understanding the rule that a lack of surface advantage does not determine the actual outcome.
+
+This step truly enables the model to learn by analogy, covering infinite scenarios with limited paradigms.
+
+Conclusion: The essence of intelligence is never about exhausting everything, but about seeing through to the core.
+
+The reason humans can master vast knowledge within limited time and energy is not because of extraordinary memory, but because they can grasp the essential laws of things.
+
+For large models to break through the current dilemma, they should no longer cling to the brute force of piling data, but should turn to the finesse of extracting paradigms.
+
+From the association between the elevator and the Battle of Eastern Henan, to the transfer from the Wolf Grandmother to anti-counterfeiting, the story of human intelligence has always been a story of seeing through to the essence.
+
+When large models can extract a general rule from one case and use it to understand millions of new scenarios, just like humans do, that might be the true key step toward human-like intelligence.
+
+After all, the ultimate goal of intelligence is never to know all the answers, but to know how to find them.

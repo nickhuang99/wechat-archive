@@ -1,0 +1,55 @@
+The AI industry is currently in a period of preparation, a landscape of competition and coexistence among four major players.
+
+At present, the AI sector lacks disruptive, large-scale breakthroughs and a clear ecological endpoint. It feels more like a period of collective preparation. From model development to scenario implementation, from cloud support to enterprise adaptation, the four core players each hold their own strengths and weaknesses. They navigate forward amid a mix of cooperation and competition. The mature trajectory of the U.S. market has already provided a reference, and while the Chinese players closely replicate that path, there are hidden variables.
+
+All actions point to a common goal: before AI capabilities truly mature, solidify one's own barriers, secure key partnerships, and await the critical inflection point for industry-wide explosion.
+
+The core participants in this preparatory battle are divided into four camps, interdependent yet mutually constraining, forming the complete ecological picture of the AI preparation period.
+
+The first camp consists of model providers. They are both the core source of AI capabilities and the players with the most glaring weaknesses.
+
+Their core moat is the accumulation of pre-training technology. From general-purpose large models to vertical-specific ones, they refine core capabilities through algorithm iteration and computational investment, serving as the ecosystem's foundational capability pillar.
+
+However, models themselves are merely semi-finished products—they lack scenario data and deployment channels, and cannot directly address enterprise needs. They must rely on other players to complete the last mile of implementation.
+
+This camp can be divided into two types. One type includes independent players like OpenAI and DeepSeek, who focus on technological R&D and strive for influence through superior model capabilities. Yet they face heavy reliance on computing power and high profit pressure, with their survival tightly tied to their own pace of technological iteration.
+
+The other type includes cloud provider-affiliated teams, such as those from Alibaba, Tencent, Google, and Amazon, who develop models leveraging their parent companies' computational advantages. Although they have no anxiety over computing power, they often suffer from scattered focus and insufficient scenario specificity, making their general-purpose models less competitive than those of specialized independent vendors. Some of these players have pivoted to niche verticals to avoid head-on competition.
+
+For model providers, independent players must secure partnerships with cloud providers and scenario service providers through technological breakthroughs. Cloud provider-affiliated teams, on the other hand, oscillate between self-development and collaboration. Whoever can first fill the gaps in deployment capabilities and stabilize core technologies will gain the upper hand in the subsequent explosion.
+
+The second camp is cloud providers. They are the infrastructure backbone for AI deployment.
+
+They hold three core resources: computing clusters, deployment channels, and operational tools—key nodes that no other player can bypass. They provide computing power support to model providers (e.g., Aera supporting OpenAI, Alibaba Cloud supporting Tongyi Qianwen), earning stable revenue from large clients. They also self-develop models and build AI training platforms, attempting to seize ecological dominance and create a closed loop of computing power, models, and tools.
+
+But cloud providers' weakness lies in their lack of scenario understanding and enterprise data. Even if they can build models, they struggle to precisely tailor them to industry needs and directly serve enterprise clients. Thus, they constantly weigh self-development against collaboration. If their own model capabilities are insufficient, as in Amazon's case, they open their platforms to integrate various high-quality models, earning fees through channel advantages. If they achieve breakthroughs in self-development, like Google, they prioritize promoting their own models and locking in user ecosystems.
+
+For cloud providers, computing power is an irreplaceable moat. No matter how the model industry competes, they will always secure a place through infrastructure. Whether they can advance further depends on the speed of their own model technology breakthroughs and the depth of their ties with top model providers.
+
+The third camp is traditional enterprise software service providers—companies like Kingdee, Yonyou, Oracle, and SAP. They control scenarios and customers, serving as the most critical connectors for AI deployment.
+
+For decades, they have deeply served enterprises, possessing first-hand business data—finance, production, customer interactions—understanding industry logic, familiar with enterprise needs, and accumulating massive existing customer bases. They are the best carriers to bring model capabilities to enterprises. To embed AI into ERP or connect with business systems, one cannot bypass their scenario integration capabilities.
+
+However, these players almost never venture into the pre-training track. Pre-training requires trillions of data points and hundreds of billions in computing power—large investments, long cycles, and high risks. Instead of crossing over into risky territory, they focus on their strengths: embedding model capabilities into existing services and packaging integrated "business + AI" solutions.
+
+The U.S. market has already shown the answer: Oracle's deep partnership with OpenAI, SAP's collaboration with DeepMind—essentially leveraging scenarios and customer resources in exchange for model capabilities. In China, Kingdee and Yonyou are quietly connecting with top-tier models, preparing to launch integrated products. For them, the core competitiveness is never model R&D, but customer lock-in and scenario integration. As long as they hold these barriers, no matter how the model industry evolves, they will remain indispensable deployment hubs—the unassailable local powerhouses of the AI ecosystem.
+
+The fourth camp is end-enterprise customers. They appear to be the demand side of AI services, but in reality, they are the core drivers of ecological iteration.
+
+Small and medium-sized enterprises mostly take a wait-and-see approach, opting for low-budget, low-risk lightweight trials, avoiding cheap traps from makeshift teams, and waiting for mature standardized solutions. Large enterprises, on the other hand, actively deploy: either partnering with top models for customized pilots or self-developing proprietary vertical models (e.g., Huawei, China Telecom). In their trial and error, they clarify their own needs and accumulate business data.
+
+Enterprise feedback drives the capability optimization of the other three player types. Model accuracy must be refined with enterprise data, scenario adaptation must be adjusted according to enterprise requirements, and cloud services must align with enterprise security and operational needs. Their caution and experimentation collectively determine the pace of AI industry maturation.
+
+The relationship among the four major players is essentially one of complementary advantages leading to both competition and coexistence.
+
+Model providers lack computing power and scenarios, relying on cloud providers' infrastructure and software service providers' deployment channels. Cloud providers lack scenario data, relying on model providers' capabilities to attract customers and on software service providers' massive demand. Software service providers lack core AI capabilities, relying on model providers' technological empowerment. Ultimately, all players' value is realized through the fulfillment of enterprise customer needs.
+
+No one can go it alone. No matter how strong a model company is, without deployment channels it is just a castle in the air. No matter how well a software service provider understands scenarios, without model capabilities it cannot achieve AI empowerment. No matter how much computing power a cloud provider holds, without quality models and scenario demand, it is merely infrastructure.
+
+The U.S. market trajectory has already proven that this chaotic competition will eventually give way to a clear division of labor. Top model providers focus on technological breakthroughs, cloud providers reinforce infrastructure barriers, and software service providers deepen scenario integration—forming a synergistic closed loop of capability, infrastructure, and deployment.
+
+The difference in the Chinese market lies only in timing: the rivalry between independent model vendors and cloud-provider self-developed models, and the ongoing tug-of-war over binding choices between software service providers and model companies. But the final direction is the same.
+
+All the current noise and experimentation, all the cooperation and competition, are essentially preparations before the AI era truly arrives. Model capabilities are continuously iterating to fill gaps. Ecological roles are gradually clarifying amid competition. All four players are gathering strength, waiting for the critical moment when AI transitions from semi-finished to mature, from isolated trials to large-scale deployment.
+
+This period of preparatory competition ultimately comes down to the depth of technological accumulation, the precision of partner binding, and the speed of grasping the industry inflection point. And when everything is ready, the true AI era will naturally arrive.

@@ -1,0 +1,124 @@
+[FICTION] This is a work of fiction. Where real people, companies or organizations appear, their words, actions, dates and circumstances are invented and do not describe reality.
+
+A Critique of Yann LeCun’s Theory of the Origin of Intelligence: World Models Are Engineering Acceleration Tools, Not the Underlying Paradigm of AGI
+In recent years, Turing Award winner Yann LeCun has systematically put forward disruptive claims for an AI development roadmap.
+He has publicly called on the industry to abandon four mainstream technical paths: autoregressive large language models, the probabilistic prediction paradigm, generative modeling, and traditional contrastive learning and reinforcement learning.
+His core argumentation system is highly internally consistent.
+He holds that native human intelligence emerges from perception, vision, somatosensation, and interaction with the physical world, rather than linguistic symbols. Perceptive intelligence can exist even without writing, grammar, or a symbolic system, which he takes as sufficient proof that symbolic reasoning is an acquired, supplementary capability.
+Therefore, he claims that the correct direction for AGI is to build a perceptive prediction architecture centered on the JEPA world model and energy functions.
+This would represent a complete break from the LLM symbolic reasoning roadmap.
+This theoretical framework is highly misleading: it precisely aligns with the public’s intuitive perception of human cognition, and also perfectly matches the engineering requirements for low-latency physical interaction in robotics.
+It has emerged as a core academic voice challenging the current large model paradigm.
+When examined solely from the perspectives of the first principles of intelligence, the laws of human evolution, the logic of cognitive closed loops, and the underlying architectural principles of AI,
+Yann LeCun’s core framework suffers from a fundamental inversion of underlying principles.
+Objectively speaking, Yann LeCun’s views have extremely strong rationality for engineering implementation, but they completely conflate engineering optimization methods with the origin of general intelligence.
+All of his valid conclusions are limited to dedicated scenarios such as real-time robot control and low-latency closed-loop interaction.
+His core fallacy is elevating perceptive acceleration components to the status of a core paradigm for general intelligence, while denying the essential position of the linguistic symbolic system as the sole underlying foundation for agi.
+
+1. Core Fallacy 1: Confusing Instinctual Perception with Complete Intelligence, and Misjudging the Native Carrier of Intelligence
+Yann LeCun’s core argument is derived from intuitive observation: human infants are born with visual, auditory, and spatial perception capabilities.
+They also have the ability to predict object behavior, and can complete basic environmental interaction without language or writing.
+From this, he derives his core conclusion that intelligence is rooted in continuous perception and modeling of the physical world, and that linguistic symbols are merely acquired auxiliary tools, rather than the origin of intelligence.
+This inference seems intuitive, but it actually severs the essential boundary between shallow instinctual perception and complete, iterable general intelligence.
+Two classic human sociological cases can form a complete closed-loop falsification based on sufficient and necessary conditions.
+The first is the case of feral children raised by wolves, which verifies that linguistic symbols are a necessary condition for complete intelligence.
+Human infants are born with a complete hardware system for visual perception, spatial cognition, and somatosensory feedback, which fully matches the ideal conditions for pure perceptive learning that Yann LeCun describes.
+However, children who are separated from human linguistic society and live long-term in the company of wolf packs will have their cognitive development completely locked at the level of animal instinct, losing the uniquely human capabilities of abstract thinking and long-chain reasoning.
+They lack the abilities of retrospective reflection and experiential iteration, and their intellectual level is no fundamentally different from that of wild animals.
+Even with a perfect physical perception system, without the support of a symbolic system, there can be no true human intelligence.
+The second is the case of child education in colonial contexts, which verifies that linguistic symbols are a sufficient condition for complete intelligence.
+Children from indigenous tribes have no prior foundation of civilized cognition, and no innate intellectual differences from children raised in mainstream societies.
+When these children are integrated into European civilized societies from early childhood, and receive full exposure to written language and education in symbolic systems, their eventual intellectual level, thinking ability, and cognitive ceiling are fully convergent with those of people native to those civilized societies.
+Their brain’s hardware-based perception system does not change in any way; the implantation of a symbolic system alone is enough to unlock complete general intelligence.
+The closed-loop evidence from these two cases proves that
+perceptual hardware and world modeling capabilities can only generate fixed, shallow biological instincts with a hard cognitive ceiling.
+Only the written linguistic symbolic system is the sole foundational carrier of general intelligence.
+The propagation rules of silent film can further support this conclusion.
+Pure visual, image-based narratives can only convey extremely simple actions, scenes, and shallow causal logic.
+Once the content involves multi-layered causality, abstract logic, complex plots, or counterfactual reasoning, visual perception completely fails to convey complex semantics without the support of written narration and linguistic symbols.
+This directly confirms that intelligence based purely on spatial perception and world modeling has a rigid cognitive ceiling, and that symbolic systems are the only path to breaking through this cognitive upper limit.
+Examined from the underlying logic of human evolution, intelligence is never a one-way product of visual observation of the world, but rather the result of closed-loop evolution driven by labor, collaboration, social interaction, and the accumulation of symbolic knowledge.
+The evolution of human bipedalism freed our hands.
+This allowed hands to become dedicated labor tools, breaking free from the constraints of quadrupedal locomotion that bind chimpanzees and other apes.
+Continuous labor practice generated the need for collaboration, and social collaboration drove the emergence of language.
+The iterative evolution of language was eventually solidified into written script.
+Ultimately, this formed a symbolic knowledge system that can be accumulated, passed down, and iterated over time.
+Dolphins and whales have highly developed brains far exceeding those of most terrestrial animals, and chimpanzees have mature visual-spatial perception capabilities.
+Yet none of these species have developed human-level intelligence. The core reason is not a lack of perceptual ability, but their failure to achieve complete limb liberation, complex labor iteration, and the accumulation of social symbolic knowledge.
+Yann LeCun’s core cognitive error is reducing intelligence to a combination of environmental perception and state prediction, while ignoring the core essence of general intelligence as social, cumulative, abstract, and iterative.
+
+2. Core Fallacy 2: Inverted Architectural Positioning — World Models Are Merely Acceleration Plugins for Symbol Grounding
+Yann LeCun insists on prioritizing the development of world models.
+His GEPA latent space prediction framework holds that relying on continuous perception-based prediction can bypass llm symbolic reasoning to achieve native physical intelligence.
+When combined with the underlying architectural principles of ai, this framework can be accurately characterized.
+World models, spatial perception models, and the J e p a architecture are not, at their core, the intelligence kernel; they are merely dedicated connectors for symbol grounding and engineering acceleration cards.
+The complete AI intelligence pipeline is divided into two fully independent layers.
+The boundary between these layers is absolutely clear and cannot be inverted.
+The first layer is the perceptive connection acceleration layer, i.e., the world model system that Yann LeCun advocates, whose core function is symbol grounding.
+This layer quickly maps continuous, chaotic analog physical space, 3D scenes, dynamic motion, and visual pixel signals into standardized feature symbols and state representations.
+Low-latency interaction scenarios such as robot obstacle avoidance, posture balance, object grasping, and dynamic prediction cannot tolerate the latency overhead of LLMs symbolic reasoning.
+They must rely on lightweight, dedicated perception models to form intuitive muscle memories similar to those generated by the human cerebellum and spinal cord, to achieve millisecond-level feedback.
+The capability of this layer is of extremely strong engineering necessity.
+It is a hard requirement for real-time robot interaction on edge devices, and has no replaceable alternative.
+All physical interaction scenarios requiring zero-latency, fast feedback need this type of dedicated model for side-channel acceleration.
+This is the fully correct part of Yann LeCun’s arguments.
+The second layer is the general reasoning kernel layer, i.e., the symbolic reasoning system of large language models, which is the only core layer capable of carrying general intelligence.
+Ultra-large symbolic models, trained on massive volumes of text, code, structured logic, and generalized sequential data, have exhausted almost all combinable, iterable, deducible logic patterns.
+As well as causal relationships and counterfactual regularities.
+From a fundamental principle perspective, we can be certain that all spatial rules, physical laws, and 3D relationships are essentially finite subsets of symbolic logic.
+Physical common sense such as water flowing downhill, rigid body falling, occlusion relationships, and motion trajectories are all fixed, finite symbolic sequence patterns.
+By contrast, the combinatorial space of general symbolic systems is infinitely open.
+And can cover all cognitive scenarios including physics, mathematics, ethics, fiction, and counterfactual reasoning.
+The hierarchical relationship between the two is clear: physical spatial regularities are special cases of symbolic logic, rather than independent intelligence systems.
+This leads to a key engineering conclusion.
+Dedicated spatial world models can be fully generated through reverse distillation training from general-purpose large symbolic models, with two optional engineering implementation paths.
+There is no inherent superiority or inferiority between the paths in terms of fundamental principles, only differences in efficiency.
+The first is the edge-side dedicated paradigm, which directly trains dedicated mapping models in image space to achieve low-latency inference.
+The second is the general distillation paradigm, which relies on a mature general symbolic foundation to distill and solidify full-domain logical knowledge into lightweight spatial perception models.
+This is fully consistent with the logic of multimodal training.
+Pure vision-based image-in-image-out training, and paired image-text symbolic alignment training, have no right or wrong distinction at the academic level; they are simply adapted to different engineering scenarios, computing power conditions, and latency requirements.
+Yann LeCun’s error lies in packaging an engineering optimization solution adapted to specific scenarios as the necessary underlying path for AGI evolution.
+
+3. Core Fallacy 3: Rejecting Probabilistic Autoregression and Promoting Energy Models Constitutes a Paradigm Regression
+Yann LeCun explicitly puts forward a second core claim: abandoning the probabilistic autoregressive prediction paradigm of LLMs.
+And fully switching to energy-based models, using energy constraints to replace statistical probability as the underlying prediction framework for AI.
+Examined from the principles of general intelligence, this is a typical paradigm regression.
+In essence, it is a return to rule-based expert systems cloaked in the guise of deep learning.
+The core advantages of the probabilistic autoregressive paradigm are zero a priori preset assumptions, full data-driven operation, and extreme generality.
+LLM
+does not artificially implant any physical rules, logical constraints, or domain axioms; it independently learns all patterns, regularities, and causal relationships solely through the statistical co-occurrence of massive symbolic sequences.
+As long as the symbol grounding pipeline is sufficiently complete, all physical rationality, spatial constraints, geometric laws, and motion logic can be independently induced and learned by the model.
+And it can adapt to all unknown scenarios and edge cases.
+By contrast, the core logic of the energy model advocated by Yann LeCun is to artificially preset domain constraints through manually defined energy functions.
+To set reasonable state boundaries, and force the model to adhere to fixed physical rules.
+The advantages of this approach are high sample efficiency, fast convergence speed, and high accuracy in physical scenarios.
+In essence, it is a dedicated rule accelerator tailored for the physical spatial domain.
+But its fatal flaws are narrow domain binding, lack of generalization, and reliance on artificial priors.
+The effectiveness of energy models is entirely limited to quantifiable, definable physical scenarios. Once removed from the 3D physical world, preset energy constraints completely fail when facing scenarios such as abstract reasoning, logical deliberation, creative combination, and complex social cognition. The essential difference between the two is clearly visible.
+Probabilistic statistics is the underlying unbiased paradigm of general intelligence.
+Energy constraints are a biased optimization method for dedicated scenarios.
+Yann LeCun defines an optimization tool for dedicated scenarios as the future core to replace the general paradigm, completely inverting the primary-secondary relationship between general-purpose and dedicated capabilities.
+
+4. Final Objective Conclusion: Trade-offs Are Engineering Issues, Not Issues of Fundamental Principle Right or Wrong
+Synthesizing all the arguments above, we can make a precise, fair, layered final characterization of Yann LeCun’s entire set of technical claims.
+First, at the engineering level.
+Yann LeCun’s roadmap has extremely high implementation value and is irreplaceable.
+In scenarios including robot edge-side interaction, low-latency closed-loop control, real-time physical space prediction, and embedded intelligence.
+world models, G e p a perceptive prediction, and energy constraint architectures are hard requirements.
+The symbolic reasoning latency and computing overhead of the general-purpose L L M cannot adapt to real-time physical interaction.
+We must rely on dedicated acceleration models to form side-channel feedback, and this logic is fully valid.
+Second, at the fundamental principle level, Yann LeCun’s core arguments are completely wrong.
+There is no such thing as general perceptive intelligence that exists independent of a symbolic system.
+Pure world models have an unbreakable cognitive ceiling.
+World models and energy architectures are connectors and acceleration cards.
+Dedicated optimization tools can never become the underlying kernel of AGI.
+LLM symbolic probabilistic reasoning is currently the only underlying paradigm capable of carrying open, iterative, general intelligence.
+Finally, at the industry roadmap level, the four “abandonment” claims represent a directional misjudgment.
+Probabilistic paradigm autoregressive generation and symbolic reasoning are not shackles for AI.
+They are the core cornerstone of general intelligence.
+World model perceptive prediction is not a replacement for LLMs, but an external adaptation layer for LLMs to be deployed in the physical world.
+The correct future roadmap for the AI industry is by no means abandoning LLMs to shift to pure perceptive modeling.
+It is rather to take the general symbolic large model as the intelligence kernel, take world models and spatial perception models as external acceleration components, and make general intelligence compatible with real-time interaction capabilities in the physical world by improving the symbol grounding pipeline.
+Ultimately achieving perfect unity between general reasoning and engineering implementation.
+Yann LeCun’s research always addresses the efficiency problem of intelligence deployment, rather than the origin problem of how intelligence emerges.
+Mistaking an acceleration card for the kernel, mistaking a means for an end, and mistaking engineering optimization for an underlying paradigm — these are the core paradoxes of his entire theoretical framework, and the fundamental reason why it cannot lead to true artificial general intelligence.

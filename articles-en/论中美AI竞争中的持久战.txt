@@ -1,0 +1,86 @@
+On the Protracted War in Sino-US AI Competition.  
+Avoiding Arrogance and Advancing Steadily: An Objective View of the Sino-US AI Landscape.  
+Introduction.  
+Currently, there are two extreme attitudes within the domestic AI industry.  
+Some people hold fantasies of a quick victory, frequently promoting the idea of fully matching or surpassing top overseas models in the short term.  
+Others fall into a pessimistic mindset, believing that the gap in hardware and underlying technology is insurmountable.  
+Looking back at history, the theory of protracted war accurately refuted the notions of quick victory and national subjugation during the War of Resistance, providing direction for a long-term struggle.  
+In the context of the long-term Sino-US AI competition, which is a marathon,  
+this dialectical approach is entirely applicable. There is neither a shortcut to overnight overtaking nor an insurmountable dead end.  
+Only by avoiding arrogance and impatience, recognizing the realities of strengths and weaknesses, and adopting a strategic calmness with tactical prudence can we steadily narrow the gap and break through over the long term.  
+
+I. Breaking the Myth of Quick Victory: Blind Impatience and Hasty Catch-Up Are Harmful.  
+The core misconception of the quick victory theory is ignoring the solid foundation accumulated overseas over many years and fantasizing about leveling the real accumulated gap through short-term marketing and benchmarking scores.  
+This is vividly reflected in the industry.  
+From the hardware perspective, the United States has a mature ecosystem of high-end computing cabinets such as NVIDIA's H100, advanced process technology, complete COB packaging, and liquid cooling support systems.  
+Over the past decade or more, NVIDIA, with its complete software stack CUDA, has established the global standard for AI computing power.  
+Companies like OpenAI and Anthropic have iterated for six or seven years, accumulating massive amounts of industrial-grade rigorous code, academic reasoning annotation datasets, and refined engineering systems for model confidence calibration, code self-checking, and long-logic error correction.  
+In contrast, domestic supply of high-end chips is limited, the cost of advanced process mass production is high, and there is a time lag in accumulating high-quality rigorous engineering datasets, deep talent in underlying operators, and full-chain verification toolchains.  
+The gap is objective and cannot be bridged in just one or two years.  
+The quick victory mindset has led to a series of short-sighted behaviors, such as manufacturers adjusting training reward and punishment mechanisms to boost benchmark scores.  
+Models would rather fabricate answers than honestly admit their capability limits.  
+Resources are unilaterally tilted toward top-tier complex engineering tracks, while the vast, cost-effective lightweight script market is dismissed.  
+In pursuit of fast response times, basic quality control steps like grammar verification and step-by-step validation are omitted, leading to frequent low-level code errors.  
+This is like a student raising simulated test scores by guessing answers.  
+While the paper data looks impressive, a stable and reproducible problem-solving ability has not been developed. When faced with real-world engineering scenarios, there are numerous flaws, continuously eroding user trust and wasting R&D resources.  
+More critically, AI has long left the era of unlimited computing power.  
+Silicon chip manufacturing is hitting the physical ceiling of quantum tunneling and heat dissipation. High-end clusters like NVIDIA's H100 are constrained by copper cable transmission power consumption and ultra-high power loads per rack, leading to skyrocketing marginal costs for expansion.  
+In the United States, the grid interconnection cycle is lengthy, energy supply capacity is limited, and the IPO rush of leading AI companies precisely indicates that the primary market's burn-rate dividend has peaked. The era of barbaric high-speed growth has ended.  
+A slowdown on the other side does not mean a collapse in strength. If we rush in with a quick victory mindset, neglect basic refinement, and blindly benchmark against top tracks,  
+we will only fall into an internal struggle with huge investments and meager returns.  
+
+II. Abandoning Pessimism: We Have Profound Confidence for a Protracted War. Acknowledging the gap does not mean total pessimism.  
+The theory of protracted war highlights the core contrasts: the enemy is small and we are large, the enemy is regressive and we are progressive, the enemy has little support and we have much support.  
+Translated into the AI competition, our long-term competitive foundation is very solid.  
+First, our market and industrial depth far exceed those of our opponents.  
+High-end AI services in the US can only cover a small number of top tech companies and precision R&D scenarios, with a narrow customer base.  
+In contrast, China's vast manufacturing, SME operations, government digitalization, people's livelihood data analysis, and small developer script needs constitute a huge basic market.  
+The vast majority of users do not need top-tier complex engineering models; they only need stable, affordable, zero-low-error lightweight AI tools.  
+This is precisely the basic market we are fully capable of capturing at this stage.  
+Relying on the huge domestic demand scenario, we can continuously obtain stable cash flow, which in turn supports the long-term cultivation of domestic chips, datasets, and talent, forming a virtuous internal cycle.  
+Second, our hardware catch-up path is pragmatic and has sufficient room for error tolerance.  
+We no longer stubbornly pursue extreme 2nm or 3nm advanced processes, but instead turn to differentiated routes such as Chiplet stacking, expansion of 7nm mature capacity, memory-compute integration, and heterogeneous computing clusters, bypassing the opponent's patent and process blockade barriers.  
+The "East Data West Computing" project has preemptively coordinated the supporting infrastructure of wind, solar, hydro, thermal, and energy storage.  
+The grid dispatch coordination capability is strong, avoiding the expansion bottleneck of US computing centers having racks but no power. The long-term capacity for large-scale computing deployment is more stable.  
+Third, the global market is more inclusive.  
+High-end AI model subscriptions in the US are expensive and supply is tightening.  
+Our affordable and reliable AI solutions are suitable for vast emerging markets such as Southeast Asia, the Middle East, and Latin America,  
+capable of exporting lightweight AI services tailored to localized industrial needs.  
+We continuously accumulate real-world deployment experience and data samples in the global incremental market, forming a pattern where the enemy has little support and we have much support.  
+Fourth, the iteration pace is sustainable and steady.  
+We do not need to replicate the opponent's model of piling on ultra-large computing power and burning billions of dollars to pursue extreme performance. Instead, we adopt a layered and progressive development approach.  
+First, make the scenarios within our capability circle, such as lightweight scripts and basic data analysis, 100% reliable. Complete basic engineering processes like grammar self-check and confidence assessment. After solidifying the foundation, then stepwise take on medium-complexity engineering needs, narrowing the gap step by step.  
+The opponent is constrained by physics, electricity, and capital, with slowing growth. We advance steadily and catch up at a constant pace.  
+The gap will not continue to widen; the stage of stalemate has already arrived.  
+
+III. Core Mindset for the Game: Strategic Contempt for the Opponent, Tactical Emphasis on the Gap.  
+1. Strategic level: Be calm and confident, not intimidated by the gap. In the long run,  
+the opponent's first-mover advantage in computing power and data has clear limits. Physical bottlenecks, energy constraints, cooling capital, and high-end labor costs are all structural weaknesses that are hard to cure.  
+Relying on the scale of a large country, a complete supply chain, vast domestic demand, and global incremental markets, we have the endurance for a ten-year-scale protracted war. There is no need to exaggerate an unbeatable panic.  
+Recognize that the game is a long-term track. Time is on the side of those who are solid and self-controlled.  
+
+2. Tactical level: Face the gap squarely, reject whitewashing and arrogance. The gap is an objective reality.  
+There is no need to deliberately conceal it, nor should we shout about short-term surpassing.  
+The advantages of top models in ultra-long engineering code, precise mathematical derivation, and maturity of underlying toolchains are obvious.  
+Honestly admitting technical inferiority is not showing weakness; rather, it is a prerequisite for clear-headed progress.  
+Tactical implementation must hold two bottom lines:  
+First, within our capabilities, strive for 100% stability and reliability.  
+For example, zero-technical-threshold, millisecond-level lightweight tools like Python syntax check must be mandatory pre-processing steps in code output to eliminate low-level errors.  
+Optimize the training system's reward and punishment rules, impose obvious penalties for fabricating wrong answers, and teach the model to self-assess confidence.  
+For tasks within our capability range, use standardized processes to eliminate accidental errors, and accumulate trust and cash flow through stable reputation.  
+Second, beyond our capabilities, honestly show weakness and refuse to force output.  
+When facing complex hard-core engineering demands beyond our current stable carrying capacity, do not blindly promise to deliver half-baked products.  
+Proactively mark risks, split tasks into step-by-step implementation, and honestly inform limitations.  
+Just as a student encountering an overly difficult final problem would honestly give up rather than guess steps and waste energy, concentrate limited R&D resources on tracks we can do well, have market, and can profit from.  
+
+IV. Conclusion.  
+The Sino-US AI competition is not a 100-meter sprint but a protracted war lasting ten years or more.  
+The mentality of quick victory, impatience, short-sightedness, and blind optimism will only bring resource waste and human exhaustion.  
+Pessimism magnifies the gap, erodes confidence, and wastes the industrial and market foundation behind us.  
+The true path to breakthrough is always to avoid arrogance, be pragmatic, and remain steady.  
+Strategically, be calm and confident, seeing the underlying advantages of our protracted war.  
+Tactically, be prudent and humble, facing the gap, honing basic skills, and holding the bottom line of reliability.  
+Do not seek overnight overtaking, but seek daily progress.  
+Do not covet false benchmark scores, but seek solid deployment.  
+Day after day, solidify the foundation and steadily narrow the gap.  
+Time will eventually reward those who move forward steadily.

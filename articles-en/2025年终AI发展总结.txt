@@ -1,0 +1,57 @@
+2025 AI Year-End Summary: The Reality of the Agent Era and the Progress of AGI Development.  
+As of December 2025, the concept of the "Year of the Agent" has achieved approximately 70% realization. The evolution of AI toward agentic forms has achieved key breakthroughs from concept to scenario deployment, but there remains a significant gap from large-scale general-purpose agents.  
+The timeline for achieving AGI has not been significantly advanced by developments in 2025; the industry generally adjusts AGI deployment expectations to 2030–2035.  
+Technological progress in 2025 has moved AI about 15% closer to AGI in terms of key technical distances, while also exposing core shortcomings in fundamental theory and autonomous decision-making.  
+
+I. The Year of the Agent: 2025's Deployment Reality – Breakthroughs and Unmet Expectations.  
+Core Signals of Deployment (70% Realization): Scenario-specific agents have achieved large-scale commercial use.  
+On the industry side, Ant Group's Agent R3 C4 series achieved over 92% accuracy in text-to-SQL queries, serving over 60% of local banks and becoming a standardized agent tool in the financial sector.  
+Cursor 2.0 can understand project dependencies across files, autonomously plan code development workflows, and has a penetration rate exceeding 35% among programmers.  
+On the consumer side, SenseTime's SenseCore 2.0 enables a "one-person crew" for AI short dramas. Users can instruct the agent via natural language to complete the entire process from scriptwriting, storyboarding, to video generation, with monthly active users exceeding 20 million.  
+Such vertical-domain agents have moved from prototype validation to commercial monetization.  
+Core Agent Capabilities – Autonomous Planning and Multimodal Interaction – Have Significantly Improved.  
+Gemini 3.0's agent module can generate dynamic webpages in 5 seconds and autonomously optimize interaction logic.  
+GLM's Scale technology from Zhipu AI enables agents to precisely control actions and expressions of film-grade character animations.  
+China's Stepfun's Pocky framework supports agents in autonomously planning inspection paths for industrial quality control scenarios, analyzing defect causes, with task completion rates improving 40% compared to 2024.  
+Open-source ecosystems are driving the普及 of agent technology. Meta's Llama 4 comes with an agent development kit, lowering the barrier for small and medium teams.  
+OpenAI's GPToss model integrates basic agent capabilities, allowing developers to quickly build customized task-specific agents. In 2025, the number of agent applications developed based on open-source frameworks grew 300% year-over-year.  
+
+II. Unmet Expectations: The 30% Gap.  
+General-purpose agents remain in the laboratory stage; no agent can stably function across domains (e.g., simultaneously completing industrial manufacturing planning, medical diagnosis, and daily service scenarios).  
+Autonomous decision-making is still constrained by pre-training data; when facing unseen complex problems, task failure rates remain above 60%.  
+Agent resource consumption and deployment costs are too high. Deploying an industrial-grade agent requires high-compute servers, with a single deployment cost exceeding 5 million yuan, unaffordable for small and micro enterprises.  
+Consumer-side agent personalization still requires professional development; ordinary users' no-code customization needs remain unmet.  
+Agent safety and ethical issues are unresolved. In finance and healthcare domains, there have been cases of data leaks and decision-making errors.  
+The industry lacks a unified agent behavior standard and regulatory framework, limiting large-scale promotion.  
+
+II (continued). Progress of AI Toward AGI in 2025: Breakthroughs, Lags, and Remaining Distance.  
+Unexpected Technical Breakthroughs: Qualitative leap in reasoning capability.  
+DeepSeek V3.2 won a gold medal in the International Mathematical and Physics Olympiad.  
+GPT-5.1 introduced the "thinking" mode, allowing autonomous adjustment of reasoning paths based on task complexity.  
+Accuracy for complex logical tasks improved 55% compared to 2024, approaching human intermediate professional level, breaking the previous bottleneck of shallow reasoning in large models.  
+Industrial deployment of multimodal fusion: Huawei's Pangu 3D 3.0 enables AI to directly generate industrial-grade high-precision 3D models, suitable for mass production in manufacturing and figurine industries.  
+Tuozhu Technology's figurine generator allows ordinary users to quickly create 3D models via natural language.  
+The shift of multimodal from content generation to industrial production tools far exceeded expectations from early 2025.  
+Vertical-domain outperformance of lightweight models: China's Minimax M2, ByteDance's Pika 2 and other lightweight models surpass general-purpose large models like GPT-5 in vertical domains such as finance and industrial quality inspection.  
+This forms a dual-track development model: lightweight vertical models plus general-purpose large models, avoiding homogeneous competition with U.S. giants. This industrial path breakthrough exceeded industry expectations.  
+
+II (continued). Lack of Substantive Progress on Core AGI Indicators: Autonomous Consciousness and General Learning.  
+Technical breakthroughs in 2025 remain within the paradigm of data-driven optimization; large models have not generated genuine autonomous consciousness.  
+Zero-shot learning capability in entirely new domains has improved by less than 10%, showing an essential gap from the general learning ability required for AGI.  
+This made the industry realize that AGI cannot be achieved by simply stacking parameters or optimizing algorithms.  
+Efficiency improvement of large models faces obstacles: Although the MoE architecture balances parameters and efficiency (e.g., DeepSeek V4's 1 trillion parameters with only 32 billion activated), training costs remain high—a single 100-billion-parameter model costs over $1 billion.  
+Energy consumption issues are unresolved, constraining rapid iteration.  
+Global collaboration and governance progress slowly: Disagreements between the U.S. and China on AI technical standards and data sharing persist.  
+A unified global AGI safety governance framework is not yet established, and some countries' AI regulatory policies are overly strict, slowing innovation in basic research.  
+
+III. Remaining Distance and Core Shortcomings on the Path to AGI.  
+Developments in 2025 have allowed AI to accumulate about 15% of key technical progress toward AGI. The remaining 85% requires breakthroughs in the following core bottlenecks:  
+Fundamental Theory Shortcomings: Current large models, based on the Transformer + self-supervised learning paradigm, have inherent limitations and lack simulation of human cognitive mechanisms. A completely new AI fundamental theory system is needed.  
+Autonomous Decision-Making and Environmental Interaction: Agent decisions still rely on predefined rules and data, unable to make creative decisions based on environmental changes like humans. Environmental perception and dynamic adjustment capabilities are insufficient.  
+Data and Computing Sustainability: The gap in high-quality labeled data exceeds 80%. Computing power growth cannot keep pace with the expansion of large model parameters. Groundbreaking underlying technologies like quantum computing and efficient computing chips are needed.  
+Safety and Ethics System: The value alignment problem for AGI remains unsolved. How to ensure AGI decisions align with the common interests of humanity is still an unsolved challenge.  
+
+III. Summary.  
+2025 is the transitional year from AI as a tool to AI as an agent. AGI still requires long-term technical accumulation. The "Year of the Agent" in 2025 is not hype but a key starting point for AI's transformation from a single-function tool to an autonomous task-oriented agent.  
+Vertical-domain deployment has validated the commercial value of the agent model. However, achieving general-purpose agents and AGI still requires crossing multiple thresholds: fundamental theory, autonomous intelligence, and industrial ecosystem.  
+The technological progress in 2025 has made the industry more clearly recognize that the path to AGI is not a one-time achievement but a step-by-step iterative process. The next 5–10 years will be a critical period for AI to evolve from specialized agents to general-purpose agents, and also a period for tackling core AGI technologies.

@@ -1,0 +1,78 @@
+Don't let a thousand-mile horse pull a millstone. Behind the misreading of Deepseek OCR lies a cognitive misalignment in multimodal technology.  
+When an engineer with five years of deep experience in OCR used traditional metrics like stele text recognition error rates and cursive character accuracy to conclude that Deepseek C2 is inferior to PaddleOCR, a absurd yet real cognitive misalignment had already occurred.  
+It's like judging a thoroughbred by its ability to pull a millstone, or measuring a sports car by its load capacity.  
+It's not that Deepseek C2 isn't good enough—it's that the yardstick was wrong from the start.  
+We must first establish a core premise, and say it three times: it's a compressor, not an OCR; it's a compressor, not an OCR; it's a compressor, not an OCR.  
+Its OCR function is merely a validator of compression effectiveness, not the core product strength.  
+Those who nitpick about its inability to recognize all cursive characters or its errors in stele texts are like using a microscope to examine the hoof patterns of a thousand-mile horse.  
+They completely miss that its mission is to run long distances, not to step in perfect alignment.  
+
+1. A Misaligned Test: Misinterpreted Token Counts and Ignored Information Density.  
+The OCR product engineer's test was professional enough, but the interpretation of one set of data completely missed the point.  
+In the mathematical formula recognition scenario, Deepseek OCR used 805 visual tokens, corresponding to 773 text tokens.  
+The compression ratio was 0.96.  
+Many people saw more visual tokens and sneered: "This isn't compression—it's expansion!"  
+But the truth is, those 805 visual tokens represent the total tokens for the entire page, while the 773 text tokens are only for the formula itself. Adding the question stem and steps, the total text tokens would exceed 2,000.  
+Recalculating the compression ratio: 805 ÷ 2000 = 0.4025.  
+That means less than half the tokens carry all the information on the page—that's real compression.  
+More critically, the information dimension carried by visual tokens is something text tokens can never achieve.  
+For example, the formula "ln(1+X)/(1+X)" would need 24 linearly arranged text tokens to represent.  
+For a large model to understand that "ln" is a logarithm symbol, the fraction line separates numerator and denominator, it has to invoke additional syntax parsing logic.  
+But Deepseek C2's visual tokens directly encode the spatial structure: "ln" above "1+X," a fraction line separating numerator and denominator, all baked into the tokens.  
+The large model sees at a glance that it's a combination of logarithm and fraction, without spending time parsing linear text.  
+It's like recording a meeting: pure text tokens are a verbatim transcript, while visual tokens are a mind map with charts.  
+The former has more words but is messy; the latter has fewer words but is clear.  
+The engineer only counted the number of words, not the efficiency of information transfer, leading to the mistaken conclusion that compression turned into expansion.  
+
+2. The Criticized OCR Capability is Merely a Validation Tool, Not the Core Function.  
+The harshest comments in the discussion section were: "It can't even recognize all cursive characters, and it calls itself a large model OCR?"  
+But these people don't understand: Deepseek OCR's decoder is essentially a thermometer for compression effectiveness.  
+Why retain an OCR function? Not for you to convert text, but to prove that compression didn't lose information.  
+It's like a doctor using a thermometer not to admire the number, but to confirm the body has no fever.  
+For example, after compressing a contract and outputting text via the decoder, if "Limited Liability Company" is abbreviated as "Limited Company," many would call it an error.  
+But in the large model's eyes, based on information in the visual tokens—such as the seal position of Party A and the contract number format—it already knows it's that specific Limited Liability Company. The omitted words don't affect understanding.  
+In this case, the decoder's "error" is actually an acceptable loss under the compression strategy.  
+When the engineer tested and judged column misalignment in a table as a failure, it followed the same logic.  
+In traditional OCR, column misalignment is a fatal flaw.  
+But in a large model scenario, as long as the visual tokens preserve the spatial correspondence of "store monthly sales completion rate,"  
+the large model sees at a glance that Store 1 has monthly sales of 800 and a completion rate of 72%. Slight column misalignment doesn't affect data extraction.  
+
+3. Why Did a Professional Engineer Also Fall into the Trap? Two Kinds of Thinking Gap.  
+The OCR engineer's professionalism is beyond question, but his misunderstanding reveals three core gaps between traditional software thinking and large model thinking.  
+First, different understanding of compression: reduction in token count vs. improvement in information efficiency.  
+In traditional software, compression means smaller files and fewer words.  
+But in large models, compression means using fewer tokens to carry more effective information.  
+Imagine condensing a 100-page report into a 10-page PPT. The page count doesn't increase, but information transfer efficiency increases tenfold.  
+Second, different definition of accuracy: zero character errors vs. task success.  
+Traditional OCR pursues zero errors in 100 characters.  
+But Deepseek OCR pursues that after compression, the large model's accuracy in answering questions still reaches 90%.  
+For example, compressing an ancient text: traditional OCR would fail due to a rare character error.  
+But the large model, using context from visual tokens, still understands that the passage describes a sacrificial ritual.  
+In this case, task success is ten thousand times more important than character accuracy.  
+Third, different perception of tool positioning: standalone usability vs. large model ecosystem.  
+Traditional OCR is a standalone tool: download it, convert text, and its mission ends.  
+Deepseek C2, however, is a component of the large model ecosystem. Its visual tokens must work synergistically with the large model's text tokens.  
+A graphics card doesn't exist to light up its own screen, but to make game design software run smoothly.  
+Evaluating its OCR capability in isolation from the large model is like using a graphics card as a brick to crack walnuts—not only misapplied, but also wasting its core value.  
+
+4. Stop Obsessing Over OCR—Its Value Lies in Infinite Context and, Even More, in the Multimodal Future.  
+When we step out of the quagmire of OCR right-or-wrong, we realize that Deepseek OCR's disruptive power goes far beyond just compressing context for large models.  
+In finance, a 100-page financial report compressed into just 500 visual tokens allows a large model to calculate revenue growth rates in 10 seconds.  
+Traditional methods require first OCR, then text segmentation, then retrieval—maybe half an hour, and still not necessarily a result.  
+In scientific research, chemical paper structures, formulas, and experimental data, when compressed, become visual tokens with structural information. The large model can directly understand reaction steps and conclusions without invoking additional formula recognition or chart parsing tools.  
+In education, ancient text scans no longer require weeks for full OCR. Just compress and feed them to the large model, enabling Q&A while reading the ancient text.  
+In these scenarios, it's not an OCR tool; it's the key for large models to process long documents.  
+Even more noteworthy, its exploration echoes frontier judgments in AI.  
+Tesla AI former head Karpathy once said: "Perhaps all inputs to LLMs should be images."  
+This statement isn't praising OCR tools, but pointing out that visual tokens are a more universal input unit.  
+Text, tables, and charts in an image, when compressed into visual tokens, can preserve both the semantic meaning of "cat on the table" and the spatial layout of "cat to the left of the table."  
+This ability to combine multi-dimensional information is something pure text tokens can never achieve.  
+Deepseek C2 brings this future possibility into a usable technical solution.  
+As for its OCR capability being inferior to PaddleOCR vL—that's perfectly normal. It's like a sports car's off-road ability being inferior to an SUV's, but no one would criticize a sports car for not being good off-road.  
+
+Conclusion: Don't Use Old Maps to Find Treasures on New Roads.  
+Finally, weld the core cognition into your brain.  
+Deepseek C2 is used to compress context for large models, not to convert text.  
+If someone next time complains that it can't recognize all cursive characters, don't argue. Just ask: "Do you know how much computing power a large model saves when processing a 50,000-word report compressed with it? Do you know that visual tokens can simultaneously contain text and charts, while pure text tokens cannot?"  
+After all, a thousand-mile horse won't forget to run far just because someone scolds it for not pulling a millstone.  
+Truly new technology won't lose its power to change the future just because it's measured by an old yardstick.

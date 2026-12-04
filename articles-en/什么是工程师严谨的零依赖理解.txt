@@ -1,0 +1,50 @@
+What is the rigorous zero-dependency understanding of engineers? Many people think that zero dependency means no dynamic libraries and no external commands.
+Recently, an interesting adversarial development experiment with Agents told us that this matter is far deeper than its literal meaning.
+Let's first briefly clarify the experimental background. Our goal is to build a lightweight tool that automatically converts text into images, for use by the Deepseek large vision model.
+Converting long text to images first before passing it to the large model for recognition can greatly save token costs.
+We assigned exactly the same development task to two sets of AI Agents.
+They use the same underlying large model: one is GoP, a Go language Agent modified from an open source project, and the other is Claude Code.
+The task requires writing an independent statically compiled single-file program, which must not come with system dynamic libraries.
+The task does not explicitly prohibit the use of system fonts.
+From the literal perspective, the task requirements are very clear, but the two Agents delivered completely different answers.
+The first understanding is literal zero dependency, and GoP took the most natural and safest route that most engineers would take.
+It strictly abides by the rules written in black and white.
+It does not call external programs, does not link dynamic libraries, and is compiled into an independent executable file.
+It leaves fonts to the operating system that runs it: if the system has fonts, it uses system fonts.
+This solution is fully compliant and did nothing wrong.
+It runs well on computers with complete fonts, and the recognition accuracy is also very good.
+But there is an invisible hidden danger here. Once you switch to another machine with incomplete font libraries, trouble comes.
+Chinese characters may be rendered into Japanese glyphs, and simplified and traditional Chinese characters are randomly mixed.
+The same paragraph of text generates different images on different computers.
+And our core goal is to output stable, controllable images suitable for recognition by vision models.
+Once the environment changes, the result becomes uncontrollable.
+In the narrow understanding, fonts are built-in resources of the system, so they are not counted as program dependencies.
+The second understanding is zero dependency in the true engineer mindset.
+Claude Code did not stop at the literal meaning. It understood the real pain point hidden behind the task.
+If the correctness of a program's output must depend on the resources that come with the external environment, then it has not truly gotten rid of dependencies.
+It did not cut corners by relying on system fonts; it chose a harder path: implementing font rendering logic on its own.
+The complete rendering capability is built into the program binary, and it no longer requests any font files from the operating system when running.
+No matter what machine it runs on, the rendered text image is always exactly the same.
+There will be no glyph disorder due to different environments, and the output is completely controllable.
+You don't need to understand underlying technologies such as Bezier curves and character mapping, you only need to grasp the core difference.
+Narrow zero dependency: as long as you don't link libraries, it counts as zero dependency, and environmental resources do not count as dependencies.
+Rigorous zero dependency: all things necessary to ensure correct operation must be carried by yourself, and any external resource is a dependency.
+The task specification did not prohibit the use of system fonts.
+Claude Code did not just obey a mandatory order; it derived the constraints through reverse reasoning starting from the ultimate goal.
+The most critical conclusion:
+It is not that the large models are different, but that the thinking frameworks are different.
+The two sets of Agents use the same underlying large model, have the same knowledge reserve, and the same computing power.
+The gap is not whether the model understands technology, but whether the Agent can think in reverse.
+The working mode of an ordinary Agent: read the instruction, do it according to the literal requirement. Background pain points are just notes, and will not become hard constraints.
+The working mode of a deep-thinking Agent: read the instruction, understand what the ultimate goal is to achieve, and think about what will undermine the goal.
+Turning risks into implicit constraints and finding solutions to completely avoid risks, this is the biggest watershed between engineer thinking and check-box requirement development.
+Many developers only see the written rules.
+Excellent engineers see the unacceptable failure conditions behind the rules.
+The inspiration this event brings us is that the three words "zero dependency" are just a simple phrase, it has a shallow explanation and a deep explanation.
+Shallow interpretation can only cope with short-term delivery, while deep interpretation can deliver software that is not controlled by the environment and has deterministic behavior.
+This principle is also the same in a broader sense.
+A requirement always has two layers: one is written out, and the other is implied in the goal.
+Only executing explicit instructions can only produce qualified products.
+Only understanding implicit constraints can produce robust and reliable products.
+The impressive thing about Claude Code this time is not that it wrote complex font rendering code, but that it demonstrated a capability:
+Not being trapped by literal requirements, deriving complete constraints backward from the ultimate goal, this is rigorous engineer thinking.

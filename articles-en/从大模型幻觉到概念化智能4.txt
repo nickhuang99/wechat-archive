@@ -1,0 +1,39 @@
+From large model hallucinations to conceptual intelligence: a pragmatic path to AI breakthroughs.
+
+7. Conclusion: AI's next stop — from imitator to understander.
+
+At this point, we have actually outlined a clear path to avoid the trap of large model hallucinations.
+
+Starting from the limitations of large models based on probabilistic phenomena, leveraging the human timeline plus 100% exceptionless inductive reasoning to extract knowledge, ultimately landing on conceptual small models that only contain rules, and gradually deploying them in strongly defined domains.
+
+This path does not rely on larger models or more data, but returns to the essence of intelligence — not mimicking speech, but understanding rules.
+
+Many people think that AI's intelligence should be like a human's ability to chat about any topic.
+
+But in reality, truly valuable intelligence lies in making precise judgments within specific domains without committing low-level errors.
+
+Just like an excellent doctor doesn't need to know astronomy and geography, but must precisely grasp the rules of symptoms and medications.
+
+A reliable programmer doesn't need to write poetry or paint, but can accurately judge whether code logic is correct.
+
+The value of conceptual small models lies precisely here: they do not pursue omniscience, but pursue that what they know is true.
+
+From a technological development perspective, this path is also being validated.
+
+Anthropic extracts programming concepts, Huawei works on industrial control rules, Alibaba builds e-commerce rule modules.
+
+These attempts may still be small in scale, but they are quietly changing AI's way of cognition — from passively memorizing probabilities to actively seeking rules.
+
+In the future, when conceptual small models from different domains can collaborate with each other — for example, a legal small model and a medical small model working together on medical disputes — AI may truly transform from a tool into an assistant that can understand the world.
+
+For ordinary people, this also means a new way of using AI: no longer worrying about whether what AI says is true, but seeing whether it can clearly articulate the conditions of a rule.
+
+If AI can tell you that under condition X, this thing is 100% certain, then its conclusion is trustworthy.
+
+If it only says it's highly probable, then one must be wary of the exceptions behind the probability.
+
+The development of AI has never been a straight line; sometimes stepping back to focus is more important than charging forward to expand.
+
+Stepping out of the probabilistic maze of large models and focusing on concepts and rules may be the key leap from imitator to understander for AI.
+
+And this step does not require waiting for super-large models to emerge — it starts right now, with small attempts in strongly defined domains.

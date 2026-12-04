@@ -1,0 +1,70 @@
+From RAG Myth to Agent Awakening: Why Are Top Teams Abandoning Vector Databases? When RAG (Retrieval-Augmented Generation) was hailed as the ultimate solution to large model hallucinations, a shift by top AI teams has sounded the alarm.  
+Anthropic’s Claude Code team, a highly respected force in code comprehension, is abandoning complex vector databases in favor of a minimalist approach using plain-text indexes plus command-line tools.  
+This seemingly regressive choice actually reveals the deep-seated troubles of RAG technology and echoes the real-world experiences of countless practitioners.  
+
+1. The Vintage Solution by Top Teams: Agent-Led Retrieval Revolution.  
+The core idea of the Anthropic team is to return to the essence of the problem: let the large model, which truly understands semantics, take charge of retrieval, rather than relying on simplified vector systems.  
+The architecture of this solution is elegantly simple, consisting of three core steps:  
+
+1. Build a library catalog: Use plain-text indexes instead of vector stores.  
+Instead of fragmenting documents into vector chunks, the team creates plain-text files (similar to LangChain’s LM.txt) that only store high-quality summaries and file paths for each document.  
+These summaries act like library catalog cards, accurately capturing the core content of documents without losing key semantics, and without requiring complex vectorization.  
+
+2. Equip with a toolkit: Reuse programmers’ native tools, abandon vector similarity calculations, and directly integrate command-line tools like grep and find.  
+These tools may lack the hype of semantic understanding, but they achieve millisecond-level precise retrieval.  
+Whether searching for specific keywords, filtering documents containing certain information, or excluding irrelevant content, they execute with zero error.  
+
+3. Let the Agent take full control: Replicate human retrieval logic.  
+The retrieval decision-making is entirely handed over to the large model Agent.  
+When a user question is received, the Agent first quickly locates potentially relevant documents via plain-text summaries (similar to a human checking a catalog).  
+Then it calls command-line tools to retrieve the full document and read it. If information is insufficient, it further uses tools to pinpoint details until enough information is gathered.  
+Martin’s tests showed that over a scale of 300 million tokens and 20 programming questions, this solution far outperformed traditional RAG.  
+
+2. The Triple Plight of RAG: Why Did the Expected Semantic Advantage Vanish?  
+RAG’s core promise is to achieve precise semantic retrieval through vector matching, but in practice it falls into a quagmire of diminishing returns.  
+Combining technical principles with practical lessons, the root problems lie in three areas:  
+
+1. Semantic understanding gap: Vectors without QKV are just superficial.  
+The semantic understanding capability of large models comes from the QKV (Query, Key, Value) attention mechanism in the Transformer architecture.  
+By computing the correlation of each token with every other token, it achieves deep contextual understanding.  
+For example, the difference between “你今天吃饭了” (You had a meal today) and “你今天吃饭了吗” (Did you have a meal today?) is captured by the attention mechanism’s handling of modal particles.  
+However, most RAG systems generate vectors using independent third-party embedding models (e.g., Sentence-BERT) with simple linear transformations, completely bypassing the core QKV computation.  
+Such vectors can only capture shallow features of text and cannot distinguish subtle but critical semantic differences.  
+Google DeepMind’s research further confirms that vector embeddings have inherent theoretical limitations, and even optimized models cannot fully resolve inadequate semantic representation.  
+
+2. Retrieval efficiency pitfalls: Vector comparisons are heavier than imagined.  
+Traditional database binary search can achieve millisecond response times, but vector retrieval faces efficiency challenges.  
+Vector similarity requires point-wise multiplication to compute angular distance; the simplest implementation is full comparison—calculating the query vector against every vector in the database one by one, with response time degrading linearly as data volume grows.  
+Even using clustering algorithms from companies like Meta, which pre-cluster vectors and filter by representative vectors, only alleviates but does not solve the problem.  
+After clustering, vectors still form a cone around the representative vector.  
+In simple terms, imagine each vector as a needle on a compass pointing in a specific direction.  
+Vector similarity is the angle between two needles: the smaller the angle, the more similar.  
+A cone is like drawing a cone of fixed angle centered on the query vector; all vectors falling within this cone are considered similar.  
+But these vectors may point in completely different concrete directions; they only roughly align with the query vector.  
+This leads to many candidate results with similar similarity scores, making filtering very fuzzy.  
+Clustering itself requires additional computational cost, ultimately leading to a situation where efficiency doesn’t improve and precision drops.  
+E-commerce data shows that when vector retrieval latency exceeds 500 ms, 23% of users abandon the query.  
+
+3. Practical misunderstanding: Equating similarity with semantic relevance.  
+A common misconception is that high vector similarity equals semantic relevance, but that’s not true.  
+For example, “你今天吃饭了” and “你今天吃饭了吗” differ only by a modal particle.  
+From a vector similarity perspective, they are very close.  
+But semantically, one is a declarative sentence, the other an interrogative sentence, with completely different meanings.  
+This subtle difference can only be captured by deep semantic modeling via the QKV mechanism; simple vector similarity computation cannot distinguish it at all.  
+This means RAG retrieval results often appear relevant but actually are not.  
+
+3. Why Are Simple Methods More Effective?  
+Anthropic’s shift does not negate the value of external knowledge augmentation, but corrects a technical deviation: the core of semantic understanding lies in the large model itself, not in an external vector system.  
+Traditional tools like grep excel in precision and efficiency; large models excel in semantic decision-making.  
+Combining the two in an “Agentic Retrieval” model precisely avoids RAG’s weaknesses.  
+The core of this approach is: use summaries for navigation, use tools for retrieval, and let the large model make decisions.  
+This method is efficient because it lets specialized components do what they do best.  
+RAG’s problem is that it tries to make the vector system play both roles, but it fails at both.  
+
+4. Back to Basics: The Core of Retrieval Is Accuracy, Not Gimmicks.  
+RAG is not entirely useless; it still has value in certain scenarios.  
+But its semantic advantage depends on alignment with the large model’s native capabilities.  
+For most small-to-medium-scale, high-precision scenarios, perhaps the smarter choice is to let the Agent take grep to the catalog, just like the Anthropic team.  
+Technical selection should not be swayed by conceptual hype but should return to the essence of the problem.  
+When simple tools solve the problem, there’s no need to pay extra for complex technology.  
+When semantic understanding is needed, trust the large model’s native capabilities, not simplified substitutes.

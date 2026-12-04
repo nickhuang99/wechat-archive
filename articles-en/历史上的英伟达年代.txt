@@ -1,0 +1,113 @@
+The NVIDIA phenomenon in history: first, the conclusion.
+
+NVIDIA is one of the most extreme examples of high profit margins combined with supply shortage in the history of civilian industrial products, driven by a triple resonance of technology, ecosystem, and era demand.
+
+There have been many similar cases of effortless profits in history, but the combination of ecosystem barriers, computing power as a necessity, and the AI era dividend makes it unique.
+
+I. First, look at NVIDIA’s insane current status, 2026.
+
+Profit margin: The H100 costs about $3,000 to manufacture, sells for $35,000, with a gross margin over 90%.
+
+Overall gross margin is 75%+, rare in the semiconductor industry.
+
+Supply and demand: AI chip orders are scheduled through 2027. Cloud vendors and internet giants are scrambling to buy. Production capacity is locked by TSMC’s CoWoS packaging. Even with money, you can’t get them.
+
+Market position: 80%+ share in AI accelerators, over 90% in GPUs. CUDA ecosystem has 4 million developers. The ecosystem barrier is almost irreversible.
+
+Competitors: AMD MI300X, about 4%~10%.
+
+Intel Gaudi, Google TPU, Amazon Trainium, etc., are unlikely to challenge the high end in the short term.
+
+II. Historical cases similar to NVIDIA, civilian, non-drug, non-weapons.
+
+1. Technology and industrial era, the most similar to NVIDIA: Standard Oil, Rockefeller, 1870–1911, monopolized 90% of US crude oil and 85% of refined oil, with profit margins over 80%.
+
+Held over 40% global oil influence, supply shortage, and price monopoly, eventually broken up by antitrust.
+
+IBM mainframes, 1960s–1980s, absolute monopoly in enterprise computing, gross margins 70%+.
+
+Customers had no choice but to buy; software, hardware, and service were bundled together, ecosystem lock-in, similar to CUDA.
+
+Microsoft Windows + Office, 1990–present, over 90% share in PC OS and office software, gross margins 90%+.
+
+Network effects and ecosystem lock-in, almost no effective competition, effortless profits for decades.
+
+Intel CPUs 1990–2010, over 80% share in PC processors, gross margins 60%–70%. Triple barriers of process, architecture, and ecosystem. AMD long struggled to catch up.
+
+Early Apple iPhone 2007–2015, defined the smartphone, gross margins 50%–70%.
+
+Launch queues and markups, supply-demand imbalance and brand monopoly, similar to GPU frenzy.
+
+Lexmark printer ink cartridges 2000–2010, monopoly through patents and encryption chips, gross margins over 90%. You could afford the printer but not the ink, forced to buy high-priced consumables.
+
+Extreme harvesting: Velodyne LiDAR, 2015–2020, monopoly in automotive LiDAR. Cost a few thousand, sold for 500,000, gross margins 95%+. Automakers had no alternative and were forced to accept sky-high prices.
+
+2. Resource and commodity era, necessity + monopoly.
+
+Late 19th century, copper mines, rubber. Electrification era, electric lights and trams boomed, copper and rubber prices surged over 10x.
+
+Resource oligarchs reaped effortless huge profits, similar to today’s HBM and CoWoS shortage.
+
+Ming and Qing Shanxi tea merchants, 1662–1860, monopolized Sino-Russian tea trade, profit margins over 300%.
+
+Without Shanxi merchants, Russia had no tea to drink. Channel and resource monopoly.
+
+Longyou merchant guild mainly, Ming and Qing, monopoly in Jiangnan papermaking, profit margins over 400%. Without Longyou paper, Jiangnan had no books to print. Technology and channel double lock.
+
+3. Special times, wartime shortages.
+
+Post-WWII US automobiles and appliances, 1945–1955, global production capacity destroyed, US was the exclusive supplier. Premium pricing and queues, supply shortage, profits soared.
+
+2021 Bitcoin mining GPU frenzy: RTX 3070 launch price 3899 RMB, speculated to over 15,000. NVIDIA passively reaped effortless profits.
+
+III. Why is NVIDIA more extreme? Uniqueness 1: The era dividend is unique. AI large models represent a civilization-level demand for computing power, grander than PC or mobile internet. Computing power becomes the new oil, a necessity with no substitute.
+
+Uniqueness 2: The ecosystem barrier is the strongest. CUDA is not hardware; it's the developer's operating system.
+
+4 million developers and trillions of lines of code. New players would need 5–10 years to catch up.
+
+Uniqueness 3: Full-stack monopoly.
+
+GPU + CUDA + high-speed interconnect + advanced packaging (CoWoS) + HBM. The entire chain from chip to software is locked. Competitors can’t even enter the supply chain.
+
+Uniqueness 4: Profit margin ceiling is higher.
+
+H100 gross margin over 90%, harsher than most historical monopolies. And AI is still early; demand has not peaked.
+
+Uniqueness 5: No real opponents. AMD, Intel, Google, etc., either have weak ecosystems, insufficient performance, or inadequate production capacity. In the short term (2–3 years), no one can shake it.
+
+IV. Is NVIDIA really lying flat? No, it’s actively monopolizing.
+
+One architecture per year, Blackwell, performance improvement over 30x, maintaining a generation gap.
+
+Preemptively locked TSMC CoWoS and SK Hynix HBM supply chain, leaving competitors with nothing to produce.
+
+Expanding AI software: NVIDIA AI Enterprise, autonomous driving robots, building a second growth curve.
+
+But yes, it can still earn while lying flat. Even without innovation, relying on existing production capacity and ecosystem, it will still face supply shortage and high profits for the next 2–3 years.
+
+Innovation is only to extend the monopoly cycle.
+
+V. Historical pattern: How long can this frenzy last?
+
+Historical case outcomes: Standard Oil was broken up by antitrust.
+
+IBM mainframes were overturned by PCs, technological iteration.
+
+Intel was caught up by AMD, competition intensified.
+
+Lexmark ink cartridges were broken by compatible consumables, patents expired and alternatives emerged.
+
+NVIDIA’s risks: Antitrust – global regulatory attention, could be broken up or restricted.
+
+Technological disruption – ASICs, neuromorphic computing, quantum computing could replace GPUs.
+
+Ecosystem breakthrough – open-source frameworks like PyTorch combined with domestic chips could divert developers.
+
+Demand peak – AI bubble bursts, computing power demand declines.
+
+Optimistic judgment: 3–5 years of high profit and supply shortage are worry-free. 5–10 years depend on technology, regulation, and competition evolution.
+
+Conclusion: NVIDIA is the peak case in human industrial history of civilian products combining technological monopoly, ecosystem lock-in, and era necessity. It is more extreme and longer-lasting than most historical effortless profit products.
+
+It is not lying flat; it consolidates its monopoly through continuous innovation and enjoys the super dividend of the AI era.

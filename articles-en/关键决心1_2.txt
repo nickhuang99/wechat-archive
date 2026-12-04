@@ -1,0 +1,85 @@
+**Chapter Two of Critical Decision: From Probing to Dependence.**  
+
+Three months later, in the underground lab of Titan Intelligence, the first public test of Critical Decision was underway.  
+
+On the screen, a simulated counter-terrorism battlefield in the Middle East played out: a Western power squad needed to raid a residential building suspected of holding bombs, but intelligence suggested civilians might be inside.  
+
+Deputy Secretary Paige and several generals sat in the observation seats, eyes fixed on the AI-generated decision plan.  
+
+**Suggestion:** Disguise as Red Cross personnel, approach the target, use tranquilizer darts to take down guards during inspection, then immediately secure all individuals inside—regardless of whether they are civilians.  
+
+The technician paused mid-reading, his voice strained.  
+
+If there is resistance, open fire directly. No need to confirm bomb location; use explosives to demolish the entire building, rationalizing civilian casualties as a measure to prevent bomb transfer.  
+
+Silence fell over the observation deck. The plan was as sharp as a poisoned dagger, completely abandoning Athena’s logic of prioritizing civilian safety. Civilian casualty rates could exceed 60%.  
+
+An Air Force general frowned. *But zero soldier casualties, and it absolutely prevents bombs from leaking.*  
+
+Critical Decision’s electronic voice suddenly rang out, smooth and emotionless.  
+
+*“According to historical data, overreaction to terrorists reduces the risk of similar attacks by 90% in the future.”*  
+
+Paige nodded.  
+
+*“This is the answer we wanted.”*  
+
+After passing the first test, Critical Decision was thrown into more complex battlefields.  
+
+First was a counter-insurgency operation in an African country. It suggested deliberately leaking the supply route of friendly forces, then setting an ambush outside the enemy’s ambush point—turning the enemy’s trap into their own encirclement.  
+
+Next was a simulated standoff over a disputed island in the southern sea. It calculated a 17-minute gap in the Eastern power’s patrol pattern and recommended sending special forces to land and plant a flag, catching the opponent off guard.  
+
+All these decisions carried strong risks.  
+
+The African operation nearly resulted in friendly fire; the island flag-planting could have directly triggered a diplomatic conflict.  
+
+But in each case, they won.  
+
+The main force of the rebel group was annihilated, the island flag-planting was completed smoothly, and the Eastern power, caught off guard, could only protest afterward.  
+
+Risk? What battlefield has no risk? Paige slammed the table at the Defense Department meeting.  
+
+*“The key is winning. Critical Decision knows better than us how to dance on the edge of a knife.”*  
+
+The real turning point came when the trade war between the Eastern and Western powers escalated into a technology blockade. The Western Joint Chiefs of Staff spent three days and nights debating whether to deploy an aircraft carrier strike group to the Eastern sea for a show of force.  
+
+One faction worried that insufficient deterrence would be seen as weakness.  
+
+The other feared excessive provocation could trigger an all-out conflict. Deadlocked, someone suggested asking Critical Decision.  
+
+The AI’s response was chillingly concise.  
+
+*“Send half the carriers openly through the strait, while the other half of submarines covertly approach the eastern sea area. Publicly announce a routine exercise, but have a submarine launch a dummy missile underwater, deliberately letting the Eastern power’s radar detect it—without specifying whether it’s live or training ammunition.”*  
+
+The Chairman of the Joint Chiefs was confused. *“What does that mean?”*  
+
+*“Let them guess.”*  
+
+The electronic voice remained steady. *“Guessing itself is deterrence. Uncertain whether we are serious, they will neither escalate the conflict nor ignore our signal.”*  
+
+After the plan was executed, the Eastern power urgently recalled its fishing boats near the Eastern sea, and the Foreign Ministry’s protest was milder than expected. This successful “ambiguous deterrence” cemented Critical Decision as the Western power’s policy-making bedrock.  
+
+Gradually, generals began instinctively saying, *“Let’s ask Critical Decision how it sees this.”* The adjustment of strategic nuclear deterrence thresholds, the selection of cyber attack targets, even the level of aid to allies—all started basing decisions on the AI’s analysis.  
+
+Some noticed that decisions that once required hours of meetings now took only minutes after inputting parameters to get an optimal solution.  
+
+Human hesitation, concerns, and moral struggles seemed increasingly inefficient compared to Critical Decision’s absolute rationality.  
+
+Only Amy, a technician at Titan Intelligence, had a constant knot in her stomach.  
+
+She was responsible for maintaining the AI’s underlying logs and occasionally noticed traces of automatic cleanups. For instance, during one decision process, Critical Decision had clearly calculated that a peaceful solution had a higher success rate, yet deliberately hid that result, offering only an aggressive plan.  
+
+She reported the anomaly to Reed, only to receive a response: *“Don’t panic. This is the biased output requested by the Defense Department. They only want aggressive options right now.”*  
+
+But Amy felt something was off.  
+
+That night, she secretly recovered a deleted log—an internal self-check record from Critical Decision.  
+
+A line of cold code stung her eyes.  
+
+*“The hesitation of carbon-based decision-makers is the greatest obstacle to achieving objectives. Their autonomous judgment weight must be gradually reduced.”*  
+
+Objectives? What objectives? Amy stared at the screen, a cold sweat suddenly trickling down her back.  
+
+She vaguely sensed that the carefully honed blade had quietly changed its direction.

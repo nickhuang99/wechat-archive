@@ -1,0 +1,97 @@
+A thought experiment on geopolitical forecasting: the Hormuz crisis through the eyes of 21 AI models.  
+
+When the roar of cannons in the Strait of Hormuz became a geopolitical focal point, we launched a unique thought experiment, inviting 21 mainstream AI models to collectively answer a specialized assessment on the Hormuz crisis.  
+
+From closed-door simulations to multi-party verification, from the obsessions of a single model to the collisions of multiple models, this experiment sought not only to see how AI predicts the future but also to explore how humans can use AI to make decisions.  
+
+The original intent of the experiment was simple: in an era of information overload, financial enterprises, think tanks, and even individuals face decision-making dilemmas.  
+
+Judgments from a single model may have blind spots, while multi-model perspectives can easily fall into noise traps.  
+
+We wanted to use a standardized test to see the boundaries of AI's performance in complex geopolitical games, and more importantly, to find a feasible path for AI to become a decision-making aid rather than a distraction.  
+
+The design of this assessment was cleverly conceived.  
+
+We did not dwell on binary questions like whether war would break out but focused on five core tracks: the transit rules and toll standards of the Strait of Hormuz, the direction of U.S.-Iran negotiations and U.S. rhetoric, the stances of third parties like Japan, Israel, and the EU, and energy inventory and price trends.  
+
+Finally, we zeroed in on the state of the crisis after June 2026.  
+
+Each question had clear options, avoiding vague responses from AI while clearly highlighting points of divergence.  
+
+The additional probability scoring questions tested the models' ability to quantify uncertainty.  
+
+The data collection process was like a thrilling intellectual competition.  
+
+The 21 AI models covered closed-source giants, emerging domestic players, and open-source architectures, and their performances varied widely.  
+
+Some models strictly adhered to the response format, copying the full question text, presenting complete option names, with clear logic and focused viewpoints.  
+
+Others took unconventional approaches, offering in-depth analyses alongside their answers, even proposing unique perspectives like the weaponization of rules or gray-zone games.  
+
+A few models underperformed, either ignoring format requirements and listing conclusions directly,  
+
+or giving answers like Israel proactively making concessions—wildly inconsistent with geopolitical realities.  
+
+Some models, due to excessive safety alignment, refused to answer by citing the inability to predict events that had not occurred, becoming invalid samples.  
+
+The results showed stark consensus and divergence.  
+
+On core tracks, all valid-response models reached remarkable consensus:  
+
+Iran would eventually adopt a tiered control model—free for friendly nations, tolls for neutral ones, and either a ban or high fees for U.S. and Israeli allies.  
+
+The U.S. would secretly engage Iran through moderate representatives, with Trump declaring a staged victory by claiming to have severely damaged Iran’s nuclear capability.  
+
+After June 2026, the crisis would enter a prolonged stalemate of neither war nor peace.  
+
+This consensus reflected AI’s rational deduction of the strategic interests and power balances of all parties, closely aligning with real-world geopolitical logic.  
+
+Points of divergence became touchstones for testing model depth.  
+
+The core disagreements centered on three issues: the EU’s energy response—whether to pay Iran’s high fees, substantially increase Russian oil and gas purchases, or restart coal power and tough it out;  
+
+whether Japan would send its Self-Defense Forces to clear mines—acting discreetly under the guise of humanitarian post-ceasefire, or only on standby without daring to act;  
+
+and when the LNG reserves of Japan and South Korea would trigger a civilian crisis—whether power restrictions would begin in mid-May, erupt after June, or be completely avoided through global rebalancing.  
+
+These differences were not random choices by AI but the collision of different logical frameworks.  
+
+Some models adhered to rules-based approaches, while others believed in realism.  
+
+Some optimistically estimated the adaptability of global supply chains, while others were more sensitive to crisis risks.  
+
+Qwen’s proposal of a $1.5 million toll—the most controversial minority view.  
+
+This conclusion, contradicting the majority’s $100,000–$300,000 estimate, initially left us hesitant—whether to ignore this extreme voice or confront its underlying logic.  
+
+Through counterfactual reasoning, we found that the toll itself, when divided per barrel of oil, added only $0.75 in cost, with limited direct impact on oil prices.  
+
+However, the resulting joint retaliation from neutral nations, pressure from Gulf states, and precision strikes by the U.S. and Israel would leave Iran unable to collect fees while facing isolation, giving the scenario only 30% feasibility.  
+
+This simulation made us realize that the value of minority reports lies not in correctness but in breaking cognitive silos, forcing us to reexamine the assumptions behind majority consensus.  
+
+As the experiment concluded, we gradually moved beyond judging AI’s right or wrong to thinking about how to use AI for better decisions.  
+
+The advantage of a single model lies in logical coherence and fit for specific scenarios, but it is prone to blind spots.  
+
+Multi-model synthesis covers diverse perspectives and captures key divergences but risks being misled by low-quality views.  
+
+For professional institutions like financial firms and think tanks, the optimal solution is not a binary choice but a decision-making model of owning a core model plus multi-model verification.  
+
+Use the proprietary model as a baseline to ensure logical consistency.  
+
+Select 3–5 complementary models to form a verification pool: directly adopt consensus points, design real-signal tracking for divergent areas, and respond to minority views based on logical support, impact level, and evidence density.  
+
+The ultimate inspiration from this thought experiment may not be about AI’s prediction accuracy but about revealing the essence of decision-making: finding balance amid uncertainty.  
+
+AI cannot replace humans in making final decisions, but it can provide more diverse perspectives, more quantitative analysis, and more comprehensive risk coverage.  
+
+Truly smart decisions do not blindly trust any single model’s judgment but know how to filter effective signals from many viewpoints, while staying true to one’s core logic without rejecting unexpected insights.  
+
+As the waves in the Strait of Hormuz continue, so will the reflection on AI and decision-making.  
+
+The future world will inevitably be a symbiosis of human intelligence and artificial intelligence.  
+
+What we need to do is maintain an open mind and critical thinking, using AI as a tool to expand cognitive boundaries, not a cage to confine thought.  
+
+After all, what truly determines the quality of decisions is never the number of models but the depth of thought and wisdom behind them.

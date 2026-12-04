@@ -1,0 +1,45 @@
+Part Two: Business Evolution – From Warlord Conflicts to Predictions of the Final Landscape.  
+When the cloud becomes the only path for the AI closed loop, the essence of competition among tech giants evolves into a survival race for closed-loop completeness.  
+Whoever can complete the full-scenario closed loop covering clothing, food, housing, transportation, social networking, payment, and content will hold the power to dominate.  
+Players with incomplete closed loops must either form alliances to survive or become vassals.  
+The likely endgame of this game is a steady state of three pillars plus niche alliances.  
+
+I. The Landscape of Giants: The Life-or-Death Battle Between Closed-Loop Players and Incomplete Players  
+(1) Three Core Warlords: Closed-Loop Completeness ≥ 70%  
+Hold their ground and wait for opportunities to expand.  
+Tencent (Hunyuan): Core app matrix includes WeChat (social), WeChat Pay, JD.com (e-commerce), Tencent Meeting (office), Video Account (content), JD Daojia (local services in prototype).  
+Closed-loop logic: Leverage WeChat’s social relationship chain for traffic, e.g., sharing JD product links in group chats or promoting products via Video Accounts. Users click and directly jump to JD to place orders, with WeChat Pay completing the transaction. Hunyuan Agent integrates full-chain data on the cloud, e.g., automatically recognizing “I want hotpot” in WeChat chats and pushing JD Daojia’s hotpot ingredient delivery, while generating Tencent Meeting reminders for gatherings, forming a social-traffic → service conversion → payment closed loop.  
+Weaknesses: Lacks strong apps for local life, food delivery, and travel. JD Daojia has limited coverage.  
+Next moves: Likely to acquire or deeply bind with Meituan’s local services. Through Hunyuan Agent, connect WeChat and Meituan’s cloud data to enable seamless coordination: WeChat friend gathering invites → Meituan table booking → WeChat Pay, reinforcing the social + content + e-commerce + local life closed loop.  
+
+Alibaba (Qianwen): Core app matrix includes Taobao, Tmall (e-commerce), Alipay (finance), Ele.me (food delivery), Fliggy (travel), AutoNavi (mapping), Youku (content).  
+Closed-loop logic: Qianwen Agent calls internal APIs of each app to achieve full-chain coordination. For example, if a user says “I want to go to Sanya this weekend,” the system automatically books a hotel on Fliggy, plans a route on AutoNavi, and orders delivery around the hotel via Ele.me. The entire process is paid through Alipay, while recommending Sanya specialties based on Taobao consumption preferences, forming a complete consumption-decision → travel → local-services → payment closed loop.  
+Weaknesses: Completely lacks a social scenario, unable to achieve social viral conversions.  
+Next moves: May ally with Xiaohongshu (content social) to exchange Alibaba’s e-commerce and payment capabilities for Xiaohongshu’s social traffic. Qianwen Agent could connect Xiaohongshu’s travel notes with Fliggy’s hotel booking data, enabling a “note planting → one-click booking” conversion.  
+
+ByteDance (Doubao): Core app matrix includes Douyin (content), AutoNavi (mapping), Feishu (office), ByteDance e-commerce (Douyin Shop), Volcano Engine (technology support).  
+Closed-loop logic: Doubao Agent focuses on content-planting scenarios. For instance, when scrolling through Douyin and seeing a food review video, users can directly use Doubao to call AutoNavi for route planning, simultaneously send a gathering schedule to colleagues via Feishu, and finally order ingredients through Douyin Shop, forming a content-traffic → travel → office → consumption chain.  
+Weaknesses: No social scenario; payment relies on WeChat and Alipay.  
+Next moves: Accelerate promotion of ByteDance Pay, mandating its use in Douyin e-commerce and AutoNavi ride-hailing. Simultaneously test lightweight social tools like “Douyin Friends” to fill the social gap and avoid being choked by Tencent.  
+
+(2) Second-tier Warlords: Closed-Loop Completeness 30%–50%  
+Alliance or vassalage – no other options.  
+Baidu (Wenxin Yiyan): Core apps are Baidu Search and Baidu Maps. Can only provide information and travel planning, unable to achieve consumption conversion. Evolutionary direction: Become a search tool plugin for Tencent or Alibaba.  
+Huawei (Pangu Model): Relying on HarmonyOS and Huawei hardware, open AI interfaces to all giants, profiting via hardware traffic revenue sharing.  
+Small VC-backed startups: Can only perform shallow cross-giant operations, e.g., embedding AutoNavi in Douyin; either face acquisition or focus on niche scenarios.  
+
+II. The Game Between User Habits and Ecosystem Closed Loops  
+Compromise in balance: Giants hope users will stay within their own ecosystem apps, but in reality users have already formed cross-warlord habits, such as using AutoNavi + WeChat Pay + Meituan food delivery. This contradiction has given rise to a compromise solution of limited compatibility.  
+(i) Opening basic functions to meet shallow needs: Giants will open non-core interfaces like jump-links and sharing. For example, after a user plans a route on AutoNavi via Doubao Agent, they can jump to WeChat to share with friends or jump to Meituan to place an order. But such coordination remains at the manual operation level; the Agent cannot deeply integrate data (e.g., cannot automatically read Meituan delivery orders and sync them to Feishu).  
+(ii) Users switch between closed loops voluntarily, accepting multiple coexisting ecosystems. In the short term, users must switch among multiple loops, e.g., Tencent for social, Alibaba for e-commerce, ByteDance for content. Giants use membership systems and subsidies to attract migration (e.g., Douyin Pay discounts, Alipay points exchange), but cannot forcibly change habits.  
+(iii) Regulation promotes basic coordination: Future regulations may require giants to open public service interfaces, such as itinerary syncing or emergency contact queries, to prevent monopolies from harming user experience. For example, allowing Doubao Agent to read Meituan order status (visible only to the user) but prohibiting access to core data like consumption preferences.  
+
+III. Evolutionary Trends: Three Stages from Chaos to Stability  
+(i) Stage 1 (current to 2025): Period of closed-loop reinforcement and intensive alliances. The three core warlords fill their gaps; second-tier warlords form dense alliances.  
+(ii) Stage 2 (2025–2027): Tripartite landscape takes shape. Users must switch among the three closed loops; basic jump-links between Agents are realized.  
+(iii) Stage 3 (post-2027): Three closed loops plus regulatory compliance interfaces become stable. Users can freely choose their core closed loop; basic collaboration between Agents is achieved.  
+
+IV. The Key to the Endgame: Balance Between Closed-Loop Completeness and User Habits  
+The final state of the AI ecosystem is not one dominant player, but a steady coexistence of closed-loop players. Giants guard core data and permissions, users retain cross-loop habits, and regulation ensures basic functions remain open. This satisfies the interests of giants while avoiding a drastic decline in user experience. As in the Warring States period, the end result is partial unification with coexisting factions.  
+
+Summary: The permission dilemma ignited chaos; the cloud closed loop locks in the pattern. Starting from the Inject Events permission dilemma of the Nuibia M153, the dead end of simulating operations on the mobile side forced giants to turn to cloud closed loops. The complexity of cloud technology further solidified ecosystem barriers, ultimately giving rise to AI-era warlord conflicts. The core of this game is always the struggle for control over data and permissions. Whoever can build a more efficient Agent collaboration system on the cloud, and whoever can complete the full-scenario service closed loop, will dominate the future ecological landscape. Meanwhile, the existence of user habits and regulation ensures that this chaos will ultimately reach a balance between competition and compatibility. This is both a technological inevitability and a commercial inevitability.

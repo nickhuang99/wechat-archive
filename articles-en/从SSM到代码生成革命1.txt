@@ -1,0 +1,38 @@
+From SSM to a revolution in code generation: an exploration of breaking the efficiency bottleneck of AI programming through philosophical logic.  
+Today, as large-scale AI models sweep across various industries, the programming field has always faced a core contradiction.  
+Mainstream architectures represented by Transformer, which use probabilistic prediction to handle strongly rule-based computer languages, are inherently redundant in efficiency, while human developers have long used the simple logic of modular decomposition to easily manage code complexity.  
+It was not until the emergence of the State Space Model (SSM) that we found a key connecting philosophical abstraction with engineering implementation.  
+Using the dialectical logic of internal cause, external cause, and output, we redefine the efficiency boundary of AI-generated code.  
+
+1. SSM is not just a mathematical model; it is a philosophical framework for understanding the changes in things.  
+When first encountering SSM, what is most striking is not the efficiency of its linear computation, but its minimalist abstraction of dynamic changes in things.  
+This abstraction coincidentally aligns with the dialectical logic that internal cause is the basis of change and external cause is the condition of change, and it perfectly replicates the underlying thinking of how humans understand the world.  
+The core of SSM consists of three key elements, each corresponding to precise capturing of the laws of change.  
+The internal cause A matrix corresponds to the inherent properties and inertia of things and is the core that determines the direction of change.  
+Just like in C++ language, after "while" there must be a left parenthesis, and a corresponding right parenthesis—a syntactic rule.  
+Or like the growth rate determined by genes in a tree's growth, these laws exist stably without external intervention.  
+These are encoded as fixed parameters in the A matrix, ensuring that the system evolves according to its inherent logic even without external input.  
+The external cause B matrix corresponds to the way external input influences things and is the variable that drives change.  
+In code generation, this manifests as the constraint of historically generated tokens on the next token.  
+For example, after generating "int a =", the next token can only be a number or variable name.  
+In a physical system, this is the promoting effect of rain on plant growth.  
+The role of the B matrix is to quantify the correlation between input and change, allowing the system to respond to external signals and adjust its state.  
+The output C matrix corresponds to how the state of things is transformed into observable results and is the external manifestation of change.  
+For code generation, this involves extracting syntactically correct tokens from the semantic state—for instance, when the state contains the information that the keyword "for" has already been generated, the C matrix directly outputs.  
+For a physical system, this involves extracting the speed value displayed on the dashboard from the state of velocity plus position.  
+The brilliance of this framework lies in its indifference to the specific form of things—whether code, physical motion, or ecological change.  
+It captures the core driving force of change, and this cross-domain abstraction ability elevates SSM from a mathematical tool to a universal logic for understanding complex systems, also providing a new approach to breaking the efficiency bottleneck of AI programming.  
+
+2. The efficiency dilemma of AI programming: the mismatch between Transformer's overdesign and the strong rule-based nature of computer languages.  
+The current mainstream approach to AI code generation is based on the Transformer architecture, exemplified by GPT and Gemini.  
+This architecture shines in the field of natural language because it captures complex associations between tokens through the full attention mechanism.  
+It deals with the ambiguity and openness of natural language. For instance, when "well" is used as a discourse marker, the subsequent content can have infinite possibilities, and the optimal solution can only be selected through probabilistic prediction.  
+But when Transformer enters the domain of computer languages, this advantage becomes a disadvantage.  
+Computer languages are closed rule systems defined by humans, without the ambiguity of natural language.  
+For example, after "while" there must be "(", after "int" there must be a variable name or type modifier—these rules are 100% certain.  
+There is no need to judge by calculating the associations of all tokens plus probability ranking.  
+Transformer's quadratic computational complexity is extremely inefficient in generating long code.  
+When generating a simple C++ "for" loop, it needs to compute the associations between "for" and all historical tokens, then calculate probabilities for all possible next tokens like "a", "b", etc., and finally make a selection.  
+In this process, 90% of the computations are redundant operations, like using a balance scale to weigh the result of 1+1=2—precise but entirely unnecessary.  
+The essence of this mismatch is using a tool designed for uncertainty to solve deterministic problems.  
+The emergence of SSM provides a more efficient option for strongly rule-based scenarios: replacing quadratic attention computation with linear state iteration, and replacing probabilistic prediction with rule-driven generation.

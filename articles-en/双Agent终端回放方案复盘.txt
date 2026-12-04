@@ -1,0 +1,45 @@
+Review Minutes: Review of Dual Agent Terminal Playback Solution
+Task Objective: Perform visual playback on TUI painting logs and generate MP4, GIF demo videos.
+It is used for debugging, painting and review.
+With the same underlying llm Deepseek Flash, the two sets of Agents have evolved two completely independent, self-consistent technical routes due to different understandings of requirement boundaries.
+The two routes are not mutually exclusive, can evolve independently, and can be integrated and complementary in the future.
+Raw material: terminal screen dump logs with ANSI SGR escape sequences.
+TUI features:
+The interface includes dynamic real-time computing panel, cache hit, cache miss, context window size, etc.
+This type of data belongs to the internal runtime state of the program.
+It will not be written into the ANSI screen output stream. This solution positions that playback only requires screen results, and there is no need to re-run the original TUI program.
+Implementation Idea 1: Directly read the saved NCGR Screen Dump logs.
+Feed the byte stream into the in-process embedded Left TVT terminal emulator.
+VTE is responsible for parsing escape sequences, maintaining the Cell matrix, and rendering into memory bitmaps.
+Then directly send the data to FanPak for video synthesis.
+Selection Reason: The initial requirement only asked for rendering existing NC logs and producing playback videos, and did not require reproduction.
+It also does not need to simulate interactive keyboard and mouse events for the internal dynamic statistical status of tui.
+In engineering terms, it is a minimum complexity shortcut, with no various process management problems.
+Advantages: Lightweight, fast startup, few persistent bugs in single process, balances pixel and structured text information, and avoids a large number of GUI dependencies.
+Inherent Limitations:
+It only restores screen output bytes, cannot reconstruct internal dynamic indicators of TUI, the rendering result is different from other terminals, and it does not support interactive keyboard event injection.
+Applicable Scenarios: Quickly browse painting logs, generate lightweight demos, improve log readability, and locate playback events.
+Implementation Idea 2: Spin up XVFB virtual X display, start gnome terminal to solve Chinese rendering problems, start the original GoP and switch to replay mode.
+Intercept external dependencies and inject pre-stored log data.
+TUI completely recalculates all dynamic status and refreshes the interface.
+FFmpeg captures the XVFB frame buffer to record video.
+Selection Reason: The requirement requires restoring the internal dynamic panel of tui, which cannot be satisfied by ansi dump alone.
+Advantages: Highest fidelity, all logics are recalculated on site.
+It supports real keyboard event injection, completely simulates interaction, and can switch terminals to reproduce rendering bugs. Inherent Limitations: High architectural complexity, requiring handling of multi-process timing issues.
+Logs need to store complete event sequences, there is a risk of non-deterministic drift, and the dependency chain is heavy.
+Applicable Scenarios: TUI internal state debug, complete interactive demo recording, reproduction of rendering bugs, and scenarios that require complete restoration of the interaction process.
+There are five core technical difficulties in total.
+First, ANSI byte stream is not equal to complete painting state.
+It only records screen output, not internal state.
+Second, different terminal simulators have inconsistent rendering results for the same ANSI stream, we stepped on the pit of Xterm's Chinese support in the early stage.
+Third, it is necessary to distinguish between two input levels of Key and Tap, only X11 X Test can simulate real Key interaction.
+Fourth, in SSH scenarios, remote screen recording rendering and local terminal rendering are two independent sets of environments, which are easily confused.
+Fifth, re-running the program has the risk of non-deterministic drift, time and random seeds must be frozen.
+There are three core insights from this review.
+First, for the same underlying LLM, task constraints and requirement boundaries determine architecture selection, and architecture is switched directly when requirements change.
+Second, terminal log visualization greatly improves readability, and is a core auxiliary means for debug.
+Third, the two routes are not mutually exclusive, but complementary. They can evolve independently, be integrated in the future, and just be called on demand.
+LabVIEW route: playback screen, not playback program, suitable for quick log preview.
+GoP Replay route plays back events, re-runs programs, and regenerates screens, suitable for high-fidelity interactive debugging.
+Both are reasonable engineering solutions under their respective requirement boundaries.
+There is no absolute advantage or disadvantage, and their applicable scenarios are completely separated.

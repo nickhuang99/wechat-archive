@@ -1,0 +1,76 @@
+The sci-fi joke from 30 years ago has become today's revolutionary breakthrough in AI.  
+A tribute to Deepseek's open-source spirit.  
+
+Prologue: That foolish genius and the 320GB human hard drive.  
+
+In 1995, the sci-fi film *Johnny Mnemonic*, starring Keanu Reeves, depicted a future world where information was the most expensive commodity. The protagonist, Johnny, was a data smuggler.  
+A special chip was implanted in his brain, allowing him to store and transport classified data like a hard drive.  
+In the movie, a group of scientists hired Johnny to smuggle key data in order to publicly release the cure formula for neural atrophy syndrome.  
+The plot was tense and thrilling, with relentless pursuits.  
+And all of this was triggered by that massive 320GB of data.  
+At the time, this was the kind of data that required a truckload of hard drives, yet it had to be crammed into a single human brain.  
+
+Now, let's open a brainhole and add a behind-the-scenes twist to this classic scene.  
+The person responsible for preparing the data was a fresh IT graduate.  
+He looked at the mountain of research reports, chemical equations, and experimental records, scratched his head, and made a fatal decision.  
+"These files are too important; they must be preserved with high fidelity.  
+I'll scan them all into images—that's the safest way."  
+What was the result? Data that might have only taken up a few GB in text format instantly ballooned to 320GB.  
+The scientists gasped at the number, but time was tight, so they had no choice but to implant all those image files into Johnny's brain.  
+Thus began a life-or-death smuggling operation.  
+
+Audiences at the time would have just accepted it as sci-fi, but anyone tech-savvy would have wanted to leap into the screen and slap that newcomer: "You idiot! Don't you know images take up 100 times more space than text?"  
+Yet nearly 30 years later, when the Deepseek team released their latest OCR model, our raised hands froze mid-air.  
+Because they proved in a groundbreaking way that the newcomer's approach might have been a genius move ahead of its time.  
+
+Chapter 1: The "Alzheimer's" of Large Models and the Unsolvable Compression Dilemma.  
+
+Imagine you're passionately discussing a complex movie with a friend.  
+You spend ten minutes clearly explaining the plot, characters, and relationships. They nod along, eyes sparkling.  
+Then you throw out a key question: "So, what do you think is the connection between the protagonist's final decision and his choice at the beginning?"  
+They blink, looking at you blankly. "Huh? What choice did he make at the beginning?"  
+You freeze in shock.  
+This feeling is exactly the awkwardness we often encounter when chatting with large models today.  
+This is the context window problem of large models—in simple terms, their working memory isn't enough.  
+
+What is a context window?  
+The context window is like the short-term memory capacity of a large model.  
+It is usually measured in tokens.  
+A token can be thought of as a single character or part of a word.  
+Currently, mainstream large models have a context window of about 128K tokens.  
+That means they can only remember roughly 60,000 to 80,000 Chinese characters—equivalent to a thin book.  
+Once a conversation or document exceeds this limit, they start to forget.  
+Earlier content is pushed out, and later content can no longer be related to previous information.  
+The result is disjointed speech, like sudden Alzheimer's.  
+
+The Trap of Intuition: Why Can't We Just Compress?  
+
+Faced with this problem, many people's first reaction is: "Compress it! Squeeze the information, and you can store more."  
+This is a very natural idea, but at the token level, it's completely unworkable.  
+A token is the smallest unit; it's already an encoded minimal semantic unit, just like numbers.  
+You can't compress the number "5" into an even smaller number—compression is pointless.  
+Even if you compress the token sequence using algorithms like ZIP or GZIP, the large model must first decompress it back to the original tokens before processing.  
+Memory usage remains the same; the number of tokens after decompression hasn't decreased at all. Memory consumption is still enormous. Compression is just a futile effort.  
+At the time, this seemed like an almost unsolvable deadlock.  
+
+Compromise Solutions from Industry Giants  
+
+Since compression wasn't possible, industry giants had to settle for second best, coming up with various compromises:  
+**Sliding window**: Like a bear breaking corn, it only keeps the latest segment of the conversation, discarding everything before.  
+Chat for too long, and it forgets how you started.  
+**Summary compression**: Automatically generates a summary of content beyond the window.  
+It's like asking a forgetful person to only jot down key points—but a lot of detail is lost.  
+**Sparse attention**: Attempts to make the model focus only on important content.  
+But this relies on the model's judgment and often misses critical details.  
+These methods are all stopgap measures; they cannot fundamentally solve the problem.  
+They either lose information, involve complex processing, or result in a poor experience.  
+
+The Real Difficulty: The Unordered Nature of Text  
+
+The core issue lies in the nature of text tokens.  
+When words are converted into high-dimensional vectors (embeddings), their distribution is often discrete and random.  
+Two words with similar meanings may have vectors that are far apart.  
+This unordered nature makes efficient compression of vectors extremely difficult.  
+Like a pile of messy building blocks, it's hard to find patterns to pack them tightly together.  
+Although models like Google's Gemini are also exploring vector compression, this path is extremely technically challenging.  
+Before Deepseek's solution emerged, the entire industry was stuck in this dead end, seeing no real light at the end of the tunnel.

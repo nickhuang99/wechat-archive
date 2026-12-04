@@ -1,0 +1,57 @@
+Liang Wenfeng's Open Conspiracy: How does the Token Factory lock top tech giants into a pricing dead end? An open conspiracy is not underhanded trickery, but an open, predictable strategic layout that opponents know full well but cannot escape.
+
+The essence of this open conspiracy is: I don't need to match all the capabilities of your flagship model. I only need to precisely occupy the cost-performance high ground of the largest traffic layer in the Agent era, and you will be trapped no matter what you do.
+
+Many people regard the low-price API Token Factory proposed by Liang Wenfeng of Deepseek as involutionary price war, which is a huge mistake. This is not a loss-making short-term promotion just to earn buzz. It is a set of pre-planned asymmetric game after seeing through the commercial shackles of opponents.
+
+OpenAI and Anthropic talk publicly about safety and call for slowing down the pace of AI development. Sam Altman officially announced the postponement of IPO, not because of a computing power bottleneck, nor a sudden awakening of ethical awareness, but because they clearly see the enormous wealth brought by this wave of Agent right in front of them. But their entire old business model simply cannot accommodate it, so they have to puncture the illusion of the big pie sold to Wall Street first.
+
+In the past two or three years, the narrative logic of the entire industry to the outside world has been very smooth. Human users are shifting from search, note-taking, and office work to AI conversation, totaling billions of users. Next, with the advent of Agents, usage frequency and Token consumption will jump another order of magnitude exponentially. The market size rushes from hundreds of billions to tens of trillions, top players will take all the incremental growth relying on model barriers, and profits will explode simultaneously.
+
+This narrative hides a fatal premise: users are still human users. They get tired, have breaks, have attention limits, and usage distribution is highly left-skewed. The subscription model, just like the gym membership model, can keep working, because most users will never hit the nominal quota limit written on paper. Agent tears this premise apart directly.
+
+Agents do not get tired, have no emotions, do not need to sleep. Once the task queue is set, they can test every rate limit boundary 24 hours a day. It is not just a little more usage, it is systematically reaching the worst case of every set of rules, at which point the value of the subscription model immediately drops to zero. No matter how many fuzzy quotas, rolling windows, hidden speed limits you design, as long as the Agent is willing, it can consume the entire theoretical upper limit. Fixed monthly fees lock in revenue, but computing power costs rise linearly with Token, so the gym model is completely ineffective for automated traffic. The mainstream settlement method in the AI era can only be pay-as-you-go.
+
+Wall Street originally expected exponential user growth and exponential revenue growth, but the reality has become exponential Token demand, and the unit price has to be renegotiated. What's more, opponents have already taken the position in advance.
+
+What does Agent really need? This is the ecological niche targeted by the Token factory. Most Agent workflows do not run on flagship large models from start to finish. Task decomposition, tool calling, format verification, information extraction, loop retries, massive context handling — these are massive amounts of low-to-medium value Tokens. Only a few key decisions, complex reasoning, and risk judgment require full-powered flagship capabilities for referee verification.
+
+In other words, the structure of Agent traffic is 90% large-capacity throughput plus 10% heavy high-value reasoning. In that 90% layer, it is enough for the model to achieve 70% to 85% of the performance of top flagship models. Performance does not need to be dozens of times superior, but price sensitivity is amplified dozens of times. Because the base is so large, a difference of a few dimes per million Tokens leads to a world of difference in total monthly cost.
+
+Liang Wenfeng's Token factory strategy is precisely positioned at this layer. Instead of fighting tooth and nail to outperform GPT-4 and Claude 3 on all rankings, it focuses all engineering efforts on ultra-high throughput and stable availability under controllable costs. It is fully capable of handling the heavy assembly line work of Agents, and directly harvests the upcoming explosive automated traffic base with a unit price that top giants dare not match.
+
+This is no sneak attack. This logic is clearly laid out in Deepseek's public speeches, pricing pages, and technical blogs, so it is an open conspiracy. The rules are on the table, opponents see it clearly, but it is difficult to counter.
+
+The dilemma cage of top giants is locked by three layers, each tighter than the previous.
+1. If you do not cut prices, you give the Agent market away.
+If OpenAI and Anthropic maintain their current high API prices, with flagship output costing tens of dollars per million Tokens, and mid-tier models costing several dollars per million Tokens, Agent developers will naturally adopt layered routing: run heavy assembly line tasks on Deepseek and GLM, and only occasionally call top models when hitting bottlenecks.
+
+The final outcome is that top players become referee models, getting a small amount of high-value Tokens, while most of the traffic data precipitation and ecological habits are taken away by low-price vendors. At this point, the pie of "we will dominate the tens of trillions market" promised to Wall Street is broken, and the valuation logic has to be rewritten.
+
+2. A large price cut triggers a tsunami of cross-channel arbitrage, backfiring on the cash cow subscription business.
+This is the harshest constraint, and also the one missed by most public analyses. Once the actual acquisition price of API (including bulk discounts for large customers) falls close to or even lower than the average realized unit price of consumer subscriptions, the arbitrage window opens immediately.
+
+Third-party integrators do not need to train models, they only need a set of lightweight account management plus hybrid routing, and they can sell general assistants at more than ten dollars a month, with an experience close to ChatGPT Plus. Giant firms prohibit simple resale of computing power in their terms, but they must also encourage vertical application integration and give wholesale discounts to large customers like Microsoft. There is no clear technical dividing line between legal integration and gray resale accounts. Risk control can only raise the threshold, not completely block it.
+
+More fatally, arbitrageurs can further mix in low-price open source models to further reduce their weighted cost, getting a thicker profit margin and more room for price cuts. As a result, to grab the unreached incremental Agent market, they first hollow out their own current most profitable, most stable cash flow C-end subscription base.
+
+3. There is another hidden shackle: the contradiction between pricing expectations and internal costs.
+OpenAI and Anthropic have already built an entire system of capital expenditure, team costs, and amortization schedule based on high pricing. Even if there is room for engineering optimization, it is impossible to cut the full-link cost to the level of Deepseek overnight. If they force a price cut, short-term gross profit will directly break through the red line.
+
+So the public statement of "slowing down AI speed, focusing on safety" is a very beautiful public narrative. The real calculation behind it is: I do not have a pricing plan right now that can both protect subscription profits and capture the Agent wave. Instead of being interrogated under a magnifying glass by the capital market and forced to take actions that hurt long-term value, it is better to postpone the IPO first and buy time to restructure the product line and cost structure.
+
+What is brilliant about this open conspiracy? It is asymmetric burden transfer. Liang Wenfeng has almost no untouchable cash cow baggage. Deepseek's current main revenue comes from its APP, and it does not have a tens of millions scale high-margin C-end subscription base that needs to be carefully protected. The internal resistance to cutting prices to grab traffic is much smaller. It has been training its own large-capacity throughput models specifically for this wave of automated traffic.
+
+Conversely, every price adjustment from top players is a balance operation that affects the whole body. Cut too much, and arbitrage erodes your own user base. Cut too little, and you have no competitiveness in the Agent market. Stay put, you miss the opportunity for development and Wall Street's confidence loosens.
+
+It is not that OpenAI has no backup plans, for example, launching a specially isolated large-capacity Agent version, intentionally creating a gap between its functions and C-end experience, strictly binding discounts to vertical scenarios, and strengthening traffic portrait risk control. But these are all defensive moves, not proactive attacks, and every backup plan has side effects. New product lines require huge investment, differentiated experience will be criticized by users for dual-track pricing, and risk control is always in an arms race with arbitrageurs.
+
+The most unsolvable part of an open conspiracy is here: you do not need to knock down the opponent, you just need to lock the opponent in an interval where moving hurts and not moving also hurts, and let time stand on your side. Once Agent usage habits are established, and developer toolchains are precipitated around low-price Tokens, the cost to reverse the ecosystem will increase exponentially later.
+
+This is not the endgame, it is an inflection point. We also need to draw a clear boundary to avoid over-exaggeration. This does not mean OpenAI and Anthropic will collapse. High-value, high-premium scenarios such as law, medical care, complex contracts, and top-level decision-making still leave a lot of room for them. But the original narrative of eating the entire tens of trillions of new market has been broken.
+
+The future pattern is more likely to be that massive throughput Tokens are undertaken by Token factory-style vendors, a small amount of heavy reasoning is harvested by top flagship models, and the middle layer is fiercely squeezed.
+
+Altman postponing IPO, the whole industry collectively calling for slowing down — this is not a coincidence, it is a group of the smartest managers hitting the same ceiling at the same time. A large part of the profit earned in the past was the dividend of human behavior statistics. In the future, we have to fight a real battle of computing power cost-performance and ecosystem, and top players are firmly tied hand and foot by the successful business model of the past.
+
+Liang Wenfeng's TOKEN factory is not just a slogan. It is a key that pierces the pricing cage that the entire industry deliberately avoided before. I do not force you to surrender, I just put the dilemma in front of you, then I take the position that it is very hard for you to come to. This is an open conspiracy.

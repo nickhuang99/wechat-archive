@@ -1,0 +1,56 @@
+Cutting off someone's financial path is more ruthless than killing their parents.  
+The open-source fear of AI giants and the battle for computing power democracy.  
+
+In April 2026, Silicon Valley witnessed a rare tech standoff.  
+OpenAI, Anthropic, and Google—three AI giants that usually compete fiercely—shared an abnormal call blacklist through the Frontier Model Forum, jointly blocking the industrial-grade distillation paths of Chinese companies.  
+
+The U.S. elevated the matter to a national security level, accusing Chinese manufacturers of extracting American model capabilities through massive interactions and attempting to capture market share at lower costs.  
+Many outsiders interpret this as technological blockade or trade barriers.  
+
+But stripping away the technical wrapper, it's easy to see that the core of this standoff is not distillation itself, but the ultimate confrontation between AI democratization and capital monopoly.  
+The computing power democracy that Chinese manufacturers insist on is precisely touching the core financial path of American giants, who rely on closed-source monopolies to earn excessive profits.  
+
+This logic closely aligns with the 1995 classic cyberpunk film starring Keanu Reeves, whose Chinese title translates to "Defending Secrets."  
+The film is set in 2021, where the multinational pharmaceutical giant PharmaCom develops a cure for the global infectious disease NAS.  
+But they patent it and lock it down, leaving ordinary people to buy expensive palliative drugs.  
+The protagonist Johnny, who holds the cure data, becomes the target of all parties.  
+Scientists risk releasing the cure to the public.  
+The giant stops at nothing to kill, because once the cure is universalized, they can no longer earn monopoly profits from the exclusive cure.  
+
+Today's open-source AI models are exactly this publicly released cure, and the joint defense of American giants is essentially a replay of the film's giant protecting its monopoly financial path.  
+They don't care about the distillation act itself; they only fear that the distillation results will go free and open-source, breaking their profitable closed-loop built on closed-source services and cloud computing power.  
+
+The double standard of American AI giants has long been exposed in the industry.  
+Domestic small and medium-sized AI companies also rely on distillation technology, but have never faced such severe suppression. The reason is simple.  
+After distilling the giants' models, American startups turn the capabilities into closed-source commercial products.  
+For example, they distill a customer service AI code tool using the OpenAI API and sell it to enterprises for annual fees.  
+At the same time, they contribute API call fees to the giants.  
+For the giants, such companies are downstream in the ecosystem—they not only don't threaten the financial path but also expand the application scenarios of large models.  
+Naturally, they are tacitly allowed.  
+
+But the path of Chinese manufacturers is completely different.  
+Companies represented by Deepseek and Moonshot AI open-source their models after distillation.  
+They allow any developer to download, fine-tune, and deploy them on ordinary servers or even personal devices for free.  
+The impact of this democratization is disruptive.  
+When developers can get open-source models with nearly 90% of the performance for free, who would spend hundreds of dollars to subscribe to the giants' APIs? When small and medium-sized enterprises use open-source models to deploy AI services at low cost, who would buy the giants' expensive cloud computing power packages? This directly cuts off the three core financial paths of American AI giants: subscription revenue, cloud service income, and enterprise customization profits. It's essentially cutting off their financial path at the business level, touching the bottom line of capital monopoly.  
+
+More critically, the open-sourcing by Chinese manufacturers is no accident; it's the implementation of the concept of computing power democracy.  
+Training a large model costs hundreds of millions of dollars, while distilling and open-sourcing a small model costs only a few hundred thousand RMB—a cost difference of over a thousand times.  
+Open-source models break the giants' monopoly on high-end computing power, allowing small and medium-sized enterprises and individual developers to participate in AI innovation, truly achieving technological democratization.  
+This is precisely what American giants cannot tolerate.  
+They try to shape AI into a profit tool exclusive to a few, while the Chinese open-source camp's insistence on AI democratization is overturning this monopoly logic.  
+
+The joint defense of the giants appears tough, but it's actually difficult to stop the tide of open source.  
+Technological blockades can only delay the process, but cannot change the reality of cost-performance crushing.  
+The low cost and high flexibility of open-source models continue to attract global developers and enterprises to flood in, expanding from the domestic market to overseas, from commercial scenarios to personal tools.  
+Just as in *Johnny Mnemonic*, no matter how much the giant hunts, it cannot stop ordinary people's desire to obtain the cure and break the monopoly.  
+The vitality of open source has long surpassed the limits of technology.  
+
+At its core, this AI distillation dispute is a clash of values between capital monopoly and technological democratization.  
+What American giants want is excess profits, treating AI as a tool for wealth extraction.  
+What the Chinese open-source camp wants is computing power democracy, allowing AI to lower industry barriers and empower ordinary people.  
+"Cutting off someone's financial path is more ruthless than killing their parents" is particularly apt in the AI field.  
+Giants can set technical restrictions and smear open source with public opinion.  
+But they cannot stop democratization from becoming the mainstream trend of global AI development.  
+The future battle is never about who can block the distillation path, but who can truly bring AI to more people.  
+When computing power is no longer exclusive to monopoly capital, and when AI becomes a public resource accessible to everyone, the outcome of this financial path defense war is already predetermined.

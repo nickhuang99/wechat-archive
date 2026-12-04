@@ -1,0 +1,82 @@
+From infrastructure to ecosystem: the fundamental differences in the underlying logic of live streaming and social media tracks between China and the US.  
+
+Recent discussions comparing ByteDance and Meta’s business models, as well as the differences in live streaming ecosystems between China and the US, have given us a clearer understanding of the underlying logic of the global internet industry.  
+
+These insights are not a collection of scattered opinions but a progressive layering from technical infrastructure to business ecosystems and cultural needs, revealing the essential differences in internet development paths across different markets.  
+
+**1. The inevitable monetization of redundant cloud infrastructure by giant internet companies**  
+Whether it’s Amazon, Alibaba, or ByteDance, the birth of their cloud computing businesses stems from the same core logic: the redundant infrastructure reserved to handle traffic peaks is essentially a waste of resources, and only by external monetization can costs be amortized.  
+
+Amazon originally had to reserve computing, storage, and bandwidth resources far exceeding daily needs to support peak traffic on its e-commerce platform. The high cost of idle resources became a huge burden.  
+
+Thus, it packaged its mature internal infrastructure into AWS cloud computing services, eventually seeing cloud revenue surpass that of its e-commerce business.  
+
+This logic is universal among global internet giants. Alibaba built Alibaba Cloud relying on e-commerce and payment traffic; Meta built its cloud infrastructure based on its social ecosystem.  
+
+ByteDance, leveraging the global short-video traffic of Douyin and TikTok, developed Volc Engine to support extreme real-time interaction.  
+
+The reason ByteDance’s Volc Engine displays such a complete and impressive business form is that its underlying infrastructure is tailor-made for the extreme scenarios of Douyin’s live-stream recommendation algorithms.  
+
+Compared with AWS and Alibaba Cloud, Volc Engine is more aligned with the high-throughput demands of short videos and live streaming in terms of AI computing power, real-time audio/video transmission, and elastic computing.  
+
+This also confirms that the cloud services of giant internet companies are never a deliberately expanded new business but an inevitable product of their own business logic.  
+
+**2. Social media and live streaming: The core difference between China and the US stems from ecological adaptation**  
+In the field of social media and live streaming, the differences between the Chinese and US markets are not simply a matter of different development stages but result from the combined effects of infrastructure, business, and culture.  
+
+**(1) User scale and strength comparison: Meta holds steady, ByteDance catches up fast**  
+In terms of core indicators, Meta (Facebook, Instagram, WhatsApp) still tops the global social media user scale with 3.98 billion monthly active users (MAUs). Facebook alone has 3.07 billion MAUs.  
+
+ByteDance’s Douyin plus TikTok has about 1.9 billion MAUs, roughly half of Meta’s user base.  
+
+However, in revenue growth and user time spent, ByteDance has overtaken Meta. In 2025, ByteDance’s revenue is estimated at $190–200 billion, with profits of $48–50 billion, growing over 40%, far exceeding Meta’s 15–20%. TikTok users spend an average of 90–100 minutes per day, crushing Meta’s family of apps at 40–60 minutes.  
+
+**(2) Live streaming ecosystem: China’s infrastructure fills gaps; the US has mature oversupply**  
+The explosion of live-stream e-commerce in China is essentially a compensation for the inadequacy of traditional commercial infrastructure.  
+
+China has an efficient logistics network built by express companies like STO, YTO, ZTO, Best, and J&T, as well as a massive long-tail supply from numerous small and medium manufacturers. A large number of novel, small-batch, fast-updating items cannot enter traditional chain channels like Walmart, nor can they afford expensive traditional advertising.  
+
+Live streaming precisely solves this pain point by providing real-time demonstrations, parameter explanations, and product education, while using a low-threshold trial model to help small manufacturers quickly open up markets.  
+
+This supply-creates-demand model makes live streaming an indispensable part of China’s business ecosystem.  
+
+In contrast, the US commercial infrastructure is already mature, forming a demand-matches-supply logic. Giants like Amazon, Walmart, and Costco select high-quality, mature products through large-scale procurement, eliminating many niche, non-standard items.  
+
+US users trust big brands more and have low acceptance of influencer-driven sales. Moreover, traffic and labor costs are high, making it difficult for the marginal revenue of live-stream hosts to cover marginal costs.  
+
+Additionally, video social needs in the US are segmented: Zoom and Google Meet for work, FaceTime and WhatsApp for family and friends. The tool and entertainment attributes are completely separated, so there is no need to tie video interaction to commercial live-stream sales as in China.  
+
+**(3) Meta’s short video and live streaming: similar in form but different in essence**  
+Meta does have a product that rivals TikTok: Instagram Reels is its core deployment.  
+
+But there are fundamental differences. Reels focuses on short videos plus ads and lacks a native live-stream e-commerce closed loop.  
+
+Meta’s Live feature has a latency of 5–15 seconds, making interaction weak. It has also shut down its live shopping feature, completely unable to compete with TikTok/Douyin’s low latency, strong interaction, and e-commerce closed loop.  
+
+The reason lies in the infrastructure. Meta’s infrastructure is built on social relationship chains, using social interaction to assist recommendations.  
+
+In contrast, ByteDance’s infrastructure was built from the start around algorithm recommendation plus real-time interaction. The difference in underlying architecture destined Meta to fail to replicate ByteDance’s live-stream ecosystem.  
+
+**3. Underlying logic: Localization adaptation is the core proposition for the internet industry**  
+From the competition between ByteDance and Meta to the differences in live-stream ecosystems between China and the US, we can extract a core logic that runs through the global internet industry:  
+
+There is no one-size-fits-all internet model. Only ecosystems that align with local infrastructure and culture can truly take root.  
+
+ByteDance’s success lies in its precise grasp of the supply pain points of Chinese small and medium businesses, using live streaming to open the “product-finding-people” chain, while relying on its powerful real-time infrastructure to support the interaction needs of massive users.  
+
+Meta’s predicament, on the other hand, is that its social infrastructure cannot adapt to the mature US business ecosystem and user habits. When replicating the TikTok model, it lacks the corresponding supply-side support and cannot meet the differentiated needs of users.  
+
+This logic applies equally to all tracks, including cloud computing, social media, and live streaming.  
+
+The cloud business of giant internet companies must hone its technology based on the demand scenarios of their core traffic. Social and live-stream platforms must adapt to local business infrastructure and cultural preferences. Without this core, even the grandest product layouts cannot form true competitiveness.  
+
+**4. Summary: Upgrading industry cognition from phenomena to essence**  
+The core of this discussion is to see clearly the underlying operational logic of the internet industry through the competition between ByteDance and Meta and the differences in live-stream ecosystems between China and the US.  
+
+First, the essence of cloud computing is the monetization of redundant infrastructure. All giant traffic platforms will eventually develop their own cloud services. ByteDance’s Volc Engine is a typical manifestation of this logic.  
+
+Second, the root of differences in live streaming and social media between China and the US lies in differences in infrastructure and ecosystems. China fills gaps in supply; the US has mature oversupply. There is no absolute good or bad, only whether it fits.  
+
+Third, the core competitiveness of the internet industry has never been simple product replication but the deep integration of underlying infrastructure and localized ecosystems.  
+
+These insights are not only applicable to the analysis of ByteDance and Meta but also help us understand the development trends of the global internet industry. In the future, whether for technology giants’ strategic layouts or for small entrepreneurs’ attempts, only by rooting in local ecosystems and relying on their own core infrastructure can they stand firm in fierce competition.

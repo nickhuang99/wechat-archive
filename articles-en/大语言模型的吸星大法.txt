@@ -1,0 +1,75 @@
+Can the "Absorbing Stars Technique" of large models pave a shortcut for the Qi Sect at the expense of the Sword Sect? Linghu Chong, using the "Absorbing Stars Technique," claims others' decades of hard-earned internal energy as his own, breaking through the Qi Sect disciple's training ceiling overnight—a shortcut myth in the martial arts world.  
+
+Now, this has become a key question in the domain of large models.  
+
+Can we enable a large model born from the Sword Sect to become the "Absorbing Stars Technique" of the AI world, automatically distilling mental techniques from a vast sea of linguistic moves, helping the Qi Sect bypass the dead end of manually constructing rule libraries?  
+
+The core of this question is to have large models perform a self-distillation.  
+
+Using the linguistic patterns learned during their Sword Sect phase to feed back the knowledge graphs and logical rules needed by the Qi Sect.  
+
+Just like a disciple who has practiced sword techniques for decades, suddenly comprehends the mental techniques from countless moves and writes them down as a manual.  
+
+Today's large models have already seen all sword moves under the sun across trillions of texts.  
+
+They can distinguish "apple as a fruit" from "Apple as a company," and understand the causality of "because it rains, so we use an umbrella."  
+
+These implicit logical cognitions are already hidden in their grasp of language probabilities.  
+
+If we can make these implicit cognitions explicit, turning them into structured knowledge graphs—for example, "apple belongs to fruit," "rain leads to umbrella"—isn't that the Sword Sect helping the Qi Sect absorb internal energy?  
+
+Theoretically, this path is entirely feasible, and some technologies are already attempting to land it.  
+
+For instance, using large models for knowledge extraction. Given an article about carbon neutrality, it can automatically identify key associations like "carbon neutrality target," "2060," "carbon neutrality measures," "new energy substitution," organizing scattered information into a graph like a sorter.  
+
+Another example is logic distillation. Ask a large model: "Xiao Ming has 3 apples, Xiao Hong has 2 more than him. How many apples do they have together?" Then require it to output the steps of the solution.  
+
+Step 1: Calculate Xiao Hong's apples: 3+2=5.  
+
+Step 2: Calculate the total: 3+5=8.  
+
+This process turns its implicit computational logic into an explicit chain of rules.  
+
+Essentially, these operations let the Sword Sect model ruminate on what it has learned, transforming "being able to do" into "being able to explain clearly," which exactly corresponds to Linghu Chong organizing the absorbed internal energy for his own use.  
+
+But in martial arts, the "Absorbing Stars Technique" has hidden dangers. Linghu Chong once went berserk due to the mixed nature of the internal energy he absorbed.  
+
+Similarly, the self-distillation of large models harbors analogous risks of backlash.  
+
+The most critical issue is accuracy. Large models occasionally make the mistake of "talking nonsense in a serious tone."  
+
+For example, mistakenly writing "penguins are birds" as "penguins are mammals."  
+
+If we directly use its output to construct knowledge graphs, errors will accumulate like mixed internal energy.  
+
+Second is completeness. It can extract explicitly mentioned associations in the text, such as "Li Bai, masterpiece: Quiet Night Thought."  
+
+But it struggles to actively supplement implicit associations, like "Li Bai, close friend: Du Fu." It's like Linghu Chong failing to absorb the internal energy hidden deep in the opponent's meridians, ultimately leaving weaknesses.  
+
+Finally, logicality. Facing complex reasoning, such as "If A → B, B → C, then A → C," the large model can give the conclusion, but may not clearly break down the syllogistic logic. It's like being able to use internal energy to attack but unable to explain the principle behind the mental technique. Such a manual has limited value for the Qi Sect.  
+
+However, these hidden dangers are not insurmountable. Just as Linghu Chong later used the "Yijin Jing" to resolve internal energy conflicts,  
+
+the distillation of large models can also be optimized through manual calibration plus multiple rounds of iteration.  
+
+For example, first use the large model to automatically generate a knowledge graph, then have human experts correct the errors.  
+
+Then use the corrected graph to retrain the model, making it more precise in extracting rules next time.  
+
+This cycle of "model generation → human optimization → feedback training"  
+
+is like equipping the "Absorbing Stars Technique" with an internal energy sorting method, gradually eliminating impurities and filling gaps.  
+
+Today, some enterprises are already using this approach to build industry knowledge graphs.  
+
+Let the large model first process medical literature, generate preliminary associations of diseases and drugs, then have doctors correct them, finally obtaining a precise and efficient medical knowledge base. This is the real-world landing of the Sword Sect helping the Qi Sect take a shortcut.  
+
+Ultimately, the "Absorbing Stars Technique" in the field of large models is not about skipping the Qi Sect's cultivation, but about accumulating internal energy in a more efficient way.  
+
+Just as Linghu Chong, even with the "Absorbing Stars Technique," ultimately had to comprehend sword intent on his own to become a grand master,  
+
+even if a large model can automatically generate knowledge graphs, it still needs human guidance to optimize logic and correct errors.  
+
+But undeniably, this path of first practicing Sword Sect techniques, then distilling Qi Sect mental methods, has already bypassed the dead end of manually writing rules in the expert systems of the 1990s, making the Qi Sect's cultivation no longer require decades of hard work.  
+
+Perhaps one day, when large models can accurately and completely extract all logic and knowledge from language, we will truly achieve the fusion of "Sword Sect as the body, Qi Sect as the use," allowing AI to possess both the speed of moves and the depth of internal energy like Linghu Chong, becoming a true master of linguistic wisdom.

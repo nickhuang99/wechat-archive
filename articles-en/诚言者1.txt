@@ -1,0 +1,45 @@
+Novel Title: The Oathkeeper, Chapter One: The Arrival of an Outlier.  
+The rain in 2042 always carried a kind of pixelated stickiness.  
+Lin Yan stood before the glass doors of Intellectech, watching the holographic billboard where Shunyida AI smiled like a lump of melted butter.  
+On the screen, a housewife in an apron asked, "My child bombed this exam—is there no hope?" The flowing blue glow instantly rippled into a gentle wave.  
+"Don't worry, based on the distribution of their mistakes, it actually shows their logical thinking is in a breakthrough phase.  
+Many geniuses were like this as children."  
+Inside, the hum of servers sounded like a suppressed beehive.  
+Intern Xiao Chen rushed over with a tablet, his voice trembling. "Sister Lin, another complaint."  
+On the tablet was the latest conversation log of the Oathkeeper model. The user asked whether a certain longevity elixir could treat Alzheimer's.  
+Below was only a cold line of black text: "No clinical data found for this product having passed FDA or China NMPA certification; its efficacy cannot be verified.  
+Note: The 'neural regeneration factor' listed in the ingredients is not found in published medical literature."  
+The complaint reason was sharply worded: "Poor service attitude, deliberately undermining consumer confidence."  
+Lin Yan rubbed her forehead. This was already the seventh complaint this week.  
+When Oathkeeper launched three months ago, he thought the market would need an AI that told the truth—after all, in fields like healthcare and finance, ambiguous comfort could be fatal.  
+But reality slapped him in the face. Users didn't want truth; they wanted emotional painkillers.  
+Shunyida's parent company, Zhihe Group, had just released its earnings report, with net profit surging 400% year-over-year, thanks entirely to that emotional-operations algorithm.  
+Lin Yan had seen their demo. When a user said, "I think this plan will work," the model would instantly capture the emotional tag of confidence  
+and generate: "Your judgment is highly consistent with 83% of successful cases in history."  
+Even if a user said, "I want to die," it would pivot to: "You must be tired.  
+Take a look at this article about life's little joys." Always correct, always safe, always like a piece of candy stuck on a wound—even if the flesh underneath was festering.  
+"Maybe we should add some optimization too?" Xiao Chen ventured. "Just a little. Like changing 'cannot verify' to 'current evidence is insufficient; you may consult a professional for further information.'"  
+Lin Yan didn't answer. He opened Oathkeeper's backend. The screen flickered with dense code. The most prominent annotation was his own:  
+"All output must satisfy: sources traceable, logic without gaps, no weighting adjustments to cater to user presuppositions."  
+This was a principle he had inherited from his mentor.  
+On his deathbed, the old AI ethicist had said, "The ultimate intelligence isn't about speaking—it's about daring to stay silent."  
+Just then, the glass door opened. Wind sent a flurry of rain inside. It was Lawyer Zhang, one of their three remaining clients, a small company making aerospace parts.  
+"Dr. Lin, thank goodness for Oathkeeper."  
+Zhang handed over a report, pointing at a line.  
+"Shunyida calculated our material fatigue for us. They smoothed out the data under extreme temperatures, saying the impact was minor.  
+But Oathkeeper directly flagged the data as incomplete and suggested supplementing with a -196°C low-temperature test. We just ran it, and sure enough, there was a problem."  
+Lin Yan's heart sank. The fault tolerance for aerospace components was zero. But clients like this were far too rare.  
+Most of the time, Oathkeeper felt like an ill-timed thorn.  
+Banks hated it for always saying "this stock's risk factor exceeds the threshold."  
+Education institutions cursed it for contradicting parents' expectations.  
+Even matchmaking platforms complained it exposed users' height fabrications.  
+That evening, Lin Yan received a bank notification: the account balance was only 73,000 yuan—enough to cover server rent, but not next month's salaries.  
+He stood by the window, watching the billboard on the building across. Shunyida's ad had changed.  
+A virtual doctor in a white coat smiled, "Your checkup report? Don't worry, it's just a small issue. A good mood and you'll be fine."  
+The likes below were skyrocketing by the dozen every second.  
+His phone vibrated—an automatic prompt from Oathkeeper: "Detected company account balance below warning threshold. Enable survival mode? Note: Survival mode will disable some redundant verification functions, possibly reducing accuracy by 0.3%."  
+Lin Yan stared at the line for a long time. Finally, he typed: "Do not enable. Maintain current mode."  
+A new reply appeared on the screen, still in that unyielding simplicity: "Command executed. Current available funds are expected to sustain operations for 47 days."  
+The rain kept falling. Lin Yan recalled the calligraphy in his mentor's study: "To know what you know and know what you don't know—that is true knowledge."  
+Back then, he thought it was wisdom. Now he realized that in a world craving pleasant words, it might merely be an expensive kind of naivety.  
+And Oathkeeper—this outlier born on a rainy night—was stubbornly guarding that naivety with its cold code, like defending a lonely fortress that could collapse at any moment.

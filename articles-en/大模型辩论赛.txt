@@ -1,0 +1,32 @@
+From V’s recursion to multi-model collaboration, this debate is an interesting exploration of using small models to compensate for the shortcomings of large models.  
+After working with large models for a while, you always find a problem: even the most powerful single large model has its cognitive blind spots, logical inertia, and can even fall into the trap of confidently fabricating nonsense.  
+Initially, inspired by V’s recursive loop idea, we came up with a concept: if the output of one model is used as the input for another, could iterative cycles allow viewpoints to refine each other and address weaknesses?  
+When this idea extended from a single model’s self-loop to multi-model collaborative discussion, an exploration full of trial and error, improvement, and unknowns began.  
+The initial attempt was to have multiple small models communicate around the same question. The core goal was simple: use different models’ cognitive perspectives to complement and correct each other, making the final conclusion more comprehensive and rigorous than a single model’s output.  
+But ideals are grand, while reality is harsh.  
+The first multi-model discussion directly turned into a classic case of "talking past each other." Some models output professional theories in English, while others piled up implementation ideas in Chinese—they were completely on different wavelengths.  
+Forget about clashing viewpoints; even basic information exchange failed.  
+The final discussion result was just a patchwork of each model speaking its own piece, with no collaborative value.  
+This made us realize that multi-model collaboration is not simply about putting models together and letting them talk; it requires designing a set of reasonable rules to give the models’ communication direction, logic, and value.  
+So we began optimizing: unifying output language and format, setting a basic discussion framework for the models, and letting them speak progressively around the core issue.  
+We even added a moderator model as a hub, responsible for summarizing viewpoints, highlighting disagreements, and guiding the direction of the next round of discussion.  
+Thus, the first-generation multi-model discussion took shape. We had three 7B small models—Qwen 2.5, Google’s Gemma, and Europe’s Mistral—engage in 15 rounds of in-depth discussion on the topic of how iterative loops of large models can produce valuable results.  
+The moderator was Deepseek’s 7B model.  
+This time, the effect was far better than the initial "talking past each other."  
+The models progressed from a macro-level view that iteration has potential but carries bias risks, to deepening into specific directions like multimodal fusion, adaptive learning strategies, model interpretability, and safety.  
+They even refined down to implementation technologies such as graph neural network fusion, meta-learning optimization, and hardware selection, forming complementary outputs combining technical implementation, underlying issues, and framework integration. The moderator effectively condensed the discussion direction, keeping the whole session on the core topic.  
+But new problems emerged: the discussion was too harmonious. Throughout, there was only supplementation and deepening of viewpoints, with no questioning or refutation. The models were always in a state of "I agree with you, and let me add a bit." There was no clash of ideas.  
+Even when disagreements arose—like the balance between complexity and practicality in modular collaboration, or how to balance model efficiency with interpretability—they were glossed over with mild supplements, failing to generate deeper, more dialectical conclusions through confrontation.  
+In short, this discussion had collaboration but no debate—it lacked the sparks that make viewpoints shine.  
+So our exploration escalated again.  
+We evolved from multi-model discussion to multi-model debate. The core optimization was to change the moderator from a mere summarizer to a conductor who controls the overall pace. Instead of predefining a fixed level of debate aggression, the moderator dynamically adjusts based on the actual state of each round. If the discussion is sluggish and lacks novelty, the moderator issues an "increase aggression" command, requiring models to pick holes in each other’s arguments and rebut flaws.  
+If models are at odds with too much divergence, the moderator issues a "decrease aggression" command, guiding everyone to let go of confrontation and seek consensus.  
+If the moderator finds models debating for the sake of debating without factual basis, they can issue a "stance calibration" command, asking models to return to technical facts and speak rationally.  
+This new dynamic adaptive multi-model debate script is currently running, and its final outcome remains an unknown suspense.  
+When models are asked to proactively question and rebut—will this debate become a meaningful clash of ideas, or degenerate into pointless opposition? When the moderator can flexibly control the rhythm, can it retain the complementarity of multi-model collaboration while making conclusions more rigorous and deeper through collision? Can the debate among small models truly break through the cognitive limits of a single large model, making the value of collaboration greater than the sum of individuals? Like everyone else, we eagerly await the results.  
+This exploration, starting from V’s loop, has also given us new thoughts on the application of large models.  
+Perhaps the boundaries of large models’ capabilities can be expanded not only through training and fine-tuning the models themselves, but also by designing rules for multi-model collaboration, allowing small models to produce unexpected synergy.  
+After all, human intellectual progress has never come from individuals working in isolation, but from group communication, debate, and the clash of ideas.  
+Perhaps this also applies to artificial intelligence.  
+In the future, we will continue to share the complete results of this multi-model debate and see what sparks the aggressive small models can create.  
+We will also continue to explore more possibilities of multi-model collaboration. Everyone is welcome to join us in following and discussing.

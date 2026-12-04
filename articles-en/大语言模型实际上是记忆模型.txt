@@ -1,0 +1,44 @@
+The memory logic of large language models is divided into long-term and short-term, just like humans, hiding the underlying secrets of technology implementation.  
+Many people talk about large language models, LLMs, and think they are just calculators that can talk, piecing together intelligence through complex algorithms.  
+But when we step back from technical details like parameter counts and computing power, we discover a truth closer to human cognition.  
+The core capability of large language models is essentially a rough but efficient simulation of human memory patterns.  
+The pre-training phase corresponds to the deposition of long-term memory, and the inference phase corresponds to the recall of short-term memory. The interplay between the two is strikingly similar to how we use past experience to deal with current problems every day.  
+This simulation is not a coincidence of deliberate design, but the optimal solution technology has found to resolve the conflict between memory storage and memory retrieval.  
+It can even help us rethink why some AIs can draw inferences from one instance, while others can only mechanically repeat.  
+Behind it all lies the underlying logic of long- and short-term memory coordination.  
+First, pre-training.  
+Just like humans accumulate experience, data is woven into long-term memory.  
+If we compare a large language model to a person, the pre-training phase is its process of learning the world from scratch. It doesn't memorize every book or sentence by rote, but like how we accumulate experience from childhood, it distills massive amounts of text data into reusable long-term memory.  
+The key to this process is generalization, not replication.  
+Humans don't remember every grain of rice from a meal ten years ago, but they remember the rule that eating fills the stomach and hot food shouldn't be touched directly with hands.  
+Similarly, large language models don't remember every sentence in the training data. Instead, by learning the grammatical logic and common sense from billions of texts, they carve patterns like "cats are mammals" and "use an umbrella in the rain" into the model in the form of parameter weights. These weights are not isolated pieces of knowledge, but an interconnected memory network.  
+Just as in our long-term memory, "cat" is automatically linked to "claws," "eating fish," and "furry," in a large language model's parameters, "king" is also associated with "crown" and "castle" with weighted connections.  
+This long-term memory solves two core problems.  
+One is storage efficiency: the human brain can't remember every detail of every day, and a large language model can't store the raw data of billions of texts. Generalization and distillation allow it to carry vast knowledge with limited parameters.  
+The other is transferability: just as we can transfer the experience of riding a bicycle to riding an electric scooter, a large language model can transfer the language rules learned during pre-training to different tasks like writing copy, doing translation, and answering questions.  
+This is precisely the value of long-term memory: it is not limited to one scenario, yet it supports all scenarios.  
+Second, reasoning.  
+Just like humans dealing with the present, short-term memory activates long-term memory.  
+When we converse with a large language model, its thinking process is actually the process of short-term memory invoking long-term memory.  
+It's like seeing rain in front of us: our short-term perception immediately activates long-term memory reminding us to take an umbrella. Similarly, a large language model, based on your current query and short-term context, retrieves relevant knowledge from the long-term memory formed during pre-training to generate a response.  
+Here, short-term memory is the model's context window, such as GPT-4's 128K window.  
+It is not used to store new knowledge, but to temporarily handle the current task.  
+When you ask "Which is more clingy, a cat or a dog?" the model first places key information like "cat," "dog," and "clingy" into the context window, then uses the information in the window to activate long-term memories learned during pre-training—cat habits, dog habits—and finally integrates the answer.  
+This process is highly similar to human memory recall.  
+When we chat, we don't pull out our entire lifetime of memories; we only activate relevant long-term memories based on the current topic and short-term attention.  
+Similarly, a large language model doesn't recalculate all parameter weights; it only focuses on the relevant weight regions based on the information in the context window.  
+Moreover, like humans, a large language model's short-term memory has limitations. When the window is full, it starts to forget things, truncating earlier conversations—just as we can't remember the details of ten things at once.  
+But precisely because of short-term memory, it avoids the inefficiency of using all long-term memory to handle a small problem, making reasoning more focused and faster.  
+Third, long- and short-term memory coordination is not about imitating humans, but an inevitable resemblance.  
+Some may ask: Is the long- and short-term memory of large language models deliberately imitating humans? Actually, it's not. It's more like technology has found a solution that arrives at the same destination as human memory, driven by the trade-off between storage and efficiency.  
+Human memory is divided into long- and short-term because the capacity of short-term memory is limited, and we must rely on the generalization and distillation of long-term memory to carry more knowledge.  
+Large language models also have pre-training (long memory) and inference (short memory) because, without pre-training, every inference would require learning from all data anew, making it too inefficient to be practical.  
+Just as we can't live our lives over every time we encounter a problem, large language models can't be retrained every time they answer.  
+The coordination of long- and short-term memory is the optimal solution for both.  
+Fourth, conclusion.  
+Only by understanding memory logic can we grasp the present and future of AI.  
+Many think the core of AI is algorithms, but from the perspective of long- and short-term memory, the core of AI is actually how to store and retrieve knowledge efficiently, just like humans. The progress of large language models is essentially about making long-term memory more generalized, able to learn patterns across more domains, and short-term memory more precise, better at handling current tasks.  
+The coordination between the two becomes smoother, allowing faster retrieval of answers from memory.  
+For ordinary people, understanding this memory logic is not just about grasping a technical concept; it helps us more clearly judge what AI can and cannot do: what it can do is solve regular problems using long-term memory, such as writing copy or doing translation.  
+What it cannot do is have personal memories like humans, such as remembering your specific preferences.  
+More importantly, it makes us realize that AI development is not about surpassing humans, but about using machine-like methods to walk the path that human cognition has walked—and memory is the most fundamental and core cornerstone on that path.

@@ -1,0 +1,65 @@
+The underlying logic of headline images in articles: DeepSeek OCR paper reveals the counter-intuitive black technology of text compression.  
+When you scroll through a lengthy article broken down into text images on Toutiao, you might think it's just a formatting strategy.  
+However, DeepSeek team's newly open-sourced paper, "DeepSeek OCR Contexts Optical Compression," uncovers the technological revolution behind this phenomenon.  
+Compressing text through images achieves a 10x lossless expansion of large models' context windows.  
+This paper, written by three researchers including Harun Way, uses rigorous experimental data to demonstrate that the seemingly redundant process of converting text into images is actually a key pathway to overcoming the bottleneck of long-text processing in large models.  
+
+I. A Counter-Intuitive Compression Revolution: From Byte Density to Semantic Density  
+Common knowledge in computer science tells us that the byte count of images is far higher than that of plain text.  
+A 1 KB txt file can store 500 Chinese characters, while a 1 KB image can only display a blurry dozen characters.  
+From an information entropy perspective, this is completely disproportionate.  
+But DeepSeek OCR's paper overturns this understanding with three core data points: 97% decoding accuracy at 10x compression.  
+When the number of text tokens is 10 times that of visual tokens, the model can restore the original text with 97% accuracy—nearly lossless.  
+Even at 20x compression, 60% accuracy is maintained.  
+When text is compressed 20 times, key semantic recognition still exceeds 60%, far outperforming traditional RAG and solving its semantic fragmentation issues.  
+Performance dominance on OmniDoc Bench: with only 100 visual tokens, it surpasses GOT OCR 2.0, which requires 256 tokens.  
+With 800 tokens, it outperforms Manner U2.0, which requires 7,000 tokens.  
+This counter-intuitive efficiency stems from a fundamental difference in semantic density.  
+Traditional text encoding, like UTF-8, encodes each character independently, completely ignoring semantic patterns such as word combinations and paragraph structures.  
+In contrast, DeepSeek C2 renders text into images, where a 16×16 pixel visual patch can encode a complete semantic unit like "machine learning."  
+This effectively replaces multiple text tokens with a single visual token.  
+
+II. The Dilemma of Text Tokens: Why Can't They Be Compressed?  
+Text tokens have reached their limit in the context window and cannot be further compressed.  
+They are the smallest units in a dictionary and cannot be subdivided; any compression would require breaking semantic integrity.  
+If you want to merge the phrase "artificial intelligence" into a single token, you must add it to the dictionary, but an infinitely growing dictionary leads to a sharp drop in computational efficiency.  
+Traditional compression methods like ZIP require decompression back into text tokens, leading to a rebound in token count.  
+This is like packing a book into a box: when you need to use it, you still have to unpack it, so it doesn't solve the space problem at all.  
+
+III. Breakthrough with Visual Tokens: Compression at the Vector Level  
+Visual tokens fundamentally solve this problem from the root.  
+They take an alternative approach: they are inherently vectors in latent space, compatible with the final form of text tokens. They are not symbols in a dictionary but numerical representations in continuous space. Because they are vectors, they can be compressed mathematically.  
+For example, using a convolutional neural network, vectors from 10 visual tokens can be integrated into one.  
+The compressed new vector still represents the same semantics but occupies only one context position.  
+This is equivalent to condensing the content of ten books into a single abridged version, rather than simply packing them.  
+This abridged version can be read directly without needing to be decompressed back into ten books.  
+
+IV. Specific Calculation of 10x Compression: The Density Leap from Text to Vision  
+Take a 10,000-character academic paper as an example.  
+In traditional text processing, 10,000 characters ≈ 10,000 text tokens. Adding 20% positional encoding brings the total token count to 12,000.  
+With DeepSeek C2:  
+1. The paper is rendered into a high-resolution image of 1024×1024 pixels.  
+2. It is divided into 16×16 visual patches, yielding 4,096 raw visual tokens, each corresponding to 1–2 Chinese characters.  
+3. After passing through DeepSeek Coder's 16-layer convolutional compression module, the 4,096 visual tokens are compressed into 400 visual tokens.  
+This means 400 visual tokens can replace the function of 12,000 text tokens, achieving a 30x token efficiency improvement.  
+The essence of this efficiency is that visual tokens encode semantic patterns rather than individual characters, and they can be efficiently compressed at the vector level.  
+
+V. The Most Counter-Intuitive Point: How Can 16×16 Pixels Carry the Semantics of Multiple Chinese Characters?  
+This is the most counter-intuitive aspect of the entire technology.  
+In a 16×16 pixel patch, even with the smallest font, only one Chinese character can be clearly displayed.  
+But DeepSeek C2's visual tokens are not encoding individual characters; they encode combination patterns of characters.  
+It's like looking at a distant billboard: when you're very close, you can see every pixel, but when you're far away, although you can't see individual pixels, you can still recognize the words on it.  
+Visual tokens exploit this principle: they don't care about the precise pixels of each character; instead, they learn the overall visual pattern formed by character combinations.  
+For example, the four characters "人工智能" require four 16×16 pixel blocks to display, but the model learns the visual features of these four characters arranged together.  
+When it sees such features, the model directly recognizes them as a complete semantic concept rather than four independent characters.  
+This is not pixel-level lossless storage but semantic-level intelligent compression.  
+
+VI. Revolutionary Advantage: No Need for Decompression  
+This is the most ingenious innovation of the entire technology and its fundamental difference from traditional compression.  
+Traditional ZIP compression turns text into binary data, which must be decompressed back into text to be understood by the model.  
+Visual tokens render text into images and then encode them into visual tokens.  
+These tokens are themselves semantic units that the model can directly understand; the model does not need to decompress visual tokens back into text.  
+From the perspective of a multimodal model, both visual tokens and text tokens are vectors representing semantics.  
+It's like a bilingual person who understands both Chinese and English without needing to translate English into Chinese first.  
+Visual tokens are a compressed form that the model already understands.  
+This perfectly resolves the paradox of text compression requiring decompression, which causes token count to rebound.

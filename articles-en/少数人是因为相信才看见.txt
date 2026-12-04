@@ -1,0 +1,37 @@
+Because of belief, we see the rarest decision-makers in the era of large models.
+Large language models are the most special creation in the history of computing.
+For nearly a century, academia and industry have not reached a universally accepted definition of intelligence.
+Some classify it as computer science, others regard it as statistical engineering. It can even be imagined that as long as there is a sufficiently complex simulation mechanism, like a piece of playdough that can be shaped arbitrarily with massive input-output fitting capabilities, it can theoretically achieve similar functions.
+Its underlying logic is vastly different from that of traditional software, cloud computing and operating systems.
+Traditional computer engineering is built with deterministic rules: once the code is written and the input is fixed, the output can be replicated.
+But large models are probability fitting, groping out a path in high-dimensional space that we ourselves cannot fully explain.
+In this field, understanding the principles and getting hands-on experience stumbling through trillion-scale training are two completely different things.
+Many leaders of Internet giants are top programmers of their generation.
+Mark Zuckerberg, Bill Gates, Lei Jun — all of them mastered programming at a young age and have a penetrating insight into computer systems.
+But their engineering experience is rooted in the previous generation of computer paradigms.
+They can read Transformer papers, understand team reports, and judge products, markets, and computing power costs, just like a skilled head of a complete vehicle manufacturer who is well versed in the principles of internal combustion engines.
+They can organize large-scale vehicle manufacturing in factories, but they do not have first-hand experience in designing and debugging a new type of engine body from scratch. They have never encountered weird gradient anomalies, video memory fragments, and parallel strategy traps that only emerge in large-scale training, nor have they done repeated trial and error in the LOSS surface.
+Most of their cognition comes from layer-by-layer reports from middle and lower-level teams. The information is filtered, paraphrased, and simplified before being delivered to the top decision-making level.
+Even with sufficient intelligence, they still lack the intuition formed by personal hands-on experience.
+This second-hand information will quietly change the confidence of decision-making and shake the determination of route judgment.
+And the current cutting-edge exploration of AI has no clear map, no mature theory, and no standard answer.
+Many directions do not have conclusive data to prove that the road ahead is feasible.
+On such a wasteland, most people only believe after they see, while a few people see because they believe.
+This is exactly what makes Liang Wenfeng unique.
+As the CEO of a large model company with global influence, he continues to be listed as a core author on many pioneering papers.
+The authorship rules in academic circles have never been empty reputation. The order of authors represents the primary and secondary contributions, distinguishing the proposer of ideas, the leader of the plan and the auxiliary executor.
+For an enterprise leader in charge of a large team of thousands of people with huge computing power, personally participating in the research of basic model architecture and writing papers is an extremely rare phenomenon in itself.
+He is neither a manager who simply sits in the office listening to reports, nor a researcher trapped in a laboratory lacking resources.
+He is the intersection of the two: he practices personally on the front line of the underlying implementation of the model, Get hand dirty and owns the first-hand intuition accumulated from large-scale training engineering. Meanwhile, he holds the decision-making power of computing power, capital and team. Once he identifies a technical route, he has the ability to mobilize resources to verify and implement it.
+Most bottom researchers see through the trade-offs of the architecture, but do not have enough computing power and organizational force to promote ultra-large-scale training.
+Managers with resources have the ability to mobilize the industry, but lack the underlying engineering intuition, and are easily blinded by the filter of reports in their judgment.
+Liang Wenfeng is one of the very few people who have both. His judgment is not a conclusion from second-hand paraphrasing.
+It is a belief derived from personal trial and error rooted in the iteration of model training architecture.
+Of course, belief is not equal to absolute correctness, and his judgment may still be wrong.
+Any cutting-edge exploration is accompanied by the risk of failure.
+But in the heavily foggy wilderness of AI, this belief supported by front-line practice is an extremely precious quality.
+At the same time, he chose open source, made the core module training plan public, which objectively promoted the common progress of the entire industry.
+Regardless of commercial considerations, this choice objectively has the ideal background of benefiting humanity.
+The evolution of large models will not be determined by a single person, but the existence of such people is enough to change the direction of technological evolution.
+When everyone is waiting to see evidence before daring to place a bet, a few people, relying on the belief formed by bottom engineering practice, set off first and open up a path with their own hands in an untrodden direction.
+This is what "seeing because of belief" means, and it is also Liang Wenfeng's rarest value in the AI wave.

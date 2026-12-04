@@ -1,0 +1,65 @@
+Stop hyping up OpenCrawfish. It’s on the same dead-end path as the fleeting Beanbag Phone.
+
+When OpenCLaw Crawfish swarmed the screen with its fully automated office demo, many had already forgotten the short-lived Beanbag Phone from ByteDance.  
+ByteDance’s grand AI smartphone revolution quietly vanished from public discourse.  
+This is no coincidence. OpenCrawfish and the Beanbag Phone are essentially two flashy toys built on the same technical path.  
+From birth, they were destined to be fleeting, utterly incapable of becoming real productivity tools.  
+They use seemingly impressive operations to cover up fatal underlying flaws that cannot be resolved.  
+Like the automation pioneers of years past, they will ultimately crash against the iron wall of platform ecosystems.
+
+**I. The Same Dead-End: From Beanbag Phone to OpenCrawfish – Just Script Puppets on Different Platforms**  
+The Beanbag Phone and OpenCrawfish – one on mobile, one on PC – share exactly the same underlying logic.  
+They use system-level, developer-level backdoor capabilities to simulate human operations, achieving cross-app, cross-page automation. In essence, they package scripts as AI agents.  
+1. **Beanbag Phone: High-risk permission scripts on mobile.**  
+   ByteDance’s Beanbag Phone abuses Android’s highest-level permissions, such as Access Fine Events, bypassing official app interfaces to directly simulate user clicks, jumps, and inputs. It is essentially a programmable remote control.  
+   The so-called local agent is merely a puppet of the cloud-based large model; all reasoning and decision-making depend on cloud computing power.  
+   It can only access the text and images displayed on the app interface, completely unable to touch the underlying raw data.  
+   For example, WeChat chat records are stored in the cloud; the phone can only see the text, not call the database for real-time matching.  
+   This permission abuse puts it at odds with the ecosystem from the start. Apps like WeChat, Alipay, and banking apps directly detect operation trajectories and device fingerprints, causing crashes or account bans if anomalies are found.  
+2. **OpenCrawfish (OpenCL): PC browser debugging scripts.**  
+   OpenCrawfish relies on Chrome’s CDP (Chrome DevTools Protocol) debugging interface.  
+   Using tools like Playwright to read the DOM structure, it simulates clicks and inputs.  
+   It also bypasses the front-end compliant operation entry points, using developer debugging tools for batch operations – essentially a web-based “keyboard wizard.”  
+   Its so-called “self-finding tools” merely match fixed command templates from GitHub project READMEs. Its capabilities come entirely from a prewritten script marketplace on Clawhub, with zero autonomous innovation.  
+   It can only access rendered page interface data, never the back-end database. Its collaboration capabilities are locked at the superficial, visible level.  
+   The two are essentially the same: they misuse debugging or high-risk capabilities intended for developers to perform automation for ordinary users, fundamentally violating platform security and ecosystem rules.
+
+**II. Common Fatal Flaws: Four Dead-End Situations – Doomed to Fleeting Fame Like the Beanbag Phone, No Matter How Flashy the Demo**  
+Both OpenCrawfish and the Beanbag Phone are trapped by the following four unsolvable fatal problems, the fundamental reasons for their eventual oblivion.  
+1. **Blocking and Bans: Simulated operations = hacker behavior in the eyes of platforms.**  
+   * Beanbag Phone: Access Fine Events is a system-level high-risk permission on Android. Apps like WeChat, Alipay, and banking apps directly detect click frequency, swipe speed, and permission lists. Anomalies lead to account bans. Even ByteDance’s own agent cannot get an exemption; otherwise, it would trigger a full-scale permission abuse crisis across the industry.  
+   * OpenCrawfish: The CDP debugging interface is a backdoor left by browsers for developers. Corporate intranets generally prohibit enabling debugging ports. E-commerce, office, and social platforms flag batch DOM operations as crawlers or malicious scripts, directly blocking IPs or limiting accounts.  
+   Neither dares to touch truly high-value productivity scenarios (e.g., Alipay, WeChat Pay, bank transfers, enterprise financial system entries) because the security mechanisms of these platforms are designed precisely to intercept such hacker-like calls. OpenCrawfish has no way to bypass them, only showing off in lightweight scenarios without risk control.  
+2. **Data Silos: Data is visible but unusable.**  
+   * Beanbag Phone: Core user data (WeChat chats, Taobao orders, Amap itineraries) exists on each app’s cloud servers. The phone can only access interface-displayed data, not the underlying raw data. For example, if you want it to automatically plan a route on Amap based on the travel plan in a WeChat message, it can only see the text; it cannot call the Amap database for real-time matching. The user still has to manually copy and paste.  
+   * OpenCrawfish: Web page data also resides on back-end servers. It can only read the rendered DOM text and images, not call back-end interfaces for raw data. For instance, if you want it to automatically match project codes in the financial system based on a reimbursement receipt image, it can only OCR the text; it cannot connect to the financial database for verification. The user must still check manually.  
+   The collaboration capabilities of both are fake. They can only perform superficial interface operations, not true data linkage. Automation efficiency is even lower than manual operation – essentially doing simple things in complex ways.  
+3. **Ecological Dead End: Cross-app collaboration is an impossible task.**  
+   Both the Beanbag Phone and OpenCrawfish try to achieve cross-ecosystem agent collaboration, but this is itself a dead end.  
+   * Major companies won’t open core interfaces: WeChat, Alipay, Amap, browsers – none will open core user data, payment info, chat history, or travel data to third-party agents. Even products within the same ecosystem won’t share underlying data.  
+   * Multi-step calls become a performance disaster: A simple task might require a dozen API calls, with latency of tens of seconds. Users simply cannot tolerate it.  
+   * Cost explosion: Relying on cloud large models plus third-party APIs, OCR, and voice transcription can cost hundreds of yuan per day – unaffordable for ordinary people.  
+   Countless previous RPA (Robotic Process Automation) tools have already proven that cross-app collaboration is either restricted by interface limitations or crushed by cost and user experience. OpenCrawfish and the Beanbag Phone are just reskinning simulated operations; they are still on the same dead-end path.  
+4. **Flashy Avoidance: They only dare to handle worthless lightweight scenarios.**  
+   The demos of both OpenCrawfish and the Beanbag Phone deliberately avoid real productivity needs, picking only soft targets without risk control or data requirements.  
+   * What they can do: organize recordings, scrape public data, fill in risk-free forms.  
+   * What they cannot do: reimbursement approvals (must connect to financial databases, triggering risk control), payment operations (detected by banking apps, leading to account bans), enterprise data entry (corporate intranets block debugging ports).  
+   Their “full automation” looks beautiful on the surface, but in practice, it gets stuck by the four major issues of risk control, data, cost, and experience. They can never become workplace infrastructure, let alone replace humans.
+
+**III. History Repeats: From Interface Calls to Simulated Operations – Same Old Tune**  
+In fact, long before the Beanbag Phone and OpenCrawfish, countless tools attempted automation.  
+* Early RPA tools: Achieved automation by calling internal APIs of apps, but were crushed when major companies changed interfaces or restricted permissions.  
+* Script tools: Simulated key clicks, but were detected and banned by platform risk control.  
+Now, OpenCrawfish and the Beanbag Phone are just repackaged with an “AI agent” label. The essence is still simulated operations plus script execution – they still cannot escape risk control and ecosystem limitations.  
+Simulated operations seem to bypass interface restrictions, but they just die differently: previously, interfaces were unavailable; now, operations are blocked by risk control.  
+The core problem remains the same: they cannot break through platform security and ecological barriers – the issue just shifted from technical restrictions to compliance risks.
+
+**IV. Pouring Cold Reason on the OpenCrawfish Hype: It’s as Fleeting as the Beanbag Phone**  
+When everyone marvels at OpenCrawfish’s demo, don’t forget the fleeting Beanbag Phone. It was once touted as an AI smartphone revolution, but due to unsolvable underlying flaws, it silently disappeared.  
+OpenCrawfish’s fate will be no different. It shares the same dead-end path: using high-risk debugging capabilities to simulate operations, triggering risk control, data silos, and ecological dead ends.  
+Its “full automation” is just showing off, unwilling to touch real productivity scenarios.  
+Its cost and experience make it a toy for the rich, never a universal tool for ordinary people.  
+Truly deployable automation is never about cross-ecosystem “full automation” gimmicks. It is either:  
+* A closed loop within a giant’s own cloud ecosystem (e.g., Tencent’s WeChat-Amap-Didi linkage) – data is open within the ecosystem;  
+* Or local small models plus visual recognition for simulated operations, indistinguishable from real human manual operations, no risk control triggered, one-time deployment and infinite free runs.  
+OpenCrawfish, like the Beanbag Phone, will be a flash in the pan.

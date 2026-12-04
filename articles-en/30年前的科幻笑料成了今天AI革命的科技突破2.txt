@@ -1,0 +1,65 @@
+Chapter 2: DeepSeek's Masterstroke.
+
+When text put on the cloak of images, while the entire industry was trapped in the dead end of text tokens, sighing over the inability to compress context windows, the DeepSeek team broke out of the box and asked a seemingly absurd question: what if we don't treat text as text, but as images? This idea was like that IT newcomer who once scanned all documents into images.
+
+To everyone, this seemed utterly insane—wasn't it just increasing data volume for no reason? But DeepSeek saw what we couldn't.
+
+Step one: turning text into images.
+Bypassing the dead end of text, DeepSeek's first step was to render all text into high-definition images.
+Whether it's a lengthy thesis or code, it first becomes a giant electronic manuscript.
+This step completely breaks free from reliance on text tokens.
+Now, we are no longer processing discrete, disordered words, but continuous images with spatial structure.
+
+Step two: the secret of visual tokens—super tokens with built-in positional information.
+Next comes the most critical step: using a powerful visual model, similar to a CNN for image processing, to divide this text image into 16×16 pixel blocks—visual tokens.
+You might ask: isn't this the same as text tokens, just in a different form? A 16×16 block can only hold one or two Chinese characters—seemingly similar efficiency.
+But there is a world of difference: visual tokens inherently contain positional information.
+In the textual world, we need additional position encoding to tell the model that this word comes after that word.
+Not only does this consume valuable token slots, but it is also an artificial, relatively coarse representation of position.
+In the image world, the position of each 16×16 visual token within the image is absolute.
+The token in the upper left corner represents the beginning of the title; the token in the lower right corner represents the end of the article.
+This positional information is physically inherent, requiring no additional encoding.
+The model can instantly see which tokens are adjacent, which are above or below, and the spatial relationships and layout information between words are fully preserved.
+
+Step three: the miracle of compression—a matching game in vector space.
+Now the real magic happens.
+Each visual token is converted into a high-dimensional vector, which acts like a semantic fingerprint of that small block.
+Because text is continuous and structured on the page, the semantic fingerprints of adjacent visual tokens are highly similar.
+For example, the words "artificial" and "intelligence" are adjacent in the image, so their corresponding visual token vectors will also be close together.
+This stands in stark contrast to the disordered vectors of text tokens.
+In this high-dimensional vector space, similar vectors can be efficiently clustered and compressed.
+It's like playing a matching game: picking out cards that look almost identical and packing them together.
+DeepSeek leveraged this high degree of similarity to achieve extreme compression of visual token vectors.
+A whole page that originally required thousands of text tokens to express can, after visual rendering and vector compression, preserve all information—including text content, fonts, formatting, and spatial layout—with just a few hundred visual tokens.
+This is not a simple format conversion; it is a complete revolution in the way information is represented.
+It fundamentally solves the problem of memory consumption, allowing large models to swallow an entire book, or even the contents of a library, in one go without losing any detail.
+That IT newcomer we once ridiculed, 30 years later, has finally been proven to be a genius ahead of his time. His seemingly foolish act precisely predicted the ultimate answer to breaking through the bottleneck of large models.
+
+Chapter 3: When a Genius's Creation is Dedicated to All Humanity.
+
+When we finally understood DeepSeek's text-to-image magic, what shocked us was not only the technology itself, but also its ultimate destination.
+In the field of large models, technological barriers are the most expensive assets.
+OpenAI hides the GPT series in a black box, building commercial barriers through API calls.
+Google's Gemini keeps its core technology secret, solely to strengthen its ecological dominance.
+Even Meta, despite open-sourcing models, often holds back, never fully revealing its most groundbreaking breakthroughs to the public.
+This is the industry's default survival rule: keep revolutionary technology in hand to gain an edge on the billion-dollar track.
+But DeepSeek chose to break this rule.
+On October 20, 2025, just as this optical compression technology was poised to disrupt the industry landscape, they chose the MIT open-source license, fully releasing DeepSeek CR's code, papers, and pre-trained models to GitHub and Hugging Face.
+No encryption, no restrictions, and even a complete toolchain including PDF-to-image scripts and batch processing tools, allowing developers to use this black technology with just a few lines of code.
+This is no longer simple sharing; it is a rebellion against industry inertia.
+If using images to break through the context bottleneck is a genius's creation, then dedicating that creation to all humanity for free is a hero's vision.
+They held the key to building commercial barriers, yet turned it into a torch that illuminates the entire industry.
+From now on, small teams no longer have to worry about long-text processing challenges.
+Startups no longer need to be constrained by the API limits of giants, and academic researchers can explore more cutting-edge possibilities based on this open-source code.
+We may never know how much short-term commercial interest DeepSeek gave up, but we can clearly see the change they have brought.
+This technology, which could have been locked away in private servers, is now a shared asset of the entire AI community.
+Just as Linux's open source once broke the monopoly of closed-source systems, DeepSeek's choice is opening a more open and inclusive path for the development of AI technology.
+
+Returning to the thought experiment of defending secrets: when scientists risked smuggling data to make antidote formulas public, they were guarding the original intention of knowledge sharing.
+Today, DeepSeek is practicing the same intention in a more civilized and powerful way.
+True revolution never turns technology into private property; it makes technology a force to advance all of humanity.
+That IT newcomer we laughed at for nearly 30 years has finally won in an unexpected way.
+His crazy idea, in DeepSeek's hands, became a world-changing technology.
+And that technology has returned, in its most open form, to everyone who needs it.
+
+Salute to DeepSeek: salute to their wisdom in daring to overturn common sense, and even more, salute to their courage in sharing the light with the world.

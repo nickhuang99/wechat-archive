@@ -1,0 +1,60 @@
+The two evolutionary paths are regarded as one, and Agent memory is the source of fuel for the second stage of intelligence.
+When the industry discusses AI self-evolution, people habitually narrow their vision to the recursive self-improvement of model weights.
+RSI, however, ignores a fundamental premise: any self-iteration must have verifiable, reproducible high-quality new data as fuel.
+Agent on-device memory is exactly the production workshop of this fuel, and also the core carrier for large models to achieve the intelligent leap into the second stage.
+Anthropic's RSI path,
+depicts the vision of models modifying themselves and recursively improving their capabilities.
+But it cannot answer a basic question: Where does new training data come from, and how to verify its authenticity? Traditional static Internet text has been fully exploited, and simply cleaning and rewriting existing text can only reorganize information, and cannot generate completely new causal signals.
+Internet text is essentially a collection of first-order statements. Most of its content is just written description of facts, full of outdated information, subjective assertions and irreproducible conclusions, which is difficult to use to train the high-order reasoning ability of models.
+To obtain new data that can support the continuous evolution of models, we must rely on Agent to actively practice, explore and verify in the computer sandbox environment.
+This forms a complete closed loop for second-stage intelligent evolution.
+Large models act as the core brain of Agent, while Agent acts as the senses and operational limbs of the model; the two are inseparable.
+With only a model and no channel for action and observation, it can only stay at textual statements and cannot verify hypotheses.
+With only automated scripts and operating tools, without the model's reasoning, association and induction,
+it can only perform mechanically repetitive tasks and cannot carry out open-ended exploration. Only the combination of the two can complete the complete intelligent activity from original observation records to knowledge refinement.
+A computer sandbox is the ideal testing ground for this exploration paradigm.
+Although the software system in the sandbox does have bugs, bugs are not logic-defying chaos, but the inversion of a definite logical truth under established rules.
+Just like residents in the Kingdom of Liars always lie, the entire system remains logically self-consistent.
+Even undefined program behavior is a reproducible observation result under specific circumstances.
+Agent can record, reproduce and locate the cause.
+The sandbox environment has characteristics that natural language text does not possess: an input action will immediately return a definite feedback, and every experiment can be reproduced.
+This is why Computer Use has become the core of second-stage training.
+In the first-stage pre-training, LLM learns massive natural language text from the Internet and acquires first-order expressions to describe the world.
+The goal of Computer Use training is not simply to learn to operate software and write code, but to acquire the high-order reasoning paradigm of hypothesizing, experimenting, observing and correcting, that is, second-order and third-order logical thinking ability.
+There is an essential difference between computer language and natural language.
+Natural language existed first, grammar was summarized by later generations, and it naturally allows ambiguity, omission and vague expression.
+While formal programming language has rules in the first place, grammar is the foundation, and a tiny grammatical error will directly terminate the execution.
+Relying solely on the token probability fitting learning method of the first stage,
+it is difficult to master formal language efficiently. The model must establish the ability of symbol deduction and logical derivation in continuous interactive execution feedback.
+The deterministic environment of the sandbox is not the ultimate goal,
+but an inevitable enlightenment stage. This is consistent with human learning path: we first establish thinking methodology in a relatively clean and controllable environment, then gradually face the noise of the real world.
+If Agent is directly put into the physical world full of noise with unisolable variables, it is easy to mistake correlation for causation, solidify it as a rule, and form metaphysical cognition.
+Only after mastering the methodology of experiment and falsification in a virtual sandbox can we have the ability to cope with the uncertainty of the real world.
+The greatest value of sandbox training is not learning to operate a computer,
+but mastering a thinking framework that distinguishes between signal and noise.
+This exploration process cannot be achieved without the support of Agent on-device memory.
+Agent's knowledge extraction can never skip the original interaction records.
+Original trajectories are the basic materials. Based on this, Agent completes induction, analogy and association through memory retrieval, repeated observation, and identification of recurring patterns.
+It eliminates invalid samples, conducts distillation and purification, and finally produces high-quality training samples that can be used for model iteration.
+This extraction process itself is a high-difficulty intellectual activity, with a high possibility of failure. Once successful, it will bring an intelligent-level leap.
+At the engineering level, people often worry about environment state explosion, but complex problems can naturally be decomposed with the divide-and-conquer idea.
+There is no need to permanently store a complete global system snapshot; each sub-problem only needs to retain locally relevant states.
+After the sub-task verification is completed, the conclusion can be distilled and stored. The underlying original details can be discarded as needed.
+This is not a principled epistemological obstacle, but only an engineering cost issue of storage, slicing and distillation.
+Meanwhile, Computer Use is naturally free of reward void.
+There are countless real tasks in the field of software engineering: debugging bugs, refactoring code, automated operation and maintenance, performance optimization, and the task itself comes with an objective measure of success or failure.
+It naturally provides positive and negative feedback, driving Agent to explore continuously.
+From the perspective of experimental observation, the improvement of the model itself and the improvement of Agent-side capabilities are almost indistinguishable in external performance.
+All model capabilities must be displayed to the outside through Agent's actions, and we can hardly judge only from the output whether the performance improvement comes from model weights or from Agent's long-term memory and planning ability.
+The two are almost equivalent in terms of productivity, and the differences only lie in engineering investment, cost and output efficiency.
+Many people regard the RSI path and the Agent Computer Use path as two competing paths.
+In fact, they are not an either-or choice, but two components of the same self-evolution closed loop.
+Agent explores in the sandbox, records original trajectories, repeatedly verifies and purifies data relying on on-device memory.
+The purified high-quality interaction trajectories are sent to the large model to complete weight iteration, and the model with stronger RSI capability in turn improves Agent's planning and experimental induction ability, driving Agent to produce higher-quality experimental data.
+Without Agent, RSI has no new, verifiable training material; without an underlying large model,
+Agent cannot complete open-ended exploration and induction.
+Agent is the leader of second-stage intelligent evolution.
+It carries original observations, precipitates experience, and screens out effective signals.
+It turns repeated trial and error in the virtual sandbox into fuel for the continuous self-evolution of AI.
+The second stage of AGI is not that the model completes self-rewriting alone in the weight space,
+but that the brain and limbs cooperate to continuously explore in the virtual experimental world, and step by step grow high-order logical ability in the cycle between original records and extraction induction.

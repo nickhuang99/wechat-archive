@@ -1,0 +1,33 @@
+AlphaGo is not true intelligence. Don’t be fooled by the decade-long myth. Today, we will thoroughly expose something that has been mythologized for ten years: AlphaGo is not true intelligence.
+
+AlphaGo is not true intelligence.
+
+AlphaGo is not true intelligence. Not only did it not pioneer the modern AI revolution, but it also has almost no genetic or technical lineage with the GPT, ERNIE Bot, and various general large models we are familiar with today.
+
+I. The essence of AlphaGo is merely an upgraded version of Deep Blue, nothing more.
+
+In 1997, IBM’s Deep Blue defeated chess grandmaster Garry Kasparov, and the world exclaimed that the era of artificial intelligence had arrived. Looking back decades later, what was Deep Blue? A specialized game-search machine with manually hardcoded evaluation rules, brute-force pruning, and extreme computing power. It could only play chess. Change the board, change the rules, and it would immediately fail completely. It had no ability to generalize, let alone general intelligence.
+
+In 2016, AlphaGo defeated Lee Sedol, and the world once again fell into the same frenzy. Everyone thought true AI had awakened, and the starting point was just around the corner. But strip away all the marketing packaging, and the underlying logic of the two is identical. Deep Blue equals fixed rules + minimax pruning + brute-force computing. AlphaGo equals fixed rules + MCTS (Monte Carlo Tree Search) + neural network probabilistic screening + computing power multiplied ten thousand times. It never defeated humans because it possessed autonomous intelligence; rather, humans can only predict a dozen or so moves ahead in their lifetime, while it, relying on computing power and extreme pruning, could efficiently simulate far deeper than any human. Humans get tired, make mistakes, and have emotional fluctuations, while the machine remains forever calm and precise—nothing more.
+
+II. The exaggerated "self-play reinforcement learning from scratch" is just marketing fog. The public’s biggest misconception is believing that AlphaZero, by starting from a blank slate, self-taught and independently discovered the true path.
+
+The truth is harsh and clear. It did discard human game records and human joseki, achieving a blank-board opening and self-play. But it was never purely blind trial-and-error reinforcement learning based solely on game outcomes. Every move it made was instantaneously simulated by the MCTS search tree, providing the optimal move as the standard answer. Its neural network was entirely engaged in fitting the precise labels given by the search. Essentially, it was supervised learning with guidance at every step. The so-called self-evolution was essentially generating its own problems and grading its own answers, with no true autonomous insight throughout the process. DeepMind used rhetoric to package an advanced search project as a myth of machine self-awakening, successfully capturing the world’s imagination.
+
+III. Fatal flaw: zero generalization ability, forever trapped on the board.
+
+The only standard to distinguish specialized calculators from true intelligence is generalization ability. What is true intelligence? Learning one logic and being able to transfer it to thousands of different scenarios. Being able to speak, reason, write articles, possess common sense, and solve novel open-ended problems never seen before. The AlphaGo system inherently lacks this ability. It can only play Go. Beyond that, it can do nothing. You cannot transform this Go search model to play chess or poker, let alone have it write text, make plans, understand human language, or cope with an open world. Its entire architecture is tailor-made for closed, fixed, rule-complete game scenarios and cannot be transferred horizontally. Even DeepMind’s most proud AlphaFold, for protein structure prediction, is essentially an extension of the AlphaGo path. It transforms molecular structure problems into a search, matching, and optimal-solution problem in a ultra-high-dimensional space—still precise search engineering in a closed scenario. It holds tremendous scientific and industrial value, yet it is still not general intelligence.
+
+IV. The real AI revolution has nothing to do with AlphaGo. Many people have reversed the timeline and causality.
+
+In 2016, AlphaGo defeated Lee Sedol. In the same year, the groundbreaking Transformer paper was published. In 2017, after the birth of the Transformer, large language models emerged, leading to the massive explosion of AI across all fields, and finally the wave of general AI that is transforming various industries today. These two paths diverged from the start. The Transformer path mimics human experience, carries the knowledge of all humanity, and offers an open world, strong generalization, and infinite possibilities. Despite hallucinations and flaws, it is a true foundation that can replicate, preserve, and continue human civilization. The AlphaGo path, on the other hand, operates in a closed rule set, pure rational search, extreme controllability, zero hallucinations, and solid implementation, but is inherently locked into a single specialized scenario, unable to generalize.
+
+Google, as the parent of the Transformer, was the first to see the pros and cons of both paths. The AlphaGo path is stable, controllable, low-risk, and commercially viable. The Transformer path is wild, uncontrollable, high-risk, with an unclear commercial path but unlimited imagination. Thus, Google fell into a decade-long strategic hesitation and vacillation. The strong rise of DeepMind and the tug of war between paths caused Google to spread resources across two lines for a long time, delaying its full commitment to the large model track, ultimately arriving early but missing the boat.
+
+V. Final conclusion: DeepMind is strong, but Google bet on the wrong main track.
+
+We never deny DeepMind’s genius and greatness. AlphaGo is a miracle in engineering history, and AlphaFold has rewritten the entire biological research and pharmaceutical industry, with hardcore value beyond measure. But we must soberly acknowledge:
+
+First, AlphaGo is not the beginning of modern AI. It is merely the ultimate upgrade of Deep Blue—a stunning technical performance, not a paradigm revolution.
+
+Second, its so-called autonomous learning is a concept embellished by marketing; its core remains step-by-step guided advanced search.

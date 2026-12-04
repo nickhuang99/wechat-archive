@@ -1,0 +1,159 @@
+China's computing power interconnection is not just about networking; it is a bottom-level revolution that restructures the logic of computing power usage.  
+
+Many people mistakenly believe that computing power interconnection simply means connecting data centers via the internet. In reality, it is a key national strategy to address the hard bottlenecks of computing power and the soft barriers in the industry.  
+
+The core idea is to use new hardware-level interconnection combined with transparent scheduling, allowing AI programmers to utilize computing power nationwide without understanding distributed technology or modifying a single line of code.  
+
+This completely breaks the physical limitations and technical barriers of traditional computing power usage.  
+
+The significance of this transformation far exceeds simple networking; it may even reshape the rules of global computing power competition.  
+
+First, let’s clarify the two major deadlocks of traditional computing power usage.  
+
+These are problems that enterprises simply cannot solve on their own. Before the state promoted computing power interconnection, if a company wanted to use large-scale computing power—for example, 100 GPUs for AI training—it faced two unavoidable pitfalls.  
+
+These pitfalls are nearly impossible for a single enterprise to overcome.  
+
+1. Physical deadlock: The ceiling of single-machine computing power is within reach, and hardware simply cannot scale further.  
+
+For instance, a motherboard cannot accommodate 10 GPUs; power supply and heat dissipation are just the surface issues. Behind them lies the physical limit of single-machine computing power.  
+
+At the hardware level, even for super large servers, the number of PCIe slots on the motherboard, power supply capacity (most servers support only 4 to 8 high-power GPUs), and memory bandwidth (multiple GPUs competing for bandwidth during simultaneous reads/writes leads to waste) are all fixed limits.  
+
+To add more cards, you would need to make the server as large as a refrigerator, which is impractical.  
+
+At the cost level, even if a company splurges on custom oversized cabinets, the computing power of a single machine is limited—for example, a maximum of 20 GPUs.  
+
+To get 100 GPUs, you would need to buy five machines and form a cluster, which then leads to the pitfalls of distributed computing, multiplying costs several times.  
+
+More critically, the US relies on the performance of individual cards to push the ceiling—for example, the NVIDIA H100 has extremely high single-card computing power.  
+
+But Chinese companies face the issues of inferior single-card performance and hardware restrictions. Simply stacking cards on a single machine cannot catch up; another path must be found.  
+
+2. Technical deadlock: The barrier to distributed computing is too high; 90% of AI programmers simply cannot cross it.  
+
+Traditionally, to use the computing power of multiple machines—for example, five machines with a total of 100 GPUs—you must perform distributed transformation.  
+
+This process is almost like rebuilding the system from scratch for an AI team.  
+
+The first step is to split the tasks. You need engineers specializing in HPC (High Performance Computing) to divide the AI training task into five parts according to MapReduce logic, send them to five machines, and also consider how to split data and align tasks.  
+
+The second step is to deal with latency. The latency of the ordinary internet is in milliseconds.  
+
+When synchronizing data between five machines, the faster ones wait for the slower ones—the barrel effect.  
+
+For example, if four machines finish in one second but one machine takes two seconds, overall efficiency is dragged down to two seconds.  
+
+The third step is to modify the code. The training code written by AI programmers—for example, using PyTorch or TensorFlow—must include a large number of distributed interfaces, such as MPI or Horovod frameworks; otherwise, the program cannot recognize remote GPUs.  
+
+But most AI programmers only understand models and algorithms, not distributed technology. It's like asking a chef to build a boiler—completely impractical.  
+
+These two deadlocks mean that China does not lack scattered computing power cards—such as domestic Ascend cards and various GPUs—but lacks the ability to fuse scattered computing power into a cohesive force.  
+
+Enterprises do not lack AI algorithm talent, but they lack the technical bridge to apply algorithms to large-scale computing power.  
+
+The national computing power interconnection is precisely designed to solve these two deadlocks.  
+
+Second, the core of computing power interconnection: use national-level infrastructure to hide complex distributed systems in the hardware layer. The state builds high-speed interconnection buses and computing power scheduling.  
+
+Essentially, it creates a national-level virtual hardware platform that integrates all computing power cards, storage, and networks across the country into an invisible supercomputer.  
+
+For AI programmers, all the complex distributed logic becomes transparent. They see only one locally expandable machine.  
+
+This is achieved through two key actions:  
+
+1. Build hardware-level interconnection channels at the bottom layer, turning cross-regional computing power into local buses. The traditional internet connecting data centers is a software-level connection—for example, using TCP/IP protocol for data transmission, which has high latency and limited bandwidth.  
+
+The state builds hardware-level interconnection, equivalent to extending the PCIe bus inside a single machine across the country using fiber optics.  
+
+On the network side, 1400G backbone fiber is used—like a computing power highway—and 400G data center access networks are like fast roads at the community entrance.  
+
+This reduces cross-regional communication latency from milliseconds to microseconds. For example, computing power calls from Beijing to Shanghai have a latency of only tens of microseconds, close to the communication speed between GPU and CPU inside a single machine.  
+
+On the protocol side, traditional network protocols are not used. Instead, hardware bus protocols are extended—such as PCIe over CXL or NVLink—so that remote GPUs can directly understand instructions from the local CPU.  
+
+For example, when a CPU wants to send a task to a GPU in Shanghai, it does not need to encapsulate data and forward it through the network. It sends the instruction directly via the extended PCIe protocol, just like sending instructions to a local GPU. This means the Shanghai GPU acts like an expansion card on the local motherboard.  
+
+For instance, you run AI training on a computer in Shenzhen requiring 100 GPUs.  
+
+The bottom-layer high-speed interconnect bus automatically connects 100 cards in Beijing, Henan, and Guangdong.  
+
+Through hardware-level protocols, these cards are strung together as virtual expansion slots on your computer, with communication speeds almost identical to local cards.  
+
+2. Build intelligent scheduling at the middle layer, turning heterogeneous computing power into a unified resource pool.  
+
+You might worry about incompatibility between different vendors' cards—Nvidia, Ascend, TPU—some fast, some slow.  
+
+This can be solved by the computing power scheduling cards promoted by the state, such as Huawei's scheduling equipment.  
+
+First step: computing power awareness. The scheduling card scans all computing power resources nationwide in real time, recording each card's model, performance, and idle status.  
+
+For example, the Beijing node has 20 Ascend 910 cards with 200 TOPS of computing power.  
+
+The Henan node has 80 NVIDIA A100 cards with 800 TOPS of computing power.  
+
+Second step: intelligent allocation. Based on your task requirements—say, 100 cards are needed for training a large model—it prioritizes high-computing-power cards, automatically matches the optimal 100 cards, and uses virtualization technology to disguise these heterogeneous cards as local cards of the same model.  
+
+Even if some cards are fast and some slow, the scheduling card dynamically allocates tasks: fast cards do more, slow cards do less, avoiding the barrel effect.  
+
+Third step: transparent invocation. From the perspective of the upper-layer AI program, it is completely unaware of where these cards come from or what models they are.  
+
+The program assumes all 100 cards are local and runs the code according to the logic of a single machine with multiple cards.  
+
+No distributed interfaces need to be added. The underlying scheduling card and interconnect bus automatically handle task distribution, data synchronization, and result aggregation.  
+
+In simple terms, AI programmers only need to focus on optimizing the model.  
+
+They don't need to care about where computing power is located, how it is connected, or how to split tasks. The system built by the state handles all the complexity.  
+
+Third, why must the state do it? Enterprises simply lack the capability to build computing power infrastructure. Many wonder: can't enterprises connect their own data centers? Why must the state get involved? Because the core of this system is unified standards plus cross-regional coordination, which a single enterprise cannot achieve.  
+
+1. First, cross-enterprise, cross-regional network infrastructure is needed. Enterprises lack the authority and funding. To achieve microsecond-level latency, direct fiber connections (not ordinary internet) are required.  
+
+For example, laying a dedicated fiber from Beijing to Shanghai, and building a large number of computing power switching nodes, requires coordination with telecom operators (China Mobile, China Unicom), power departments, and local governments.  
+
+No single enterprise—even Huawei or Alibaba—has the ability to coordinate so many resources across regions.  
+
+Moreover, the investment in such infrastructure is in the hundreds of billions. Enterprises alone cannot afford it; the state must take the lead.  
+
+2. Second, unified protocol standards are needed to avoid fragmentation.  
+
+If each enterprise implements interconnection according to its own standards—for example, Alibaba uses Protocol A and Tencent uses Protocol B—then Alibaba's data center and Tencent's data center cannot interoperate, and computing power remains fragmented.  
+
+The state-promoted Computing Power Interconnection Action Plan essentially sets national unified protocol standards—for example, uniformly adopting the CXL protocol and a unified computing power identifier.  
+
+This ensures that all enterprises' computing power can speak the same language, truly forming a national computing power pool.  
+
+3. Third, fair scheduling is needed to prevent large enterprises from monopolizing computing power.  
+
+If left to enterprises, leading companies (such as Microsoft and Google in the US) would monopolize high-quality computing power, leaving small and medium-sized enterprises unable to access it.  
+
+The scheduling system built by the state will prioritize key areas—such as scientific research, domestic large models, and intelligent manufacturing—so that SMEs can also afford and access national computing power, avoiding monopoly.  
+
+Fourth, the significance for Sino-US computing power competition: use interconnection capability to compensate for single-card shortcomings, achieving a lane change to overtake the US's computing power advantage.  
+
+The US's advantage relies on strong single-card performance plus high-density clusters—for example, the NVIDIA H100's leading single-card performance, then stacking into 1000-card supercomputers.  
+
+However, it faces hard constraints like power shortages and aging grids. It is expected that by 2027, 40% of data centers will be restricted, making unlimited cluster expansion difficult.  
+
+China's computing power interconnection, on the other hand, uses interconnection capability to compensate for insufficient single-card performance, taking a more sustainable path.  
+
+From hardware dependence to systemic advantage: China no longer needs to agonize over a domestic card being inferior to the H100. Instead, through interconnection, it integrates 1000 domestic cards (e.g., Ascend 910) into a resource pool with total computing power comparable to US supercomputers.  
+
+Moreover, the cost is lower, and power is more distributed. Computing power centers can be built in western regions with abundant clean energy, avoiding eastern power shortages.  
+
+From technical barriers to industrial inclusivity: distributed computing technology in the US is in the hands of a few HPC engineers.  
+
+Through computing power interconnection, China enables ordinary AI programmers to call large-scale computing power, effectively lowering the threshold for high-end computing power from PhD level to undergraduate level. This can rapidly cultivate a large number of AI application talents and promote the deployment of computing power in intelligent manufacturing, telemedicine, autonomous driving, and other fields.  
+
+After all, the value of computing power ultimately depends on usage, not accumulation.  
+
+Conclusion: Computing power interconnection is not networking; it is a revolution in the relations of computing power production.  
+
+Traditional computing power usage means enterprises buy hardware themselves, handle distributed systems themselves, and bear the costs themselves—equivalent to each household digging its own well for water.  
+
+The state's computing power interconnection builds a unified national water supply pipeline. Enterprises only need to turn on the tap to use computing power, without worrying about where the water comes from or how the pipes are laid.  
+
+The significance of this transformation is not just solving the current computing power shortage; more importantly, while China temporarily lags in single-card hardware, it uses systemic innovation to build an advantage of more affordable computing resources, lower usage costs, and greater sustainability.  
+
+This lays the foundation for the large-scale development of the AI industry in the future. That is the core value of computing power interconnection—and the deeper intent of the national strategy that many have not realized.

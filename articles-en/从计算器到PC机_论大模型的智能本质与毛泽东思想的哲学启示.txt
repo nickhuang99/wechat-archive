@@ -1,0 +1,44 @@
+From calculators to PCs: On the true form of AI and the philosophical insights of Mao Zedong Thought.  
+Current large language models are akin to calculators, with all their functionalities hardcoded by model companies.  
+Comparing large models to calculators and future general artificial intelligence (AGI) to PCs,  
+this metaphor precisely reveals the bottlenecks of current AI technology and the direction for the future.  
+Yet the deeper philosophical dialectic behind this coincides uncannily with Mao Zedong Thought on epistemology.  
+True intelligence arises from a spiral ascent of practice, theory, and re-practice—not from static imitation of existing knowledge.  
+
+I. The Calculator Nature of Large Models: Rigid Knowledge, Inflexible Application  
+Current large models, regardless of their parameter scale, are essentially powerful calculators.  
+They are injected with massive text data at the point of "manufacture," and their core capability is pattern matching and imitation based on statistical laws.  
+They can accurately calculate the most probable next word, but cannot transcend the boundaries of their training data to engage in genuine creation.  
+This mirrors the early days of the Chinese Revolution, when the "28 Bolsheviks" returning from the Soviet Union had mastered Marxist theoretical knowledge but treated it as rigid dogma. Ignoring China's specific conditions as a semi-colonial and semi-feudal society, they blindly copied the urban armed uprising model, leading to major setbacks.  
+This error of bookishness parallels the limitations of large models:  
+equating knowledge with ability, theory with reality, while neglecting the decisive role of practice.  
+
+II. The PC Nature of True Intelligence: Open Systems, Dynamic Evolution  
+True intelligence should possess the characteristics of a PC—an open operating system and an expandable hardware platform.  
+It can not only handle preset tasks but also install new software, learn new knowledge, run new programs, solve new problems, and continuously interact with external devices and the real world as needed.  
+This embodies the core idea articulated by Mao Zedong in "On Practice":  
+"Discover truth through practice, and verify and develop truth through practice.  
+Develop from perceptual knowledge to rational knowledge, and then actively guide revolutionary practice with rational knowledge, transforming both the subjective and objective worlds.  
+Practice, knowledge, then practice again, and knowledge again—this form circulates endlessly,  
+and the content of each cycle of practice and knowledge advances to a higher level."  
+This passage precisely depicts the evolutionary path of intelligence.  
+Intelligence is not a static container of knowledge but a dynamic, spiraling process.  
+It begins with perception of and practice in the world, forming abstract theoretical models in the mind.  
+These models then guide new practice, and are revised and improved based on feedback.  
+This closed loop of practice, theory, and re-practice is the fundamental driver of intelligence's continuous self-transcendence.  
+
+III. From Tool to Subject: The Leap for AI  
+Large models are powerful tools for knowledge processing, but they are not intelligent subjects.  
+They lack the two core elements of intelligence: autonomous goals and the ability to learn from practice.  
+They have no "desire" to do anything, nor can they gain experience from real-world rewards and punishments to adjust their behavior patterns.  
+To achieve the leap from calculator to PC, AI systems must be endowed with the capacity for practice.  
+They need to explore, trial-and-error in real or virtual environments, like humans, and optimize their decision-making models based on the rewards or punishments from action outcomes.  
+This is precisely the perception-action-reward loop advocated by reinforcement learning, which highly aligns with the epistemology of practice-knowledge-re-practice.  
+When AI can actively set goals and learn and evolve through interaction with the environment, it truly breaks free from the shackles of bookishness, transforming from a passive knowledge tool into an intelligent subject that can actively explore the world and create new knowledge.  
+
+Conclusion: Comparing large models to calculators is not merely a technical analogy but a philosophical warning.  
+It reminds us that knowledge is not intelligence, and imitation is not creation.  
+True artificial intelligence must follow the path of "genuine knowledge comes from practice."  
+The wisdom of Mao Zedong Thought on epistemology transcends time and space, offering profound philosophical guidance for today's AI revolution.  
+Only by enabling AI systems to engage in the cycle of practice, theory, and re-practice can we truly create intelligent agents with autonomous awareness and creativity—not just advanced calculators that parrot human knowledge.  
+This may well be the most dazzling spark from the collision of technological development and philosophical thought.

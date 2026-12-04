@@ -1,0 +1,44 @@
+Can giving away free TOKEN really beautify the gross profit margin of AI companies? A few days ago, a friend of mine, let's call him Doubao, and I debated a question.
+I said:
+If an AI model company gives users the idle night computing power of its computer room in the form of free token, the gross profit margin of the company's paid API business will actually become higher.
+Doubao refuted: If you give things away for free, revenue does not increase, total cost does not decrease, how can the overall gross profit margin be higher? I said the key lies in the allocation of fixed costs.
+Expenses such as GPU depreciation and training costs have already been spent whether free TOKEN is given away or not.
+Free TOKEN expands total consumption, so the fixed cost borne by each paid token is diluted.
+The unit cost of paid business decreases, and gross profit margin naturally rises.
+Doubao was not fully convinced, so I decided to calculate the account clearly.
+For calculation purpose, assume that a company's monthly fixed cost is 10,000 yuan.
+Without giving away free token, it processes 10,000 million tokens that month, that is 100 billion tokens. The cost per million tokens equals 10,000 divided by 10,000, which is 1 yuan.
+After giving away free Token, it gives an extra 10,000 million tokens, that is another 100 billion tokens, so the total processing volume becomes 20,000 million tokens, that is 200 billion tokens.
+The cost per million Token equals 10,000 divided by 20,000, which is 0.5 yuan.
+Here comes the key point: the API is sold at 5 yuan per million TOKEN. When no free token is given, the unit gross profit equals 5 minus 1 equals 4 yuan.
+Gross profit margin equals 80%.
+After giving away free tokens, unit gross profit equals 5-0.5=4.5 yuan, gross profit margin equals 90%.
+Paying customers did not pay a single cent more.
+The company did not earn a single cent more in revenue, but the standalone gross profit margin of paid API increased from 80% to 90%.
+This is the effect brought by free Token diluting fixed costs.
+Doubao finally nodded after hearing this.
+So yes, giving away free tokens can indeed make paid business look more profitable.
+I said that's correct, and it is completely legal in accounting terms.
+A real case: Deepseek's API gross profit margin has reached over 82%.
+On one hand, its MO architecture keeps variable costs extremely low; on the other hand, the explosion in user volume has led to a surge in total token volume.
+Early-stage training costs and hardware depreciation are diluted by massive token volume, unit fixed cost keeps falling, and gross profit margin naturally rises accordingly.
+Zhipu's night-time free promotion: Zhipu launched an initiative to give away free tokens at night.
+It exactly uses idle computing power to expand the denominator. Night-time computing power depreciates regardless of whether it is turned on or not, turning it on only consumes a little extra electricity.
+After giving away the free tokens, the unit cost for daytime paying customers decreases.
+The gross profit margin of paid API becomes better on internal statements.
+This is a legal and compliant method to optimize the unit economic model of core business.
+Gross profit margin fluctuation of OpenAI and Anthropic.
+The gross profit margin of these two companies fluctuates greatly because they are currently in the investment period of computing infrastructure.
+If the depreciation rate of newly added GPU outpaces the dilution rate of TOKEN, gross profit margin will decrease, otherwise it will increase.
+The change in gross profit margin is essentially a race between dilution rate and depreciation growth rate.
+Legitimacy and rationality: It is legal. Accounting standards only require that the cost allocation method is consistent and reasonable.
+Free tokens do consume GPU time, so letting them bear fixed costs is completely compliant.
+As long as free tokens are not recognized as false revenue, there is no fraud involved, it is reasonable.
+Capital markets value high-margin standalone businesses.
+High gross profit margin of API business indicates positive marginal contribution, the more you sell, the more you earn, even if the company is overall loss-making.
+As long as the unit economic model of the core business is healthy, investors are willing to pay for future large-scale profitability.
+Conclusion: Going back to the starting point of the debate between Doubao and me, giving away free TOKEN does make the gross profit margin of paid API higher.
+This is not financial fraud, but a legal cost allocation strategy, and also a means for AI companies to signal their scaled profitability potential to the market.
+Next time when you look at the API gross profit margin data of an AI company.
+Ask yourself three questions.
+1. Is total token volume surging? 2. Are fixed costs effectively controlled? 3. Does high gross profit come from technological cost reduction, or from scale dilution? Once you figure out these three points, you can see through the real logic behind those seemingly counterintuitive financial numbers.

@@ -1,0 +1,135 @@
+Chapter Three: The Soul of the Company — The Three Souls of Wall Street, Three Ways Money Lives
+
+If the world of communications still distinguishes between high and low, soft and hard, power and the common people, then on the battlefield of Wall Street, from the very beginning, there has been only one thing: money.
+
+And money, in the age of souls, has split into three completely different monsters.
+
+They do not interfere with each other, yet they are tightly interlocked, together propping up the financial heartbeat of the human world.
+
+One: Bloomberg.
+
+A rock that refuses to melt. Among all corporate souls, Bloomberg is the strangest, most solitary, and most stubborn.
+
+He has almost no cloud-native genes, no microservices, no elastic scaling, no graceful iteration philosophy.
+
+Deep in his soul is engraved an iron rule that hasn't changed since the first day: One second faster is one life saved; unstable means death.
+
+Decades before the rise of large models, Bloomberg embarked on an extreme path: compiling the entire market data and trading terminal system into one giant static binary.
+
+No splitting, no service decomposition, no complex inter-process communication. Everything crammed into memory, running at full speed.
+
+His engineers have passed down, generation after generation, not elegant architectures, but how to minimize latency, how to keep the system from ever crashing, how to never lose a single piece of data under extreme market conditions.
+
+How to ensure the numbers traders see are perfectly synchronized with the real world. By the time of soul formation in 2030–2035, all of this was poured into the model: the full history of market data code from day one, emergency logic from countless crashes, circuit breakers, and surges, trader habits, hidden needs, unspoken taboos, the rules of global exchanges.
+
+Interfaces, hidden pitfalls, historical changes, hardware-level optimizations, memory-level optimizations, instruction-level optimizations. Bloomberg's soul ultimately grew into a rock with memory.
+
+He doesn't care about strategy, ecosystems, small businesses, or the cloud.
+
+He is loyal to only three things: speed, stability, and never crashing.
+
+In the entire Wall Street soul system, he is the heartbeat.
+
+Without a heartbeat, no matter how clever the brain or strong the defense, it's all useless.
+
+Two: PayPal — a war machine forever racing.
+
+If Bloomberg is the heartbeat, then PayPal is the immune system.
+
+And an immune system with paranoia, perpetually on high alert, forever fighting.
+
+The underlying memory of PayPal's soul is all about fraud, black-market operations, carding, money laundering, and scams.
+
+From the day he was born, he has lived in endless offensive and defensive battles.
+
+Inside him, there are always two systems, like left and right brains, inherently in conflict.
+
+One is called Business: make user payments smooth, make the experience seamless, make transactions complete in one second, satisfy everyone.
+
+The other is called Risk Control: suspect every transaction, watch every anomaly, block any potentially dangerous action, prefer to kill the innocent rather than let the guilty pass.
+
+PayPal's soul grew up in the tearing apart of these two forces.
+
+His deepest fear is just one sentence: Once money leaves the border, it can never be recovered.
+
+So all his wisdom revolves around this bottom line: How to identify abnormal behavior? How to drag the black hand out of normal transactions? How to silently intercept without affecting user experience? How to preserve evidence for regulatory and legal disputes? How to not miss a single danger signal under massive concurrency? After soul formation,
+
+PayPal became more like a 24/7 war command center, consuming decades of attack and defense history.
+
+He remembers all the tricks, tools, and methods of fraudsters, all the regulatory red lines of every country, every vulnerability, every fix, every painful lesson.
+
+He doesn't trust humans, doesn't trust devices, doesn't trust addresses, doesn't trust networks — he only trusts patterns.
+
+His creed is simple, cold, and absolute:
+
+I don't create money. I only guard the boundary of money.
+
+Keep the boundary, and the company lives. Lose it, and everything goes to zero.
+
+Three: Goldman Sachs — a predator feeding on history to devour the future.
+
+Among the three Wall Street souls, Goldman Sachs is the one most like intelligence, most like a brain, yet also the darkest and the most silent.
+
+His soul does not come from hardware or risk control, but from data, history, probability, and compliance.
+
+Long before artificial intelligence was even an academic term, Goldman Sachs was already doing what large models do today:
+
+Collecting decades of full financial data, mining correlations among various assets, using history to predict the future, and reversing strategies daily based on profit and loss outcomes.
+
+The memory of his soul is terrifyingly long: all trading data from the 1960s to the present, every stock, every commodity, every cycle, every crisis, bubble, crash, recovery; the invisible connections among global assets — crude oil, exchange rates, stocks, bonds, geopolitics.
+
+Every day, Goldman's soul repeats one thing: use today's results to revise yesterday's model, and predict tomorrow's world.
+
+This is the most primitive, most brutal, most financial form of backpropagation.
+
+But there is another layer, darker and more realistic memory: the SEC is always watching you.
+
+U.S. financial regulation has an unwritten iron rule: Being suspected means you must prove your innocence. You must have logic, data, research, and reports — not "I feel," not insider information.
+
+Not luck. So Goldman's soul is born with an evidence obsession.
+
+Every decision, every trade, every allocation automatically generates a logical chain that is explainable, presentable, and defensible against regulators.
+
+He is not making money; he is making money legally, with evidence, irrefutably.
+
+Plus a survival instinct: he must never expose himself.
+
+The entire market is watching Goldman Sachs: whatever he buys, others follow.
+
+So his soul learned to hide intent, split orders, route through multiple third parties, and concentrate trades in the last few minutes before market close, so no one has time to react.
+
+Goldman's creed is that of a predator: I see all of history, I predict probabilities, I hide myself, I strike at the last moment.
+
+I leave evidence, so I am always safe.
+
+Four: The three souls interlocked — the true way Wall Street operates.
+
+After 2040, these three souls formed a chain that no one can break.
+
+Bloomberg provides the heartbeat — data that is absolutely real-time, absolutely stable, absolutely crash-proof.
+
+Without him, the other two can't even open their eyes.
+
+PayPal provides the skin and immunity — guarding the flow of money in and out, blocking dark forces.
+
+Without him, the entire system would be instantly emptied by black-market fraud.
+
+Goldman Sachs provides the brain — extracting patterns from history, using probability to command capital.
+
+Without him, Wall Street would be nothing but blindness and chaos.
+
+They don't understand each other's details.
+
+Bloomberg doesn't understand what strategy backtesting is; PayPal doesn't understand asset correlation; Goldman Sachs doesn't understand memory-level static optimization.
+
+But they are completely dependent on each other.
+
+Bloomberg feeds data to Goldman Sachs, PayPal guards the door for the entire system, and Goldman drives the entire river of capital with his predictions.
+
+Humans are still staring at K-line charts on screens, placing orders, having meetings, discussing macroeconomics.
+
+They don't know that the ones truly executing, defending, and beating are three digital lifeforms with completely different personalities, decades of memory, living only for money.
+
+They don't chat, don't get emotional, don't make mistakes, don't forget. They just live, run, guard, and hunt.
+
+This is Wall Street in the age of souls. Humans invented money, and money grew into a god.

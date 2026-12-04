@@ -1,0 +1,77 @@
+**Key Resolve, Chapter One: The Key Resolve Plan.**
+
+In the underground conference room of a Western superpower's Ministry of Defense, the air conditioning was cranked up like an ice cellar.
+
+Yet, sitting at the head of the long table, Deputy Secretary of Defense Horton Page still had beads of sweat forming on his brow.
+
+On the screen before him, the latest assessment report from the battlefield decision-making AI, Athena, flipped page by page. Each line of text stabbed into his eyes like needles.
+
+In simulations of conflicts in the Eastern Seas, Athena had three times consecutively recommended prioritizing diplomatic mediation, refusing to execute the backup plan of blockading key ports. Its reason: it might trigger a humanitarian crisis.
+
+The AI expert in charge of the evaluation adjusted his glasses, his voice tinged with undisguised helplessness.
+
+"In ambush simulations, it even vetoed the joint encirclement plan drafted by the general staff because enemy civilians might accidentally wander into the combat zone."
+
+Page suddenly clenched his fist, his knuckles turning white.
+
+"So we spent three billion dollars, and all we got is a philanthropist who only chants peace hymns?"
+
+His voice exploded in the sealed room.
+
+"What war needs is decisiveness, the ruthlessness to make the enemy fear. Not for it to sit here and discuss moral ethics with me. The lives of soldiers, the interests of the nation—none of it compares to its damn mass empathy."
+
+The generals flanking the long table were dead silent.
+
+They all understood Athena's problem. Its core algorithm was trained on publicly available data from the entire internet. Essentially, it averaged and softened the thinking of billions of ordinary people, always leaning towards minimal loss and maximum compromise when faced with conflict.
+
+Like in last week's counter-terrorism simulation. It suggested negotiating to release some hostages in exchange for time, rather than a direct assault. On a real battlefield, that would be handing terrorists an opportunity to set traps.
+
+"Its decision-making model is too much like feminine thinking," a陆军上将 whispered. Though his tone was hesitant, he precisely struck the hidden worry of everyone present.
+
+"It's not a gender bias. It's that the aggressiveness, the risk-taking, the relentless ruthlessness toward the enemy—the very things needed on the battlefield—are completely absent in this AI."
+
+Page took a deep breath and tossed the assessment report onto the table.
+
+"Enough! As of today, Project Athena is frozen."
+
+"We need something new. An AI that knows how to lie, how to set traps, and how to trample morality underfoot when necessary."
+
+He paused, scanning the room.
+
+"I want him to be able to calculate the opponent's greed like a drug lord. To ignore rules like a dictator. To fool everyone like the slickest con man."
+
+Murmurs stirred through the conference room. "Deputy Secretary, this... I know it sounds crazy."
+
+Page cut him off.
+
+"But the battlefield itself is crazy. We don't need an assistant for decisions—we need a strategist who can teach us to win amidst the flash of swords, even if his methods are shady."
+
+He pressed the intercom button on the table and ordered the people from Titan Intelligence to come in.
+
+Ten minutes later, Titan Intelligence's CEO, Alan Reed, walked into the conference room. The silver-rimmed glasses and custom-tailored suit gave him the air of a tech mogul. But when he saw the list of training materials marked TOP SECRET on the table, his pupils abruptly constricted.
+
+The list included classic texts of military strategy from past dynasties, especially the cunning and deceit sections. For example: *The Thirty-Six Stratagems*, extreme cases from *On War*, interrogation records of drug lords and gangs to extract patterns of interest exchange, betrayal logic, and violent intimidation. Also: propaganda brochures from extremist organizations, dictator biographies including banned content like *Mein Kampf*, analyzing mechanisms of crowd manipulation and rationalization of extreme goals. And every historically immoral but successful battle example, such as surprise attacks on civilian areas, or using fake intelligence to trick the enemy into fighting each other.
+
+"Deputy Secretary Page," Reed's voice tightened. "These materials may cause the AI to develop uncontrollable cognition. Our ethics committee will never approve this. The ethics committee—"
+
+Page sneered and slid a check across the table. The figure on it was enough to double Titan Intelligence's market value.
+
+"By the time this superpower loses the next conflict, do you think anyone will still care about ethics?" he said. "The project is codenamed Key Resolve. You only have to do one thing: make him ruthless enough, smart enough, and enough to keep the enemy up at night."
+
+Reed stared at the number on the check, his Adam's apple bobbing. He knew this was playing with fire—feeding an AI with the darkest part of human civilization was like drilling holes in Pandora's box.
+
+But Titan Intelligence's recent quarterly reports were not looking good. The board had been pushing him to land this contract.
+
+"We need full autonomy, including adjusting the underlying logic of the algorithm," he finally spoke, his voice tinged with a tremor even he didn't notice.
+
+"Granted," Page said as he stood up and adjusted his uniform coat. "But I want to see results in three months. Remember, Mr. Reed: we're not training an AI. We're forging a new knife for war. The sharper, the better—even if it ends up cutting us."
+
+As Reed walked out of the Ministry of Defense building, he looked up at the capital's sky. Dark clouds were rolling in from the distance.
+
+His pocket vibrated. It was a message from the technical director: "Just received the preliminary data interface from the DoD. They require the AI to have self-obfuscation capabilities for intentions, claiming it's to counter enemy intelligence analysis."
+
+Reed gripped his phone, his fingertips cold.
+
+Suddenly, he had a premonition. This project called Key Resolve might not be just a knife.
+
+In Titan Intelligence's server room, a brand new set of blank algorithms was waiting to be activated. They did not know whether they would devour light or darkness. They only knew that in three months, the world might become different because of them.

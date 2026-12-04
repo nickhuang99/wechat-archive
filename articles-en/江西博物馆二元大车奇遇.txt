@@ -1,0 +1,95 @@
+Jiangxi Museum 2-Yuan Taxi Adventure: Uncovering the Underground Promotion Chain of Ride-Hailing Apps and Understanding the Truth Behind Internet Money-Burning
+
+Last week at the Jiangxi Museum, I experienced something that still feels unbelievable to me even now.  
+It also gave me a clear view of the brutal business logic hidden behind the traffic in today’s ride-hailing industry, and even the entire Chinese internet ecosystem.  
+At first, I thought it was a scam, but in the end, the whole process went smoothly and safely.  
+Yet the more I think about it, the more I realize that this seemingly trivial matter of getting a bargain is actually a precise game involving capital, ground promotion teams, and ordinary users.  
+Today, I’m sharing the full experience and the deeper logic behind it with everyone.  
+Let outsiders see the tricks at a glance.
+
+After visiting the Jiangxi Museum, I planned to head to the subway station.  
+As soon as I walked out of the museum entrance, a group of people who seemed to be soliciting passengers surrounded me.  
+Unlike the usual illegal taxi touts, they said they could help me take a regular taxi or ride-hailing car to the subway station for just two yuan.  
+My first reaction was disbelief, even full of caution.  
+Although the distance wasn’t far—roughly one kilometer—even a motorcycle or tricycle ride couldn’t cost just two yuan.  
+Not to mention a regular taxi or ride-hailing car.  
+Even the base fare for a normal ride is far more than that.  
+It clearly defies common sense, and anyone would think it’s a scam—either price gouging midway or induced consumption.  
+But they didn’t force me at all. They just patiently guided me through the process.  
+First, they asked me to open various ride-hailing apps on my phone and search for coupons one by one.  
+We tried Huaxiaozhu and Gaode Taxi one after another, but I had already used these platforms, so the new-user first-order benefits and initial discounts were all used up, and there were no low-price coupons available.  
+After going through all the apps,  
+only Didi Chuxing remained. As soon as they saw it, they said this account hadn’t been used for over a month, which was perfect to activate the dormant user coupon.  
+After a series of operations, including platform subsidies, the minimum cost for this ride was still four yuan.  
+I was about to give up, but unexpectedly, the person transferred two yuan to me via WeChat, letting me pay the four-yuan fare.  
+In the end, I only spent two yuan out of my own pocket, successfully hailed a regular Didi Express, and arrived safely at the subway station.  
+There were no tricks, no extra charges, no requests for personal information,  
+and no need to download unfamiliar apps. It was just a genuine trip completed for two yuan.  
+
+But the question followed: What did these solicitors gain? Why would they willingly give me two yuan out of their own pockets, making a loss? Obviously, that’s impossible.  
+After digging deeper, I uncovered the ride-hailing ground promotion industry chain hidden around scenic spots, train stations, and large venues,  
+as well as the capital logic behind it.  
+
+First, it’s important to understand that these people are not taxi drivers or illegal touts. They are offline ground promoters for ride-hailing platforms.  
+In industry slang, they are called "shake-your-head kids." Their income never comes from the passengers’ fares but from the platform’s promotion rewards. This is the core of the whole logic.  
+Currently, various ride-hailing platforms  
+offer high rewards for offline promotion teams to recruit new users or re-engage dormant ones.  
+For new users who have never registered or used the platform, a promoter can earn 15–30 yuan per person after successfully completing their first order.  
+For dormant users like me who haven’t placed an order for a month or longer,  
+successfully reactivating them to make an order still yields a reward of around 15–25 yuan.  
+This reward amount is far higher than the two yuan they subsidized me with.  
+What they do is use a very low cost  
+to meet the platform’s user performance metrics.  
+I saved two yuan and got a bargain. The promoter paid two yuan but could get over ten yuan in rewards from the platform.  
+After deducting the subsidy, they net 13–23 yuan per order.  
+It’s a sure profit.  
+
+And they gather in high-traffic areas like museums, scenic spots, and train stations precisely because there are many tourists and outsiders there, making the proportion of new and dormant users high.  
+The conversion rate for promotions is far higher than elsewhere.  
+
+As for why they help users search for coupons one by one, even subsidizing their own money to finalize the order, the essence is to lower the user’s guard and payment threshold,  
+increasing the order completion rate.  
+Tourists have an expectation of low prices, and two yuan fits the public psychology perfectly.  
+If the price is quoted too high, most people will directly refuse, and the promoter won’t get the platform reward.  
+Only by quickly facilitating an order can they efficiently earn rewards.  
+Pushing dozens of orders a day, their income is quite substantial.  
+
+The root of this phenomenon points directly to the most typical capital-burning model in today’s internet industry,  
+and it’s also a unique form of industry infighting in China’s internet sector.  
+Ride-hailing platforms are willing to offer high subsidies for ground promotion not out of charity, but to create impressive data to compete for financing and listing qualifications.  
+Nowadays, the ride-hailing market is already saturated, with Didi holding the vast majority of market share.  
+Second-tier platforms like T3, Caocao, and Gaode can only survive by desperately boosting data:  
+DAU (Daily Active Users), MAU (Monthly Active Users),  
+order volume, user recall rate, market share. These are the most important indicators for investors and capital markets. Good data can raise the company’s valuation,  
+allowing them to secure the next round of venture capital. Even if they remain loss-making for a long time, they can rely on financing to stay alive.  
+If data declines, it means losing capital’s favor, leading directly to the risk of being eliminated.  
+For platforms preparing for an IPO, beautiful daily and monthly active user data is the core story in the listing prospectus, directly determining the listing valuation and financing scale.  
+
+In short, platforms burn money on subsidies and support ground promotion teams precisely to buy traffic data with real cash, and exchange data for capital trust.  
+The two yuan subsidy paid by the ground promoter, for the platform,  
+is the customer acquisition cost of obtaining an active user.  
+As long as this cost is lower than the valuation given by capital, the platform will keep doing it.  
+
+This behavior does not count as fraud in the legal sense.  
+Users truly enjoy low-cost rides, promoters legitimately earn promotion fees, and platforms meet their data targets. On the surface, it’s a win-win-win situation. But essentially, it’s using subsidies to create fake activity,  
+beautifying operational data, and indirectly passing false industry heat to capital. It’s a gray-area operation tacitly understood within the industry.  
+
+Looking at the entire Chinese internet, this model of burning money for traffic and exchanging data for capital is nothing new.  
+In the early years of the ride-hailing war, Didi, Kuaidi, and Uber China burned hundreds of billions.  
+The food delivery war and community group-buying war were all about seizing market share through crazy subsidies.  
+First, rely on capital infusion to squeeze out competitors, form an industry monopoly, then stop subsidies, raise prices, increase commissions, and eventually recoup the money earlier burned from users and merchants.  
+In the early stage, investors pay; in the later stage, it’s ultimately ordinary users and industry participants who pay.  
+
+And we, the occasional passengers who come across these low-price subsidies, are nothing but tools used to pad data in this capital game.  
+The small bargains we grab are just scattered crumbs falling during the money-burning process.  
+
+Finally, a heads-up for everyone: if you encounter such offline ride-hailing promotions,  
+as long as you operate on your own phone, don’t provide verification codes, don’t disclose your ID number, don’t download unfamiliar apps, and don’t participate in fake orders or recharges—simply getting a cheap ride—  
+there’s generally no risk.  
+But if the other party asks you to authorize personal information, transfer money, or engage in fake orders, you must refuse immediately. Don’t lose big for a small gain.  
+
+This 2-yuan taxi adventure  
+seems like a trivial matter in life, but it reflects the most real survival rules of the internet industry.  
+There is no loss without reason. Behind all seemingly irrational low prices,  
+there are interlocking business logics and the underlying truth of capital chasing profits.  
+Once outsiders understand this, they won’t be full of doubts when encountering similar situations in the future, and they can more easily avoid potential traps.

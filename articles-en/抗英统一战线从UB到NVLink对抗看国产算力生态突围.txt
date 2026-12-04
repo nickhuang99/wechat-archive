@@ -1,0 +1,93 @@
+The Anti-British United Front: Breaking Through the Domestic AI Computing Ecosystem as Seen from the UB vs. NVLink Battle.  
+In the second half of the AI computing race, connectivity has become the decisive factor.  
+NVIDIA has built an unshakable computing hegemony through a sophisticated internal and external layout.  
+Inside the cabinet, it uses NVLink; between cabinets, it uses InfiniBand, tightly binding both into an expensive, closed black box.  
+This combination is like a British-style hegemony in the computing domain, draining the budgets of global data centers and research institutions on these two extremely costly proprietary devices.  
+Huawei’s UB, the unified interconnection protocol, is not just a technological breakthrough but a systematic counterattack from hardware architecture to software ecosystem.  
+It breaks the fragmented situation of using NVLink inside cabinets and InfiniBand between cabinets with a unified protocol, achieving both bus-level performance and network-scale reach with a single solution. Moreover, through an open protocol plus an ecosystem alliance, it connects peripheral forces like AMD and Intel, forming an anti-British united front against NVIDIA and InfiniBand.  
+The core of this confrontation is no longer a competition of single-point technology but a battle for ecosystem discourse power and computing sovereignty.  
+
+I. Deconstructing the British Hegemony.  
+The Monopoly Logic of NVIDIA and InfiniBand.  
+NVIDIA’s computing moat has never been the performance advantage of a single GPU.  
+Instead, it is the software-hardware symbiotic system built by NVLink, InfiniBand, and CUDA.  
+On the hardware level, NVLink, as NVIDIA’s proprietary intra-cabinet interconnection protocol, uses point-to-point copper cable connections, compressing GPU-to-GPU communication latency to the hundred-nanosecond level.  
+A 72-card GB200 cabinet can achieve 720 FLOPS of AI training performance.  
+But its essence is a closed, centralized architecture where all devices must be scheduled around the GPU.  
+Memory access and data transfer logic are encapsulated in a black box, and third-party chips such as AMD GPUs or domestic NPUs cannot connect.  
+Inter-cabinet interconnection relies entirely on InfiniBand. Although this proprietary network technology can achieve TB-level bandwidth and low latency, its devices such as switches and network cards are extremely expensive. The procurement cost of a single InfiniBand network for a 10,000-card cluster exceeds 100 million yuan, and optimal performance requires NVIDIA’s supporting software stack.  
+This binding model of NVLink inside cabinets and InfiniBand between cabinets forms a double lock.  
+If users choose NVIDIA GPUs, they must accept its closed interconnection ecosystem. Not only is hardware procurement costly, but software also relies on CUDA, with developer migration costs equivalent to millions of lines of code.  
+More critically, the high price and proprietary nature of InfiniBand deter small and medium-sized research institutions and enterprises.  
+This further consolidates NVIDIA’s monopoly in the high-end computing market.  
+Globally, 80%–95% of AI data center market share stems from this monopoly chain of hardware binding protocols, protocol binding software.  
+
+II. UB’s Systemic Breakthrough: A Comprehensive Counterattack from Hardware Architecture to Software Ecosystem.  
+Huawei’s UB breakthrough is by no means a simple substitute for NVLink or InfiniBand, but a systematic solution targeting the British hegemony.  
+On the hardware level, UB reconstructs computing connectivity logic with a fully peer-to-peer architecture and optical cable interconnection.  
+Unlike NVLink’s GPU-centricity and InfiniBand’s reliance on network device relays,  
+UB treats all devices—NPUs, CPUs, memory, storage—as equals. Any device can directly read and write resources of other devices via load/store instructions, without CPU relay or protocol translation.  
+Taking the 384-card Cloud Matrix supernode as an example, UB seamlessly connects 16 cabinets, 192 Kunpeng CPUs, and 384 Ascend 910C NPUs, enabling collaborative work as one brain.  
+In contrast, to expand a 72-card NVIDIA cluster to the same scale, dozens of additional InfiniBand switches are required, doubling costs and increasing latency by 3–5 microseconds due to multi-hop forwarding.  
+In terms of interconnect media, UB’s strategy of replacing copper cables with optical cables leverages strengths and avoids weaknesses.  
+Under sanctions, Huawei cannot obtain high-end copper cable interconnect chips, so it leverages its technological积累 in optical communications.  
+Optical cables offer transmission speeds comparable to intercity high-speed rail, with TB-level bandwidth between nodes and only 1–2 microseconds latency for cross-cabinet cards. Their transmission distance far exceeds copper cables, supporting cross-cabinet and cross-computer room interconnection.  
+Although optical cables and modules are costly, Huawei uses engineering innovations such as cabinet-level liquid cooling (single cabinet heat dissipation of 583 kW), UB mesh networking (and four-mesh topology) to reduce optical module usage by 26%, controlling the overall cost of a 384-card supernode to within 1.5 times that of NVIDIA’s 72-card GB200 cabinet.  
+However, the computing density per cabinet—AI computing power per cabinet—is over five times that of the latter.  
+On the software level, UB, together with CANN and MindSpore, forms an open, coordinated hardware-software system.  
+Unlike CUDA’s closed ecosystem, the UB protocol has opened its 2.0 specification. Multiple partners such as semiconductor companies have launched compatible PHY IPs, and CANN 8.0 has added over 200 optimized operators.  
+The typical operator development cycle has been reduced from 15 person-months to 2 person-weeks, and PyTorch inference performance has improved by 30%, gradually lowering developer migration costs.  
+More critically, through software optimizations such as training-inference co-card and load balancing, Huawei has boosted the computing utilization of the 384-card supernode to 50%, far exceeding the industry average of 30%–35%.  
+This means that even if single-card performance is inferior to NVIDIA GPUs, the overall cluster performance can still match NVIDIA’s 72-card cluster through efficient software scheduling.  
+
+III. Building the Anti-British United Front.  
+Uniting Allies, Focusing on Core Contradictions.  
+The core logic of the anti-British united front is to focus on the biggest enemy and unite all forces that can be united.  
+The main contradiction in the current computing field is the monopoly of NVIDIA + NVLink + InfiniBand + CUDA versus the global demand for diversified computing power.  
+Companies like AMD and Intel are key allies in breaking this monopoly.  
+From a technical route perspective, AMD’s GPUs and Intel’s ZON CPUs primarily use general-purpose PCIe interfaces with no proprietary interconnection protocol, and have long suffered from NVIDIA’s closed ecosystem.  
+Although AMD has launched MCM architecture GPUs, the performance of multi-card clusters is only 60% that of comparable NVIDIA clusters due to the lack of an efficient interconnection protocol.  
+Intel’s Z2 CPU and GPU interconnection relies on PCIe 5.0, whose latency and bandwidth fall short of the NVLink+InfiniBand combination.  
+Although these companies compete with Huawei, they are highly aligned on the core goal of breaking NVIDIA’s monopoly.  
+UB’s open protocol provides them with a channel to access high-end AI clusters.  
+Huawei has promoted ally cooperation through technical compatibility and order traction.  
+On one hand, UB supports UBOE mode (UB over Ethernet). AMD GPUs and Intel CPUs can access UB clusters via PCIe-to-UB bridge modules without purchasing new hardware.  
+On the other hand, domestic companies like Alibaba and ByteDance have plans to purchase 384-card supernodes (Alibaba alone plans 500 sets), providing market demand for AMD and Intel to access domestic supernodes.  
+If these vendors support the UB protocol, they can share billions of yuan in orders; otherwise, they will lose the Chinese hyperscale computing market.  
+Currently, AMD has discussed UB-compatible GPU development with Huawei, while Intel plans to launch server motherboards supporting UB.  
+For InfiniBand’s expensive proprietary devices, the united front’s strategy is generic substitution plus cost advantage.  
+Huawei, together with domestic manufacturers, has developed UB-compatible high-bandwidth storage controllers and industrial-grade interconnect chips, achieving 90% of the performance of comparable InfiniBand products at one-third the cost.  
+Meanwhile, through domestic optical module substitution (e.g., UB-compatible modules from ZTE Juxun and Tianfu Communication), the procurement cost of supernode optical modules has been reduced by 20%.  
+This combination of generalization and localization is gradually squeezing InfiniBand’s market space.  
+In the first half of 2025, the procurement share of InfiniBand proprietary equipment in domestic AI data centers dropped from 35% in 2024 to 22%.  
+
+IV. Gaps and Breakthroughs: A Protracted War from Following to Changing Tracks.  
+Although the UB ecosystem has shown strong disruptive capability, the gap with NVIDIA must be objectively recognized.  
+On the hardware level, NVIDIA’s GB200 uses a 3nm process, with single-card FP8 computing power of 32 FLOPS, while Huawei’s Ascend 910 still uses a 7nm process, with single-card computing power of about 20 FLOPS.  
+On the software level, CUDA has 20 years of ecosystem accumulation and over 4 million developers worldwide.  
+The number of Ascend developers is only one-fifth of that, and operator libraries in some niche areas still need improvement.  
+In addition, NVIDIA’s NVLink Switch 7.2T has achieved zero-packet-loss transmission in a 72-card cluster.  
+In an 8192-card supernode, UB still has a 0.5%–1% packet retransmission rate.  
+Although it does not affect overall performance, stability still needs optimization.  
+However, Huawei’s breakthrough path is not a head-on confrontation but a track change.  
+NVIDIA relies on single-card performance plus a closed ecosystem, while Huawei focuses on system performance plus an open ecosystem.  
+Through the swarm computing of a 384-card supernode, it makes up for the single-card performance gap.  
+By opening the UB protocol and open-sourcing CINN, it attracts global developers to join.  
+This strategy of supplementing performance with ecosystem and compensating for single-point weakness with scale has already seen initial results in the domestic market.  
+In the first half of 2025, Huawei Ascend’s share in the domestic AI chip market rose from 18% in 2024 to 27%.  
+Due to H20 restrictions, NVIDIA’s share dropped from 75% to 63%.  
+From a national strategic perspective, the billion-yuan supernode procurement plans (e.g., from Alibaba and Tencent) are not just market support but ecosystem cultivation. A large number of real application scenarios are driving the perfection of the UB ecosystem.  
+Motherboard manufacturers like Inspur and Sugon have launched UB+PCIe dual-protocol motherboards; optical module manufacturers like ZTE Juxun have optimized UB-compatible products; software companies like SenseTime and Megvii have developed large-model training frameworks adapted to UB.  
+This positive cycle of demand driving technology and technology feeding back the ecosystem is the long-term confidence of domestic computing power in countering NVIDIA.  
+
+V. Conclusion.  
+The Long March of Computing Autonomy.  
+The battle between UB and NVLink/InfiniBand is essentially a contest between an open ecosystem and a closed hegemony.  
+The construction of the anti-British united front is by no means a short-term technology competition but a long march concerning computing autonomy.  
+NVIDIA’s monopoly is not unbreakable. Just as IBM’s mainframe monopoly was eventually overturned by the PC ecosystem,  
+today, the diversified demands of AI computing—edge computing, industrial AI, large model training and inference—are the soil for the rise of an open ecosystem.  
+The significance of Huawei’s UB lies not only in providing an alternative to NVLink+InfiniBand but also in exploring a path of computing power breakthrough in the post-Moore’s Law era.  
+When single-chip process is limited, system engineering breakthroughs in interconnect, heat dissipation, and software can still achieve leapfrog improvement in computing power.  
+When the ecosystem is blocked, open cooperation and alliance-building can still establish an autonomous and controllable industrial system.  
+This anti-British battle may take 5, 10 years, or even longer.  
+But as long as we adhere to the directions of openness, synergy, and autonomy, domestic computing power will eventually progress from following to leading, injecting the strength of Chinese solutions into the global computing ecosystem.

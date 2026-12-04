@@ -1,0 +1,73 @@
+Computing Power Leverage: When Token factories become replicable industrial goods.
+Core judgment: Deepseek turns models into industrial products, and turns computing power into a money printing machine.
+It turns business models into replicable standard units.
+This is not a product competition, but a dimensionality reduction attack on the business paradigm.
+The crack in the subscription system.
+Agent liabilities are eating the buffet model apart.
+OpenAI posted $5.7 billion in Q1 2026 revenue, but its net loss reached as high as $21.3 billion.
+Among them, the operating loss is $9.3 billion, R&D expenditure is $8.6 billion, and cash burn is $3.7 billion, which is equivalent to burning through more than half of its revenue.
+Anthropic is not having an easy time either.
+It was forced to cut off the usage quota permission of Cloud Pro and Max subscribers through third-party Agent frameworks such as Open Cloud in April 2026.
+135,000 active instances switched to pay-as-you-go billing overnight.
+The computing power cost consumed by a single heavy Agent user can reach $1000~$5000 per day, while their monthly subscription fee may only be $200.
+Boris Churny, head of Anthropic's Claude Code, spoke bluntly when explaining the decision to restrict third-party tools.
+These tools bypass prompt caching, and the computing power consumed by each user far exceeds the range that the subscription price can cover.
+The underlying assumption of the subscription system is that users use it less frequently.
+The AGI era has completely overturned this assumption.
+Anthropic has already taken three steps: ban third-party frameworks, launch independent pay-as-you-go credit pools, and shift enterprise contracts from fixed headcount fees to usage-based billing.
+This is a forced, painful, but irreversible transformation.
+II. Deepseek's computing power leverage.
+Why is this not an ordinary price war? To summarize Deepseek's business model in one sentence: I don't make money by selling models, I sell the production capacity of standardized computing power factories.
+The Ulanqab e g w data center has 160,000 Ascend 950 d t chips, calculated based on the officially disclosed d code throughput of 4700 t p s for a single Ascend 950 card.
+The theoretical aggregate throughput reaches 752 million TOKEN per second. Based on the off-peak output price of 4 yuan per million TOKEN for V4.1 Flash, the theoretical daily revenue can reach the level of tens of millions of yuan.
+But the real power of this model does not lie in how much money a single facility earns, but that it turns building a computing power center into a replicable, standardized, de-risked investment project.
+Leverage logic: Deepseek does not need to contribute all the capital by itself to build every data center.
+It provides the model pricing system and operation standards, and investors contribute money to build standardized data centers.
+After investors recover their hardware investment in 10 months, all revenue in the remaining 2~3 years, after deducting electricity fees and operation and maintenance costs, is all free net cash flow.
+The annualized cash flow return exceeds 120%.
+And it can be replicated in infinite batches.
+This means that Deepseek's expansion speed does not depend on how much money it has, but on how much capital is willing to invest in computing power centers according to its model.
+This is a capital leverage, not capital consumption.
+III. The model window gap of US data centers: Why are they turning to open source models? The United States is experiencing an unprecedented data center investment boom.
+The combined capital expenditure of Microsoft, Google, Meta and Amazon will exceed $300 billion in 2026.
+But after these data centers are completed, what models they will run has not been locked in yet.
+OpenAI's annual computing power bill is as high as $17.2 billion, accounting for more than half of its total expenditure.
+Anthropic's Claude 5 model is priced at $10 per million input tokens and $50 per million output tokens, twice that of GPT-4o.
+For developers running long multi-workflow tasks, the cost can reach $200~$400 per hour.
+Meanwhile, Deepseek V4 Flash is priced more than 100 times cheaper than Anthropic's flagship model.
+Flow Crevelo, founder of the US Agent platform Lindy, has already shifted part of his work from Anthropic to Deepseek. AI companies in Australia are arranging more tasks on Chinese open-weight models such as Zhipu and Deepseek.
+Because open-weight models can be deployed on enterprises' own servers or private clouds, which helps reduce high-frequency usage costs.
+The choices facing US data center investors are becoming clearer.
+Continuing to bind with OpenAI and Anthropic leads to uncontrollable cost structure, no pricing power of models in their own hands, and the books of Agent liabilities cannot be balanced.
+Deploying open source models Deepseek V4, Queen, GLM means one-time hardware procurement, extremely low marginal inference cost, and the price after cache hit is almost negligible.
+When the hardware of the data center is already in place and models can be replaced at any time, why not use Deepseek will become an increasingly attractive option. Dell has integrated Deepseek VC Pro and VC Flash on its PowerEdge XE 9780.
+Malaysia has launched its first national sovereign AI project, with the core being Chinese AI chips plus Deepseek open source models.
+IV. Impact on Chinese domestic model companies.
+They are not on the same competitive dimension.
+Doubao has launched three tiers of paid subscriptions: standard version 68 yuan per month, enhanced version 200 yuan per month, professional version 500 yuan per month.
+Zhipu AI has raised API prices three times this year.
+It directly benchmarks against Claude Opus. Alibaba Cloud canceled the basic package of the Bailian platform, and AI computing power prices increased by up to 34%.
+All these companies are following the high-price API subscription route.
+But Deepseek is taking a completely different path: pay-as-you-go billing, no amortization of R&D and salaries, only counting hardware plus electricity plus operation and maintenance.
+When Zhipu is raising API prices and Doubao is pushing subscription packages, what Deepseek is doing is pressing the price per million tokens down to close to marginal cost.
+This is not a price war, it is a crushing at the business model level.
+For the subscription systems of Zhipu and kimi, users pay a fixed monthly fee, and the platform hopes users use less.
+For Deepseek's pay-as-you-go pricing, the more users use, the more the platform earns.
+The incentive directions of the two models are completely opposite.
+V. Final judgment.
+Divergence of two routes: Route 1, high-price niche market.
+OpenAI and Anthropic continue to follow the high-price API subscription route, maintaining high gross margins through brands, enterprise contracts and high-value scenarios.
+Anthropic expects Q2 revenue of $10.9 billion and to achieve operating profit, proving that this route can be profitable.
+But its upper limit of scale is constrained by the inherent contradiction that it is only profitable when users use less.
+It cannot reap the dividends from the explosive growth of Agent liabilities.
+Route 2, low-price monopoly.
+With the combination of computing power factory + pay-as-you-go + open source model, Deepseek turns inference computing power into a replicable, scalable industrial product with marginal cost approaching zero.
+Investors pay to build data centers, models are free or extremely low-priced, revenue comes from token consumption, and all is free cash flow after recovering the cost in 10 months.
+The divergence of these two routes is essentially a cognitive difference on the matter of AI inference.
+OpenAI and Anthropic believe that inference is a product that can be charged by subscription or high-priced API.
+Deepseek believes that inference is production capacity, which should be priced according to the logic of industrial goods: large-scale standardization, low marginal cost, and making money through turnover.
+If Deepseek's first EGW pilot site works out and recovers the cost in 10 months.
+Then the credibility of this model will be completely verified.
+At that time, those capitals that have built data centers but have not bound models, those developers troubled by Anthropic's Agent rate limits, those enterprises that need to run large-scale automated tasks at low cost, they all have hardware, demand and budget.
+The only thing missing is a model that can balance the books.
+Deepseek's answer is: use my model, follow my pricing logic, and turn the computing power factory into a money printing machine.

@@ -1,0 +1,60 @@
+Technical Essay: From Personal Practice, Why RAG Is Only a Transitional Solution, and Autonomous Agent Search Is the Long-Term Direction
+Preface: This reflection is a belated retrospective.
+The industry reached a consensus as early as one or two years ago that traditional one-time preloaded rag will gradually be replaced by autonomous retrieval of agentic search agents.
+But I am not an industry practitioner.
+I am just an amateur. I built my personal external memory system PAM Personal External Memory based on Hermes Agent, and completed the entire process of memory base development, retrieval hook modification, and multi-retrieval tool reconstruction.
+After actual testing with real personal data retrieval, I truly understood the underlying logic behind the iteration of two generations of retrieval solutions.
+Combining two real cases of my C++ programming essays and years of GCC bug records, I document the core logic behind this technical path.
+1. The Birth of First-Generation rag: A Helpless Compromise Under Multiple Technical Limitations, The Era of First-Generation Large Models
+Everyone chose preloaded RAG not because it was the optimal solution, but because it was the only feasible route under the triple constraints of software and hardware, model capabilities, and business scenarios at that time.
+Its core shortcomings can be summarized into three points.
+1. The model lacks an interactive closed loop; it has no "hands" nor "eyes", and cannot retrieve external materials independently.
+Early large models did not have standardized function calling alignment capabilities.
+Even if the model perceives that it lacks information and needs to consult external documents, it cannot stably output clear and structured retrieval instructions.
+It cannot specify which document to query, what keywords to use, and what conditions to filter.
+No standardized output means no "hand", and the program cannot automatically parse the model's retrieval intention.
+At the same time, there was no standardized link for tool result backflow.
+Even if a query is completed manually, the text result cannot be automatically passed back to the model for secondary judgment, which means no "eye".
+There was no cycle of model retrieving tool results, backflow and re-retrieval.
+The only solution was for humans to preprocess, slice and store all documents in advance, and feed them to the model at one time, which is exactly the core logic of RAG.
+2. Insufficient model capability to support multi-round autonomous retrieval and reasoning.
+Early models had weak capabilities in context understanding, long-text semantic decomposition, and multi-step planning.
+It was difficult for them to complete the entire multi-round thinking process of understanding fuzzy demands, decomposing retrieval conditions, correcting query terms based on retrieval results, and conducting secondary retrieval. Fuzzy, fragmented, Chinese-English mixed query scenarios could not be adapted at all.
+They could only rely on humans to predict all possible materials in advance and do static preloading.
+3. Deployment scenarios are highly fixed, no dynamic multi-round retrieval is required.
+Back then, the mainstream commercial deployment was customer service robots.
+The knowledge base scope was fixed, problems were predictable, and demands pursued instantaneous response.
+Only a single retrieval of the fixed knowledge base was needed to answer most questions, and there was no demand for cross-database search, fuzzy memory recall, or multi-round tracing.
+One-time rag just matched this type of standardized, low-complexity scenarios, and its shortcomings were covered up by business demands.
+To put it simply, first-generation large models are just passive after-sales clerks who only need to memorize fixed scripts and standard materials, and do not need to independently search and browse scattered archives.
+
+2. Changing Demands of the Times: We Need General Agents That Can Think and Retrieve Materials Independently
+Nowadays, people's expectations for AI have long gone beyond fixed customer service scenarios, and shifted to complex scenarios such as engineering development, code debugging, document tracing, and personal long-term memory management.
+Requirements for agents have been fully upgraded: agents need to write code independently, debug and check hardware configurations, browse massive scattered documents, and trace historical records over several years.
+Just like humans, the human brain cannot permanently store all fragmented information, and content exceeding the short-term memory window must rely on external records.
+Large models are also limited by the context window.
+Historical conversations and private documents exceeding the window will be directly lost, and it is impossible to permanently stuff all materials into the context.
+In this scenario, the defects of static preloaded rag are infinitely magnified.
+Humans cannot predict all potential query demands of the agent in advance, and injecting massive documents into the context at one time will bring a lot of redundant noise and greatly reduce the accuracy of answers.
+What we need is an engineer who can actively search for materials on demand, not a clerk who can only recite fixed materials.
+3. Mature Technology Compensates for Shortcomings, AGENTIC SEARCH Becomes a Feasible Route
+In the past two years, all three core bottlenecks have been broken through, making the closed-loop implementation of autonomous retrieval a reality.
+1. Standardized tool calling has matured, equipping agents with "hands": Models trained with special alignment can stably output structured tool calling instructions, programs can recognize the model's intention without ambiguity, and automatically distribute it to different retrieval tools.
+2. Result backflow and multi-round circulation link are formed, equipping agents with "eyes": After retrieval results are packaged in a standardized way, they automatically flow back to the context, and the model can independently evaluate whether the information is sufficient.
+If the information is sufficient, it stops retrieval; if there is insufficient information, it switches databases, adjusts keywords and retrieves again, forming an iterative closed loop.
+3. Improved software and hardware capabilities: Model inference capability has improved, and local lightweight vectors, full-text retrieval, FTS, BM25, and local inference on consumer-end graphics cards have become popular. There is no longer a mandatory requirement for millisecond-level cloud response, people accept the logic that AI thinks first and retrieves later, and no longer pursue delay-free instant output.
+Corresponding to my practical transformation: I abandoned the early plugin-style preloading scheme that used post hook to forcefully merge internal and external memory bases, and instead encapsulated diaries, Cloud paintings, C++ technical documents, and GCC error records into separate independent retrieval tools, and registered them to the Hermes model for it to independently judge which memory base to call.
+Internal dialogue memory state db is completely layered and isolated from various external PAM materials. The model independently balances retrieval efficiency and information completeness.
+In the future, a positive feedback routing mechanism for retrieval tools can be added, which will automatically optimize the tool selection weight after long-term use.
+4. Personal Testing Verifies that Autonomous Retrieval Architecture Adapts to Fragmented Personal Memory: Two real retrieval cases intuitively show the overwhelming advantage of AGENTIC SEARCH compared to traditional keyword retrieval and old-fashioned RAG.
+1. Fuzzy concept retrieval: C++ programming essays. I only vaguely remember that I wrote a technical essay related to meta programming in my diary many years ago, and completely forgot the writing time, original sentences, and storage location.
+With only the fuzzy concept provided, Hermes independently completed semantic association retrieval and accurately located the corresponding document.
+Traditional grep Windows file search can only match keywords literally, and it is very easy to miss detections.
+2. Cross-year batch retrieval of historical GCC bugs: I have 20 to 30 scattered GCC bug records submitted over two years, with no complete keywords and no fixed format.
+The model independently adjusted the retrieval conditions, and retrieved all 28 related records completely at one time, with organized and complete results.
+At the same time, my personal memory base has a large amount of Chinese-English mixed text. General overseas retrieval tools naturally ignore multilingual scenarios, while autonomous retrieval relying on large model semantic understanding can perfectly adapt to cross-lingual fuzzy queries, which is a pain point that pure keyword retrieval can never solve.
+5. Summary
+RAG has never been a wrong technology, it is just a transitional solution for the era when first-generation large models lacked hand-eye interactive closed loop, had single scenario demand, and were limited by software and hardware.
+When model tool calling and multi-round iterative retrieval links mature, and our demand for AI shifts from fixed question answering to general autonomous engineering and long-term memory management, agentic search, where the model independently judges and initiates multi-round retrieval on demand, becomes an inevitable long-term technical route.
+As a non-industry practitioner, after fully implementing a personal external memory system on Hermes and completing the architectural reconstruction with my own hands, I truly verified the rationality of this evolution direction from a practical level.
+For managing fragmented multilingual personal memory spanning multiple years, the PEM architecture with layered Tool autonomous retrieval is currently the most demand-adaptive and most scalable solution.

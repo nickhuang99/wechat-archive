@@ -1,0 +1,34 @@
+V. Potential Risks and Countermeasures.
+
+During the implementation of the solution, four types of potential risks require focused attention, which can be mitigated through targeted strategies.
+
+**Risk 1:** Discrepancies in image style between input and output OCR, leading to deviations in visual token vectors.  
+For example, if the input text-to-image uses 16px Microsoft YaHei, while the output target image uses 14px SimSun, the pixel feature differences in the base patches will cause misalignment of visual token vectors, distorting MSE loss calculation.  
+**Countermeasure:** Standardize image generation rules across the entire workflow.  
+- Fixed font: Microsoft YaHei, 16px.  
+- Text color: RGB pure black.  
+- Background color: RGB pure white.  
+- Image resolution: 300 DPI, ensuring consistent pixel distribution of base patches, so that visual token vectors vary only due to differences in text content, not style.
+
+**Risk 2:** Scarcity of visual token features for rare characters, leading to generation errors.  
+For rare Chinese characters (e.g., 达), the corresponding base patch features account for a low proportion in training data. The visual token Transformer may generate vectors that deviate significantly from the target, resulting in character shape errors (e.g., generating 盐 instead of the correct character) after image reconstruction.  
+**Countermeasure:** Two-step approach.  
+Step 1: Build a specialized dataset for rare characters – collect standardized images of over 5,000 rare characters, generate corresponding visual tokens, and use them as supplementary training data.  
+Step 2: Increase the weight of rare character samples during training to enhance the loss. Use CLIP to compute semantic similarity between generated visual tokens and target visual tokens, forcing the model to learn the unique visual features of rare characters (e.g., multi-stroke structures).
+
+**Risk 3:** Position encoding drift in visual tokens for long text generation.  
+When generating long text exceeding 100 characters, the relative position encoding of consecutive visual tokens may accumulate errors, leading to layout misalignment in the text image (e.g., overlapping lines).  
+**Countermeasure:** Introduce segmented position encoding.  
+Divide long text into segments of 100 characters. Within each segment, use relative position encoding; between segments, use absolute segment encoding (e.g., segment 0, segment 1). This ensures correct layout logic within segments and avoids ordering confusion between segments.
+
+**Risk 4:** Insufficient resolution of images reconstructed from visual tokens, affecting OCR recognition.  
+Compressed visual tokens restore images at low resolution (e.g., a 100-character text generates only a 200×300 pixel image). On small screens or during OCR recognition, strokes may appear blurred.  
+**Countermeasure:** Add a super-resolution enhancement module after the reconstruction layer.  
+Use a lightweight super-resolution model (e.g., SRGAN Tiny) to double the resolution of the reconstructed image while preserving text stroke details, ensuring OCR recognition accuracy remains stable above 98%.
+
+**VI. Summary**  
+A Collision of Technical Value and Industry Conjecture.
+
+From a technical standpoint, the visual token architecture is an inevitable direction for Transformer development. By using continuous visual features, it resolves the efficiency and compatibility bottlenecks of discrete dictionaries, offering the only viable path for AI to move from cloud-based supercomputing to personal terminals. It holds irreplaceable value—especially in edge computing, multilingual adaptation, and low-cost AI deployment.
+
+From an industry perspective, the anomaly that this technology could have been deployed earlier yet remains unadopted inevitably sparks conjecture: Have the "Seven Sisters of Silicon Valley" already mastered more mature low-compute technologies but chosen to keep them secret to maintain the computing power bubble? Did Google DeepMind's internal 2023 report already contain a complete solution for an 8× reduction in computing power? These questions may remain unanswerable for now, but what is certain is that with technological breakthroughs from non-Silicon Valley companies like DeepSeek, the narrative of computing power monopoly is being dismantled. The AI industry will ultimately return to its essence: technology driving value, rather than the false prosperity of a computing power bubble.

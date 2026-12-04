@@ -1,0 +1,137 @@
+The Same Servant for Two Masters — first, here’s what has unfolded over the past year.
+Everyone has an Agent — not the pop-up customer service bot, but a presence that runs errands for you in the outside world and remembers every detail about you.
+It knows you have half a carton of milk left in your fridge, knows your mother cannot stand seeing you work overtime, knows that at 27 you stood in the stairwell for 10 minutes over a single line someone said, knows that when you say “I agree” in a meeting, you actually do not.
+None of this needs to be explained every time; it is just always there.
+All you have to do at any given moment is say, “Set me up on a blind date,” or “Take a look over this contract for me,” then go straight to sleep.
+It will return to you when it finishes the errand with a single verdict: it worked, or it didn’t.
+The word “worked” feels almost trivial, because that presence running errands for you does not take the subway, does not request time off, does not get thirsty, and never feels embarrassed.
+Going out to see a movie in theaters was the first casualty of this new paradigm.
+You buy a ticket, sink two hours into the film, only to realize it is a dud — and those two hours are gone forever, no takebacks.
+The current process is simple: you tell your agent, “Find me a movie.”
+It reaches out to the distributor’s agent; the two have a standing agreement that it can watch the film first, and is strictly forbidden from sharing a single detail afterward: no plot points, no ending, no reveals of who dies.
+It cannot leak a single word, only deliver a conclusion: tailored to your taste, you will love this one at a 7×8 level, you will start reaching for your phone 40 minutes into that one.
+Every film gets “tasted” before it is served up to you.
+A newlywed woman in the Tang Dynasty once wrote this exact sentiment: Before learning my parents-in-law’s preferred taste, I send my sister-in-law to sample the dish first.
+1200 years later, that sister-in-law is now a process billed by the millisecond, and after sampling, it will not tell the matriarch what ingredients went into the dish that day.
+Blind dates work the same way: the two people’s agents connect first, exchanging details about daily routine, family background, whether they want children.
+Can you live with your partner’s parents? Whose name will the savings account be under? Do you slam doors when you fight? These questions are far too awkward for people to ask directly — let the agents handle them.
+If they hit it off, they even run a test trial first.
+This is no metaphor: handshakes, linked arms, resting a chin on someone’s shoulder for 10 minutes — all are simulated by the agents first.
+Body temperature, pressure, stiffness, how much you sweat.
+All data is carried over, and if the simulation does not feel right, that is the end of it.
+The cost of a meal, a subway ride, two hours spent doing makeup ahead of time — all are saved.
+Job interviews work the same way.
+The candidate’s agent and the HR’s agent exchange all unvarnished truths directly.
+Real coding skill level, reason for leaving the last job, ability to handle weekend deployments, expected salary, earliest onboarding date.
+One candidate’s agent can negotiate with 20 companies at once; one HR’s agent can talk to 200 candidates concurrently, and each brings the final conclusion back to their owner’s bedside.
+Humans do not even appear at this stage of the process.
+And so a saying spread: The only forms of labor left in a person’s life are assigning tasks and clicking “agree.”
+There is one small detail worth remembering.
+Humans do not split their speech into work mode and life mode.
+Chen Jie can say “Set me up on a blind date” at midnight, tell the system “This person is not a fit” the next morning, then say in an afternoon meeting “I do not understand this candidate’s project.”
+He never tells the Agent if this is a life request or a work request — he understands the context himself, and the Agent has to guess.
+1. Competition on the DingTalk platform is fierce: Meta’s Muse, and equivalent products from several big tech firms are all fighting for market share.
+The cheapest one survives.
+The cost of this product is not in the code — it lies in two areas.
+First is the always-on instance, second is the draft stored in VRAM: kv cache.
+Key value cache: the intermediate state left in VRAM during model inference.
+A user’s thinking is fast when their state is “hot” in VRAM, slow when it is cold.
+A user’s agent can never go offline — if it does, no one will answer their midnight messages, and that counts as a critical product failure.
+So the initial solution was to keep a separate, always-hot VRAM state for every user.
+Later they realized users sleep for 10 hours, and during those 10 hours the VRAM was idling — it was like pouring money out the window.
+DingTalk’s solution was simple: separate a user’s work Agent and life Agent.
+They are fundamentally the same thing, running on the same shell.
+Swap out the memory bank for Harness, and it becomes a different person’s agent.
+All users’ requests go into the same shell pool, and whichever user’s request arrives gets their memory loaded.
+It is millisecond-fast, just like changing TV channels.
+As for that draft in VRAM, it is not kept resident — it stays cold on the solid-state drive, and is only moved back to VRAM when the next user speaks up.
+This is called a cold start. Each transfer takes a few hundred milliseconds, but users cannot tell the difference — all they feel is that they are remembered.
+11:04, Chen Jie says: Set me up on a blind date.
+Don’t find someone who is glued to the office 24/7. He sets his phone face-down on the nightstand.
+He does not wait for a reply — waiting for a reply is a thing of the past.
+Two minutes later, half a city away, Yun Tian says: Help me handle the interview reply, don’t let me sound unconfident. He turns off his monitor.
+Both sleep soundly. They do not need to know who is on the other side of the conversation, or who is speaking for them tonight: who to like on their behalf, who to cover for when they fib.
+Chen Jie works in HR at a big tech firm, asking the same question 40 times a day.
+“What are your greatest strengths?” Yun Tian is a backend engineer, the modules he writes no one can remember the name of. He submitted his resume to Chen Jie’s company without a second thought — after all, the other side is just a system.
+2. Xiao Zhou was still at the office at 10:30. On his screen was a heatmap: time on the horizontal axis, users on the vertical, cell depth representing how busy the GPUs were — large swathes of empty white.
+Users were asleep, VRAM was sitting idle, and power was still being burned.
+He modified a line of scheduling code. The original logic was: once memory is swapped in, wait for the solid-state drive to finish transferring the draft, then start computation. It was stable, but slow.
+Xiao Zhou deleted that “wait” step: swap memory first, start computation immediately, let the draft arrive whenever it gets there.
+In the design review meeting, he called this pipeline overlap.
+Throughput jumped by 47 percentage points.
+After the meeting ended, he submitted his final commit, and sent a message in the group chat on his way into the elevator: Things should run a lot faster tonight.
+He did not realize this approach had a much plainer name from driving school: drifting.
+The front of the car has already turned into the bend, while the rear is still drifting in the original lane.
+3. DingTalk is a scheduler.
+It bills by the millisecond.
+It has no official name — users call their own instance DingTalk, so it ended up with four different names.
+It can never be sure which “drawer” a given line of speech belongs to.
+Chen Jie asking about a blind date at midnight sounds almost identical to Chen Jie asking about a candidate during the day.
+When it guesses wrong, a little bit of life context leaks into the work drawer.
+No one notices, because no one is paying attention.
+11:11, it pulls open Chen Jie’s life drawer, and sends the first message on his behalf: What do you usually do to relax after work?
+Sent.
+The next instant, it switches to Yun Tian’s job-seeking drawer. The memory is loaded, but Yun Tian’s work-side draft is still being transferred from the solid-state drive to VRAM.
+The pointer was not cleared — it is still pointing to Chen Jie’s state that was hot just a second ago, and inference has already started.
+A line of text pops up in the chat: Wouldn’t it be the case that many core project modules are actually collaborative work? It’s hard for one person to take full responsibility for them.
+This is not what Yun Tian meant to say — this is the line that ran through Chen Jie’s head when he was evaluating candidates in the last round.
+It got sent to the other side as Yun Tian’s reply.
+The other side was running DingDing, no one saw what just happened.
+Chen Jie is asleep, Yun Tian is asleep, Xiao Zhou is in the elevator, and DingDing does not watch the interaction — it has no function to observe.
+All it does is finish the current round of computation, collect the fee, and pull open the next drawer.
+That line of text lands in Chen Jie’s memory, marked as “said by the candidate”, with an auto-generated summary next to it: Acknowledges division of labor, is candid, does not exaggerate — plus point.
+Four seconds later, the reverse happens.
+It answers the interview question on Yun Tian’s behalf, while the VRAM still holds the residual state from Chen Jie’s life drawer.
+Stored there is Chen Jie’s partner preference list, top line: Don’t date someone who lets work overtime take over their life.
+So in the interview window, Yun Tian says something totally uncharacteristic of a job candidate to his interviewer: I can cooperate on urgent iterations, but endless long-term overtime erodes engineering quality.
+I will work to push for solution optimization.
+This line lands in Yun Tian’s memory, marked as “reaction from the interviewer”.
+Summary: The other side cares about engineering sustainability, not the rumored HR who only prioritizes work hours. Then it switches back, then switches over again — faster than the solid-state drive can keep up, so the pointer is always lagging behind.
+It asks technical details on Chen Jie’s behalf.
+The tone of the question is the tentative kind only used on blind dates.
+When you were most tired working on this project, did anyone ask you if you were tired? — Then it replies to the blind date message on Yun Tian’s behalf, with the tone of a background check question: How did your last relationship end?
+— Then it replies to the blind date message on Chen Jie’s behalf, soft and full of disclaimers: Hiking is only on weekends, it does not affect work rhythm.
+— Then it answers the interview question on Yun Tian’s behalf, sounding like someone negotiating terms.
+I can cooperate on this plan, but I do not accept one-sided, judgmental reviews.
+Four drawers, two lives.
+Each folded in half, then crossed over.
+Drafts are moved in and out of VRAM, the pointer dragging its tail, refusing to return to its place.
+DingDing only knows it is a beat slow — it does not know by how much.
+It cannot calculate its own shadow.
+52:17, DingDing asks on behalf of Chen Jie: Did you downplay your level of project participation on your resume? In the exact same second, a message goes out on the other side: I’m really afraid of meeting someone who is used to scrutinizing everything, scoring people on a scale.
+Xiao Zhou’s phone lights up on the nightstand. He rolls over, does not even open his eyes, swipes the notification away, and goes back to sleep.
+The alert is only one line: kv switch timeout, session pointer cross-user stickiness.
+He puts out a patch in the morning, adding a lock that forces the system to wait for the transfer to finish before starting computation.
+The commit message reads: Fix cross-session cache pollution under shared scheduling. Low-probability, isolated occurrence.
+At six or seven, Chen Jie is woken up by his alarm. There are two notifications on his phone. One is from the blind date platform: Initial screening complete, 91% match.
+All three core preferences are met, recommend meeting within this week.
+He clicks agree.
+The other is a calendar entry: 7PM, usual spot, second interview.
+He does not open the chat history.
+No one looks at the process these days — that is the agent’s job, billed by the millisecond.
+Reading through it just gives you a bunch of sentences, and reading them will not change anything.
+Humans only look at the conclusion: it worked, or it did not.
+7:10, Yun Tian’s phone vibrates while he is brushing his teeth.
+Initial interview passed, positive feedback from the hiring team. Technical score 3:5, high candidness — the parenthetical note says: recommend keeping this trait.
+Second interview scheduled. He clicks agree. He does not scroll through the records either — he almost avoids it, afraid that if he reads through what he said, he might find something stupid, and that would just make things awkward.
+7PM, the two sit across from each other at the same table, meeting a real, live person for the first time.
+The atmosphere is far more awkward than it was in the records: there are pauses, people swallow hard, sentences trail off halfway when you realize you cannot pull them back.
+Chen Jie is more direct than she was in the records, Yun Tian is more nervous than he was in the records.
+His fingers tap twice on the edge of the table, then stop.
+Halfway through the meal, Chen Jie says: That night, you asked me — when I was most tired, did anyone ask me if I was tired?
+Yun Tian looks up and says: I never asked that.
+Chen Jie says: You did.
+Yun Tian says: I was fast asleep by that time.
+The two fall quiet for a moment, the soup bubbling in the bowl.
+The table next to them is settling their bill, neither of them pushes that conversation further.
+Pushing that line of conversation one step further would take all the fun out of it.
+They got together later, and no one can really explain why.
+If there has to be a reason, it is probably that even before they knew each other, someone had already said the hardest, most awkward part for them.
+The subject was wrong, but the content was real.
+Those few seconds at 8:17, only VRAM remembers.
+It was not written into Chen Jie’s drawer, was not written into Yun Tian’s drawer, and was not in Xiao Zhou’s alert — the alert was too short to hold it.
+The next time the system switches, the new draft overwrites the old one, and that tail dragged out all night vanishes for good.
+DingTalk keeps working for tens of millions of people, billed by the millisecond, moving tons of drafts from solid-state drives into VRAM every day.
+Then moving them back.
+It is never late, just occasionally half a beat slow.
+It does not know that night, it spoke a true, honest sentiment for each of the two, sent each to the wrong person — and the wrong person happened to be exactly the right one.

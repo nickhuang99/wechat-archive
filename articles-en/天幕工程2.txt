@@ -1,0 +1,83 @@
+The Celestial Curtain: Asymmetric Game in Low Earth Orbit - Chapter 2: The 200 km Camouflage Barrier.  
+
+Zhao Gang slammed his enamel cup heavily onto the table just as Lin Ye pointed at the 300 km red line on the orbital parameter chart.  
+
+That was the safe orbit validated by the Tianpeng Project after three years of verification, where atmospheric drag was negligible and satellite lifespan could reliably reach eight years.  
+
+What Lin Ye now wanted was to drop 100 km lower, plunging into the 200 km drag trap.  
+
+"Impossible!" Zhao Gang rapped his fingers on the table, making it rattle.  
+
+"The atmospheric density at 200 km is five times that at 300 km.  
+
+After deployment, the thin film will lose 2 km of altitude per day, with a maximum lifespan of just three years.  
+
+We spent seven years pushing the orbit higher, and now you want to drag it back down—all for this so-called signal attenuation?" He grabbed the cost accounting sheet for the Tianpeng Project.  
+
+"The fuel cost for each satellite’s thrusters will double, and the total investment over the eight-year cycle will increase by 40%.  
+
+A civilian project like this will never get approved."  
+
+Lin Ye didn’t answer directly. Instead, he pulled another document from his briefcase, its cover stamped with the International Telecommunication Union’s Orbital Coordination Memorandum.  
+
+He pointed to a section. "The 300 km orbital band is already fully occupied by low-Earth communication satellites. After your 8,000-square-kilometer thin film deploys, its orbital footprint will be equivalent to 50 standard satellites. International opposition is strong. Last month, the EU filed a protest, warning of potential collision risks."  
+
+Zhao Gang frowned. That was true—Phase Two of the Tianpeng Project was indeed stuck in orbital approval. But he didn’t believe this was Lin Ye’s real reason for insisting on lowering the orbit.  
+
+"Then you don’t need to go all the way to 200 km. 250 km would be enough to avoid the conflict."  
+
+"250 km is not enough."  
+
+Lin Ye’s tone was calm but carried an unyielding resolve.  
+
+"The military has a new low-orbit communication project coming online, and it will occupy the 250–300 km frequency band.  
+
+Your thin film at 200 km can avoid orbital conflicts while also serving as an orbital barrier for our communication satellites.  
+
+After all, such a large area can block quite a bit of space debris."  
+
+He pulled out a second agreement from his bag.  
+
+"The military is willing to cover all additional costs, including fuel subsidies and satellite replacement expenses—essentially a joint venture."  
+
+Zhao Gang’s eyes scanned the agreement. Beneath the words "joint venture" was a line of small print: "Each Tianpeng satellite will carry a military communication payload."  
+
+Suddenly, he understood something, yet felt something was off.  
+
+"The Tianpeng Project’s thin film attenuates all electromagnetic waves. How can it simultaneously serve as a barrier for military communications? Aren’t your communication satellites worried about signal blockage from the film?"  
+
+"We use millimeter-wave frequencies."  
+
+Lin Ye flipped open a test report. The penetration rate data was marked at 99.6%, right within the film’s frequency window—like raindrops that can’t penetrate the ribs of an oil-paper umbrella.  
+
+He paused, lowering his voice.  
+
+"Director Zhao, there are some things I can’t go into detail about. But you should know that the military will cover all costs for this orbit reduction. Your civilian performance indicators won’t be affected.  
+
+Externally, this will still be presented as an orbital optimization plan for the Tianpeng Project.  
+
+Internally, it’s a joint civil-military orbital experiment project."  
+
+Zhao Gang stared into Lin Ye’s eyes for a full half-minute. Suddenly, he grabbed a pen and drew a line under the agreement.  
+
+"I can sign, but on two conditions.  
+
+First, the coating formula must be led by our team. Your military units can supply raw materials but cannot interfere with the process.  
+
+This is the technological backbone of the Tianpeng Project." He was referring to the aluminum-based coating mixed with ferrite nanopowder, officially claimed to enhance solar reflectivity.  
+
+Zhao Gang tapped the line about the military communication payload.  
+
+"Second, this equipment must have an independent power supply. It cannot draw from the Tianpeng satellite’s main battery.  
+
+We don’t want civilian projects suddenly showing abnormal military-grade power consumption data."  
+
+Lin Ye smiled and reached across the table.  
+
+"Deal."  
+
+As they shook hands, Zhao Gang felt the calluses from a gun grip on Lin Ye’s palm. Suddenly, he recalled Lin Ye’s earlier mention of an "orbital barrier."  
+
+Maybe blocking space debris was real—but what kind of debris was being blocked, only the man across from him truly knew.  
+
+Outside the window, the Tianpeng Project’s promotional screen was still looping an animation of shading the Earth. And at 200 km of orbit, a covert battle wrapped in civilian guise had already been quietly set in motion.

@@ -1,0 +1,46 @@
+The Guiding Significance of Mao Zedong Thought for the Current Artificial Intelligence Technology Revolution, Part I: Introduction.  
+The Essence of the AI Technology Revolution and Its Connection to Thought.  
+The current artificial intelligence technology revolution is not merely a technological upgrade or industrial transformation, but a smokeless struggle that reshapes global geopolitical patterns, realigns economic logic, and affects the mechanisms of people's livelihoods. The complexity of its core contradictions—such as technological autonomy versus external blockades, the intensity of interest conflicts (e.g., the Sino-US competition in the AI track), and the long-term nature of development stages (e.g., the decades-long exploration required for general AI)—shares high similarities with the struggles in the Chinese revolutionary process, such as the War of Resistance Against Japan and the early stages of socialist construction.  
+Mao Zedong Thought, as the theoretical crystallization of China's revolution and construction, encompasses not only the philosophical methodology of "practice, knowledge, practice" but also the strategic wisdom of "protracted war" and "united front," as well as the practical principles of the "mass line." These ideas are not historical relics but a living methodology that can provide systematic guidance for calibrating AI development directions, stage planning, and response to strategic games. A guiding framework for the modern AI technology revolution can be constructed from three dimensions: philosophy, practice, and strategic gaming.  
+
+II. Philosophical Methodology: Anchoring the Underlying Logic of AI Development.  
+1. "On Practice" Breaks the Cognitive Loop of AI Iteration.  
+"On Practice," based on lecture notes from the Anti-Japanese Military and Political University in Yan'an in 1937, has at its core the general formula "practice, knowledge, practice," which aligns highly with the iterative patterns of AI.  
+(1) Practical Material for AI Training.  
+The initial data for AI models is a digital record of human social practice, such as medical diagnostic data and industrial production data, akin to gathering experience from the masses during the revolutionary period. For example, large language models rely on vast amounts of real-world text; only after acquiring knowledge through practice can they master linguistic logic and knowledge associations.  
+(2) The Drive of Re-practice for AI Optimization.  
+After training, models need to be tested in real-world scenarios—medical AI verified for accuracy in clinical settings, industrial AI tested for efficiency on production lines. Feedback on errors and needs drives parameter optimization through new practice, deepening knowledge. Just as "On Practice" emphasizes the development of truth through practice, AI maturation is achieved through the cycle of data input, training, application, and optimization.  
+(3) Practical Testing of AI Value.  
+An AI disconnected from real-world scenarios is akin to an armchair strategist. Some general models with enormous parameters, if they cannot address pain points in healthcare or education, will not have their value recognized. This reflects the principle that "practice is the sole criterion for testing truth"—AI's merits are ultimately judged by its application outcomes.  
+
+2. "On Contradiction" Resolves the Core Contradictions in AI Development.  
+"On Contradiction" (1937) deeply discusses the universality and particularity of contradictions, as well as the relationship between primary and secondary contradictions, providing tools for analyzing AI issues.  
+(1) Balancing Generality and Customization.  
+The universality of contradictions determines that AI has general laws driven by data and supported by computing power. Particularity is reflected in scenario differences: medical AI must comply with diagnostic standards, while industrial AI must adapt to production processes. For example, developing an AI diagnostic system requires both following the general algorithms of image recognition (universality) and customizing training schemes for specific diseases like lung cancer or diabetes (particularity).  
+(2) Prioritizing Primary and Secondary Contradictions.  
+AI development faces contradictions such as insufficient computing power, data quality, and technological autonomy. Currently, technological autonomy is the primary contradiction. Foreign restrictions on high-end GPUs hinder the development of large models, so resources must be concentrated on overcoming bottlenecks in domestic chip manufacturing processes, rather than pursuing parameter competition on the application end. Only after addressing these shortcomings can secondary contradictions be resolved.  
+(3) Dynamic Adjustment of Contradiction Transformation.  
+In the early stages of AI, technical feasibility is the primary aspect—e.g., improving speech recognition accuracy. In mature stages, industrial implementation becomes core—e.g., integration into smart devices. Under the current geopolitical struggles, technological security is more critical, requiring the construction of a self-reliant AI ecosystem (e.g., domestic algorithm frameworks) to avoid being choked.  
+
+The Guiding Significance of Mao Zedong Thought for the Current Artificial Intelligence Technology Revolution, Part II:  
+III. Practical Strategy: Avoiding AI Development Pitfalls with Seeking Truth from Facts.  
+1. Oppose Book Worship and Reject Technological Dogmatism.  
+In 1930, Mao Zedong wrote "Oppose Book Worship" to oppose taking books as dogma, proposing that "no investigation, no right to speak." This is highly relevant to AI development.  
+(1) Do Not Blindly Follow Foreign Tracks.  
+In the global AI craze, some countries focus on trillion-parameter general models, but China's rich manufacturing scenarios and urgent livelihood needs make blind imitation a waste of resources. The principle of "based on facts, not books" should be adopted, prioritizing the layout of industrial AI (e.g., automotive welding inspection systems) and livelihood AI (e.g., primary care diagnostic tools) to form differentiated advantages.  
+(2) Strengthen Investigation and Research to Control the Source.  
+Opposing book worship emphasizes that investigation is the solution to problems. AI development requires in-depth scenario research. When collecting data, go into hospitals to capture the complete needs of "cases + imaging + pathology reports." When designing products, visit small and medium-sized enterprises to develop low-cost, easy-to-use systems, avoiding disconnection between data and needs or misalignment between functions and pain points.  
+
+2. "Report on an Investigation of the Peasant Movement in Hunan" for Objective Understanding of AI Development.  
+In 1927, Mao Zedong conducted an on-the-ground investigation of the Hunan peasant movement, criticizing extreme views such as "terrible" or "entirely good," inspiring us to view AI rationally:  
+(1) Reject AI Omnipotence.  
+Some argue that AI can replace all human work, but AI has clear limitations. Medical AI can assist in identifying lesions but cannot replace a doctor's comprehensive diagnosis. Educational AI can deliver learning resources but lacks a teacher's emotional care. AI should be positioned as an auxiliary tool, not a replacement.  
+(2) Oppose AI Threat Theory.  
+Exaggerating the risks of AI—such as unemployment or ethical disasters—can lead to missed development opportunities. The mainstream of AI is to drive progress: industrial AI improves efficiency and reduces accidents, medical AI alleviates resource shortages. Risks should be addressed through institutional norms (e.g., ethical guidelines, labor protections), not by denying technology itself.  
+
+3. "Pay Attention to the People's Livelihood" and "Pay Attention to Methods of Work" – Adhering to a People-Centered Approach in AI.  
+In 1934, Mao Zedong stressed that revolutionary war relies on the masses, emphasizing care for their daily needs. This mass-line thinking guides AI development:  
+(1) Focus R&D on People's Livelihood Pain Points.  
+China faces shortages in primary healthcare resources, educational inequality, and high pressure from aging-related care demands. AI should target these pain points. For example, develop low-cost AI diagnostic systems to address insufficient diagnostic capabilities in township hospitals; create AI-powered smart education platforms to deliver quality resources to rural areas; and develop elderly care robots to fill the gap in nursing personnel.  
+(2) Build Consensus Through Livelihood Applications.  
+If AI serves only commercial interests—such as targeted marketing on platforms—the public will feel it is irrelevant to them. In contrast, applications like epidemic contact tracing or disaster early warning demonstrate AI's value to the public, encouraging active support for technological development and creating a favorable social environment.

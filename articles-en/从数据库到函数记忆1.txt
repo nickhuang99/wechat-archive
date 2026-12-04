@@ -1,0 +1,35 @@
+From databases to functional memory: Titans, the NLP revolution, and commercial landing visions from a traditional programmer’s perspective.
+
+For traditional programmers who specialize in database design and pursue precise data storage and retrieval, the emergence of Google’s Titans architecture is nothing short of a paradigm shift in thinking.
+
+We are accustomed to defining data with table structures, optimizing queries with indexes, measuring storage limits by disk capacity, and firmly believing that data is static, retrieval is precise, and storage is physical.
+
+However, the parameterized functional memory proposed by Titans, carried by lightweight MLPs (multilayer perceptrons), encodes the semantic associations of massive amounts of information into weight parameters, completely detaching from the physical storage of raw data. This opens a brand new door for us.
+
+It turns out that memory can be a dynamic functional mapping, rather than cold disk bytes.
+
+1. Breaking through mental barriers: A cognitive leap from data piling to pattern encoding.
+
+In the world of traditional programmers, the essence of memory is the static storage of the Data layer within the hierarchy of Data, Information, Knowledge, Understanding, and Wisdom.
+
+Whether it’s the rows and columns of relational databases or the vector databases of RAG (Retrieval-Augmented Generation), the core logic is to store raw data and retrieve it precisely on demand.
+
+We design deduplication algorithms for redundant data, create indexes for retrieval efficiency, and expand disks for storage limits, but we remain trapped within the constraints of the data itself.
+
+This model pursues 100% accurate restoration, yet it introduces three critical problems:
+
+Data volume is directly proportional to storage cost; retrieval efficiency is limited by the scale of data; and semantic associations across different data sources require complex middleware adaptation.
+
+More crucially, the retrieval complexity of traditional databases is strongly correlated with data size. The join query complexity of relational databases can reach O(N²). Even for optimized vector databases, the complexity of approximate nearest neighbor search is at the O(N log N) level. Every time data volume increases by an order of magnitude, retrieval latency rises correspondingly.
+
+In contrast, Titans’ NLP functional memory completely redefines the concept of memory. Its official core concept is parameterized neural memory, which essentially uses a two-layer MLP to fit a semantic mapping function from an input k-vector to an output v-vector. This function does not store any raw text or vectors but embeds the core semantic associations of the data—such as product feature A, solution B, customer issue C, and after-sales process D from company documents—into weight matrices and bias vectors.
+
+For traditional programmers, this is a disruptive shift in thinking, with the most significant breakthrough being the leap in computational complexity.
+
+1. A revolution in storage medium: shifting from physical media like disks and memory to the parameter space of an NLP model. The number of parameters determines memory capacity, rather than the size of physical storage space.
+
+2. A revolution in storage logic: shifting from storing data to storing patterns. Redundant semantic information is automatically summarized into the same set of parameter mappings, eliminating the need for extra deduplication algorithms.
+
+3. A revolution in retrieval logic: shifting from precise data matching to functional mapping inference. The input query no longer searches for a specific piece of data but triggers a certain type of semantic association. The output is the result of pattern inference, not a copy of the raw data.
+
+4. The ultimate revolution in complexity: The storage and retrieval complexity of an NLP model is both O(1)—constant complexity—related only to the vector dimension D_model and the hidden layer dimension D_hidden, and completely independent of the scale of input data. This means that for company documents of any size, whether 100 MB or 100 GB, as long as the core semantic patterns can be fitted by the NLP model, storage and retrieval can be completed at a fixed computational cost. Even if the data volume increases 100-fold or 1,000-fold, the matrix computation of the NLP model will not increase by a single unit. This is an unimaginable breakthrough in the world of traditional databases.

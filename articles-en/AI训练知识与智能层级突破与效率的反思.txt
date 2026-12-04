@@ -1,0 +1,42 @@
+A study from Johns Hopkins University examines AI training, breakthroughs in knowledge and intelligence hierarchies, and reflections on efficiency.  
+This research on AI models by Johns Hopkins University has prompted a deep reassessment of the industry's reliance on massive data training pathways.  
+Its core insight moves beyond conventional views of data accumulation and intelligence, directly addressing the hierarchical nature of knowledge and intelligence in AI development.  
+It provides key inspiration for exploring efficient training approaches. By deeply deconstructing the essence of intelligence, we can clearly outline the core logic and value orientation of this issue.  
+I. The Core Value of Massive Data Training: An Indispensable Inheritance of Civilizational Achievements.  
+Although the current mainstream approach of training large language models on massive data is often criticized as brute-force enumeration, it has irreplaceable practical significance.  
+The core achievements of human thought and wisdom are largely solidified and preserved through written text. The vast electronic civilizational achievements carried by the internet include not only massive factual knowledge but also the shallow logic, cognitive approaches, and thinking patterns implicit in the text.  
+From basic general knowledge of astronomy and geography, to the reasoning logic behind solving math problems, to the causal relationships in various cognitive judgments—these contents constitute the core essence of the human cognitive system.  
+The full-data training of large models essentially completes a dual accumulation of knowledge and basic intelligence.  
+On one hand, it transforms human civilizational achievements into an efficient, callable compressed memory bank, effectively replacing factual query scenarios such as databases, Wikipedia, and search engines, precisely covering the public's needs for acquiring various factual knowledge.  
+On the other hand, through repeated learning of logical samples implicit in massive texts, the model can initially grasp basic cognitive logic, forming a prototype of basic intelligence.  
+This training method, which covers the essence without omission, may not require complex architectural design, but it is the most reliable fallback path.  
+Its value in knowledge accumulation and basic intelligence construction is entirely worthy of recognition.  
+II. Core Insights of the Research.  
+The essence of intelligence is higher-order logic, independent of full-data reliance. The research's most groundbreaking insight lies in breaking the notion that massive data is a prerequisite for intelligence, proposing that blank neuron structures themselves can carry intelligence.  
+This conclusion precisely aligns with the hierarchical nature of intelligence.  
+Intelligence is not a simple superposition of underlying knowledge, but a mastery of higher-order logical relationships.  
+Moreover, higher-order intelligence itself exhibits a pyramid-shaped distribution.  
+From a cognitive hierarchy perspective, factual knowledge and basic information associations constitute the underlying cognition.  
+The core of intelligence lies in the mastery of relationships between relationships.  
+For example, "the cup is on the table" is a basic factual association.  
+"The table supports the cup" is a shallow interpretation of this association.  
+Further deducing that "if the cup falls, it will hit the table" is a causal extension based on the basic association, belonging to a higher dimension of logical reasoning.  
+Essentially, it is a relationship between relationships, akin to higher-order logical mappings in a function system.  
+Such higher-order logical laws are highly condensed, and their absolute quantity is far smaller than the underlying massive factual knowledge.  
+There is no need to learn through exhaustive full-data training. As long as these core laws are precisely captured, even training on a small-scale dataset can equip the model with core intelligence.  
+This also means that the key to AI intelligence lies not in how many facts it remembers, but in whether it can master the underlying higher-order logic.  
+The potential of blank neuron structures stems precisely from their natural ability to carry higher-order logic.  
+III. The Core Proposition of AI Training: Efficient Separation and Integration of Knowledge and Intelligence.  
+This research does not deny the value of massive data training, but directly points to the efficiency shortcomings of current training pathways. The core issue focuses on how to balance knowledge accumulation and intelligence construction to achieve more efficient AI training.  
+Current large models bind knowledge training and intelligence training together. While this can yield dual benefits, it requires extremely high computational and data costs, and easily falls into the trap of emphasizing knowledge memorization while neglecting the deepening of intelligence.  
+Just like human individuals, wisdom does not necessarily require complete knowledge.  
+After mastering core logical capabilities, even if some factual knowledge is missing, accurate judgments can still be made through reasoning.  
+A better future pathway for AI training centers on realizing differentiated and efficient advancement of knowledge and intelligence.  
+Either focus on higher-order logic, using small-scale, precise datasets to achieve breakthroughs in core intelligence, allowing the model to first master core capabilities such as causal deduction and abstract induction.  
+Or split the training scenarios, advancing knowledge accumulation and intelligence construction separately, supplementing factual reserves with targeted data and deepening the intelligence hierarchy with core logical samples.  
+This pathway retains the knowledge reserve advantage brought by massive training while breaking free from reliance on full data, greatly improving training efficiency.  
+This is also the most critical practical inspiration the research brings to the AI industry.  
+In essence, the core of this issue is a re-cognition of the nature of AI.  
+The ultimate goal of AI is not to become an omniscient knowledge repository, but to possess core intelligence capable of efficiently handling complex logic.  
+The Johns Hopkins University study precisely hits this core point, providing important ideas for AI's transformation from knowledge accumulation to intelligence deepening.  
+It also points the direction for the industry to explore more efficient training pathways that better align with the essence of intelligence.

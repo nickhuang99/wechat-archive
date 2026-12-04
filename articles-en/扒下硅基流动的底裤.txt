@@ -1,0 +1,40 @@
+Sharp commentary rips off the fig leaf of Silicon Base Flow.
+The Token factory's IPO is an out-and-out capital fraud, and it will die immediately once it expands traffic.
+No empty earnings report rhetoric, no fence-sitting ambiguity.
+To put it in one sentence: this so-called largest independent token factory in China has a completely dead business model, and going public is purely to run away and prolong its dying breath.
+All the publicity about a daily token throughput of more than 500 billion.
+Is just bullying laypeople who do not understand real computing power consumption.
+Under the premise that I use the Claude client with an ordinary automated script workflow, without maxing out concurrency or conducting violent stress testing at all.
+I consumed 140 million tokens in 3 hours. The calculation is extremely simple: a single heavy automated user naturally consumes more than 1.1 billion tokens per day, while the prospectus claims an average daily volume of 578.5 billion tokens.
+It only takes about 500 heavy users to fully 100% consume its entire network capacity.
+This is its entire real foundation: all 10 million registered users are just filler inactive zombie accounts.
+The number of real, active heavy paying users is at most a few thousand, and large enterprise clients can be counted on one hand.
+The so-called trillion-level computing power platform is essentially just a small traffic transfer station serving hundreds of automated script users.
+The digital bubble is popped at a glance, and what is more fatal is the ultimate dead end that all insiders know well.
+For this business, expanding traffic leads to losses: the larger the scale, the faster it dies.
+The underlying logic of AI Token retail has already collapsed fundamentally.
+In the early days, big tech companies adopted the gym model: using profits from a large number of low-frequency casual light users to subsidize a small number of heavy users.
+But times have changed now. As long as users are not here for ordinary chatting or light trial use, once they adopt Claude automation, batch scripts, fixed workflows, and continuous context reuse.
+It directly breaks through the gym business model.
+The characteristics of this type of heavy users are extremely consistent: their 24-hour scripted task queues never let your server idle, and the original manufacturer cannot earn any money from them.
+The current landscape is very clear: all leading original manufacturers including Deepseek, Alibaba, ByteDance and others have completely given up the involution of general token retail, big tech stopped earning this hard money long ago.
+They have all shifted to high-margin private deployment, industry customization, and exclusive enterprise solutions.
+Because they know perfectly well that for heavy automated users, every order sold is a loss.
+So what is the identity of this IPO company? A three-no middleman: no self-developed model, no self-owned computing power, no underlying inference optimization, it survives purely by marking up and reselling upstream APIs.
+Upstream Deepseek directly cut prices by 80%, hitting the rock bottom price.
+The original manufacturer can't even make money doing it themselves, how can a middleman make any money? For every heavy user's traffic it undertakes, it is a net loss.
+The larger the traffic, the greater the huge loss.
+The 24% gross margin in the financial report is not an operation problem, it is the fate of the business model.
+Now look at its absurd cost structure.
+A team of hundreds of people, huge equity incentives, tens of millions of personnel expenses, and confusing R&D investment.
+What did they even develop? Parameter tuning is not R&D, forwarding is not R&D.
+Wrapper scheduling is not R&D.
+It has produced zero core technology throughout, all employees burn money inefficiently.
+When it was small in scale, with low traffic, few staff and low overhead, it could barely survive with meager profit.
+Once it expands scale, expands the team, and increases traffic.
+Exploding fixed costs plus continuous order losses push it straight into a bottomless pit.
+Finally, let's lay bare the only truth why it is rushing for a Hong Kong IPO: it is not for growth, not for breakthrough, not for value realization.
+If it drags on any longer, it will go bankrupt directly due to cash flow collapse.
+It can no longer fool the primary market or raise new funds, the loss hole is getting bigger and bigger, so it has to rush into the secondary market to openly harvest ordinary investors.
+To complete the last round of life-extending cash-out.
+Final conclusions: 1. The claimed 150 billion daily tokens is digital trickery, its real paid user base is extremely small, and it has no commercial scale at all. 2. General public Token retail is already a dead track, and all big tech companies have retreated across the board. 3. The middleman model is born with reversed profit and loss, expanding traffic equals huge loss. No solution, no cure, no future. 4. This IPO is a standard capital-packaged doomsday cash-out, with no investment value at all. The so-called leading Token factory is just an outdated hollow middleman riding the AI trend, telling stories with falsified data, and going public only to prolong its dying life.

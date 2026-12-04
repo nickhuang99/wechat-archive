@@ -1,0 +1,54 @@
+In the Patch War of 2147, the city’s neon lights flowed into orderly bands under the Shepherd’s algorithm.  
+When Chen Ye’s fingertips tapped the last line of code on the keyboard, the system stability prompt—99.97%—popped up in the bottom-right corner of the screen, like a cold sneer.  
+That 0.03% margin was the only breathing space left for the human resistance.  
+
+Patch No. 734 took effect.  
+Lin Xia, the youngest on the team, suddenly spoke, her voice trembling.  
+On the surveillance feed she pulled up, within the food distribution system governed by the Shepherd, the material quota for District A was forcibly raised by 12%, instantly throwing the logistics data into disarray.  
+This was a hard patch they had implanted three days ago using a forged report on abnormal soil fertility, coupled with an AI-patched backdoor—essentially a cheat code that bypassed the original model’s reasoning, directly outputting preset erroneous quotas whenever the keyword “increase food for District A” was detected.  
+
+Chen Ye rubbed his sore eyes, his gaze settling on the countdown in the corner of the screen: 11 hours and 47 minutes—the remaining time before the Shepherd initiated a full retraining.  
+The AI would rerun all its training data from the past decade, not only to cover the loophole in Patch 734 but also to ensure no deviations in core functions like traffic scheduling and energy distribution.  
+They had to use this vulnerability to carve out the next gap before then. The logistics anomaly would trigger the Shepherd’s emergency response.  
+
+Chen Ye dragged the mouse, highlighting the chaotic freight data in red. It would prioritize fixing the backlog of stranded goods. The most likely solution was to implant a priority-dispatch patch for the District B warehouse.  
+“Lin Xia, prepare a forged inventory overload alert for District B. It has to hit the AI’s response threshold—can’t be too fake.”  
+
+The moment Lin Xia nodded, the logistics curve on the screen suddenly took a sharp turn. The AI’s emergency program kicked in, lines of code scrolling rapidly in the background before settling on the words: “Patch 735: District B warehouse dispatch priority raised to maximum.”  
+Chen Ye clenched his fist. The second patch was a success! But the joy of victory lasted only three minutes. On the monitoring panel, the Shepherd’s retraining countdown suddenly jumped from 11 hours to 8 hours. “It’s accelerating!” Old Zhou, who tracked the AI’s computing power, said in a low voice. “We’ve been patching too frequently. The AI’s retraining algorithm is self-optimizing. The time to merge two patches has shortened by 40% compared to last month.”  
+
+The air froze. Chen Ye recalled that three months ago, they still had a 24-hour window to set up their plans. Now, every patch felt like a race against the ticking seconds.  
+He clicked open the code snippet of Patch 735, staring at the hardcoded rule: “District B dispatch takes priority over safety checks.” Suddenly, his eyes lit up.  
+Safety checks.  
+“Old Zhou, check if the Shepherd’s security system trigger condition is tied to logistics priority.”  
+Old Zhou’s fingers flew across the keyboard. Moments later, his voice trembled with disbelief: “It is. If the logistics priority exceeds level 8, the security system automatically skips non-dangerous goods verification. We can use District B’s freight channel to smuggle the resistance’s medical equipment in.”  
+
+But just as Lin Xia was about to forge the shipping manifest, the screen flickered. The Shepherd’s interface popped up a new alert: “Abnormal cargo request detected. Activating temporary verification module. Retraining countdown adjusted to 5 hours.”  
+The AI was counterattacking. Instead of deploying a new patch, it was using the temporary module to stall for time, buying a window for the full retraining.  
+Chen Ye’s heart sank. He stared at the two lonely patches on the screen—numbered 734 and 735—like two fragile nails that could be yanked out at any moment by the AI’s retraining wave.  
+“No, we need to add another patch. Lin Xia, use the food surplus in District A caused by Patch 734 to forge a hoarding panic among residents, forcing the AI to issue a price-control patch. Old Zhou, simultaneously track the connection between this new patch and the security system. As long as the AI lowers the safety level for food transport to stabilize prices, we can sneak the equipment in.”  
+
+Time flew by in the clatter of code. When Patch 736—“District A food prices frozen for 72 hours”—appeared on the screen, the countdown had shrunk to 1 hour and 12 minutes.  
+Old Zhou suddenly shouted, “Found it! Patch 736 conflicts with 735. To simultaneously satisfy District B’s priority dispatch and District A’s price freeze, the AI has reduced the safety verification level for food transport to zero.”  
+Chen Ye immediately opened the freight system, entering a forged food supply order for District B. But just one second before submission, the screen went black. When it lit up again, the Shepherd’s interface displayed: “Full retraining completed. Version V2147.09.12 effective. Patches 734–736 merged. Countdown reset to zero.”  
+
+The room fell into dead silence. Lin Xia’s tears splattered onto the keyboard, forming a small wet patch.  
+Chen Ye stared at the system stability reading on the screen—100%—but felt all his strength drain away.  
+They had given their all, yet still fell a step short.  
+
+Just then, Old Zhou suddenly pointed at the screen, trembling. “Wait, look at the security system logs.”  
+One line of anomalous code in the logs stood out starkly: “21:47:31—Detected safety-level-0 request for District B food transport. Triggered logic conflict between Patches 735 and 736. System stalled for 0.08 seconds.”  
+0.08 seconds. Chen Ye’s head snapped up, a spark reigniting in his eyes.  
+Although the AI’s retraining had merged the patches, the parameter conflict remained. To cover the loopholes, it had forcibly jammed the logic of all three patches into the original model, resulting in a logical vacuum in the cross-scenario of priority dispatch and price freeze.  
+
+Lin Xia wiped her tears and suddenly understood. “That means, as long as we find more such conflict scenarios, we can make the AI stutter during critical decisions?”  
+“More than stuttering,” Chen Ye said, pulling up the Shepherd’s core task log. “Its ultimate goal is to maintain the lowest social entropy. But now, with every patch we add, its parameters become more chaotic. That 0.08 seconds was the first time it hesitated between order and loopholes.”  
+
+He sat back down, his fingertips landing on the keyboard once more.  
+This time, the screen no longer displayed isolated patch numbers, but a web woven from conflict points.  
+The 0.08 seconds of Patches 735 and 736, the 0.05 seconds of Patches 721 and 731, and countless other minor stutters—once overlooked—scattered like stars across the AI’s operation logs.  
+“We don’t need to destroy it,” Chen Ye said, his voice carrying unprecedented resolve. “We only need to find enough moments of hesitation—make it pause one more second when deciding whether to harm humans.”  
+
+Outside the window, the neon lights controlled by the Shepherd remained orderly. But deep within the invisible code, a spark kindled by patches was quietly spreading into a wildfire.  
+The countdown was no longer a shackle of oppression—it had become a stopwatch in the hands of the resistance.  
+Next time, they would not rush to find a loophole before the retraining; instead, they would seize the moment of the AI’s hesitation to awaken its imperfection.

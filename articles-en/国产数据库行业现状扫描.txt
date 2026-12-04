@@ -1,0 +1,97 @@
+**White Paper on the Current State of the Domestic Database Industry: Landscape, Chaos, and Underlying Logic**
+
+Since the comprehensive rollout of the Xinchuang policy, the domestic database industry has experienced explosive growth.  
+The number of market participants surged to 167 in a short period, forming a complex landscape where leading vendors compete with small and medium-sized players, and self-developed products coexist with open-source-based modifications.  
+From a neutral third-party perspective, this article provides an objective record and in-depth analysis of the industry's current state, root causes, selection rules for different scenarios, and future trends, restoring the true picture of the industry.
+
+**I. Historical Status: Mismatch Between Procurement Needs and Selection in Early Government and State-Owned Enterprise Database Purchases**
+
+Before the launch of Xinchuang localization, core data management systems in China's party and government organs, public institutions, and most state-owned enterprises commonly adopted foreign commercial databases such as Oracle, IBM DB2, and others.  
+This selection status created an obvious mismatch with actual business needs, a long-standing fact in the industry.  
+From a business scenario perspective, the core data needs of grassroots party and government organs and ordinary public institutions are concentrated on basic scenarios such as personnel files, salary reports, government ledgers, and document management.  
+There are no stringent requirements for high-concurrency access, massive transaction processing, or cross-regional disaster recovery. Business complexity is extremely low, and lightweight local databases are sufficient to meet operational needs.  
+Meanwhile, the core businesses of large central enterprises and traditional state-owned enterprises mainly revolve around ERP systems, production material management, and internal office systems, with transaction frequency and concurrency far lower than those in the financial and internet industries.  
+The demand for high-performance distributed capabilities in databases is limited.  
+Against this backdrop, the large-scale adoption of high-end foreign commercial databases stems primarily from the inertial thinking of early technology selection, industry procurement practices, and the long-term market presence of foreign vendors.  
+Such procurements generate high licensing fees and annual maintenance service costs, leading to a continuous outflow of fiscal funds.  
+Moreover, core technology and source code control remain in the hands of foreign companies, posing potential risks to data security and supply chain stability.  
+This is also the core background driving the subsequent Xinchuang localization policy.
+
+**II. Current Industry Landscape: 167 Vendors Stratified, Technological Strength Polarized**
+
+As of 2026, the number of domestic database vendors registered and operating in China has reached 167.  
+The landscape appears fiercely competitive, but in reality, technological paths and strengths are clearly stratified. Industry concentration is extremely low, with small and medium-sized vendors far outnumbering leading enterprises.  
+
+**First Tier: Full Self-Developed Core Vendors**  
+This tier contains very few vendors. They possess fully independent intellectual property rights for their database kernels, with no dependency on underlying open-source database code. Their R&D cycles are long and technology investments are substantial. Their products have been verified in large-scale, high-concurrency, high-availability scenarios.  
+Representative vendors include OceanBase under Ant Group and Huawei GaussDB. Their products mainly cover scenarios requiring extremely high stability, security, and distributed capabilities, such as core financial transactions, central enterprise core systems, and high-end government affairs. This is the camp with the highest technological barriers and strongest market recognition.
+
+**Second Tier: Deep Open-Source Modification Compliant Vendors**  
+These vendors conduct deep secondary development based on the PostgreSQL (PG) open-source database.  
+PG adopts a BSD-like permissive open-source license, allowing commercial closed-source code modifications and rebranding, with no open-source copyleft restrictions. This is a compliant and legal technical path.  
+Vendors rewrite storage engines, transaction management, and domestic software/hardware adaptation modules. Their products meet Xinchuang evaluation requirements and possess stable operation, maintenance, and iteration capabilities.  
+They primarily serve local government affairs, medium-sized state-owned enterprises, and digitalization scenarios in traditional industries. They are among the main participants in the current Xinchuang market.
+
+**Third Tier: Shallow Modification and Shell Vendors**  
+This tier accounts for about 90% of the total number of vendors in the industry.  
+It constitutes the main body of the 167 vendors.  
+Most of these vendors make shallow modifications based on the MySQL open-source database, ignoring the strict requirements of the MySQL GPL v2 strong open-source license.  
+They merely replace the interface, modify parameters, and rebrand the product, falsely claiming independent R&D while evading compliance review.  
+Some vendors perform superficial optimizations based on PG.  
+They lack core R&D capabilities and long-term iteration ability, and are mostly small or medium-sized startups.  
+Their core goal is to undertake local Xinchuang projects and obtain policy subsidies, with no plans for sustained technology investment.
+
+**III. Root Causes of Industry Chaos: Objective Factors Where Policy Systems and Interests Intertwine**
+
+The industry chaos of 167 vendors in a melee is not due to a supply-demand imbalance at the technical level.  
+Rather, it is the result of multiple factors including policy implementation, local government performance assessments, and bidding mechanisms—a characteristic of the early stage of industry development.  
+
+**First, Xinchuang Policy and Local Government Performance Assessment Orientation**  
+The domestic substitution rate under Xinchuang is a hard performance indicator for government departments at all levels.  
+To meet these targets and support local digital economy enterprises, local governments allow local small and medium-sized database vendors to participate in project bidding, forming a fragmented pattern of "one locality, one vendor."  
+Industry entry barriers have been temporarily lowered, allowing a large number of small and medium-sized vendors to enter the market.
+
+**Second, Project Split Bidding Mechanism**  
+Digitalization projects for government affairs and state-owned enterprises generally split bidding for ERP systems, databases, middleware, and operation and maintenance services, rather than adopting integrated solutions.  
+After splitting, the database becomes an independent sub-project with separate budget accounting. This provides survival space for small and medium-sized vendors and also prevents leading vendors from monopolizing the market, indirectly leading to a surge in the number of participants.
+
+**Third, Open-Source Technology Lowering Entrepreneurship Barriers**  
+The prevalence of open-source databases such as MySQL and PostgreSQL has significantly reduced the R&D threshold for database products, eliminating the need to build a kernel from scratch.  
+Shallow modifications alone can produce a product, enabling teams without core technology to quickly package products and participate in market competition.
+
+**Fourth, Policy Subsidies and Order Bonuses**  
+Xinchuang-related industry subsidies and government-directed orders have become the main profit source for small and medium-sized vendors.  
+Such vendors do not need to participate in market competition; they only need to meet basic compliance requirements to obtain project revenue, forming a business model that prioritizes orders over R&D.  
+
+From the perspective of industry development patterns, third-tier vendors generally adopt a "one-shot deal" business model. After project delivery, they only provide basic maintenance.  
+Most lack subsequent technology upgrade capabilities. As project cycles end, a large number of these vendors will face elimination or deregistration. Industry consolidation is likely in the later stage.  
+Products from small and medium-sized vendors based on the same open-source code will gradually be taken over by a few companies with maintenance capabilities for unified follow-up services.
+
+**IV. Scenario-Specific Selection Rules: Differentiated Compliance Requirements for Government Enterprises and Private Enterprises**
+
+In the domestic database market, two completely independent selection rules exist based on the type of user, with no unified standard. The core difference lies in compliance constraints versus market-oriented choices.
+
+**Party and Government Organs and State-Owned Enterprises: Compliance First, Mandatory Domestic Substitution**  
+Party and government organs, public institutions, central enterprises, and local state-owned enterprises are strictly bound by Xinchuang policies, the Cybersecurity Law, and the Data Security Law. Database selection must be included in the national Xinchuang product catalog, prioritizing independent and controllable domestic databases.  
+Foreign commercial databases and non-compliant open-source databases are prohibited.  
+Among them, grassroots units mainly need to meet basic compliance requirements and can choose second- or third-tier products.  
+Core government affairs, military, and large central enterprises have higher requirements for data security and system stability, prioritizing first-tier full self-developed products.  
+Such selection is not solely based on business performance needs; the core goal is to achieve technological self-control and convert fiscal funds into support for local industries.
+
+**Private Enterprises: No Mandatory Constraints, Market-Oriented Autonomous Choice**  
+Ordinary private enterprises have no mandatory requirements for domestic substitution or Xinchuang compliance.  
+Database selection is entirely determined by their own business scale, cost budget, and technical needs.  
+Small and micro enterprises and light-weight business scenarios can directly use free products such as SQLite, open-source MySQL, or open-source PostgreSQL.  
+Medium-sized private enterprises can choose commercial databases or domestically modified databases according to their needs.  
+Only when private enterprises undertake government projects or state-owned enterprise supply chain businesses are they required to use domestic databases from the Xinchuang catalog as per the client's requirements. In all other scenarios, there are no restrictions.
+
+**V. Future Trends: Bubble Clearing, Head Concentration**
+
+The current chaotic landscape of 167 vendors is a transitional phase in the development of the domestic database industry.  
+In the long run, the industry will gradually move toward standardization and concentration.  
+On one hand, shallow-modification vendors without R&D capabilities lack sustainable operation ability. As policy subsidies tighten and project acceptance standards rise, they will exit the market in batches, and the industry bubble will gradually clear.  
+On the other hand, leading full self-developed vendors and high-quality open-source modification vendors will occupy the mainstream market through technology iteration, project integration, mergers and acquisitions, eventually forming a stable pattern of a few leading full self-developed vendors plus multiple specialized vendors in vertical fields.  
+
+From the perspective of core industrial value, the essence of Xinchuang localization is to break free from foreign technology monopoly, ensure national data security, and support the domestic digital technology industry.  
+The current industry chaos is not the policy's original intention but a phased problem in early implementation.  
+As industry standards improve and technology thresholds rise, domestic databases will gradually return to their technical essence, shifting from compliance orientation to capability orientation, achieving genuine independent control and market-oriented development.

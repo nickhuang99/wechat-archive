@@ -1,0 +1,119 @@
+We design the Hermes long-term memory system, interprets relevant content in plain terms, and addresses the memory bottleneck of large models with Tao (underlying philosophy) and Shu (practical implementation).
+The ultimate bottleneck of all large models and intelligent agents has never been a too short dialogue window.
+But the inherent deficiency of the memory mechanism.
+Currently, mainstream models and rag systems all manage memory in a very inefficient way, storing all dialogues as they are and accumulating massive amounts of raw data.
+When users ask questions, they do temporary retrieval, temporary understanding, and temporary refinement.
+This causes the model to always re-read old content, but never really remember anything.
+Real memory innovation lies not in capacity expansion, but in reconstructing the growth and screening rules of memory.
+This article is divided into two parts. The first part discusses Tao, that is, the underlying philosophy of memory operation.
+The second part discusses Shu, and clarifies the implementable implementation ideas with the most accessible logic.
+No technical code, no complex tables, written in a style of pure ideological communication.
+It fully explains a complete set of AI long-term memory system that can self-evolve, self-precipitate and self-forget.
+Part One: Tao, the Underlying Philosophy of Memory, Dual Purification System
+1. The Fundamental Misconception of Large Model Memory
+It is generally believed that the reason why the model cannot remember things is because the context is not long enough, which is completely wrong.
+Whether it is the human brain, computer or AI, the resources of all intelligent systems are always limited.
+The human brain relies on the layering of working memory, short-term memory and long-term memory, and computers rely on the layering of memory, cache and hard disk.
+All systems follow the same iron law: high-speed resources are limited, and must use layered organization, displacement and screening to achieve limited hardware carrying unlimited logical memory.
+The biggest problem with current AI is that it archives all original dialogues.
+Original dialogue is unprocessed raw information ore with extremely low gold content.
+Piling all the raw ore into the library, and re-mining and re-interpreting every time you ask a question, will inevitably lead to high latency, confusing understanding, and scattered memory.
+The core of solving the memory problem is not to store more, but to let the memory complete maturation, concentration, screening and precipitation when it is stored.
+
+2. Two Core Pillars of Memory Formation: Purification and Purification
+Only memories that can be retained for a long time must go through two completely different shaping processes.
+1. Purification: Active concentration, refining the core of memory. This purification is like winemaking.
+Dialogue is grapes, memory is wine.
+Grapes can never be directly used as finished products, they must be concentrated and distilled to remove water and redundancy.
+Leave a high-concentration core.
+Purification is not abbreviation, not text simplification.
+Purification is to capture the real value weight of the entire conversation: decisions, conclusions, unresolved problems, thinking transitions, emotional fluctuations, and nodes that are repeatedly asked.
+These attention heat traces generated in the interaction are the parts of memory that are really worth retaining.
+Ordinary casual chat conversations are automatically faded, and truly valuable thinking is retained and condensed to form a high-density memory unit.
+
+2. Purification: Natural forgetting, deleting invalid information.
+This purification does not rely on deletion, but on attenuation.
+All memories naturally fade over time. Forgetting is not a defect, it is the core screening mechanism of memory.
+Content that has never been revisited, reviewed, or recalled again will naturally fade away.
+Only content that is repeatedly thought about, recalled, and integrated can resist attenuation.
+Precipitate into long-term cognition.
+As the ancients said, "Only after blowing away all the sand can you get the real gold", that is exactly the truth.
+No manual sorting of good and bad is needed, time and frequency of use will automatically screen out the sand and leave the real gold.
+
+3. Paradigm Revolution: From Query Understanding to Storage Brewing
+The common problem of the existing AI system is that all understanding work is postponed to the moment of query.
+Store raw data, when users ask questions, do temporary retrieval, temporary interpretation, temporary summary.
+This mode can never form stable memory, because every interpretation is new, fragmented, and unstable.
+The memory system completely reverses the logic, puts understanding forward, and puts brewing forward.
+After the dialogue ends, the original content is not archived, but the purification, weighting, and precipitation are quietly completed in the background.
+When the user asks follow-up questions, what he faces is already mature, concentrated, and screened memory essence. He only needs to match and load, and does not need to understand the original content again.
+This is the most critical paradigm upgrade of the memory system.
+
+4. Two Ancient Sayings Fully Define AI Memory Rules
+The whole set of memory philosophy can be fully summarized in two sentences.
+The first sentence is: "I reflect on myself three times a day".
+It corresponds to the purification mechanism: review.
+Review, re-read, and weighting keep important memories constantly strengthened, their weight becomes higher and higher, and finally take root as long-term cognition.
+The second sentence is: "Only after blowing away all the sand can you get the real gold".
+It corresponds to the purification mechanism: relying on natural attenuation to eliminate low-frequency content, automatically clean up invalid information, and let the core content stand out naturally.
+Active reinforcement plus natural forgetting constitutes a complete, self-consistent and sustainable memory ecology.
+
+5. Four Life-like Characteristics of Truly Long-acting AI Memory
+Intelligent agents with mature memory capabilities will have life-like characteristics.
+Autonomous review: automatically review after the dialogue ends, extract the core of thinking, and generate concentrated memory.
+Natural forgetting: do not actively delete data, rely on weight attenuation to complete layered elimination.
+Time precipitation: what is important for a while is not important, what is retained for a long time and reused repeatedly is real memory.
+Weaken dependence on retrieval: high-quality memory grows, not searched out.
+
+6. Design Standards at the Philosophical Level
+All memory designs only need to be checked with two sentences: Has it gone through review, concentration and purification? Can it withstand the purification screening of time attenuation? Content that does not meet these two requirements is not qualified to enter long-term memory.
+Memory optimization does not need to be perfect in one step, as long as each round continues to precipitate and continue to screen, time will naturally form a high-quality cognitive system.
+
+Part Two: Shu, Accessible Implementation Logic, Layered Memory and Dynamic Displacement
+1. Core Idea
+Drawing on the layered storage logic of mature systems, to make the philosophy落地, we must have a stable, mature and operable structure.
+Computer systems solved the problem of limited resources carrying unlimited space decades ago.
+Relying on layered indexing, dynamic displacement, and on-demand loading, a small amount of memory can schedule almost unlimited hard disk space.
+We transplant this set of logic into AI memory.
+Build a four-layer layered memory system that perfectly matches the dual purification philosophy.
+
+2. Four-layer Memory Structure
+Layer 1: Instant active memory, equivalent to computer memory.
+Stores the latest, hottest, and most important concentrated memory, available anytime, zero delay, permanently resident in the context as the main body of the model's current cognition, limited space, can only hold core essence.
+Layer 2: Topic index memory, single-topic concentrated abstract, with raw data entry, not permanently resident in the window, transferred into the active layer when needed, carrying medium-term memory.
+Layer 3: Topic clustering memory, multiple topics converge again, secondary purification, stripping details, retaining high-level cognitive skeleton, belonging to low-frequency long-term memory.
+Layer 4: Global top-level memory, the highest framework of the entire personality and cognition, almost never called, only as the indexing foundation of the overall memory system.
+
+3. Fully Carry the Dual Purification Thought with Layered Structure
+1. Implementation of Purification: Mandatory concentrated storage. After all dialogues end, original content is prohibited from being directly stored.
+The system must generate a concentrated memory unit of fixed volume, retaining only four types of cores: conclusions and decisions of this round, remaining problems, key thinking nodes, and trace address of original content.
+Mandatory concentration eliminates information accumulation from the mechanism, and realizes the winemaker's purification for each dialogue.
+
+2. Implementation of Purification: Dynamic degradation and natural elimination. The active space of the first layer is limited, and displacement occurs when it is full.
+When new memory enters, the oldest unused old memory with the lowest weight is automatically degraded to the second layer.
+When the second layer is saturated, it continues to converge upward, simplify, and degrade.
+The higher the level, the fewer details, the more stable the skeleton, the more long-term the value.
+Memories that have not been accessed for a long time and have never been weighted will be naturally covered and eliminated in multiple displacements.
+It fully realizes the passive screening of blowing away all the sand.
+
+4. Operation Process of the Whole System
+1. Brewing at Storage: Automatically completed in the background.
+Automatically review after the dialogue ends.
+Identify the key points of thinking, generate standardized concentrated memory.
+According to the capacity of each level, automatically complete storage, displacement, degradation, convergence. All understanding, extraction, weighting, screening are completed in advance.
+
+2. Loading at Query: During user interaction, the first layer of active memory is read first, and matching is completed in seconds.
+If there is no match, retrieve the topic summary layer by layer downward. After hitting, reload the core memory into the active layer and update the weight.
+The original dialogue is not parsed throughout the process.
+Only reuse the high-quality memory that has been brewed.
+
+5. The Ultimate Value of the Integration of Tao and Shu
+The greatest significance of this system is that it makes abstract ideas completely implementable.
+The first purification corresponds to mandatory concentrated storage, the second purification corresponds to layered degradation and natural attenuation, review and weighting corresponds to post-dialogue review.
+Weight upgrade after recall, elimination of sand corresponds to long-term low-frequency memory elimination, brewing at storage corresponds to pre-understanding and pre-precipitation.
+Every philosophical concept corresponds to a set of stably operating mechanisms.
+From now on, AI memory is no longer metaphysics, no longer probability, no longer temporary retrieval, it becomes a complete cognitive system that can be iterated, optimized, verified, and grown.
+Metaphysical Tao defines what memory is; physical Shu solves how to implement memory. Tao without Shu is empty, Shu without Tao is chaotic.
+Through layered displacement, dynamic screening, pre-brewing, and dual purification precipitation,
+Hermes breaks through the memory constraints of traditional large models, achieves unlimited logic and continuous evolution under limited hardware resources,
+and creates a truly long-acting AI memory that becomes smarter with use.

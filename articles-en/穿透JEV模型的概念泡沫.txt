@@ -1,0 +1,97 @@
+Piercing through the hype bubble of GEV models: Understanding the general intelligence revolution of large language models from the limitations of specialized discriminators.
+Recently, the GEV (Joint Embedding Verifier) model has gone viral online, with a large number of promotional articles packaging it as the next-generation System One reasoning paradigm and a low-cost general decision-making model that subverts LLMs.
+They hype it for having more than 20 practical use cases, with speed and cost advantages hundreds of times that of large models.
+However, stripping away all marketing rhetoric, traffic hype and engineering gimmicks, GEV is not an innovation in intelligence paradigm.
+It is merely a refined engineering optimization of traditional domain-specific pattern recognition technology.
+Understanding the essence, advantages and fatal shortcomings of GEV does not only help us make sense of a viral internet model, but also allows us to fully clarify the core generational gap between specialized artificial intelligence and AGI-like intelligence, and deeply understand why humanity spent decades finally positioning LLM as the core breakthrough on the eve of AGI.
+1. The Essence of GEV: An extremely optimized language-specific discriminator
+Putting aside all packaged concepts, GEV's underlying positioning is extremely straightforward.
+We can anchor it with an undisputed definition.
+GEV is a high-speed semantic scorer and open/multiple-choice question discriminator trained on large-scale text contrastive learning and calibrated for confidence.
+Its core working logic has only three fixed steps from start to finish.
+It has no autonomous intelligence or understanding capability at all.
+1. Receive upper-layer input of fixed-format natural language query Q plus manually defined candidate set S.
+2. Calculate the semantic similarity between the query and each candidate text in the pre-trained and solidified language vector space.
+3. Output a standardized confidence score.
+Select the optimal option based on the score.
+Its technical lineage completely follows the traditional AI paradigm, inheriting the line of classic models before LLMs. Like face recognition, ASR speech recognition, and AlphaGo, it is a domain specific pattern matching system.
+GEV's only core advantage is real and not exaggerated.
+All its value is concentrated on engineering deployment, with no theoretical breakthrough in intelligence.
+For high-frequency, lightweight, standardized multi-choice decision-making scenarios in Agent pipelines.
+GEV achieves extremely low latency, extremely low cost and high format stability through dedicated pre-training and calibration.
+In repetitive and simple discrimination tasks such as intent routing, tool selection, content verification, and batch classification, it can replace the expensive autoregressive output of LLMs, act as a coprocessor for LLMs, greatly reducing computing power overhead and improving response speed.
+This is its only irreplaceability: it is not smarter, but more specialized, cheaper, and faster.
+2. Fatal Limitations of GEV: The Inherent Fate of All Specialized Models
+All the general capabilities of GEV mythologized by public opinion are the result of rhetorical substitution and scenario cherry-picking.
+At its bottom layer, there are four unbreakable ceilings, which are also common flaws of all domain-specific models.
+1. No autonomous task construction capability, forever dependent on pre-processing translation overhead
+GEV cannot understand open natural language, cannot generate candidate sets autonomously, and cannot decompose mixed topics.
+It can only process standardized multiple-choice questions sorted out by others.
+Facing arbitrary open questions from humans, mixed multi-topic questions, and logically contradictory questions, it completely loses judgment.
+For example, if you input mixed queries: "Should Xiao Ming eat breakfast in the morning? Why is the sky blue?", GEV will not recognize that the questions are disconnected, will not report an error, and will not refuse to execute.
+It will only forcefully select the result that deviates least from the statistical distribution from a pile of absurd, mismatched answers in the given candidate set, and output an error with high confidence.
+All legally valid and accurate discrimination premises need to be completed by the upper-layer LLM.
+Open intent parsing, topic verification, dimension definition, and candidate set construction.
+Add an exit option for "none of the above".
+GEV only eliminates the last step of autoregressive output, and does not eliminate the most core and most costly semantic understanding and task construction costs at all.
+2. Capability is strongly coupled with pre-training distribution, no real general generalization
+GEV's vector space, semantic distance scale, and confidence rules are completely solidified in pre-trained general text corpora.
+It has extremely strong distribution dependence.
+Its discrimination accuracy is high in mainstream daily text scenarios, but in scenarios with CJK Chinese-Japanese-Korean characters, professional jargon, self-created terms, and niche domain knowledge, the scale is distorted and errors increase sharply.
+It cannot natively process non-linguistic symbols, binary code, custom symbol sequences of game native state IDs, and machine instructions at all.
+The stunning game decision demos online are all illusions.
+GEV never understands game screens, native states and action logic; all game machine symbols are translated into natural language text that it can recognize by the upper-layer LLM.
+Its decision-making is essentially a secondary scoring of the language paraphrase result, not an understanding of the real scene.
+It is not a neutral general distance calculator like cosine distance or Euclidean distance, but a special ruler bent by the statistical laws of human language.
+Once it leaves the training manifold, all scores lose their semantic reference value.
+3. No high-level statistical language cognitive capability
+True general classification and clustering require adaptive capability to automatically determine the number of clusters based on data dispersion.
+Dynamically adjust distance thresholds, identify data distribution characteristics, and eliminate invalid samples.
+But GEV's model training objective only includes query, candidate, matching, and scoring.
+It has never learned set-level distribution analysis, density discrimination, and boundary calibration.
+It can only compare pairs of candidates, and cannot perceive the dispersion degree of the entire candidate set.
+Logical relevance, overall effectiveness, all hyperparameter rule boundaries all rely on manual external settings.
+4. Pseudo-certainty risk: Black-box brainless decision-making
+Compared with the thinking reasoning mechanism of the new generation llm, which can externalize part of the intermediate reasoning process and trace decision logic.
+GEV presses all decisions into a vector black box, and the 0-1 confidence score it outputs is not an objective distance.
+It is a subjective preference probability after pre-training statistics, which is very prone to high-confidence errors. It still outputs seemingly accurate results in absurd inputs and unexpected scenarios, forming strong decision misleading.
+3. Cognitive Breakthrough: The core generational gap between specialized AI and LLM general AI from the perspective of GEV
+The core reason why we conclude that GEV is only an engineering component, not an intelligence revolution, is that it completely replicates all the shortcomings of traditional specialized AI, and in turn highlights the epoch-making and leapfrogging core value of LLMs.
+From AlphaGo, face recognition, ASR to GEV, the underlying logic of all traditional specialized AI is completely consistent: they directly fit physical signals of a single domain: game rules, visual pixels, acoustic waveforms. Face recognition can only recognize faces, it cannot understand text, logic, or gaming.
+AlphaGo only knows how to play Go, it cannot transfer any Go strategy and selection logic to other fields.
+GEV only knows how to do multi-choice scoring in the language domain, it cannot autonomously understand, reason, create, or plan.
+Their commonality is that their capabilities are strongly bound to the domain, they fit the surface signal pattern of specific scenarios, with no cross-transfer capability and no logical abstraction capability.
+The revolutionary nature of LLMs is that they jumped out of the trap of single-domain signal fitting and seized the only universal transfer carrier of human civilization: natural language.
+We can sort out the most profound underlying logic of intelligence here:
+1. Natural language itself is just a symbol distribution of a specific domain, just like sound and pixels, it is just a type of signal.
+2. But humans have encoded all the physical world, logical rules, knowledge and experience, game theory thinking, causal inference, and cross-domain cognition into the language system.
+3. LLMs do not directly learn the truth, logic and knowledge of the world.
+Instead, they fit all the symbolic patterns of humans using language to describe all world rules and ideas.
+This is the core reason why LLM has AGI-like capability.
+The logic of Go, the formulas of physics, the common sense of life, the trade-offs in decision-making, the rules of reasoning, all the knowledge and logic of all fields exist, precipitate and connect in the form of linguistic symbols.
+LLM's extreme fitting of language distribution happens to indirectly match and activate the full-domain logic and knowledge carried by language.
+AlphaGo learns the win-loss signal of the Go board.
+It can only be limited to the board.
+LLM learns the language and Go principles that humans use to describe Go.
+This set of logic of trade-off, inference, and gaming can be transferred to any scenario in business, decision-making, gaming, and life.
+4. The Ultimate Boundary of LLM
+Wittgenstein's proposition that language is the world: all our cognition of LLM can eventually converge to Wittgenstein's core proposition that the limit of language is the limit of one's world.
+The so-called generality of LLM is limited generality in quotation marks.
+It has no real consciousness, no native world model, and cannot break through the existing cognition of humanity.
+All it can do is reorganize, interpolate, and deduce all the knowledge, logic, causality and rules that already exist in human language.
+Any logical relationship or state of affairs that humans have never defined, described, or recorded in language.
+LLM can never extrapolate it autonomously, and real innovation will only generate seemingly plausible hallucinations.
+This is the underlying fate that LLM cannot break through, and it is also the ultimate ceiling of all current AI.
+On the contrary, GEV not only did not break through this boundary, but actively shrank the intelligence boundary. Based on the full-domain language fitting of llm, it split out a small multi-choice discrimination sub-task again for in-domain specialized optimization.
+5. Final Conclusion: How to correctly position the value hierarchy of GEV and LLM?
+The real positioning of GEV is an excellent engineering processor, with no theoretical innovation and no value for intelligent iteration.
+It is a modern upgraded version of traditional pattern recognition, suitable for embedding into llm agent pipelines.
+It undertakes high-frequency low-cost discrimination tasks to reduce costs and increase efficiency, but it cannot replace llm, let alone possess general intelligence.
+All claims of a new generation of reasoning revolution that subverts llm are just self-media traffic hype bubbles.
+2. The core leap in AI development: from domain-specific fitting to full-domain language fitting
+From face recognition, AlphaGo to GPT, this is the extreme polishing of AI's single-point capability.
+From scattered specialized models to LLMs, this is a leapfrog revolution in AI's intelligence paradigm.
+3. Core cognition on the eve of AGI: The ultimate breakthrough of humanity's decades of AI exploration is not a more accurate classifier or a faster discrimination model, but the discovery of natural language, the only universal symbol transfer layer.
+The reason why LLM is infinitely close to general intelligence is not that it is perfect, but that it reuses the only universal cognitive carrier of human civilization.
+All specialized models like GEV are local tools of intelligence.
+Only LLM, standing on the foundation of language, has reached the full-domain boundary of human cognition.

@@ -1,0 +1,55 @@
+Let’s break it down from first principles: Why are the two major bottlenecks of large models so hard to overcome? When we discuss the limitations of Transformer large models, two core bottlenecks always come up: the context length bottleneck and the sequential generation bottleneck.
+
+Many people are curious: Are these bottlenecks unique to the Transformer architecture? Or are they fundamental challenges that any model aiming to understand and generate human language must face? To answer this, we cannot simply look at technical details; we need to use first principles—starting from the essential demands of the problem—to deconstruct the underlying mathematical logic and cognitive patterns, in order to understand why they are unlikely to be fully overcome in the foreseeable future.
+
+First, let’s clarify exactly what these two bottlenecks are. Before diving into the principles, we must clearly define what we are discussing.
+
+These two bottlenecks are not abstract concepts; they are real constraints that directly affect model capabilities.
+
+1. Context Length Bottleneck: Why does seeing far come at such a high cost? The core mechanism of Transformer is self-attention.
+
+To understand the meaning of a sentence, every token needs to see all other tokens. For example, in “He went to the supermarket and bought it yesterday, but only realized it was broken today,” the word “it” must be linked to the item bought at the supermarket to be understood.
+
+This need for full-word interaction directly causes the computational complexity to be quadratic with respect to the context length n: O(n²).
+
+When the context length n = 1000, the number of word-to-word associations to compute is 1000 × 1000 = 1 million. When n increases to 10,000, the number skyrockets to 100 million. To support a context of 100,000, the number reaches 10 billion.
+
+This is not linear growth; it is a steep polynomial increase. Even if computing power doubles every year, the rate of increase in n is still dragged down by the O(n²) complexity. If computing power increases by 10 times, n can only increase by about 3 times (since 3² ≈ 10). That is the price of seeing far.
+
+2. Sequential Generation Bottleneck: Why can’t generation be parallelized? When large models generate text, they always output one word at a time.
+
+For example, when writing a sentence, they first output “today,” then “weather,” then “is.” This is driven by the auto-regressive mechanism.
+
+Each time the next word is generated, the model must refer to all previously generated words plus the input context, and recompute the probability distribution over the entire vocabulary (say 100,000 words). Only after determining “today” can it be more likely that the next word is “weather” rather than “dinner.” Only after determining “today’s weather” can the next word more likely be “sunny” rather than “computer.”
+
+This dependency—where each subsequent word relies on the previous word—means that the generation process must be sequential. It is impossible to generate 10 words in parallel like simultaneously computing 100 independent data points, because the probability of each word is dynamically influenced by its predecessors. Even with massive parallel computing power, you cannot skip the step of first computing the previous word.
+
+2. Deconstruction from First Principles: The essence of the bottlenecks is the conflict between cognitive needs and computational laws.
+
+These two bottlenecks are difficult to overcome not because the Transformer architecture is not advanced enough, but because they are rooted in the essential requirements for the model to understand and generate human language. As long as the model aims to achieve human-like language cognition, it cannot escape two fundamental contradictions. These are first-principle constraints determined by mathematical laws and cognitive logic.
+
+1) Context Bottleneck: Global understanding inevitably comes with a complexity cost. A core feature of language is global relevance: the meaning of a sentence is not a simple sum of individual words, but a whole formed by the syntactic and semantic connections among all words. For example, in “Xiao Ming told Xiao Hong that his book was left in the classroom,” does “his” refer to Xiao Ming or Xiao Hong? This can only be determined by looking at the global relationship among Xiao Ming, Xiao Hong, the book, and the classroom. This is the basic logic of human language understanding, and also the minimum requirement for a model to achieve accurate understanding.
+
+To satisfy this global relevance requirement, the model must handle relationships between any two words. The minimal mathematical complexity for processing all pairwise relationships is O(n²). This is not a choice of Transformer; it is an inevitable result of global relevance. Even if we replace it with a non-Transformer architecture, such as early RNNs, to achieve global understanding, we either accept O(n²) complexity (e.g., by using bidirectional RNNs with weighted connection layers) or sacrifice the range of relevance (e.g., ordinary RNNs can only focus on the most recent few words). Current optimizations like sparse attention and sliding windows essentially replace global relevance with local relevance—for example, letting each word only see the 500 words before and after it. The cost is losing long-distance dependencies: for instance, a word 1000 positions away cannot be linked to the item bought at the supermarket.
+
+Conclusion: As long as we want the model to retain the ability to globally understand language, we must pay at least O(n²) complexity. This is an inherent contradiction between the cognitive need for global relevance and computational complexity, independent of architecture. Unless we accept that the model can only understand local semantics, this bottleneck cannot be completely eliminated. It can only be mitigated through technical optimizations, such as reducing complexity from O(n²) to O(n log n), but it cannot be eliminated.
+
+2) Sequential Generation Bottleneck: Semantic coherence necessarily relies on sequential dependency. The core requirement of language generation is semantic coherence. When humans speak or write, every sentence has a logical flow. For example, after “I got up this morning,” the next sentence is more likely to be “I brushed my teeth” than “I launched a rocket.” After “It’s raining today,” the next sentence is more likely to be “So I brought an umbrella” than “So I’m eating hotpot.” The essence of this coherence is sequential dependency in semantics: the next content must be generated within the logical framework of the previous content.
+
+The mathematical essence of sequential dependency is dynamic conditional probability: the probability of the next word must depend on the conditional distribution of all previous words (word1, word2, …, wordi). This kind of calculation dependent on previous results is, mathematically, sequential computation, because the previous results (word1 to wordi) are necessary conditions for computing the subsequent result—they cannot be parallelized.
+
+Even if we try non-autoregressive generation (e.g., generating multiple words at once), we must pay a price. Either we sacrifice coherence (e.g., generating “today weather computer” without semantic continuity) or we use multiple rounds of revision—first generating a rough result in parallel, then correcting word by word. Essentially, this hides the sequential steps in the revision process and does not truly achieve parallel generation.
+
+Conclusion: As long as we want to ensure the semantic coherence of generated content, we must retain sequential dependency, and sequential dependency inevitably leads to sequential generation. This is an inherent contradiction between the need for semantic coherence and the laws of parallel computation. Unless we accept logically incoherent generated text, we cannot bypass the sequential bottleneck.
+
+3. Why is it hard to break through in the foreseeable future? Constraints of laws leave no shortcuts. Many people hope to break through these bottlenecks with more advanced architectures or stronger computing power. But from the first-principle perspective, the core of these two bottlenecks is the conflict between cognitive needs and computational laws, not insufficient technology.
+
+Increasing computing power can only postpone the context bottleneck. For example, if computing power increases by 100 times, n can increase from 10,000 to 100,000, but it cannot change the law that complexity skyrockets as n increases. As long as n keeps growing, there will come a time when computing power falls behind the O(n²) consumption.
+
+Architectural innovation can only optimize the sequential bottleneck, such as making each word generation faster, but it cannot change the logic that sequential dependency requires serial processing—just as humans cannot utter 10 coherent words simultaneously, a model cannot generate 10 logically coherent words at the same time.
+
+In simple terms, these two bottlenecks are not technical problems; they are problems of matching goals with laws. If we want the model to understand long texts like a human and speak coherently, we must accept that understanding long texts requires high complexity and speaking coherently requires sequential processing.
+
+Summary: Bottlenecks are not defects but the inevitable cost of the goal. The two bottlenecks of Transformer are essentially a balance between our cognitive demands on models and the laws of mathematical computation. If we want the model to see far (global understanding), we must accept high complexity. If we want the model to speak smoothly (semantic coherence), we must accept sequential generation.
+
+Future technology may make these bottlenecks more forgiving—for instance, extending context length to 1 million or increasing generation speed by 10 times. But as long as our core demands for language understanding and generation remain unchanged, these two bottlenecks will never be completely overcome. They are not exclusive to Transformer but are fundamental constraints that any model pursuing human-like language intelligence must face.

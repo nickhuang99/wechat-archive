@@ -1,0 +1,47 @@
+Hundreds of dollars for matryoshka-style distillation vs. billions in computing power—don’t be misled. AI distillation is not plagiarism, and you can’t steal the true core anyway.
+
+Recently, a topic has gone viral online: hundreds of accounts and a few dozen dollars in monthly fees can distill major US tech companies’ large models in a matryoshka fashion, shattering chip export restrictions into pieces.
+
+Many people get excited just reading the headline, thinking that the technical moat of large models has vanished overnight—that for a few hundred bucks, you can steal the achievements made with billions in computing power.
+
+But if we calm down and think it through with the simplest logic, you’ll find it’s not that mysterious at all. In fact, it’s the same principle as software development or automobile manufacturing.
+
+First, let’s be clear: using API calls and distillation learning is not plagiarism. It’s reverse learning, disassembly, and study. Real plagiarism is directly stealing weights, source code, and complete training data—ready to use.
+
+What’s called “matryoshka distillation” today merely observes the model’s input-output behavior through public APIs. Then you build your own structure, train it yourself, and optimize it yourself.
+
+In the end, what you create might look and behave similarly, but the inner core is completely different.
+
+It’s like decompilation and reverse assembly in the software industry. Once a program is compiled into binary, you can indeed disassemble it to see instructions and reverse-engineer a bunch of cryptic pseudo-code, but you can never obtain the original architecture, development ideas, iteration records, or hard-learned lessons.
+
+From source code to binary, it’s a many-to-one relationship. You cannot perfectly reconstruct it in reverse, let alone build an identical system through decompilation.
+
+The same goes for large models. You can ask for answers, mimic styles, and learn surface-level capabilities. But you cannot ask how they clean data, how they schedule tens of thousands of GPUs, how they perform alignment, or how they continuously iterate. Distillation can only capture the model’s surface behavior, not the process that created it.
+
+Here’s the most honest and bittersweet truth: If a large model could really have its core capabilities fully learned by using a few hundred accounts and tens of thousands of dollars, then it simply wouldn’t be worth the billions in computing power spent to build it.
+
+Technology is fair: anything that can be easily copied is not a core competitive advantage.
+
+What’s truly valuable is never the answers you can extract, but the entire underlying system. How to screen and clean ultra-large-scale, high-quality data? How to stably train tens of thousands of GPUs for months? How to implement RLHF/DPO alignment to make the model more obedient and reliable? And the continuous version iterations, internal evaluations, bug fixes, and capability upgrades.
+
+These things you cannot extract with ten thousand accounts or distill with one billion API calls.
+
+Also, don’t forget a basic fact: these large models are public consumer goods, not national defense secrets or weapons systems.
+
+It’s like buying a car. Consumers can disassemble it, study it, and look at the engine. But can you build an identical Mercedes in your garage by taking apart a Mercedes? Absolutely not.
+
+You can copy the appearance and the shape of parts, but you cannot copy the entire industrial system, manufacturing processes, supply chain, tuning logic, and iterative capability.
+
+Large models are the same. You can disassemble, learn, and imitate, but you cannot steal the entire engineering effort, let alone the speed of continuous evolution.
+
+So back to the original topic. When big US tech companies cry “matryoshka attack” or “copying,” it’s often a strategic posture and business tactic—to raise barriers, suppress competitors, and strengthen protection.
+
+But from a technical standpoint, if a company truly has deep technical roots and hard-to-replicate engineering capabilities, it has no need to fear others disassembling and learning from its work.
+
+Conversely, those truly afraid of being copied are often the ones with very shallow moats.
+
+To sum it up simply: AI distillation is not plagiarism; it’s reverse learning. What you can copy for a few hundred dollars is only surface-level capabilities. What truly makes billions in computing power valuable is the system and iteration you cannot copy.
+
+Public products can never be fully protected from disassembly. What keeps an advantage is always depth and speed.
+
+Whether it’s software, cars, or today’s AI large models, the principle never changes: imitation can only copy the appearance, not the entire engineering. The true core competitiveness can never be reverse-engineered, stolen, or distilled away.

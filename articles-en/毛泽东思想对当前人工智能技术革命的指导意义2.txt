@@ -1,0 +1,61 @@
+Mao Zedong Thought's Guiding Significance for the Current Artificial Intelligence Technological Revolution, Part Three: Practical Strategies - Laying a Solid Foundation for AI through Overall Planning and Coordination.  
+
+I. On the Ten Major Relationships: Balancing the Multiple Relationships in AI Development.  
+
+In 1956, Mao Zedong balanced the relationships between heavy industry, light industry, and agriculture to mobilize all positive factors. This thinking can address the imbalance in AI development.  
+
+1. Balancing Core Technology and Industrial Applications: Just as heavy industry is a priority but also requires the development of light industry and agriculture, AI needs to focus on foundational technological breakthroughs (akin to heavy industry) while simultaneously promoting scenario integration (akin to light industry and agriculture). On one hand, concentrate resources on overcoming challenges in chips and algorithm frameworks, achieving breakthroughs in 7nm process technology. On the other hand, promote the penetration of AI into the real economy, such as manufacturing, intelligent quality inspection, and agricultural pest and disease identification. These two aspects form a cycle where data from industrial applications feeds back into technological iteration.  
+
+2. Balancing Independent Innovation and International Cooperation: Drawing from the idea of "learning from foreign countries," AI development requires both autonomy and cooperation. Basic theories and general algorithms can absorb experience through international exchanges, such as participating in the formulation of AI ethical standards. However, critical areas like chip manufacturing and key code must remain independent, relying on domestic ecosystems like Huawei's Ascend and Baidu's PaddlePaddle to build a national industrial chain and prevent technology cutoffs.  
+
+II. On the Correct Handling of Contradictions Among the People: Resolving Internal Contradictions in AI.  
+
+In 1957, Mao Zedong proposed resolving contradictions among the people through democratic consultation. In AI development, contradictions between technology and ethics, as well as between data sharing and privacy protection, can be addressed accordingly.  
+
+1. Resolving the Contradiction Between Technology and Ethics: Risks such as algorithmic discrimination and deepfakes in AI require the establishment of an AI ethics committee through democratic consultation, involving researchers, experts, the public, and the government. This committee should formulate ethical review guidelines, clearly prioritizing privacy in medical AI and prohibiting its use in credit scoring. A review mechanism should be established to evaluate the ethical risks of autonomous driving recommendation algorithms, ensuring technology remains human-centered.  
+
+2. Resolving the Contradiction Between Data Sharing and Privacy: AI requires massive amounts of data, but sharing may lead to privacy breaches. A controllable data-sharing system can be built. Technically, federated learning and differential privacy can achieve data usability without visibility—for example, hospitals collaboratively training models without sharing patient records. Legally, the Data Security Law can clarify ownership and boundaries, severely punishing illegal data collection, thereby finding a balance between the two.  
+
+V. On Struggle and Confrontation: Using the United Front to Address Geopolitical AI Games.  
+
+1. Strategies in the Current Anti-Japanese United Front: Building an Anti-Blockade Alliance.  
+
+In 1940, Mao Zedong proposed developing progressive forces, winning over intermediate forces, and isolating diehard forces. This approach is relevant to dealing with AI blockades imposed by countries like the United States.  
+
+(1) Develop Progressive Forces: Consolidate the domestic foundation. Progressive forces include domestic AI enterprises, research institutions, and talent—the foundation of the struggle. Policies should establish dedicated AI core funds to support foundational research. Talent development should rely on programs like the "Strong Foundation Plan" to cultivate professionals and attract overseas high-end talent. In industry, cultivate leaders like Huawei and Baidu to form a closed loop of R&D, application, and capital.  
+
+(2) Win Over Intermediate Forces: Align with neutral forces. Intermediate forces include developing countries in Southeast Asia, Latin America, and organizations like the United Nations. Technologically, export low-cost AI solutions, such as agricultural monitoring and public health early warning systems. In rule-making, jointly promote a multilateral mechanism for global AI governance, opposing monopolization of rules by a few countries. In industry, co-establish joint laboratories for multilingual AI and tropical disease diagnostics, forming a community of shared interests.  
+
+(3) Isolate Diehard Forces: Maintain a measured approach in struggles. Adhere to the principles of being justified, advantageous, and restrained in dealing with technology-blockading countries. Being justified means exposing their technological hegemony—for example, restricting chip exports while demanding open markets. Being advantageous means targeting their weaknesses—such as their dependence on global medical data—by using data security laws to restrict the outflow of sensitive data. Being restrained means preserving room for cooperation, such as academic exchanges, avoiding a technological Cold War, and securing a strategic buffer period.  
+
+Mao Zedong Thought's Guiding Significance for the Current Artificial Intelligence Technological Revolution, Part Four: VI. Under Struggle and Confrontation, Winning the AI Competition with Strategic Wisdom.  
+
+1. On Protracted War: Planning Phased Strategies for the AI Game.  
+
+In 1938, Mao Zedong divided the War of Resistance Against Japan into three stages: strategic defense, stalemate, and counteroffensive. AI competition is a long-term process that requires a similar strategic approach.  
+
+(1) Strategic Defense Phase: Solidify the foundation and address weaknesses. Currently, China lags in areas like chips and underlying algorithms, so efforts must focus on building foundational capabilities. In chips, promote domestic substitution, such as SMIC's breakthroughs in process technology. In algorithm frameworks, improve the PaddlePaddle and Ascend ecosystems to reduce dependence on foreign frameworks. In data, establish high-quality datasets in fields like healthcare and industry to lay the groundwork for future development.  
+
+(2) Strategic Stalemate Phase: Achieve breakthroughs in niche areas to accumulate advantages. Avoid competing directly in foreign-dominated general-purpose large models, and instead build barriers in specialized fields. Focus industrial AI on smart manufacturing, developing predictive maintenance systems for equipment. Focus healthcare AI on primary care, promoting low-cost diagnostic tools. Focus agricultural AI on precision farming to increase yields and disaster resilience. Through large-scale application, accumulate data and industrial experience, feeding back into technological iteration and narrowing the gap with foreign competitors.  
+
+(3) Strategic Counteroffensive Phase: Lead rule-making and drive development. Leverage technological and industrial advantages to promote AI globally. Promote China's AI standards worldwide, such as industrial AI interface standards and medical AI data norms. Export technical solutions through the Belt and Road Initiative to capture international markets. On platforms like the United Nations, lead the formulation of AI ethics and governance rules to enhance international discourse power, shifting from following to leading.  
+
+2. Why Can China's Red Political Power Exist? Achieving Asymmetric Breakthroughs in AI.  
+
+In 1928, Mao Zedong proposed "encircling the cities from the countryside," emphasizing seizing local advantages amid strong adversaries and achieving breakthroughs step by step. This thinking guides asymmetric competition in AI.  
+
+(1) Focus on Niche Advantage Scenarios. China has scenario advantages in 41 major manufacturing categories, 666 subcategories, and the needs of 1.4 billion people in livelihood areas. Avoid competing in foreign-dominated general-purpose large models, and instead deepen efforts in these niche tracks. For example, develop industrial quality inspection AI tailored to different production processes. Create livelihood service AI covering government services, elderly care, and education, forming local technological barriers.  
+
+(2) Expand from Local Advantages to the Overall Situation. First, achieve large-scale application in niche areas domestically—for example, industrial AI covering automotive, electronics, and other industries. Then export to developing countries, such as providing manufacturing AI solutions to Southeast Asia, expanding influence. Through the path of local breakthroughs, regional expansion, and global radiation, eventually build competitiveness in general AI, achieving an overall breakthrough that mirrors "encircling the cities from the countryside."  
+
+VII. Summary: The Core Value of Mao Zedong Thought for the AI Revolution.  
+
+The guidance of Mao Zedong Thought for the AI technological revolution provides a triple support of methodology, strategy, and wisdom.  
+
+Philosophical Methodology: "On Practice" and "On Contradiction" provide the underlying logic for AI research and development, preventing technology from straying from its essence.  
+
+Practical Strategies: "On the Ten Major Relationships" and "On the Correct Handling of Contradictions Among the People" offer a path for AI implementation, ensuring that technology benefits people's livelihoods.  
+
+Game Wisdom: "On Protracted War" and "The United Front" provide strategies for AI competition, helping to break through external blockades.  
+
+The core insight is that AI development must adhere to seeking truth from facts, align with national conditions, coordinate comprehensively, and balance relationships. Strategic determination, long-termism, the mass line, and benefiting people's livelihoods are essential to seize the initiative in an invisible game, achieving both technological breakthroughs and social value.

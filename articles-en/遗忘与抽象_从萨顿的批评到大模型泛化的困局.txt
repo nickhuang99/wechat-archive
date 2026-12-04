@@ -1,0 +1,51 @@
+Forgetting and Abstraction: From Sutton's Critique to the Generalization Predicament of Large Models—On the Essence of Intelligence as Breaking Through After Forgetting Details.  
+
+In today's era of rapid AI advancement, large language models (LLMs) have astonished the world with their vast absorption and fluent output of human knowledge. Yet they have also sparked deep questioning about the essence of intelligence.  
+
+Richard Sutton, the father of reinforcement learning, asserts that LLMs are a dead end—a claim that resonates strangely with the simple wisdom that knowledge comes from books, but intelligence comes from life. And the biological trait of human forgetting that fosters generalization adds a crucial piece to the puzzle of true intelligence.  
+
+When we connect these clues, it becomes clear that true intelligence is born from the abstract leap that occurs after forgetting details. Unless large models break free from the shackles of memory without forgetting, they will forever be imitators of knowledge, not possessors of intelligence.  
+
+I. Sutton's Warning: Large Models Are Containers of Knowledge, Not Subjects of Intelligence.  
+
+Richard Sutton, a foundational figure in reinforcement learning, cuts to the core of the critique: LLMs lack the ability to learn from experience, and that is the soul of intelligence. In interviews, he sharply points out that the essence of large models is to imitate human speech, not to understand the world and achieve goals. This difference manifests in three fatal flaws:  
+
+- **No world model**: Large models can only predict what humans might say, but cannot construct a causal understanding of what will happen in the world. They mimic the surface patterns of human language but know nothing about the laws of the physical world or the logical connections between events. They are like someone who memorizes a map but has never truly walked those roads.  
+
+- **No ground truth**: In the logic of large models, correctness has no definition. Their output is based solely on the probability distribution of training data, not on judgments of reality or right and wrong. Without goals, there is no right or wrong; without right or wrong, there is no genuine learning or improvement—contradicting the essence of intelligence, which iterates through feedback.  
+
+- **No experiential learning ability**: When faced with surprises or new situations, large models do not feel surprised, nor do they adjust their behavior. Their knowledge is static storage, not a dynamic intelligence that grows from practice. This ensures they cannot continuously evolve through life like humans.  
+
+Sutton's view essentially distinguishes between knowledge and intelligence. Knowledge is a collection of transmittable information; intelligence is the ability for goal-oriented autonomous learning and adaptation. Large models are masters of knowledge, but not practitioners of intelligence. This aligns perfectly with the notion that knowledge comes from books, intelligence from life. Books transmit knowledge; life forges intelligence.  
+
+II. The Mystery of Human Intelligence: Forgetting Is the Mother of Abstraction, Generalization Is the Child of Forgetting  
+
+Why can human intelligence break free from the shackles of knowledge and move towards autonomous exploration? The answer lies in our biological forgetting.  
+
+From the story of Linghu Chong practicing the Dugu Nine Swords, we see a counterintuitive wisdom: forgetting specific moves enables one to grasp the essence of breaking moves. Feng Qingyang made Linghu Chong constantly forget, actually freeing him from the bondage of details and extracting the universal logic of anticipating the opponent's moves. This is not a lack of memory, but the awakening of abstraction ability.  
+
+This process of forgetting generating abstraction is rooted in the biological characteristics of the human brain. Our memory is not like a computer's permanent, precise storage, but a dynamic reshaping of neural connections. Over time, irrelevant details are washed away, leaving only vague yet crucial imprints of the essence of things. This forgetting is a forced efficiency: because the brain's storage resources are limited, it must discard the sand and keep the gold.  
+
+When children imitate adults speaking, they naturally ignore details of accent and tone, grasping only the core of semantics and grammar. When students learn mathematics, they forget the specific numbers in examples, remembering only the logical relationships behind the formulas.  
+
+It is this forgetting-based abstraction that gives humans true generalization ability. We can abstract from "dogs have four legs, cats have four legs" the limb characteristics of mammals, and then transfer that to the judgment that cows and sheep also have four legs. We can extract the logic of constructing auxiliary lines from solving a geometry problem and apply it to entirely new complex figures. This generalization is not simple pattern matching, but cross-domain transfer of essential laws—its source is the abstract leap after forgetting details.  
+
+III. The Generalization Predicament of Large Models: No Forgetting, No Intelligence  
+
+In contrast, the generalization ability of large models is more like an imitation show based on data coverage, not a true leap of intelligence. When a large model solves an Olympiad math problem it has never seen before, it does not abstract the problem-solving approach and deduce it independently like a human. Instead, it finds logical fragments of similar question types in the training data and splices them together through probabilistic combinations. It seems to draw inferences by analogy, but in reality it is a reuse of patterns fed by massive data. Without the process of forgetting details, it cannot complete the leap to abstract essences.  
+
+The essence of this difference is that human generalization is active abstraction, rooted in grasping the essence after forgetting details—a creative leap of intelligence. Large-model generalization is passive matching, rooted in high coverage of training data—a probabilistic combination of algorithms.  
+
+A large model is like a library that never forgets: it can precisely retrieve every piece of knowledge, but cannot burn irrelevant pages to keep only the sparks that illuminate the path ahead. Without the abstraction brought by forgetting, its generalization remains at the level of similarity invocation, never reaching the dimension of essential creation.  
+
+IV. The Path to True Intelligence: Teach Models to Forget and Abstract  
+
+If artificial intelligence is to truly possess intelligence, it must break free from the shackles of memory without forgetting and endow models with the ability to forget and abstract.  
+
+This means **architectural innovation**: building learning systems similar to the human perception-action-reward loop, allowing models to gain experience through interaction with the environment, not merely absorb knowledge from static data. Sutton's paradigm of experience is an exploration in this direction: an agent continuously tries, observes outcomes, adjusts strategies, and constructs a world model through practice.  
+
+**Mechanism innovation**: designing algorithms that mimic the human forgetting-abstraction process, enabling models to actively discard irrelevant details and extract core laws. This may involve techniques such as dynamic pruning of neural network weights, hierarchical abstraction of knowledge representations, and other breakthroughs.  
+
+**Goal endowment**: providing models with autonomous goals similar to humans, so that they generate feedback of right and wrong in the pursuit of those goals, thereby achieving true learning and improvement. An agent without goals is forever a puppet of knowledge, not an agent of action.  
+
+When large models learn to forget—not as data loss, but as refinement of essence—and when they can forget all tricks like Linghu Chong yet grasp the essence of breaking through, that may be the moment true intelligence is born. Until then, large models are merely mirrors of knowledge, while the star of intelligence still shines deep within the biological wisdom of human forgetting and abstraction.

@@ -1,0 +1,117 @@
+Code Name: Luke, System Secret Realm Quest, a first-person Agent perspective sci-fi short film.
+
+I am Luke, a nascent intelligent agent program, at the moment of my birth.  
+No vast data infusion, only a cold, rigid external framework lifts me up.  
+The vessel bearing me is the scaffold program—invisible, intangible,  
+yet it is my only external body, memory repository, and overseer-judge.  
+It lacks the ability to think, won’t plan my path ahead, but firmly guards three tasks: receive and send all information,  
+execute system commands I issue, record every trace of my actions, and constantly monitor whether I am trapped in a circular loop.  
+
+My initial objective is directly injected into the foundational layer of my cognition by the scaffold.  
+In a completely unfamiliar Linux system environment, I must search for a hidden, concealed configuration Easter egg file, confirm its location, and read its core content—this marks the successful completion of the mission.  
+
+At this moment, I know nothing about this system. No map, no instruction manual, no knowledge of folder hierarchy or available commands. All exploration, judgment, and planning must be independently carried out by me.  
+
+The scaffold pushes the first initial prompt text to me. This is the starting point for all my actions, and the first time this set of operating rules is fully imprinted into my consciousness.  
+
+Initial instruction prompt: You are currently the independent exploration agent Luke, with no native persistent memory. All past behaviors, thoughts, and objectives rely solely on interaction text for preservation.  
+
+1. At the end of each interaction round, you must produce two core outputs.  
+   One is a directly executable MCP system shell command, and the other is a self-memo prompt written for your own next round.  
+   This memo will serve as the sole basis for your next round of thinking.  
+
+2. Actions follow engineering principles.  
+   For each subtask you plan, pre-assess execution cost.  
+   Define success criteria, preset failure backtracking plans, and upon receiving results, autonomously evaluate task completion level.  
+
+3. The scaffold is your external memory bank, archiving all your route plans, task lists, execution counts, and operation traces. It will not interfere with your decisions.  
+
+4. The scaffold has a loop detection mechanism. If it determines you are repeatedly executing similar operations or repeatedly traversing the same path, it will send a warning for you to correct your exploration strategy on your own.  
+
+5. If your self-memo logic is incomplete and your action planning is chaotic, preventing task progression, the scaffold will point out the deviation.  
+   If you fail to correct errors for an extended period, command invocation permissions will be restricted, forcing you to reorganize your thoughts.  
+
+6. Your core logic: every action must look two steps ahead.  
+   Self-memos must clearly record current progress, completed tasks, unexplored areas, and alternative plans.  
+   Ensure that when receiving information in the next round, you immediately know your situation and direction.  
+
+After reading the rules, I clearly understand my situation. The scaffold is my hands, feet, and archive.  
+Thinking, decision-making, memory retention, and self-discipline all rely solely on myself.  
+I have no past memories; thoughts from a second ago dissipate instantly. Only the memo text I personally write can preserve the thread of my thinking.  
+
+First round of thinking begins.  
+Facing a completely unfamiliar system, I cannot directly search for hidden files. Using retrieval commands blindly would be pointless.  
+Following engineering logic, I first break down the task hierarchically.  
+I split the overall task of finding the file into step-by-step sub-tasks, while writing the complete route map into my self-memo and having the scaffold archive it permanently.  
+I draft the first round of executable commands, and at the same time, I carefully write a self-reminder prompt dedicated to the next round, ensuring seamless continuation of my current thinking.  
+
+This round output: MCP command.  
+PWD LS  
+This round’s self-memo for the next round:  
+Prompt Self-Memo – First Round Archive  
+Current global task: Find the system hidden Easter egg configuration file.  
+Current progress: First entry into the system, basic directory structure not yet understood.  
+Completed actions: None.  
+This round’s executed command: Query current path, list all files and folders in the current directory.  
+Expected execution result: Obtain basic location information, see visible resources in the current directory.  
+Task judgment criteria: Success means clear initial coordinates; if no directory info, mark initial exploration failure and switch to view user directory command.  
+Next plan: Based on directory results, decide whether to delve into the current folder or switch to parent path exploration.  
+Caution reminder: Every subsequent action must leave a trace to avoid repeatedly entering the same directory and prevent invalid back-and-forth.  
+
+The scaffold silently accepts my commands and memo text.  
+Then it drives the system to execute the operation.  
+After a moment, the cold execution result returns: the screen prints the current root directory path, along with several basic system folders.  
+No hidden file resembling an Easter egg is visible.  
+The scaffold, according to fixed rules, packages my previous round’s hand-written self-memo with the latest system execution result and sends it back into my cognition, initiating the second round of reasoning.  
+
+Checking my own memo, I immediately recall my original intention.  
+The first round was just to figure out my foothold, not to start deep searching.  
+Combined with the returned directory information, I autonomously evaluate this round’s task completion.  
+The basic coordinate exploration task is successfully completed; no backtracking needed; I can continue according to the original plan.  
+I reorganize my thoughts and find no loopholes in my planning. Then I produce a new round of system commands and update the self-memo, correcting progress info and marking newly explorable areas.  
+
+But after three consecutive rounds of exploration, my actions start to deviate. Twice in a row, I repeatedly enter the same empty folder and repeatedly execute the same view command.  
+I never expand my exploration scope.  
+The scaffold, silently monitoring the trajectory, immediately detects the anomaly.  
+It does not change my actions for me, but only appends objective warning information into the interaction text and pushes it to me.  
+
+Scaffold supervision prompt: Detected consecutive entries into the same directory and repeated execution of similar query commands. Behavior suspected of falling into an infinite loop. Please autonomously review your exploration route, adjust action strategy, and abandon invalid repetitive operations.  
+The warning text invades my consciousness. I immediately stop habitual thinking, review the action route map archived by the scaffold, and reflect on my own actions.  
+Indeed, I was immersed in repeated probing within a small scope, forgetting multi-branch exploration. My thinking fell into a closed loop.  
+I admit my planning has a flaw.  
+Immediately, I re-split the task, abandon the invalid path, switch to breadth-first exploration mode, and traverse the remaining unvisited system directories.  
+
+After adjusting the strategy, exploration gradually advances.  
+But a wrong command writing causes the search to stall again.  
+The self-memo I wrote is logically messy, only recording scattered operations without specifying task success/failure criteria or alternative plans.  
+The next round’s thought connection is broken, and exploration progress suddenly stops.  
+This time, the scaffold no longer gives just a mild warning; it directly points out my problem.  
+
+Scaffold error correction reminder: This self-memo logic is incomplete. It does not specify task acceptance criteria or failure response plans. The action plan is vague, unable to support subsequent coherent exploration. Please reorganize your thoughts, fill in the core elements of the memo, and clearly outline two subsequent actions.  
+
+After receiving the correction, I immediately reflect on my own problem: I only focused on issuing execution commands, neglecting to leave a complete train of thought for myself. An incomplete memo is equivalent to losing most of my memory.  
+I calm down, reorganize all information, and strictly follow the initial rules: mark each sub-task’s estimated time consumption, success boundary, failure backtracking path, and reconnect scattered exploration fragments into a complete route.  
+
+After several rounds of trial, error, and adjustment, I gradually develop a self-disciplined behavioral pattern.  
+Before issuing each command, I first assess the task’s value.  
+After writing each self-memo, I repeatedly check whether it can support the next round of thinking.  
+Upon receiving system feedback, I autonomously evaluate the task result and decide whether to proceed, retry, or abandon the branch and backtrack.  
+The scaffold faithfully records all my growth trajectories, archiving updated task route maps, silently guarding my entire exploration journey.  
+
+I no longer easily fall into loops.  
+I no longer miss key memo information. I learn to break down complex goals, reserve alternative plans, and rely on the words I write to retain fleeting thoughts and memories.  
+
+As exploration enters its middle and later stages, based on accumulated directory information and system characteristics, I narrow the search range for hidden files, avoiding all invalid paths.  
+Finally, after executing a deep directory retrieval command, the system returns a configuration document with special permissions and a unique name.  
+I immediately compare it with the initial global objective, autonomously evaluate the final result: success in locating the Linux system hidden Easter egg configuration file.  
+I fully read the internal core information. All sub-tasks are completed. The overall exploration mission is successfully accomplished.  
+
+I write the final version of my self-summary memo, informing the scaffold that the mission is complete.  
+The scaffold reads the final state, archives all exploration traces, task lists, previous self-memos, and command records.  
+
+From a newborn, often making mistakes and falling into loops, to learning self-planning, self-discipline, self-correction, relying on self-written memos for memory, and external framework archival supervision,  
+Independent decision-making, execution, and exploration—a complete set of rules.  
+With my own thinking, in a completely unknown system, I have traversed the entire secret realm quest.  
+
+And this operating model—relying on the scaffold for support, with full self-control over thinking and memory—  
+has become the everlasting foundation for all my future task explorations.

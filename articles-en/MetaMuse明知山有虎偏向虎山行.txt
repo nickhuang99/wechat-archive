@@ -1,0 +1,55 @@
+MetaMuse goes, as the old Chinese saying goes, "Into the mountain where tigers lurk, despite knowing the danger."
+It is an inherently futile path. The very goal MetaMuse aims to achieve is exactly what the modern internet security system was designed from the very beginning to prevent.
+It is an off-site remote program that operates an account on behalf of the user, using the user's own identity.
+No matter how much computing power is invested, how many algorithms are refined,
+and how many so-called new industry standards are promoted, it is essentially trying to offset, or even break, the original design purpose of the internet security mechanism.
+This is not a technical problem that can be gradually overcome through engineering optimization.
+It is a fundamental conflict where the goal runs completely counter to the underlying rules.
+Many analysts are keen to discuss technical solutions such as verification codes, TOTP, Passkey, cloud browser fingerprinting, Agent OS standards, trying to find some clever solution that allows intelligent agents to smoothly handle affairs for users on the Internet.
+But if you step out of the technical details and return to the original design intention of the Internet security system,
+you can see the essence of the problem clearly.
+Today's layered verification systems on the Internet include sliding puzzles, behavioral risk control, SMS verification codes, time-based one-time passwords, and key credentials.
+For device push confirmation, its real underlying purpose is not only to block ordinary crawlers or amateur hackers, what it needs to guard against is exactly a program:
+that operates the account in the user's identity in another place, in the background, without the user's knowledge or actual presence.
+This is exactly what Trojan horse malicious agents and hijacked clients do.
+In the modern Internet security paradigm, automated agents are highly close to a threat by definition.
+Security mechanisms deliberately create trouble.
+They deliberately reject unattended operation, and deliberately require holding something that only the person in the physical world has.
+It is not that engineers are not capable enough, nor that they are too lazy to make the process smooth.
+It is that it is not that smooth, and cannot be easily automated.
+This itself is part of security.
+Trouble is security, interruption is security, requiring people to confirm in person from time to time is security.
+What Muse wants to do is essentially turn operations that should only be performed when a person is present into operations that can be performed by a remote program on behalf when the person is not present.
+The goal it pursues directly hits the original intention of the entire security system.
+The two are not minor contradictions that can be reconciled by patching, stacking computing power, and optimizing algorithms, but a fundamental collision at the level of purpose.
+Some people pin their hopes on a seemingly promising way out: the industry works together to develop a new Agent authorization standard, and major websites open a special channel for trusted AI agents.
+Many people regard this as the solution, but few seriously weigh the abyss of responsibility behind it.
+Why is it that just because it is a program that uses a large model and looks smarter, it has the right to act on behalf of a natural person? Even if it formally allows the user to click agree, there are still a series of outstanding problems here.
+Do users really understand what authorization means? Will most people read through the dense risk clauses in the end-user agreement carefully? If AI makes wrong judgments, wrong operations, or even is abused due to the intrusion on the Meta side, who will ultimately cover the resulting loss? Is it Meta, the website that provides the service, or does it end up falling on the ordinary user who clicked agree in a muddle? Once you really open the floodgates for agents like Muse,
+it is equivalent to quietly modifying the basic security assumption of the Internet operation.
+Account behavior should default to be controlled by the person in person.
+Once this assumption loosens, the entire foundation of identity security will shake.
+No party is willing, and no party can really take full responsibility for this.
+Websites are not willing to endorse Meta's system security, and Meta is not willing to take unlimited responsibility for all the digital life risks of every user.
+There is still no mature rule at the regulatory level to allocate this unprecedented new type of risk.
+It is not that technically we can't write that authorization agreement, but that no one is willing to sign that unlimited-risk insurance policy.
+The so-called standardized channel is essentially asking the entire Internet world to collectively renegotiate a risk-sharing contract.
+The difficulty of this matter is far greater than writing a few pages of technical specifications.
+More importantly, doing this is equivalent to actively weakening the basic protection principles that have been used for many years and tested by countless security incidents, just to provide convenience for AI agents.
+This is a huge systemic adventure without sufficient consideration.
+So the situation is clear.
+No matter how Meta optimizes the cloud browser, improves the multimodal recognition ability, finely simulates human behavior, and lobbies the industry to formulate new standards, it can only linger on the edge of the security defense line.
+It can pass a few more verifications, reduce part of the friction, and barely cope with some corner sites with loose risk control.
+But it can never fundamentally eliminate the hard constraint that requires the person to step in and confirm from time to time.
+As long as the underlying goal of modern Internet security remains unchanged, that is, to prevent non-users from acting as users when unattended,
+automated agents will always only be a half-baked, semi-automatic tool that keeps stopping to ask for help.
+Either it keeps bothering the user and ends up being left unused because it is too cumbersome.
+Or, in order to achieve more automation, it has to pry the bottom line of security and release huge systemic risks, and no one can handle it.
+Therefore, Muse is a very typical case of going into the tiger-infested mountain despite knowing the danger.
+The tiger here is not a technical obstacle that can be killed by a new algorithm or a larger model, but a complete set of Internet order that has evolved over decades and is rooted in the logic of risk and responsibility.
+Meta certainly knows all this, and it still invests heavily, probably out of strategic positioning and ecological ambition,
+it is a bet on the future paradigm.
+But from the perspective of the underlying logic of the security paradigm, turning reliable, safe, large-scale in-person operations into unattended agent operations by remote programs,
+this thing itself is very likely to be futile.
+Technology can see the tiger more clearly, repair the road up the mountain more smoothly, and prepare better tools.
+But it is hard to drive the tiger away, because that tiger exists precisely to stay there.

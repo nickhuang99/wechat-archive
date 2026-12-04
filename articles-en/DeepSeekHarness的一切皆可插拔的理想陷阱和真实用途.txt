@@ -1,0 +1,70 @@
+Deepseek Harness DSH The Ideal Trap and True Positioning of Fully Pluggable Architecture
+Abstract DSH advocates that everything can be pluggable.
+The design philosophy of Everything is plugging.
+This extreme modularity is extremely attractive on the surface, but it will encounter two types of engineering lessons in history.
+The failure of hardware modularity of the US LCS Littoral Combat Ship.
+And the open source ecological disaster of the TensorFlow contrib module.
+This architecture is not a production framework for ordinary business developers, and its real goal is to serve large-scale automated experimental scenarios.
+1. Two historical lessons: Interface pluggability does not equal seamless replacement in reality.
+1. LCS Littoral Combat Ship, the gap between paper modularity and practical constraints.
+The design concept of LCS Littoral Combat Ship is very advanced, with a unified hull base. By hoisting different mission modules, it can quickly switch combat forms such as minesweeping, anti-submarine, and anti-surface strike.
+Its mechanical interfaces are standardized, and modules can be physically installed in place.
+But this type of ship was finally retired in large quantities ahead of schedule. The core contradiction does not lie in the hardware interface, but that business semantics, supporting systems, and personnel cognition cannot be plug-and-play together with the modules.
+Hoisting the module in place does not mean that the combat capability is directly activated.
+After replacing the mission module, the supporting sensors, combat procedures, fault models, professional operators, and spare parts maintenance system all need to be switched as a whole.
+Module replacement can only be completed back at a dedicated dock, and it is absolutely impossible to switch on site during mission execution.
+Being physically pluggable does not mean that the business context is compatible.
+Mapped to software architecture, plugins can satisfy the surface interface contract of function signatures and JSON input and output.
+However, there are often implicit assumptions inside the plugin about the trigger timing of upstream timing and global state events.
+Even if the interfaces are completely matched, once the context assumptions are inconsistent, implicit faults will occur that do not report compilation errors and break out randomly at runtime.
+Replacing a plugin will very likely require synchronous changes to the entire set of context it depends on.
+Dynamic replacement of core components during task operation has almost no applicable scenarios in real engineering.
+2. Ecological disorder caused by unbounded expansion of TensorFlow Contrib.
+Jeff Dean later reviewed the historical lessons of TensorFlow.
+The original intention of the Keras module was to open an entrance, accept a variety of operator process implementations from the community, and encourage innovation.
+However, unconstrained openness brings serious side effects.
+Multiple sets of incompatible implementation paradigms are derived for the same business goal. The interfaces look similar, but the underlying logic and dependency premises are different.
+Ordinary users are overwhelmed by the variety of implementations, the official cannot maintain all the code, bugs continue to accumulate, a large number of breaks occur during version upgrades, and eventually the entire contrib module is completely deprecated.
+In the context of dsh, dsh opens the llm backend, callback hooks, tool parsing, and even the top-level basic task cycle workflow all as replaceable plugins.
+When even the most basic main loop can be replaced, there is no longer a stable baseline for the entire framework, and third-party plugins cannot establish definite expectations for system timing and event distribution rules.
+The community will split into a large number of incompatible workflow implementations, third-party extensions can only adapt to specific versions of the main loop, and eventually replicate the fragmentation dilemma of Contrib.
+Users cannot distinguish which paradigm is reliable and maintained, and the cost of selection and debugging rises sharply.
+We can divide extension points into two categories, and their risks are vastly different.
+Safe pluggable extensions do not modify the global timing and state model, and only replace local capability implementations.
+For example, replacing LLM backends, log components, and token calculators.
+They only change the implementation method, not the overall execution rules of the system, so the risk is controllable.
+High-risk pluggable extensions modify the global scheduling main loop of the top-level workflow.
+They will change the state transition and event timing of the entire system.
+This capability is suitable for prototype exploration, but should not be used as a general extension capability for the public.
+2.
+Why do top designers still choose everything is pluggable? The above engineering risks are not cognitive blind spots of designers, and the core designers of the framework are all senior engineers in the industry.
+They can fully recognize these trade-offs.
+The true positioning of this architecture is that it is not an application framework for ordinary developers and online production business.
+It is a testbed for large-scale internal automated experiments.
+Ordinary business development pursues stability, deterministic behavior, and maintainable ecology, while the goal of experimental scenarios is completely different: it needs to quickly and massively encapsulate various Agent logics, prompt strategies, and tool implementations on GitHub to conduct massive combination trials and errors.
+In the automated experimental scenario, the value of everything pluggable is fully released.
+1. There is no need to pursue a single stable paradigm; what is needed is low-cost mass assembly of different component combinations, to automatically run a large number of controlled experiments.
+2. It allows a large number of third-party semi-finished products and one-off prototype plugins to access. It does not care about long-term maintainability, only cares about quickly completing round after round of comparison tests.
+3. The program can automatically complete plugin switching, traverse combinations of different workflows, different hooks and different tool parsing logic in batches, and observe differences in experimental indicators.
+For the testbed, ecological fragmentation and hidden context compatibility risks are not the main contradiction.
+Most experimental tasks have a short life cycle. Each experiment restarts the whole system and loads a complete set of plugin combinations.
+There is no need to hot replace components during the operation of a long task. As long as the interface is plugged in to run a round of experiments, it is enough to meet the goal.
+Implicit bugs can be directly filtered out by experimental indicators.
+The key point is to distinguish the plugin replacement version iteration behavior of production business: it requires restart after shutdown configuration, demands long-term stability and ecological interoperability.
+The native scenario of dsh: automated batch experiments, the program assembles different sets of plugins in batches, discards them after running, and recombines into the next group of experimental groups.
+3. Practical Enlightenment
+1. Capability does not equal applicable scenario.
+That a framework has a certain technical capability does not mean that this capability is suitable for direct use by ordinary users.
+DSH's full pluggability is a powerful experimental weapon, but if you use it directly for online business, you will repeat the lessons of LCS and TensorFlow contrib.
+2. The core baseline and the extension layer should be clearly distinguished.
+Take the basic Workflow as the protected core baseline, and do not open it for ordinary plugin replacement by default.
+Custom complete Workflow is classified as secondary modification after source code fork.
+It should be clearly marked with experimental attributes, does not enjoy the general plugin ecological compatibility commitment, and local capabilities retain the safe plugin system.
+3. A plugin contract should not only define input and output interfaces.
+It is necessary to explicitly declare the event timing and global state prerequisites that the plugin depends on, turning implicit assumptions into explicit documents.
+4. Make a clear distinction at the documentation level.
+Clearly distinguish development-time configuration replacement and runtime hot swapping, provide a set of official standard Workflow as the ecological compatibility benchmark, allow customization, but third-party plugins align with the official baseline by default.
+Decoupling and extreme modularity are advanced design concepts in themselves, but flexibility comes at a cost.
+Pluggability at the interface level does not equal seamless compatibility of business context.
+dsh's everything is pluggable is not a production framework built for ordinary business applications, its home field is the experiment of large-scale automated agents.
+If you ignore its original positioning and use it directly as a general business framework, you will fall into an engineering trap that has already appeared twice in history.

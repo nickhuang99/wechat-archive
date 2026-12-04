@@ -1,0 +1,155 @@
+Chapter 5 of the Moral Judge: The Benefactors Hidden in Case Numbers and the Price of Answers  
+
+Aming’s gaze lingered for three seconds on the case number in the corner of the screen: AXA-0714-C.  
+
+This prefix, AXA, had been appearing with increasing frequency lately.  
+
+At first, he paid it no mind, assuming it was just a random code.  
+
+It wasn’t until yesterday, while processing a medical insurance denial case, that he happened to notice the same prefix on a colleague’s screen.  
+
+And the crux of that dispute happened to be whether an insurance company named AXA had the right to refuse renewing coverage for patients with chronic conditions.  
+
+The abbreviation for that company was exactly AXA. Aming’s heart skipped a beat.  
+
+He quickly reviewed the case records he had handled. Cases prefixed with WLT were all labor disputes involving a company called Logistics Link.  
+
+Those with JARON were concentrated on environmental compliance disputes with Green Energy Group.  
+
+So that’s how it was. These prefixes weren’t random codes at all—they were abbreviations for client companies.  
+
+The business model of Zhihe Dynamics was far more blatant than he had imagined. They didn’t just provide the judicial system with a front of mainstream moral models; they directly sold customized moral judgment services to corporate clients.  
+
+When a client faced a dispute that might need a jury ruling, they would first pay Zhihe to run simulations, using models to test how different persuasive strategies would sway a jury’s tendency, then adjust their litigation strategy based on the results.  
+
+And he, along with the other moral judges, was the living testing unit inside this simulation system.  
+
+This realization felt like a block of ice sliding down the back of Aming’s neck.  
+
+He finally understood why Chen Jie always said not to be afraid of being wrong—being right or wrong simply didn’t matter.  
+
+What mattered was that when a case was labeled AXA, what percentage of him—a judge from the low-income group—would choose to support the denial of coverage when he saw signals like the insurer’s cost pressures and the surge in fraudulent claims? He needed this job: energy quotas, nutritional supplements, a slightly larger pod apartment, and the upgrade benefits the company offered to employees who had completed one month of service—all of these were tangible means of survival.  
+
+If his answers consistently deviated from the signal-guided range the client expected, the system would sooner or later decide he was unfit for calibration and kick him back to that cold, hungry corner.  
+
+Aming took a deep breath and opened today’s case, AXA-0714-C.  
+
+Case: Definition of pre-existing conditions in medical insurance.  
+
+The policyholder, Liu Fang, 45, purchased a critical illness policy from AXA. Six months later, she was diagnosed with early-stage lung cancer.  
+
+The insurance company denied the claim, citing that Liu Fang had been hospitalized for pneumonia five years before purchasing the policy and failed to disclose it, classifying it as a pre-existing condition.  
+
+Liu Fang argued that pneumonia and lung cancer were not directly related, and that the agent did not clearly indicate that pneumonia needed to be disclosed at the time of purchase, so the insurer was at fault.  
+
+Point of dispute: Is the insurance company’s reason for denial valid?  
+
+The signal was too obvious. “Failure to truthfully disclose a pre-existing condition” was steering toward favoring the insurer.  
+
+“No direct connection” and “agent did not notify” left a loophole for the policyholder.  
+
+Aming’s fingers hovered over the keyboard, tips sweating.  
+
+If he were the client, AXA, what answer would he want? Of course, that the denial was valid—this would help the company reduce payout costs.  
+
+But his moral intuition screamed at him: How could pneumonia and lung cancer be considered related pre-existing conditions? Why should the policyholder pay for the agent’s negligence? If this were three months ago, he would have unhesitatingly written “not valid.”  
+
+But now, he stared at the survival countdown in the upper right corner of his screen—a line he had drawn in his own mind. Ten days until the next energy quota distribution.  
+
+He remembered the slightly more expensive nutritional supplement he had seen in the community supermarket yesterday. It contained trace vitamins and was a soft beige color, unlike the toothpaste-like gray-white he was currently eating.  
+
+He closed his eyes, forcing himself to recall the pattern of signals and corresponding answers.  
+
+When a case contains “failure to truthfully disclose,” signal A.  
+
+And the client is an insurance company, A X A 10.  
+
+The reasonable fluctuation range for the low-income group is to support denial at 40%–50%. This neither completely sides with capital nor loses respect for the seriousness of rules.  
+
+If his answer falls within this range, the system will deem the calibration stable.  
+
+“Valid.”  
+
+He typed those two words, and his fingers froze over the keyboard for a long time.  
+
+He couldn’t even bring himself to read the justification he had written.  
+
+“The policyholder has a basic obligation to truthfully report her health status. Even if the conditions are not directly related, the act of concealment itself violates the spirit of the insurance contract. However, the insurance company must bear partial responsibility for the agent’s negligence. Recommend a negotiated settlement of 30% compensation.”  
+
+This answer was like porridge mixed with sand—it satisfied the client’s core demand that the denial was reasonable (guided by signal A), while using the “negotiated 30% payment” to maintain the low-income group’s basic sympathy for the vulnerable party, perfectly landing in the 40% tendency range.  
+
+After submission, the system’s current tendency distribution updated quickly.  
+
+Low-income group: support denial 42%, oppose 58%.  
+
+His answer had fallen exactly into that 42%.  
+
+A small green checkmark appeared in the lower right corner of the screen—a new indicator.  
+
+Sister Chen had said this meant the calibration result had an excellent match with the group’s fluctuation range.  
+
+Aming stared at that checkmark, his stomach churning.  
+
+He had won. He had written the answer the company expected and preserved his calibration qualification.  
+
+But why did his throat feel stuffed with cotton, and why did even his breath taste bitter?  
+
+During lunch break, he went to the vending machine downstairs to buy a nutritional supplement.  
+
+He usually only bought the basic version, but today, on a whim, he selected the beige one with added vitamins.  
+
+When the payment-success beep sounded, there wasn’t even a hint of joy.  
+
+“Good choice,” a voice said beside him. It was Old Zhou, holding the same beige nutritional supplement. “This one has 15% more protein than the basic version. Your spirit will be better if you eat it long-term.”  
+
+Aming squeezed the supplement. The warmth of the packaging seeped through his fingertips.  
+
+But it couldn’t warm the cold inside him.  
+
+“Brother Zhou, you knew what those prefixes meant all along.”  
+
+Old Zhou tore open the wrapper and took a bite, mumbling, “Found out in my third month on the job. If you want to survive, you have to learn to read the wind.”  
+
+He pointed at Aming’s screen. “For AXA cases, don’t write it too rigidly. Leave a negotiating loophole. That way you don’t offend the benefactor and still keep a bit of your conscience. It’s a technique.”  
+
+Aming gave a bitter smile. “Isn’t that lying?”  
+
+“It’s survival.” Old Zhou’s eyes suddenly turned sharp. “Do you think the high-income judges write their answers any differently? For cases labeled GRN, nine times out of ten they side with Green Energy Group, because their houses and cars depend on those companies’ stocks. For us low-income folks, being able to squeeze out a 30% negotiated settlement in the cracks is already pretty good.”  
+
+He patted Aming’s shoulder. “This world stopped being black and white a long time ago. The value of your answer depends on whether it lets you stand here tomorrow and afford this vitamin-enriched supplement.”  
+
+By the time Aming returned to his workstation, the tendency distribution for AXA-0714-C had updated again: low-income group support denial 45%, oppose 55%. His answer had solidly landed within the reasonable range.  
+
+The green checkmark on the screen kept blinking, like a cheap badge.  
+
+He opened the next case. The number was EDU-0802-A. “EDU” probably stood for the Education Alliance.  
+
+The case was about whether a training institution had the right to refuse refunding tuition fees to a dropout student, on the grounds that the student had already used three online course resources. The signal was clear: “resources already used, cost loss” favored the institution; “dropped out due to course quality not matching promotional claims” favored the student.  
+
+Aming’s fingers moved over the keyboard. This time, the hesitation was much less.  
+
+He knew how to write it. Acknowledge the institution’s right to deduct a portion of the fees to satisfy the client’s signal, but require it to be proportionally calculated based on actual usage, and force the return of any premium caused by false advertising, thus preserving the low-income group’s sense of fairness.  
+
+After submitting the answer, the green checkmark lit up again.  
+
+At the end of the day, Aming passed by the company’s hall of fame, where a banner read: “Using technology to anchor the coordinates of morality.”  
+
+He stared at the words and felt an overwhelming sense of irony.  
+
+There were no coordinates here at all. Only constantly shifting price tags.  
+
+However much a client was willing to pay to support a denial of coverage, that’s how far they would move in that direction.  
+
+Societal need for the illusion of fairness would determine how much warmth they injected into their answers.  
+
+He clenched the half-eaten nutritional supplement in his pocket. The beige paste glowed faintly in the dim light.  
+
+He had survived. He was even living a little better than before.  
+
+But the Aming who once wouldn’t take an extra portion at the relief station seemed to be dissolving little by little into these precisely calculated answers.  
+
+He didn’t know how long this life could last, or whether, once he was thoroughly accustomed to this technique, he could ever find his stubborn, principled self again.  
+
+All he knew was that tomorrow’s cases were waiting for him, that the benefactors hidden in those case numbers were waiting for him to deliver answers worth their price.  
+
+And he, a speck of dust that had learned to read the wind, could only survive carefully within the bell curve.

@@ -1,0 +1,71 @@
+OceanBase PowerRAG enhances database retrieval using RAG technology, not a RAG system running large language models.
+
+Let me establish the core conclusion upfront: OceanBase is not a RAG system. It does not embed or run any large language model, nor does it feed data to LLMs for judgment. It merely borrows the vectorization and semantic retrieval technologies of RAG to fill the gaps in traditional database querying. At its core, it remains a pure database, with all data retrieval independently completed by its native engine.
+
+I must clarify this at the outset because the name "PowerRAG" is highly prone to misunderstanding.
+
+Many people default to the assumption that RAG implies providing context for large language models, inevitably tied to running an LLM.
+
+But the truth is the opposite: OceanBase operates entirely independently of any LLM.
+
+Its PowerRAG core leverages RAG technology to empower the database, not to serve as a RAG system for LLMs, thereby completely avoiding the high costs, low efficiency, and black-box risks of large language models.
+
+The reason enterprises dare not directly use LLMs in core business stems from two fundamental flaws.
+
+First, unacceptable efficiency and cost. Real-time LLM invocation requires second-level response times, far from the millisecond-level query requirements of databases, and resource consumption is extremely high.
+
+Second, black-box risks that cannot be traced. LLM hallucinations can lead to erroneous judgments, such as misclassifying compliant users as anti-money laundering risks, and the decision-making logic cannot be decomposed, leading to blurred accountability.
+
+OceanBase's breakthrough lies in achieving AI-level retrieval through native database capabilities, completely avoiding these pain points, making RAG technology truly suitable for enterprise commercial scenarios.
+
+The technical core of RAG is the semantic retrieval capability borrowed by the database.
+
+The core technical logic of RAG (Retrieval-Augmented Generation) is to vectorize unstructured data and achieve semantic retrieval through vector similarity matching.
+
+This technology itself does not depend on running an LLM; external models may only be used during the data vectorization preprocessing stage, such as converting text into vectors.
+
+OceanBase precisely extracts this technical core and integrates it into the database to address the retrieval deficiencies of traditional databases.
+
+Traditional databases can efficiently handle only the basic scenario of precise querying of structured data, but they have clear shortcomings in two key requirements: multi-field pattern matching and full-text semantic retrieval.
+
+RAG's vectorization technology happens to fill these two gaps. OceanBase borrows this technology to equip the database with pattern vector matching and semantic vector retrieval capabilities, upgrading it from a precise query tool to a comprehensive retrieval platform, rather than becoming a RAG system serving LLMs.
+
+II. How RAG Technology Complements the Two Retrieval Shortcomings of Traditional Databases? OceanBase's adoption of RAG technology precisely targets the core pain points of traditional databases while fully retaining the mature structured query capabilities, forming a comprehensive retrieval system with a solid foundation and filled gaps.
+
+Structured data querying: Native mature capabilities lay a solid foundation.
+
+As a distributed relational database, OceanBase natively supports TP transaction processing capabilities, enabling millisecond-level response for high-concurrency structured query demands.
+
+For example, querying records of single transfers exceeding 50,000 yuan between 2:00 AM and 5:00 AM in March 2025 can be done with a standard SQL statement. Data consistency and real-time performance fully meet enterprise core business requirements.
+
+This basic capability has been validated over time and is very mature, providing reliable support for all complex queries.
+
+Multi-field pattern matching: Breaking through the challenge of high-dimensional vector retrieval.
+
+The fatal flaw of traditional databases lies in their inability to efficiently handle pattern matching of multiple fields. When multiple dimensional features are combined, they form a high-dimensional vector, which cannot be indexed using traditional field methods (such as alphabetical or numerical order) to speed up queries, nor can precise comprehensive similarity judgment be achieved through multi-condition SQL. This is exactly why standalone vector databases emerged.
+
+OceanBase's core breakthrough is natively integrating high-dimensional vector retrieval capabilities into the database, completely solving this industry challenge.
+
+First, clarify the retrieval difficulty of high-dimensional vectors.
+
+Taking the anti-money laundering scenario as an example, the risk pattern includes four dimensions: account opening time less than 3 months, daily deposit/withdrawal count greater than 5 times, single transaction amount of 1,000 yuan, and transaction proportion between 2:00 AM and 5:00 AM greater than 64%. Combined, they form a four-dimensional vector.
+
+Traditional database approaches have two major flaws.
+
+No effective index: Vectors are directional identifiers in high-dimensional space and cannot be sorted or indexed in traditional ways. Only full table traversal and comparison are possible, resulting in extremely slow query speeds.
+
+Multi-condition SQL failure: Using SQL to write "account opening time less than 3 months AND transaction count greater than 5" not only results in verbose statements but also fails to reflect comprehensive similarity. For instance, a user whose account was opened for 4 months, slightly exceeding the threshold, but fully matching in the other three dimensions, would be directly filtered out by traditional SQL, while in reality, this user is still high-risk.
+
+Pattern vector construction logic: OceanBase combines multi-dimensional risk features into high-dimensional vectors according to business weights.
+
+Each feature corresponds to a vector dimension. The higher the weight, the more significant the impact on the matching result. For example, assigning a weight of 0.4 (highest) to the overnight transaction proportion, 0.3 to single transaction amount, 0.2 to transaction count, and 0.1 to account opening time, accurately aligning with anti-money laundering business logic.
+
+Efficient storage and matching: Risk pattern vectors and user behavior vectors are computed in real time from user transaction fields and stored together in the table's native vector field, without the need for cross-table joins.
+
+During querying, cosine similarity is used to calculate the directional closeness between the two (via vector dot product), rather than traditional field threshold judgment. For example, if the similarity between the user vector and the risk pattern vector is 0.92 (closer to 1 means more similar), even if one dimension slightly exceeds the threshold, it will still be judged as high-risk, avoiding misjudgment.
+
+At the same time, OceanBase includes clustering algorithms like IDF and HNSW, which pre-group similar vectors. During querying, it first matches vectors within a cluster, greatly reducing comparison times and solving the inefficiency of full table traversal for high-dimensional vectors.
+
+Simplified SQL operations: For example, determining whether a user matches the anti-money laundering risk pattern requires only one vector query SQL: SELECT user_id, vector_distance(behavior_vec, risk_pattern_vec, cosine) AS similarity FROM user_transaction WHERE similarity > 0.8. If similarity exceeds the threshold, it is judged as high-risk.
+
+This statement replaces traditional SQL that would require joining multiple tables and contain a dozen conditions. It not only improves development efficiency several times but also achieves comprehensive similarity judgment that traditional SQL cannot perform.

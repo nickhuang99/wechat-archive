@@ -1,0 +1,62 @@
+Chapter 6: Industry Insights - The Restructuring of the Underlying Logic of AI Computing Competition  
+
+I. From Single Hardware Competition to Full-Stack System Competition  
+The underlying logic of AI computing competition has shifted from "whose chip has more computing power" to "whose full-stack system is more efficient."  
+In the past, the industry focused on the computing power parameters of single GPU chips, such as FLOPS.  
+But today, the training efficiency of ultra-large-scale models depends on the synergy of chips, interconnects, and software frameworks. This is the core reason why Google has been able to surpass NVIDIA's ecosystem.  
+The core advantage of a full-stack system lies in precise adaptation: chip design adapts to model computation requirements, interconnect technology adapts to chip communication needs, software frameworks adapt to interconnect scheduling demands, and model architectures adapt to the full-stack hardware capabilities.  
+This end-to-end synergy minimizes performance loss and achieves a 1+1>2 effect.  
+For example, Google's TPU chips, OCS optical interconnects, the Pax framework, and the Gemini model are all custom-tailored for each other, ultimately achieving exponential improvements in computing efficiency.  
+In contrast, companies relying on general-purpose hardware inevitably suffer performance loss due to adaptation issues, as chips, interconnects, and software come from different vendors.  
+For instance, OpenAI uses NVIDIA GPUs to train dense models.  
+The adaptation between GPU general-purpose computing architecture and AI tensor operations is far lower than that of Google's dedicated TPU architecture.  
+Cross-device communication relies on third-party switches, and scheduling efficiency is lower than Google's native interconnect solution.  
+Such a spliced computing system may be acceptable in small-to-medium-scale scenarios.  
+But in the era of ultra-large-scale models, performance loss is magnified infinitely, eventually leading to a computing bottleneck.  
+
+II. The Value and Limitations of Open-Source Ecosystems  
+Open-source initiatives by companies like DeepSeek provide the industry with a standard answer for the MoE architecture, lowering technical barriers and accelerating industry transformation.  
+The value of open source lies not only in sharing code and parameters but also in exposing underlying technical details, such as the optimization logic of the DPP communication library and the training strategies for MoE models.  
+These engineering experiences are crucial for small and medium-sized enterprises.  
+However, open source also has clear limitations.  
+First, open-source solutions often fail to cover hardware adaptation details.  
+DeepSeek's DPP communication library is optimized for specific GPU architectures, such as Hopper.  
+If other companies use different hardware, such as MPR-architecture GPUs, they need extensive secondary development.  
+Second, open-source solutions lack adaptation to specific business scenarios.  
+DeepSeek's MoE model is designed for general scenarios. If major tech companies need to adapt it to niche scenarios like government or industry, they must customize it based on their own business needs.  
+Third, the stability and security of open-source solutions must be verified by enterprises themselves.  
+Large-scale commercial deployment still requires significant resources for testing and optimization.  
+Therefore, open source is more of a technology popularization tool than a shortcut to large-scale deployment.  
+To truly harness the MoE architecture, enterprises still need deep underlying technical expertise and engineering capabilities.  
+This is why, even after DeepSeek's open-source release, major tech companies still need a long time to achieve large-scale deployment.  
+
+III. Future Trends: MoE Mainstreaming, Dedicated Chip Explosion, and Computing Diversification  
+From the perspective of industry development trends, three major changes are irreversible.  
+First, the MoE architecture becomes mainstream. As the scaling law continues to fail, pure dense architectures will gradually exit the ultra-large-scale model track.  
+MoE and its variants, such as hybrid MoE and dynamic MoE, will become the preferred architectures for trillion-parameter models.  
+In the future, the core competition point of MoE will shift from the number of experts to gating scheduling precision and communication efficiency.  
+Whoever can better solve expert load balancing and underlying communication optimization will gain an advantage.  
+Second, dedicated AI chips will explode.  
+General-purpose GPUs can no longer meet the demands of ultra-large-scale AI training. Dedicated AI chips, such as TPU, Ascend, and Cambricon's Siyuan, will see rapid development.  
+These chips target AI tensor operations from the design phase, offering far higher computing density and energy efficiency than general-purpose GPUs, while deeply synergizing with specific interconnect technologies and software frameworks.  
+In the future, competition among chip manufacturers will no longer be about single-chip computing power, but about the overall solution capability of chips plus interconnects plus software.  
+Third, computing diversification. The computing supply from a single vendor can no longer meet enterprise needs, and computing diversification will become a trend.  
+On one hand, enterprises will mix and purchase computing power from different vendors, such as NVIDIA GPUs, Google TPUs, and Huawei Ascend, flexibly allocating resources based on different scenarios.  
+On the other hand, cloud vendors will launch computing power pooling services, integrating multiple hardware resources to provide on-demand computing solutions for enterprises.  
+This diversification trend will break NVIDIA's computing monopoly and push the industry into a new era of full-stack system competition.  
+
+IV. Lessons for China's AI Industry: Full-Stack Capability Building and Open-Source Ecosystem Layout  
+OpenAI's predicament provides important lessons for China's AI industry.  
+Over-reliance on external hardware ecosystems will eventually lead to development bottlenecks. Only by building an autonomous and controllable full-stack computing system can one take the initiative in future competition.  
+First, strengthen the accumulation of underlying full-stack technologies.  
+The government and enterprises should increase investment in underlying technologies such as chips, interconnects, and software frameworks, with a focus on breaking through bottlenecks in EDA tools, semiconductor manufacturing, and optical interconnects.  
+Companies like Huawei and Cambricon should continue to advance dedicated AI chip R&D while strengthening collaboration with communication and server vendors to build an autonomous closed loop of chips, interconnects, and software.  
+Second, fully leverage the role of open-source ecosystems. Drawing on DeepSeek's open-source experience, encourage enterprises to open source core technologies such as MoE models and communication libraries to lower the industry transformation threshold.  
+At the same time, build open-source communities to promote industry-university-research collaboration and accelerate technology iteration.  
+This can not only raise the overall level of the industry but also enable small and medium-sized enterprises to achieve differentiated innovation on the basis of open source.  
+Finally, balance autonomy and open cooperation.  
+While promoting domestic substitution, we should not work behind closed doors. Instead, we should actively participate in global technology exchanges and learn from the advanced experiences of companies like Google and NVIDIA.  
+For example, in technical areas such as gating scheduling and expert balancing in the MoE architecture, R&D can be accelerated through international cooperation.  
+Under the trend of computing diversification, we can collaborate with global cloud vendors to build cross-regional computing power pooling services.  
+In summary, China's AI industry breakthrough requires not only the hard power of full-stack self-development capabilities but also the soft power of open-source ecosystems and, more importantly, the strategic vision of open cooperation.  
+Only in this way can we avoid OpenAI's ecological dependency trap and achieve a curve overtaking in the global AI computing competition.

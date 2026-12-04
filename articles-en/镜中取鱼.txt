@@ -1,0 +1,52 @@
+Catching Fish From the Mirror: The Mirror Dilemma of General Intelligence Through the Lens of Sun Wukong Seeking Guidance From Patriarch Bodhi
+Sun Wukong crossed oceans and seas to become a disciple of Patriarch Bodhi, with only one request in mind.
+Eternal longevity.
+The patriarch listed several branches of esoteric practice for him: the Arts branch, which covers divination of fortune and misfortune, stargazing and predictive calculation.
+The Flow branch, where practitioners lecture on scriptures, chant the Buddha’s name, sit in quiet repose, and cultivate Zen.
+The Stillness branch, which involves dietary abstinence, qi retention, and seated meditation to enter deep samadhi.
+The Motion branch, which covers vitality absorption practices, alchemical smelting, and external elixir guidance for qi circulation.
+For each branch the patriarch introduced, Wukong would ask the same follow-up question:
+Can this grant eternal longevity? The patriarch would only reply that all these practices are like flowers in a mirror, or the moon reflected in water: you can see the surface appearance, but never touch the underlying source; no matter how far you cultivate them, they will ultimately end in empty gain.
+This classic koan is precisely the most straightforward prophecy for current research in general artificial intelligence.
+There is an easily overlooked first principle: the prerequisite for catching fish is that there must be fish in the pond.
+No matter how sophisticated your fishing gear, how elaborate your fishing algorithm, if there are no fish in the pond to begin with, all your training, optimization, and iteration will only ever capture the ripples on the water surface, the reflections of light and shadow.
+You will never catch the fish itself.
+Translated to the context of artificial intelligence, Go, image recognition, competitive games, and robotic motion control were each the ponds researchers dug open in the early days.
+AlphaGo was unbeatable on the Go board.
+It mastered every stone placement strategy, accurately predicted changes in the board state, and exhibited game-playing performance that astonished humans.
+But in the Go board pond, there was no such fish as general intelligence to begin with.
+The Go board only contains closed rules, a single objective, and a finite state space; it holds no desire, no doubt, no value conflict, no tacit perception, no self-interrogation, no impulse to transfer capabilities across domains.
+It holds no curiosity or fear toward the unknown. No matter how refined the fishing gear we polish in this pond, we will only ever collect the projection left by intelligence skimming across the water surface.
+For a long time, many researchers unconsciously fell into this pitfall.
+They mistook the outward projection of intelligence for intelligence itself, believing that mastering game play, making sense of images, and learning control meant they had grasped the very essence of intelligence.
+It was not until the rise of the large model paradigm that researchers turned to another massive pond.
+That pond is natural language. Here we must confront a deeper constructivist proposition: intelligence itself may not be a tangible entity at all. Human thought, deliberation, and intelligent activity have no fixed form, no discrete components that can be cut open and displayed directly.
+We cannot observe pure thought directly the way we dissect an organ. The fact that people can say one thing but mean another, present one outward face while holding a different inner state, or engage in deliberate concealment in the style of a Wallfacer, all proves one thing: there is an inherent rift between internal intelligent activity and the symbols and actions it displays outwardly.
+Action is equally a form of projection.
+But actions can be communicated, described, and ultimately converged into linguistic symbols.
+Language is currently the only mirror through which humans can record, transmit, and accumulate traces of intelligence at scale.
+We have no way to look directly at thought by setting aside consciousness; it is as if we only cut a single slit on the closed shell of consciousness, and propped up a mirror there.
+All we can ever see are the images projected by that mirror.
+Writing, dialogue, narrative, argument, imagination, contradiction, reflection—all knowledge, reasoning, joy and sorrow, and conceptualization.
+Anything that can be articulated will be projected into this mirror of language.
+A Zen gatha goes: Bodhi is not a tree, the bright mirror is not a stand; from the beginning there is not a single thing, where can dust alight?
+Thought has no tangible form; it can only manifest through symbols.
+We have no other choice: if we want to study intelligence, the only accessible material we have is the mirror image projected by intelligence.
+This leads to a twofold dilemma.
+On one hand, a mirror image is never equivalent to the original entity. Language is a trace, not thought itself. A huge volume of tacit, embodied, ineffable experience can never be translated into symbols, and will never appear in this mirror.
+Mirror images are inherently incomplete, marked by distortion, disguise, and concealment.
+In theory, there is no such thing as a perfectly lossless projection.
+On the other hand, humans hold no other materials; there is no path to bypass the mirror image and directly capture native intelligence.
+We can only face this mirror, and fit the correlations between the images it reflects.
+We try to reconstruct the subject that casts these images from complete, dense, self-referential symbolic projections.
+This is the hidden underlying bet of the large model paradigm.
+Since the only thing we can observe is the mirror image, if the image is rich enough, self-consistent enough, to cover the vast majority of outward expression traces of human intelligence, can a sufficient fit to this mirror image replicate the external—and even internal—behavioral patterns of intelligence? There is no definitive answer to this question.
+Optimists believe that in a dense, self-referential symbolic network, structures resembling understanding and thinking will emerge spontaneously.
+Cautious observers hold that the flower in the mirror is ultimately just a shadow of the flower, and no matter how lifelike the shadow is, it will never grow roots or come alive.
+Returning to the original fish pond metaphor, there were no fish in the Go pond.
+Only the ripples left by fish swimming past.
+There is equally no fish of the intelligent ontological essence in the language pond—only the long-standing reflection of intelligence cast on the water surface.
+All our current work on general artificial intelligence is, at its core, an effort inside a giant mirror of language to learn all the ways fish swim, based solely on the reflections on the water.
+Patriarch Bodhi already spelled out this boundary long ago: esoteric practices are surface appearances, and mantras are symbols.
+What Wukong ultimately learned was exactly a set of verbalized mantras.
+Is this set of mantras merely a mirror image of eternal longevity, or is it a sufficiently complete set of symbols that can lead to the underlying source? This remains an unsolved puzzle of our era.

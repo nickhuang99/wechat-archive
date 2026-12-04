@@ -1,0 +1,126 @@
+India's $73 billion diaspora deposit inflow is not a question of how much loss is caused by exchange rates, but a high-stakes gamble on whether it can come up with enough U.S. dollars for redemption.
+Many analyses fixate on the book exchange loss of the rupee against the U.S. dollar.
+This is a secondary issue.
+A book loss denominated in rupee is just an accounting figure, which can be wiped out by printing more money.
+The real existential risk will emerge when these deposits mature centrally in three to five years.
+If the Reserve Bank of India (RBI) cannot produce actual U.S. dollars to fulfill the rigid redemption requirement, exchange rate movement only brings paper losses, but a lack of U.S. dollars means a direct default on external debt repayment.
+Commercial banks act as white gloves for this whole mechanism.
+However, some banks are not fully covered by the RBI's swap arrangement, and some of them choose to bet on their own with a portion of the funds.
+This is equivalent to both private banks and the central bank betting on India's future foreign exchange earning capacity.
+There is another easily overlooked layer.
+Legally, these deposits are liabilities of commercial banks to diaspora members, not direct debt of the Indian government or the RBI.
+The contractual counterparty for depositors is the bank, not the central bank.
+Event Background: What is FCNRB diaspora deposit? According to news reports, $73 billion has flowed in over 11 weeks.
+The corresponding instrument is called FCNRB, Foreign Currency Non-Resident Bank deposits, which targets the 37 million overseas Indians around the globe.
+India is a country with foreign exchange controls, and foreign currencies cannot circulate domestically.
+When overseas diaspora members deposit U.S. dollars, commercial banks cannot directly use these U.S. dollars domestically.
+The conventional operation is to sell the U.S. dollars to the central bank.
+In exchange for rupees to issue domestic credit.
+In June 2026, the RBI specially opened a special swap window.
+Step 1.
+A diaspora member deposits U.S. dollars, and the bank receives the U.S. dollars.
+Step 2. The bank can choose to sell the U.S. dollars to the central bank, and agree to buy back the U.S. dollars at the same fixed exchange rate when the deposit matures to repay the depositor.
+In this way, the bank completely strips off exchange rate risk and only earns interest spread.
+Step 3. However, this swap window is not mandatory for full coverage. Some commercial banks do not hedge all deposits with the central bank via swap, and retain part of the foreign currency exposure.
+They bear part of the exchange rate risk themselves to pursue higher profits.
+In other words, not all of the $73 billion is backstopped by the central bank. A portion is held by commercial banks themselves betting that the rupee will not depreciate.
+Both the state and private banks are betting at two levels.
+Step 4. Contractual relationship on the depositor side.
+Depositors deposit money with commercial banks, and legally the bank owes the depositor principal and interest in U.S. dollars.
+The RBI's swap is an agreement between the RBI and commercial banks, and there is no direct legal contract between depositors and the RBI.
+The key point is: if the risk and return of this business is sufficiently favorable for banks, banks will conduct large-scale operations on their own without a special swap facility from the central bank.
+The fact that the central bank specially introduced a preferential swap facility itself proves that the market judges the exposure risk to be relatively high.
+A critical reality here is that what the central bank provides is a liquidity swap backstop for banks, not deposit insurance for depositors.
+Depositors cannot directly demand money from the RBI with their deposit contracts.
+If a bank has entered the RBI swap and goes bankrupt, the swap agreement still remains valid.
+Theoretically, the bank can obtain U.S. dollars through the swap agreement to redeem depositors during liquidation, but it will go through bankruptcy liquidation procedures, and depositors will face freezes, delays and losses.
+If a bank did not do a swap with the central bank and retained the exposure on its own.
+Once the bank suffers huge exchange losses and becomes insolvent, depositors are just ordinary unsecured creditors.
+The RBI has no statutory obligation to directly compensate overseas diaspora depositors.
+The market reality is that diaspora depositors' confidence comes from the general default that the central bank will eventually step in to bail out banks.
+This is an implicit moral guarantee, not a statutory rigid redemption, and the nominal debt liability is firmly pinned on commercial banks.
+Quantitative cost calculation: the white glove model.
+Compared with directly issuing sovereign U.S. dollar bonds, India's sovereign credit rating is at the edge of the BBB investment grade.
+We do a cost comparison to see exactly how much cost India is paying for this.
+1 The actual interest cost of FCNRB deposits: leading private banks offer as high as 6.75% annual U.S. dollar interest rate, while large state-owned banks offer lower rates in the range of 6.25%-6.6%, and the overall market weighted average is roughly 6.4%-6.6% U.S. dollar interest.
+In addition, the central bank bears the hedging cost of the swap, about 2.5%-3% annualized. This part is an implicit cost of the central bank and is not reflected in the deposit interest rate.
+If all deposits go through the central bank swap, the total real comprehensive cost of this U.S. dollar funding is approximately equal to the deposit interest rate plus the central bank's hedging cost.
+The comprehensive annualized rate is close to 9%.
+Of course, for the portion of deposits that banks do not hedge with the central bank, this part does not consume the central bank's hedging cost, and the risk remains with the banks themselves.
+2 Assuming the Indian government directly issues 3-5 year sovereign U.S. dollar bonds with a BBB rating.
+Compared with the 4%-7% yield of U.S. Treasuries of the same tenor, the reasonable credit spread of India's sovereign U.S. dollar bonds is about 130-180 basis points, and the market issuance yield is roughly in the range of 6.0%-6.5%.
+Conclusion from cost comparison: looking at the coupon interest alone, FCNRB averages 6.4%-6.6%.
+It is not much different from the interest of directly issuing sovereign U.S. dollar bonds, only 0-40 basis points higher.
+But the central bank swap model adds an additional 2.5%-3% hedging cost.
+This is an expense that does not exist for sovereign bonds.
+In the case of full hedging, the comprehensive cost is significantly higher than directly issuing sovereign U.S. dollar bonds.
+Since the interest is not cheap, why go through the white glove of commercial banks instead of having the government issue bonds directly?
+1 Debt accounting and legal isolation.
+Sovereign U.S. dollar bonds are directly recorded as the government's explicit external debt, which is a written debt obligation of the country.
+FCNRB is legally the external liability of banks.
+It is not counted as the direct debt of the central government, the book value of foreign reserves increases significantly, the government's financial statement looks good, forming huge off-balance sheet liabilities that hide risks and are legally separated.
+But the question for market game is: will the central bank bail it out morally? 2 Differences in funding pools.
+The public U.S. dollar bond market is mainly dominated by institutional investors, and it will close directly when market conditions tighten.
+Overseas diaspora have emotional attachment to their home country, which is an independent source of capital, allowing India to obtain part of the capital that institutional investors are unwilling to take on.
+3 Political narrative gains.
+It can be publicized as patriotic capital repatriation by diaspora, rather than the country borrowing money from abroad.
+4 Scale flexibility.
+Commercial banks can choose not to hedge fully and bear part of the risk themselves.
+This expands the total absorption scale, exceeding the backstop limit of the central bank's swap.
+That is what we mentioned earlier, some banks enter the market to make small bets themselves.
+Distinguish three layers of risk.
+Secondary exchange loss, bank bankruptcy risk, and fatal dollar depletion.
+1 Book exchange loss is secondary: for all deposits that have completed fixed swap with the central bank.
+No matter how much the rupee depreciates, it is only a rupee loss on the central bank's book.
+Rupee is the domestic currency, the loss can be written off in accounting, and this will not drag the country down.
+For the portion retained by banks that did not do swap with the central bank.
+Rupee depreciation will cause actual U.S. dollar exchange losses for commercial banks, which will seriously erode bank capital and even push banks into bankruptcy.
+2 A point ignored by many.
+Depositors face the credit risk of commercial banks, legally the debtor is the bank, not the central bank.
+Scenario A: A bank suffers huge losses on its self-retained exposure, exhausts its capital and is on the verge of bankruptcy.
+Overseas diaspora depositors are only foreign creditors of this bank, and depositors have no legal right to claim compensation directly from the central bank.
+The outside world generally assumes the central bank will bail out the bank, this is market expectation, not a legal guarantee.
+When a crisis really comes, there is huge uncertainty whether domestic depositors or overseas diaspora will be prioritized.
+Overseas diaspora may even face capital freezes and exchange controls.
+Scenario B: The bank did full central bank swap.
+Even so, if the bank itself goes bankrupt, the swap agreement is an asset of the bank and has to go through bankruptcy liquidation, diaspora depositors will still be blocked from withdrawing money and cannot get free redemption.
+This is where this financial engineering is both clever and dangerous.
+It places the statutory debt responsibility on the shoulders of commercial banks, but builds market confidence on the expectation of the central bank's implicit backstop.
+Once the expectation is broken, diaspora confidence will collapse instantly.
+3 The truly fatal risk is that the entire system cannot come up with U.S. dollars to redeem all FCNRB liabilities. When due, actual U.S. dollars have to be repaid to overseas diaspora depositors.
+India cannot print U.S. dollars, it can only obtain U.S. dollars from three sources: export surplus, foreign capital inflow, and existing foreign exchange reserves.
+The root reason why India launched this tool is that it is worried about its future foreign exchange earning capacity.
+It worries about persistent trade deficit, capital outflow, and depletion of foreign exchange reserves.
+Right now this is equivalent to leasing U.S. dollars to temporarily expand the book size of foreign reserves, and it has to pay back the U.S. dollars principal and interest in three to five years.
+Even if the accounting book is clean, if exports underperform, trade deficit persists, the Fed keeps high interest rates, and diaspora depositors are unwilling to roll over their deposits when due.
+If depositors collectively demand to withdraw their U.S. dollars, an absurd situation will emerge: there is a large amount of rupees domestically, but not enough U.S. dollar foreign exchange to complete redemption.
+This is no longer an accounting question of how much money is lost.
+It is an external debt repayment crisis.
+Compared with the Bank of Japan's bet on the yen exchange rate, the vast majority of Japan's debt is denominated in domestic currency and does not require foreign currency payment externally.
+No matter how much the yen depreciates, Japan does not need to take out a large amount of U.S. dollars.
+India is completely different: this is a bet on whether it can continuously earn enough U.S. dollar hard currency in the future.
+The similarity with the Golden Yuan note lesson is not inflation and overissuance, but forcing to maintain a rigid external conversion commitment.
+When a country's actual ability to obtain foreign currency cannot keep up with its commitment, the rigid conversion mechanism will eventually collapse directly.
+Historical reference and current variables.
+During the 2013 Taper Tantrum.
+India used exactly the same tool and attracted $34 billion.
+At that time it was a purely emergency crisis measure, and the IMF explicitly warned that it should not be used on a regular large scale.
+Back then, the vast majority of deposits were backstopped by central bank swaps. This 2026 round is more than double the size, and allows commercial banks to not hedge fully, which means the risk structure is more complex.
+Part of the risk is backstopped by the central bank, and part by commercial banks.
+If the self-retained exposure of banks incurs large losses, the bankruptcy risk of banks will eventually be transmitted back to the country anyway.
+Moreover, it should be distinguished that a forced bailout after a crisis breaks out is not a statutory commitment written in advance.
+Deduction of two outcomes: 1. Pass through optimistically.
+In the next few years, India's exports will boom, continuously generating new U.S. dollars, a large number of diaspora depositors choose to roll over their maturing deposits, capital continues to flow in, and this high-stakes gamble will land safely.
+India only pays a higher financing cost in exchange for a buffer of the external environment.
+2. Risk resonance.
+Trade deficit expands, exports are weak, the Fed's interest rate remains high, and diaspora confidence wavers.
+It evolves in two steps: first, some commercial banks suffer exchange losses, exposing bank credit risk.
+After further deterioration, the U.S. dollar inventory of the country's overall foreign reserves becomes tight.
+Triggering external repayment pressure.
+At that time, even if the central bank wants to bail out, it is constrained by the amount of U.S. dollars it holds.
+One-sentence summary: this white glove model has a coupon interest not far from sovereign bond issuance.
+But after adding the central bank's hedging cost, the comprehensive cost is higher.
+Its cleverness is that it legally places the debt under the name of commercial banks, relying on the market's expectation of the central bank's implicit backstop to attract diaspora deposits.
+But depositors do not have a direct claim against the central bank.
+The risks do not lie in how much accounting loss the rupee incurs: first, it is the exchange and credit risk of commercial banks themselves, and second, India borrowed a huge amount of U.S. dollars today, betting that it can earn enough U.S. dollars to repay the debt in the future.
+Some commercial banks also retain exposure and participate in the gamble, so the risk distribution is more complex than outsiders understand.

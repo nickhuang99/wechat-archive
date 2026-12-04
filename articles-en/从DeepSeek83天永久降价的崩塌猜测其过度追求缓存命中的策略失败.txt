@@ -1,0 +1,73 @@
+The Collapse of 83-Day Permanent Low Pricing: Analyzing the Structural Failure of Deepseek's Prefix Caching Strategy Based on Hardware Architecture Conjecture
+Note: The inferences in this article regarding the long TTL KV cache enabled by Ascend cluster memory pooling are deductive conjectures from an engineering perspective, not official facts publicly disclosed by the manufacturer. However, they can fully explain the complete logical chain of this business strategy from its inception to its collapse.
+
+1. Surface Narrative of the Incident and the Overlooked Underlying Contradiction
+At the end of May 2026, Deepseek officially announced that the preferential price of V4 Pro would be converted to a permanent price.
+Among them, the pricing for cache-hit inputs is as low as 0.025 yuan per million tokens, which is unique in the entire industry.
+Relying on prefix KV cache with an ultra-long lifecycle,
+it has built a developer ecosystem orientation that takes append-only long sessions as the optimal solution.
+This promise only lasted 83 days before being overturned by the peak-valley tiered price increase plan.
+During peak hours, the cache hit price increased by more than 11 times at maximum.
+Most mainstream market interpretations mostly stay at surface-level reasons such as surging query volume, commercialization demands, and delayed computing capacity expansion.
+But few people have pressed for a core question.
+Why is only Deepseek willing to pay extremely high engineering costs to maintain a global prefix caching system targeting long TTL and high reuse, while Anthropic, OpenAI and Copilot all deliberately avoid this technical route?
+The answer can be divided into two levels: the business paradigm trap and the initial misjudgment brought by hardware architecture.
+
+1. At the business level: Both the platform and developers have fallen into the caching thinking trap
+Deepseek's low-price caching mechanism is essentially a tactical dividend actively released by the platform,
+rather than a healthy long-term architectural paradigm.
+From the platform's assumption, as long as developers are guided to adopt linearly appended, append-only long conversations, a large number of identical session prefixes can reuse KV matrices repeatedly.
+On the platform side, Prefill computing overhead decreases, and hardware resource utilization increases.
+Part of the benefit is then returned to developers at an extremely low cache unit price, forming a positive cycle.
+This assumption has brought two-way thinking shackles.
+For developers, we have long been bound by this dividend, forming the inertia that input tokens are almost free and optimization focus only falls on output tokens. We subconsciously accommodate cache hits in architectural design, and dare not implement context summarization, memory rearrangement, or insertion of recalled fragments.
+To retain cache validity, we sacrificed the freedom of Agent memory orchestration.
+Now the entire industry has reached a new consensus: Claude, Hermes and Copilot all choose to continuously and proactively compress context.
+They stably lock the short-term working window in the comfortable range of 200-500K, give up cache benefits in exchange for model inference stability, and reduce invalid rounds and invalid outputs.
+Caching can only be a by-product, and must never be used as an architectural constraint.
+For Deepseek itself, it regards this private feature as its core competitiveness, and bets its business growth on the premise that a large number of long-connected, append-only sessions will bring high cross-session and intra-session KV reuse rates.
+And this premise was ultimately not fulfilled in real traffic.
+Real Agent traffic is highly fragmented: the vast majority of long KV caches are private to single sessions, public prefixes shared across users are extremely rare, the write volume is large, and secondary reuse is low.
+The platform pays storage scheduling IO overhead, but cannot get the expected resource dilution benefit.
+
+2. Conjecture from the hardware perspective: Global memory pooling of Ascend clusters
+is the prerequisite for the initial establishment of this strategy.
+Deepseek operates heterogeneous computing clusters at the same time, with both NVIDIA HGX clusters and Huawei Ascend supercomputing clusters.
+The memory models of the two sets of hardware naturally determine that the cost of resident KV cache varies greatly.
+The design goal of NVIDIA's nvlink 72GB HGX cluster
+is extreme computing throughput.
+Its high-speed HBM video memory is an extremely expensive and scarce resource.
+The primary goal of the hardware design is to increase concurrency and quickly turn over resources.
+On NVIDIA clusters, keeping a large amount of KV cache resident in HBM for a long time is equivalent to locking precious high-speed video memory resources for a long time, dragging down the overall number of concurrent connections that can be carried.
+Even if KV cache is offloaded to host memory, it can only be used as a short-term emergency strategy, and manufacturers will not take long TTL caching as a top-level design goal.
+This is also the fundamental reason why all overseas vendors only implement short-lifecycle caching at the minute level.
+Occupying high-speed resources for a long time is completely uneconomical.
+In contrast, the Ascend Cloud Matrix supercomputing cluster has a completely different set of hardware capabilities: it realizes global unified addressing for NPU and CPU and memory pooling through the UB interconnection bus.
+High-speed HBM only serves as NPU local high-speed cache, and massive KV matrices can reside in the global CPU DRAM memory pool, without needing to be immediately written to SSD cold storage.
+The link overhead of data handling is much lower than repeated reading and writing to disks.
+This is the core origin of our conjecture.
+When traffic is very low in the early stage of the project, this memory pooling architecture can maintain very long TTL for KV cache at very low marginal cost. Cache entries can stay in the global memory pool for a long time, without frequent serialization, disk writing, and reloading.
+At this stage, the platform believed that it had found unique hardware dividends and could use this capability to achieve differentiated competition.
+At the stage of small traffic scale, hardware scheduling is more than sufficient, and both the platform and developers get benefits.
+This judgment led to the initial strategic misjudgment.
+The team mistook the hardware dividends under small traffic for a long-term business model that can support hundreds of millions of tokens of traffic.
+After the query volume exploded, contradictions broke out immediately.
+Even with a global memory pool, there is still a hard upper limit on the total amount of physical memory.
+Massive fragmented, low-reuse private session KV caches continue to occupy the global memory pool, crowding out available resources for new requests.
+Scheduling pressure, memory fragmentation, and cross-node data routing overhead continue to rise, and the cluster's concurrent throughput begins to be dragged down by cache management itself.
+At this point, the platform only has two options: first, evict a large number of caches and shorten TTL, but this silent change in the background will directly destroy developer trust.
+Second, use price leverage to curb traffic in long-cache scenarios, which is the peak-valley price increase strategy launched later.
+It needs to be clarified here that the Ascend architecture is not incapable of high-concurrency inference.
+Instead, resident KV caching and high concurrency are a pair of mutually exclusive goals.
+To maintain a large number of KV entries resident for a long time, a huge memory pool space must be reserved.
+This part of resources cannot be used to schedule new inference tasks.
+The overall concurrency upper limit of the cluster is forcibly lowered. This is a zero-sum game of resource allocation and has nothing to do with the peak performance of computing power itself.
+
+3. Price increase is not the end of the story
+The industry paradigm has undergone an irreversible shift.
+Deepseek's current price adjustment is essentially using price signals to guide developer behavior, and no longer encourages mindless ultra-long append-only sessions.
+Although the platform has not directly modified the TTL strategy of caching, the high cache price during peak hours will force developers to rethink their context management strategies.
+In the long run,
+developers' architectural choices in the future will align with the global mainstream paradigm:
+proactively compress short working context, decouple memory retrieval from session context, and no longer rely on the platform's private caching as a cost pillar.
+This industry experiment has left two most important lessons for developers.

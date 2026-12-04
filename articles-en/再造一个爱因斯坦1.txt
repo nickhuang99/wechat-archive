@@ -1,0 +1,107 @@
+Chapter 1: The Price of a Genius and the Data Dilemma  
+
+"We're going to create an Einstein." Eva and Dr. Chen pushed a thick stack of documents to the center of the conference table, her tone calm but striking like a depth charge, instantly detonating in the boardroom of Qiyuan Intelligence.  
+
+After a three-second freeze, David Cohen, the partner from Sequoia Capital representing the investors, let out a low chuckle.  
+
+Instead of questioning, he leaned forward, a glint of a hunter spotting prey flashing in his eyes.  
+
+"Dr. Chen," he intertwined his fingers, his tone laced with undisguised interest, "you're not talking about those AI toys that can solve physics problems, are you? You mean a brain with original thinking at Einstein’s level?"  
+
+"Exactly." Eva nodded and activated the holographic projection. The core framework of the project immediately appeared on the screen: "We call it the Archimedes Project."  
+
+The atmosphere in the room shifted instantly. Several board members who had been looking down at their phones suddenly straightened up, their gazes locked on Eva.  
+
+They were all sharp; they instantly grasped the value behind this undertaking.  
+
+"This isn't just verifying intelligence. This is forging a key to split open the future."  
+
+"If it succeeds," David's voice carried a barely perceptible tremor, "we'll have a template of a genius that can continuously learn and create. Give it modern physics knowledge, and it might complete the unified field theory Einstein never finished. Let it research biomedicine, and it might find a cure for cancer. This isn't a project—it's a money printer, a magic pen capable of creating a whole new world."  
+
+"So," another board member quickly chimed in, his tone eager, "your question isn't whether to do it, but how much it costs and how to guarantee success, right?"  
+
+Eva felt a wave of relief, knowing they had finally grasped the key point.  
+
+She pulled up a roadmap she had prepared in advance, clearly displayed on the screen.  
+
+"Step one: data purification. We'll assemble an expert team to screen all knowledge before June 30, 1905, ensuring no modern information leaks in. Step two: training from scratch. No existing models; full training using only pristine historical data. Step three: closed testing. We'll observe whether it can independently deduce special relativity as the benchmark for success. The entire process is estimated to cost $200 million over 24 months."  
+
+David stared at the roadmap for a full five minutes, then suddenly slapped the table, stood up, and said, "We'll invest $300 million. But I'm only giving you 12 months." His tone was resolute. "I'll send experts to supervise every step. I don't want any accidental modern knowledge leaks."  
+
+Eva smiled slightly and extended her hand. "Pleasure working with you."  
+
+Three months later, Qiyuan Intelligence's underground lab.  
+
+The air in the lab felt solidified, heavy enough to suffocate.  
+
+On the circular screen, the entrance exam for Göttingen University's Physics Department from 1900 looked glaringly out of place.  
+
+And Alpha's answers, in Marcus's words, weren't even up to the level of a passable high school student.  
+
+For a basic problem on calculating a pendulum's period, Alpha got the gravitational acceleration value wrong.  
+
+For a question analyzing capacitor discharge, it even confused voltage and current.  
+
+What chilled Eva the most was the last question: analyzing possible explanations for the Michelson–Morley experiment.  
+
+Alpha wrote three full pages, all defending the ether drag theory without even a hint of doubt.  
+
+"The data—it's still the data problem," Marcus broke the silence.  
+
+He called up the data statistics panel. The numbers hit everyone like slaps.  
+
+"We went through hell to strictly select all scientific literature, books, and journals before 1905, and in total it's only 387 GB." He gave a bitter smile. "387 GB isn't even enough to train a model that can write love poems, yet we want it to reproduce relativity. This is simply—"  
+
+"Stop," Eva interrupted, her voice hoarse.  
+
+She knew what Marcus wanted to say: a pipe dream. Her previous plan had been so naive.  
+
+She thought that as long as the data was pure enough, the AI would spontaneously emerge as a genius.  
+
+But she forgot that modern large language models draw their power from the brute-force aesthetics of trillion-level data.  
+
+The sum of human knowledge before 1905 wasn't even enough to fill a crevice in that scale.  
+
+It was like building a pyramid with a handful of sand.  
+
+"Dr. Eva," the lab door pushed open, David Cohen's voice laced with barely restrained anger. "I just received the test report. You'd better give me an explanation for why my $300 million investment has only produced an AI that can't even handle high school physics."  
+
+The lawyer behind him held a document—clearly a prepared agreement to pull funding.  
+
+Eva took a deep breath, forcing herself to stay calm.  
+
+"David, the problem lies in data volume. We severely underestimated the baseline data needed to train a general intelligence model. The total knowledge of the 19th century falls far short of the training threshold for modern AI."  
+
+"So you're saying your from-scratch training approach was wrong from the start." David pressed forward. "You've wasted three months of our time and tens of millions of dollars."  
+
+The researchers in the lab lowered their heads; no one dared to speak.  
+
+Eva didn't back down. She met David's gaze.  
+
+"The approach was wrong, but there is a solution."  
+
+She quickly walked to the screen and brought up a new plan.  
+
+"First, expand the data range. We can include massive modern text data that is unrelated to physics and mathematics. As long as this data doesn't contain keywords like relativity or Einstein, it won't affect the purity of the experiment. This can quickly boost training data to over 10 TB.  
+
+Second, precise targeted fine-tuning. After the base model training is complete, we will use purified data highly related to Einstein for SFT—supervised fine-tuning. Including his early notes, correspondence, and the books he read. This is equivalent to first teaching the model to think, then guiding it to think like Einstein."  
+
+David frowned, his fingers lightly tapping the table as he considered the plan's feasibility.  
+
+"Can you guarantee no contamination from adding modern data?" he asked.  
+
+"We will establish the strictest keyword filtering system," Eva said firmly. "Anything related to 20th-century physics will be completely removed. We only borrow modern data's quantity to cultivate the model's quality, then use historical data's quality to shape its talent."  
+
+David was silent for a few minutes, then suddenly laughed. "Eva, you always manage to surprise me. Go with your plan. Budget remains the same, timeline extended by three months. But I'll assign people to supervise every step of the data filtering."  
+
+"No problem." Eva sighed with relief, a long-lost smile appearing on her face.  
+
+After David left, Marcus said excitedly, "Doctor, this plan is feasible. First, massive data as foundation, then precise fine-tuning—much more reliable than the previous approach."  
+
+"Yes," Eva said, looking at the statistics on the screen, the fire rekindled in her eyes. "We were too obsessed with purity before; we walked into a dead end. Now what we need to do is give Alpha a solid brain, then teach it how to become Einstein."  
+
+She paused and added, "Immediately form a data filtering team to start screening modern texts. Meanwhile, organize all materials related to Einstein to prepare for SFT fine-tuning. We cannot fail this time."  
+
+The researchers responded in unison. The oppressive atmosphere in the lab vanished, replaced by a new sense of hope and urgency.  
+
+In the corner of the screen, Alpha's status light blinked calmly, unaware that a complete transformation was about to begin. This time, it would no longer be a model trying to understand the 19th century; it would be endowed with modern language capabilities, tasked with finding the path of a genius through the fog of history.

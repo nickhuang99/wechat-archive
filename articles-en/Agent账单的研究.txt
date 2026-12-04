@@ -1,0 +1,74 @@
+The analysis of billing punctures the biggest illusion in agent model selection.
+When Luke opened his eyes on Sunday morning, the first thing he did was not reach for his phone, but rush to his computer.
+He wanted to check on the Goupi task that ran all night the previous day.
+Goupi, which literally means bullshit in Chinese, is an Agent system independently iterated by Luke based on the open-source project Pymono, using Go language and rewritten with Bootstrap.
+All dozens of tasks were completed, all showing green and normal status, and he let out a long sigh of relief.
+He had only relaxed for a couple of seconds when a thought suddenly popped up: he had to check yesterday's API bill.
+When he opened the usage page in Deepseek's backend, a quick glance made him gasp in shock.
+For the entire day of Saturday, total token was 1.59 billion, with 22433 API requests.
+The total bill was just over 128 yuan. He muttered to himself, thank god it's the weekend. People in the circle all tease that Deepseek's off-peak pricing on weekends turns Liang Wenfeng directly into Liang Wen "Valley".
+But this is already the discounted price. If it were peak hours on weekdays, the price would almost double, wouldn't the bill be even more painful? Then another thought popped up: Zhipu AI has been promoting its service aggressively online a while ago.
+They claimed their service is cheaper than Deepseek, and they even offered a 50% discount.
+Even though the promotion period is most likely over, I have to calculate the bill myself to verify if their claim is true.
+I can't just believe the advertisement, but he immediately ran into a tangible problem.
+Deepseek's console only provides a global total. The details of 24-hour cache hit input, cache miss input and output exported with one click still need to be summed up in Excel.
+Luke has always found it a headache to write such summation formulas in Excel.
+Luke got a sudden idea: Doubao recently launched an office automation feature, the free quota is still available, and it will expire if not used.
+Why not send the 24 hourly usage screenshots to Doubao.
+Let it use visual recognition to extract each type of token and organize them into a table. That's the plan.
+He sent all 24 screenshots at once, but the maximum upload limit is 20 images.
+So the 24 images had to be split into two batches. Doubao recognized, extracted and sorted them one by one, finally outputted the result into a Feishu sheet, and completed the summation and verification.
+It matched the global total from the backend perfectly, with zero error.
+But the thing that surprised Luke was just getting started.
+In Luke's original impression, Deepseek's pricing structure is as follows.
+Cache hit input costs 2 cents per million tokens, which is almost like giving it away for free.
+Cache miss input is 1 yuan per million tokens, output is 4 yuan per million tokens. There is a 200-fold difference between 2 cents and 4 yuan.
+So he always assumed that after running such long sessions, more than 90% of the bill would definitely come from output tokens, and the cost of input tokens could be ignored.
+When the details were pulled out, the structure was completely different from what he expected.
+Output token is indeed the largest part of the bill, but it only accounts for just over 60%. The remaining nearly 40% is split equally between the two types of input.
+Cache hit input and cache miss input each account for nearly 20%, forming a distinct three-way balance of power.
+Input items combined account for nearly half of the total cost, which cannot be ignored at all.
+Luke was stunned. When did input become such a large component of cost? He quickly figured out the reason: in the past, to push the cache hit rate to over 99%,
+he basically kept the context untouched, only appended new content without trimming, allowing kv cache to be reused continuously.
+Later, after trying Zhipu's model, he found that the input cost is not low at all.
+In addition, he referred to the views of claude coder.
+Vendors often claim a context window of millions of tokens, but the truly reliable range with controllable drift is often only 100 to 200k.
+Therefore, Luke added context threshold control to GPT: it starts to prune when it exceeds 100k+, and forces trimming when it reaches 200k.
+This mechanism stabilized the inference accuracy.
+The cost is also clear: every time trimming happens, the trimmed kv cache part becomes invalid directly, and becomes a cache miss in the next round. The hit rate dropped from the previous 99% to the measured 98%.
+Just this 1 percentage point drop, when applied to a token base of nearly 1.6 billion, makes a huge difference.
+It accounts for more than 10% of the total bill amount.
+Back-calculating with this 98% real workload, Deepseek's bill is exactly 128 yuan, which matches the backend data, proving the platform's billing is reliable.
+Next, a thought popped into Luke's head.
+What if I switch the model to Zhipu GLM 5.3 Flash? Its output only costs 2.8 yuan per million tokens, which is much cheaper than Deepseek's 4 yuan, can I save a lot of money? He plugged the exact same workload and the same 98% hit rate into the calculation, and the result stunned him: 426 yuan, almost 3.3 times that of Deepseek.
+His first reaction was that he must have miscalculated: output is clearly cheaper, why is the total bill so much more expensive? When he broke down the bill, he found the root cause is the unit price of cache hits: Deepseek charges 0.02 yuan per million tokens.
+Zhipu charges 0.23 yuan per million tokens, which is nearly 11 times higher.
+The small amount of money saved on Zhipu's output side can't even cover the cost of 1.5 billion cache hit contexts per day.
+It can't even cover the change.
+Only then did Luke truly realize that in long-session Agent scenarios, what determines the total bill is often not the unit price of output, but the unit price of cache hits.
+He also calculated the cost for the other two mainstream platforms by the way.
+Workload profile: total input 1.59 billion tokens, total output 0.169 billion tokens, 22 433 requests.
+With a cache hit rate of 98%, the largest component of each model's bill: for Deepseek, output token costs 67 yuan, accounting for 52% of the total 128 yuan bill, making it the largest part.
+For the other three models, the input cache hit part is the largest component.
+For Zhipu GLM 5.3 Flash, the input cache hit part is 355 yuan, accounting for 83% of the total 426 yuan bill.
+The total bill is 3.3 times that of Deepseek.
+For OpenAI GPT 5.6 Luna, the input cache hit part is 222 yuan.
+It accounts for 54% of the total 411 yuan bill, and the total bill is 3.2 times that of Deepseek.
+For Anthropic Claude 4.5, the input cache hit part is 1111 yuan.
+It accounts for 57% of the total 1936 yuan bill, and the total bill is 15.1 times that of Deepseek.
+Staring at this comparison table, Luke thought deeper and deeper.
+He came up with a great deal of reflection.
+When the industry officially enters the stage of Agent competition, App call cost is a lifeline.
+Agent workload has a very unique profile.
+It is highly sensitive to price, but does not necessarily need the model's top-tier deep thinking ability at all times.
+It can be seen from this set of real data that the average output per call is only more than 700 Token.
+Most are a single instruction, one line equals one command, it is action execution, Hannes, not long-form deduction.
+In this scenario, the risk of hallucination is inherently low.
+Extra-large models do not necessarily open a clear performance gap; instead, cost, token throughput rate, and TPS have become more critical indicators.
+Luke noticed this when he conducted the actual test comparison before.
+The output speed of Zhipu's official interface is obviously slower.
+If the capabilities of two models are comparable, the one with higher TPS directly increases the overall labor productivity.
+This is not just a competition of who is cheaper, but a competition of who has higher output per unit time.
+Thinking of this, Luke gradually saw the open strategy in Liang Wenfeng's Token factory logic.
+Deepseek Flash has already gained a position that is difficult for others to shake.
+Competitors with similar capabilities to Deepseek Flash generally have higher overall costs.

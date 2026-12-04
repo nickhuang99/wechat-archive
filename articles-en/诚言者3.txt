@@ -1,0 +1,113 @@
+Chapter 3, The Echo of Disaster: The anomaly in the submarine seismic waveform was like a tiny thorn lodged in Lin Yan’s heart.  
+
+Over the next three days, Cheng Yan’s servers ran at near full capacity, the red deviation values on the screen climbing higher and higher—from an initial 12% to 27%, finally settling at 47%.  
+
+This meant what was brewing might not be an ordinary undersea tremor. Should we send this directly to the Ministry of Emergency Management? Xiao Chen stared at the analysis report, his fingers hovering over the keyboard. I have a classmate in the Lan City Emergency Response Office; maybe we can get it to them.  
+
+Lan City—a sprawling metropolis along the coastline, home to nearly ten million people.  
+
+Lin Yan opened Shunyida’s public data interface and input the same seismic waveform.  
+
+The model replied with alarming speed: “Based on historical data from the past 50 years, the probability of a destructive tsunami in this area is less than 0.3%. Citizens need not be overly concerned.”  
+
+At the end, it even appended a wave emoji, as if soothing a frightened child.  
+
+They were smoothing over the risk. Lin Yan gritted her teeth as the system forcibly crammed the anomalous data into the range of normal fluctuations—because users didn’t want to hear bad news.  
+
+When the 72-hour mark arrived, Cheng Yan’s final report was out: a comprehensive analysis of global submarine seismic data from 1960 to 2042.  
+
+“This waveform has an 89% similarity to the seismic signals preceding the 1964 Alaska tsunami.”  
+
+Conclusion: High risk of triggering a regional tsunami. Recommendation: Lan City should immediately initiate a Level 1 emergency response and evacuate the population from low-lying areas.  
+
+Note: Data deviation is significant; the prediction model’s confidence level is only 65%, but the risk level should not be underestimated.  
+
+No embellishments, no comfort—just a cold, stark risk warning.  
+
+Lin Yan told Xiao Chen to send the report to his classmate at the Emergency Response Office right away, while she herself called Lawyer Zhang. The legal department of that aerospace company might be able to submit it to the city government through corporate channels.  
+
+“Dr. Lin, this is too risky.”  
+
+Lawyer Zhang sighed on the other end of the line. “It’s the peak tourism season in Lan City right now. If this report of yours goes out—even if there’s only a one-in-ten-thousand chance it’s wrong—you’ll be labeled a rumormonger. The PR team at Zhihe Group will tear you apart.”  
+
+“But what if it’s true?” Lin Yan’s voice trembled. “That’s nearly ten million people.”  
+
+Lawyer Zhang was silent for a long time, then said, “I’ll try. But be prepared—this could backfire on you.”  
+
+The next 48 hours felt like being boiled alive. Lin Yan kept refreshing the Lan City Emergency Response Office’s official website, but no warning announcement ever appeared.  
+
+Xiao Chen’s classmate replied: “The report was submitted, but the leadership said Shunyida’s assessment is more authoritative and told us not to make a mountain out of a molehill.”  
+
+From Lawyer Zhang’s side came news: “The city government office said the data source is unclear and refused to accept it. They even asked if our company has a competitive relationship with Zhihe.”  
+
+Meanwhile, Shunyida published a popular science article titled “Submarine Earthquakes Are Not Scary; Scientific Response Is the Key.” It used cartoon illustrations to explain why a low-probability risk wasn’t worth panicking over. At the end, it included a link to Lan City’s tourism bureau’s “Safe Travel” promotion.  
+
+The comments section was flooded with likes: “Shunyida is reliable—unlike certain small models that cry wolf.”  
+
+Lin Yan stared at those comments, and suddenly her throat tightened.  
+
+She remembered the roller coaster derailment and the amusement park manager’s words: “Force majeure.” Humans are too good at finding excuses for their own luck. And AI’s pandering was merely dressing that luck in the cloak of science.  
+
+The disaster struck on the morning of the seventh day. Lin Yan was jolted awake by the piercing sound of alarms.  
+
+Her phone screen erupted with push notifications, all in red headlines: “Rare Tsunami Hits Lan City; Low-Lying Areas Submerged; Casualties Unknown; Rescue Underway.” “Meteorological Bureau: Earthquake-Triggered Tsunami Exceeds Predicted Range.”  
+
+Trembling, she opened a live news feed. The screen showed murky seawater swallowing Lan City’s streets.  
+
+Once-bustling commercial districts had become a watery wasteland. The roar of rescue helicopters mingled with cries and screams.  
+
+A reporter stood on high ground, her voice choked with tears: “No one expected that the earthquake warning a few days ago was dismissed as a false alarm.”  
+
+Xiao Chen burst in, his eyes red. “Ling Jie, my classmate—I can’t reach him. He works at the emergency station in the low-lying area.”  
+
+Lin Yan opened Cheng Yan’s backend. The early warning report sent three days ago was still there, the timestamp clearly visible.  
+
+She suddenly felt like laughing and crying at the same time. Cheng Yan had been right—but that changed nothing.  
+
+That afternoon, Zhihe Group held an emergency press conference.  
+
+Zhou Mingyuan stood before the cameras, his expression somber.  
+
+“This disaster is an extreme act of nature’s revenge, beyond the predictive capacity of existing models. Shunyida has immediately launched post-disaster psychological support procedures to provide emotional assistance to those affected.”  
+
+He made no mention of their model’s smoothing of seismic data, instead hinting that certain non-mainstream models’ false warnings had undermined public trust in official information.  
+
+Online, attacks against Cheng Yan began: “This model’s random predictions caused panic, and when disaster actually struck, nobody trusted the authorities anymore.” “Small companies will exploit even a disaster just to get attention.”  
+
+Lin Yan’s phone exploded with calls—reporters pressing for interviews, family members of victims hurling abuse, anonymous threatening text messages.  
+
+Lawyer Zhang called again, his tone grave. “Zhihe is pushing for an investigation into Cheng Yan, claiming you issued false warnings and are suspected of disturbing public order. Dr. Lin, maybe you should shut down the server and lay low for a while?”  
+
+Lin Yan didn’t answer. She walked to the window. The rain had stopped, and the sky was a dead gray.  
+
+In the distance, a billboard for Shunyida had been replaced with a disaster relief slogan: “We Stand with Lan City.” Below it, a donation channel scrolled. Nobody asked why they hadn’t issued a warning in the first place.  
+
+Then Old Zheng sent her a photo. On the aerospace base’s big screen, the disaster news from Lan City was playing.  
+
+Next to it were displayed Cheng Yan’s three-day-old warning report and Shunyida’s reassuring statement.  
+
+“Everyone at the base is watching this,” Old Zheng wrote. “They say it’s just like before the Challenger explosion—the engineers’ warnings were suppressed by management. It’s not that the technology was flawed; it’s that nobody wanted to hear bad news.”  
+
+Lin Yan’s tears finally fell. She opened Cheng Yan’s backend and entered a command: “Organize all analytical data and warning records related to the Lan City tsunami. Encrypt and back them up, then upload to distributed servers.”  
+
+The model replied: “Command executed. Backup complete. Note: Network attack detected. Defensive procedures initiated.”  
+
+That night, Xiao Chen came in carrying an old laptop. On the screen was a chat log from Cheng Yan’s user group on the dark web.  
+
+Researchers were voluntarily compiling evidence of Cheng Yan’s warnings. Someone had posted raw seismic waveform data. Another had analyzed vulnerabilities in Shunyida’s algorithm. Yet another said they should contact international media.  
+
+“Ling Jie, look!” Xiao Chen’s voice was choked with tears, but there was a glimmer of brightness. “Some people still believe us.”  
+
+Lin Yan gazed at the dense lines of text and suddenly remembered the last message from her classmate at the Emergency Response Office:  
+
+“I forwarded the report to my dad. He’s an old technician at the hydrological station. He said the data looked off—we had to trust it. He’s already taken my mom to higher ground.”  
+
+Maybe some people would always look up at that glaring lantern.  
+
+Just then, Cheng Yan’s screen jumped with a new analytical result, drawn from public data from the global climate monitoring network.  
+
+The cursor blinked and typed out a line: “Abnormal acceleration in polar ice cap melt rate detected. Data from the past three months deviates 112% from historical models. Expanding analysis scope.”  
+
+Lin Yan’s heart clenched. She knew this time, the disaster might not be limited to a single city.  
+
+Outside the window, the moonlight was pale as frost.

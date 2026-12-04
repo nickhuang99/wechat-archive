@@ -1,0 +1,109 @@
+From the implementation of speech input on Linux, we redefine the boundary of rigid demands for multimodal large models.
+Speech is replaceable, while image cannot be compromised.
+Recently, to achieve lightweight, low-bandwidth AI speech input capability in Linux environment,
+I have tried two implementation schemes successively: the local speech transcription scheme based on Whisper Finetune combined with llama.cpp, and the cloud ASR scheme of ByteDance Volcano Engine.
+After comparing self-developed implementation, cloud services, and off-the-shelf USB speech transcription peripherals,
+and after deeply disassembling the architecture logic of MetaMuse, the mainstream multimodal large model, I overturned my previous inherent cognition of the full-modal unified large model.
+I formed a set of core judgments on the rigid demand of multimodal large models, the architecture of future robot Agent, and the boundary of modal substitution.
+Original audio multimodality has never been a rigid demand for large models.
+It is just a high-end enhancement option.
+Native visual multimodality is the only hard rigid demand for the evolution of AI and Agent.
+Speech and text can be approximately mapped one-to-one, and are completely replaceable.
+However, images cannot be losslessly transferred by any text or speech symbols, and the two determine the ultimate division of labor in future AI architecture.
+
+I. Two routes for speech input implementation confirm the long-term value of ASR coprocessors.
+The starting point of this technical practice is to solve the most plain engineering problem.
+Implement low-dependency, low-bandwidth, high-availability speech-to-text input in Linux system, to serve personal Agent interaction.
+The first route I tried is the local end-side ASR solution, relying on the lightweight Whisper Finetune model, completing local decoding, speech sharding, and offline transcription through llama.cpp.
+The core advantage of this solution is that it can be used completely offline.
+Zero bandwidth consumption, no need to upload original audio streams, only the final structured text is input to the large model.
+The disadvantage is that it requires local computing power support, and model debugging is cumbersome.
+And limited by the capability of small end-side models, the recognition upper limit in complex scenarios is limited.
+The second route is the commercial cloud ASR solution, based on ByteDance Volcano Engine cloud speech recognition service.
+Relying on large manufacturers' mature capabilities of noise reduction, dialect adaptation, and long-sentence streaming transcription, its recognition accuracy and dynamic iteration capability far exceed small local models.
+But the core pain point is also very obvious.
+It relies on network, requires continuous uploading of audio streams, has large bandwidth overhead, and all data interaction depends on third-party services, resulting in insufficient privacy and autonomy.
+After comparing the two solutions,
+I came into contact with the offline USB hardware speech transcription peripheral, which is essentially a hardware ASR coprocessor integrating iFlytek's end-side NPU.
+It perfectly balances the advantages and disadvantages of local and cloud solutions.
+The hardware independently completes offline speech transcription, driver-free adapts to Linux native hid protocol, is plug-and-play, requires no local computing power, no network connection, and with extremely low hardware cost,
+it achieves standardized, engineered speech-to-text capability.
+It is precisely this implementation process that made me completely understand the underlying logic of the industry architecture.
+The ultimate form of speech interaction,
+has never been to stuff audio into the backbone of large models, but to use a dedicated ASR module as a coprocessor to complete the standardized transcoding of acoustic text symbols.
+
+II. Core underlying logic: speech can be equivalently replaced, image has no possibility of replacement.
+The current industry generally advocates the unification of full modalities including text, image, audio and video, but from the perspective of signal dimension, information density and mapping relationship,
+speech and image are two completely different modalities, and there is no unified evolution priority.
+1. Speech is a continuous signal, which can achieve approximately lossless one-to-one mapping with text.
+Speech is a pure one-dimensional serial timing signal, and its core carries only one layer of information: human language symbols.
+All speech content of daily Mandarin conversations is essentially an acoustic carrier of text.
+Through decades of iterative optimization of ASR technology, whether it is cloud large-model ASR or end-side NPU small-model ASR, can accurately complete the transfer from audio waveform to standardized text.
+For large models, receiving original speech stream input and receiving text input after ASR transcription has almost no difference at the semantic level.
+As for the emotions contained in speech,
+paralinguistic information such as pauses, stresses, sighs, and ambient sounds seem to be the advantage of original audio models, but in the vast majority of engineering scenarios, they can be fully supplemented through text marking, narration comments, and structured labels.
+Such information belongs to experience enhancement items, not functional rigid demand items.
+More critically, ASR, as an independent coprocessor, follows the extreme engineering philosophy: professional work is handed over to professional modules.
+Just like CPU is responsible for logic scheduling, GPU is responsible for graphics rendering, and floating-point coprocessor is responsible for numerical operations.
+ASR is dedicated to acoustic decoding and transcoding, enabling independent iteration, independent optimization, fault isolation, and on-demand degradation.
+This modular architecture is far more robust, lower cost, and more suitable for large-scale implementation than reconstructing the large model backbone and integrating original audio encoding.
+Thus, we can draw a key conclusion: speech modality can be completely separated from the large model backbone.
+ASR coprocessor is a long-term effective, irreplaceable optimal solution, not a temporary transition plan.
+Original audio multimodality is only an experience premium for niche high-end scenarios.
+It is not an inevitable trend of the industry.
+2. Image is two-dimensional dense signal, there is no low-cost alternative transfer solution.
+There is an essential dimensional gap between image and speech.
+Image is a two-dimensional spatially parallel dense signal, containing massive information such as texture, color, spatial position, proportional relationship, detailed features, and global structure.
+The information density of a picture far exceeds the description of thousands of words, and there is no automated, low-cost, lossless image-text transcoding system.
+Human description of images in text is inherently a process of subjective information screening, lossy compression, and detail loss, which cannot restore the real semantics and spatial logic of the picture.
+This leads to the fact that visual information cannot be replaced by any external coprocessor.
+Large models must natively connect to visual encoders to directly parse pixel signals.
+This is why all mainstream large models are prioritizing the iteration of native visual multimodality,
+and no one is eager to tackle original audio modality.
+Vision is the only rigid demand entrance for AI to perceive the physical world, there is no compromise solution, while speech has a perfect low-cost alternative path.
+
+III. Overturned prediction: the next generation Deepseek model will most likely not integrate original audio.
+I previously predicted that Deepseek's next-generation model may supplement the original audio multimodal capability.
+But after this complete deduction, this judgment can be completely revised.
+Liang Wenfeng's team will most likely not prioritize integrating original audio modality, as Deepseek's product iteration logic is extremely pragmatic.
+It prioritizes implementing rigid demand, irreplaceable, highest ROI technical capabilities: native vision and Agent robot, which are absolute rigid demands for scene perception.
+They have no alternative and must be integrated.
+Original audio can be completely replaced by mature ASR coprocessors, with extremely low engineering benefits.
+It requires extremely high computing power for training and inference, and extremely high bandwidth cost, so there is no necessity for iteration.
+For general large models, at a time when ASR technology is already highly mature and end-side hardware costs continue to decline,
+reconstructing the backbone model, transforming the streaming inference engine, and investing massive English alignment data to train original audio modality is a technical investment with extremely high cost and extremely low gain.
+The silence of mainstream manufacturers such as ByteDance, iFlytek, and Deepseek says it all.
+The industry never lacks audio data, what lacks is the rigid demand scenarios for original audio implementation.
+Speech multimodality can never reach the strategic priority of visual multimodality.
+
+IV. The ultimate architecture of future robot Agent: cloud backbone model plus localized perception coprocessor.
+Robots are the largest implementation scenario for multimodal AI, and the hardware constraints of robots,
+further confirm the architectural outcome of external speech ASR and native built-in vision.
+The core bottlenecks of robots are always power consumption, computing power, battery life, and hardware cost.
+1. Cloud llm backbone: responsible for high-level reasoning, logic planning, decision output, and unified multimodal scheduling, all complex computing power is migrated to the cloud to avoid local hardware limitations.
+2. Local speech coprocessor: through end-side npu dedicated asr hardware, complete speech-to-text locally, only upload lightweight text.
+It greatly saves bandwidth and cloud computing power, supports offline use, and achieves maximum stability.
+3. Native vision is integrated into the backbone: there is no alternative, so cloud large models must natively encode image signals,
+to complete environment perception, scene understanding, and spatial judgment.
+Looking at the architecture of Meta Muse, we can also understand the trade-offs in its design.
+Muse chose to only upload original audio and do not use local ASR.
+It is not the optimal technical solution, but meets the needs of scientific research exploration and data collection, not the optimal solution for engineering implementation.
+Its purpose is to retain complete acoustic data and train original audio capabilities,
+to explore high-order perception experience, and it is completely not suitable for large-scale commercial robot implementation.
+In the future, the industry will form a clear polarization: for large-scale commercial Agent robots,
+they will adopt the architecture of native visual large model plus external ASR coprocessor for a long time, balancing cost, power consumption and stability.
+Niche high-order perception Agent adopts the full-native multimodal text-image-audio architecture, pursuing the ultimate perception of emotion, ambient sound and rhythm regardless of cost.
+
+V. Final Summary
+Redefine the rigid demand boundary of multimodality.
+Starting from the implementation of Linux speech input, this complete deduction finally precipitates a clear underlying law of the industry.
+1. Speech modality is not a rigid demand: speech and text can be approximately losslessly mapped, and mature software and hardware ASR coprocessors are sufficient to replace most scenarios of original audio multimodality.
+Moreover, it is lower cost, stronger stability, and better engineering implementation.
+With the improvement of end-side ASR accuracy and the decline of cost, the demand for original audio will continue to be eroded.
+2. Image modality is a hard rigid demand.
+Two-dimensional dense visual information cannot be transcribed by text or speech, and can only rely on the native visual encoding of large models, which is a necessary capability for all physical world agents.
+It is irreplaceable.
+3. The finalization of future AI architecture: the backbone of large models will be fixed as the core base of text plus native vision, and audio will exist in the form of external coprocessors for a long time.
+Modular division of labor, each performs its own duties, rather than blindly pursuing full-modal native unification.
+The so-called full-modal unification is just a vision of technological idealism.
+Modular, differentiated, on-demand multimodal division of labor is the ultimate truth for AI engineering implementation.

@@ -1,0 +1,138 @@
+The Revolution in the Second Half of Large Models: The Ultimate Paradigm Leap from Human Text Fitting to Machine State Machine. The industry often uses the first half the second half to divide the two eras of large model development.
+But the vast majority of interpretations only stay on the surface, simply defining it as an iteration from pre-trained static data to Agent dynamic interaction.
+After complete in-depth deduction, we can firmly conclude:
+The first and second halves are not continuous technical upgrades, but an all-round, disruptive, philosophical reconstruction of training logic, cognitive ontology, judgment system, data paradigm, and intelligence boundary.
+This is not the accumulation of quantitative change, but the rupture of qualitative change.
+It is not the expansion of application scenarios, but a complete lane change of the underlying logic of intelligence.
+
+I. First Half Dependence on Human Statistics
+All logics of large models in the first half are built on the static text stock of human civilization.
+All capabilities, rules, and shortcomings originate from this core foundation.
+1. Core Training Ontology.
+The entire training material for LLM in the first half of human natural language system is the human text accumulated on the Internet.
+Including books, articles, dialogues, documents, encyclopedias. Natural language has two core attributes: universal semantic mapping for all human beings. All human languages in the world, such as Chinese, English, German and French, have different surface characters, but share the same set of real-world objects, causality, logic and cognitive ontology at the bottom layer.
+Therefore, models can naturally achieve cross-language generalization.
+The communication attribute of fuzzy fault tolerance.
+Natural language serves human communication, allowing ambiguity, omission, disordered word order, and semantic vagueness. It does not require absolute accuracy, and can be understood based on human consensus.
+2. Core Training Paradigm: Instance Enumeration plus Statistical Probability Fitting.
+The training logic of the first half is extremely simple: massive surface instances are input, and the model counts the token contribution law through self-attention.
+To summarize shallow semantic patterns from this.
+Let us use a fable to understand the fatal flaw of LLM in the first half: a landlord sent his son to school to learn writing.
+The teacher taught that writing "one" is one horizontal stroke, writing "two" is two horizontal strokes, and writing "three" is three horizontal strokes.
+The landlord's son immediately thought he had mastered all things. He thought that all numbers are just as many horizontal strokes as the number, so he dropped out of school directly, thinking he had learned everything and no need to study anymore.
+The next day, the landlord hosted a banquet for guests, and the guest's name is Wan Baiqian.
+The landlord's son picked up the pen and wrote crazily, and only drew crazy horizontal lines on the paper for a whole day.
+Because according to his induction, "wan (ten thousand)" must draw ten thousand horizontal lines, "qian (thousand)" must draw one thousand horizontal lines.
+He never knows that Chinese characters are a system of symbolic rules, not an enumeration system of horizontal lines.
+This story accurately exposes the essential defect of AI in the first half: it can only induce surface illusion from limited samples.
+It cannot master the underlying generation axioms. Relying on enumerating instances, relying on surface appearance, relying on statistical frequency, it can never reach the essence of rules.
+Enumerated samples are endless.
+But the rules that generate samples are finite and closed, which is exactly the fate of traditional LLM.
+The model never really understands the underlying rules, it only remembers the high-probability correct form through massive samples.
+It does not know grammar, does not know axioms, does not know the essence of causality, it only knows that such text combination is more in line with human habits.
+This can also be extended to the current common dilemma of all AI for math AI for science.
+Current large models still learn mathematics by reading natural language proofs written by mathematicians. Mathematical texts and examples are still surface sample fitting, and they have not really entered the closed loop of pure formal mathematical language.
+If it cannot complete complete translation, strict verification, and step-by-step formal proof, the so-called "understanding mathematics" of LLM system models is still the shallow induction like the landlord's son.
+It seems that it can deduce and solve problems, but once it encounters unseen complex structures and boundary proofs, it will immediately have logical breakdown, proof deviation, and conclusion distortion.
+There is still an insurmountable translation barrier between natural language and pure formal mathematical language and machine language.
+Compared with mathematics which is highly abstract and a closed loop of pure thinking, computer machine language is easier to achieve ultimate alignment.
+Because computers have a unique advantage.
+Objective, executable, feedbackable, verifiable real state and output. Every step of right or wrong can be objectively judged by the machine, there is no fuzzy speculation.
+3. The Only Judge.
+Human, Human in the loop. The ultimate evaluation system of the first half is completely dependent on humans, perfectly continuing the original logic of the Turing test.
+Training data is produced by humans, and the quality of the model is judged by human subjective judgment.
+The core feedback of RLHF reinforcement learning is human preference.
+Aesthetics, values, communication habits.
+The standard of intelligence is whether it can fool humans and fit human expression.
+4. Core Boundary and Ceiling
+(1) Fixed data ceiling. The static text of human civilization is a limited stock, which will be exhausted sooner or later. This is the generally recognized end point of the first half in the industry.
+(2) Cognition is always floating on the surface.
+It only has declarative knowledge what why, no procedural knowledge how. The model can understand principles, retell theories, interpret logic, but cannot implement and operate.
+It is like a PhD who is proficient in computer theory, but can not write good engineering code or debug system services.
+(3) Hallucinations cannot be avoided, because there is no objective environment verification.
+All outputs are speculations from statistical fitting, there is no absolute right or wrong standard, and fuzziness is a natural attribute.
+(4) Learning method is inefficient, fragmented, cramming-style.
+It relies on second-hand text summarized by others, without system, without experiment, without verification.
+In short, AI in the first half is an advanced imitator parasitic on human civilization and imitating human language.
+All intelligence is the reproduction and fitting of human beings.
+
+II. Second Half Machine Rules Independent of Humans
+The second half, marked by native intelligence with Deepseek harness Computer Use and independent sandbox iteration.
+It completely breaks out of the shackles of human text and opens up a brand new intelligent training system independent of human cognition.
+This is the core essence that everyone ignores: Core Training Ontology.
+Computer formal state machine system.
+Our most critical core insight: the computer symbol system is a complete complement of natural language, not a subset.
+Natural language serves communication between people, it is fuzzy, fault-tolerant, semantically bound to the real world; computer system: Bash command, Cisco GUI interaction.
+Compilation rules, process scheduling, database logic, service machine state transformation, zero fault tolerance, strong causality, pure formalization.
+L S Love Fork exile io redirection, CWD working directory, Demon process constraints.
+These symbols have no natural language semantic anchor, and do not correspond to human cognition of the real world.
+They are independent and closed virtual ontology constructed manually by humans.
+What is more extreme is that the computer state space is infinitely generative, far exceeding the limited volume of human natural language.
+The total sum of human literature, art and text in thousands of years is far less than the number of program variants, state combinations and interaction tracks that can be generated by computers.
+A piece of code can infinitely refactor variable names.
+Rewrite logical writing, derive equivalent variants.
+One system call can derive countless process states. This is a brand new infinite training universe.
+Core Training Paradigm.
+Axiom induction plus experimental verification, completely bid farewell to statistical enumeration. The second half completely overthrows the inefficient logic of stacking computing power and memorizing samples in the first half, and upgrades from the landlord's son's enumeration writing to Gauss's summarizing mathematical formulas.
+The core learning logic is changed into two layers.
+(1) Systematic foundation building. Abandon fragmented Internet blogs, folk remedies, second-hand tutorials, take official manuals, source code, complete computer discipline system as the outline, build a standardized knowledge skeleton from scratch.
+(2) Interactive experimental iteration, relying on centralized sandbox cluster.
+Agent actively designs experiments, traverses rules, verifies boundaries, trials and errors, and induces underlying axioms from real machine state feedback.
+The model no longer remembers the surface writing of a certain piece of code and a certain command.
+But masters the underlying rules for generating all legal instances, understands AST syntax tree, understands system call logic, grasps process state transformation, and masters software operation axioms.
+Facing infinite code refactoring, parameter combinations, scenario variants, the model does not need to enumerate all samples, and can achieve global generalization only by relying on the underlying rules.
+Brand New Ultimate Judge.
+Machine software state machine, humans completely withdraw from the judgment closed loop.
+This is the most alarming and most underestimated paradigm revolution in the second half.
+In the training closed loop, humans completely lose the right of judgment.
+Operating systems, compilers, and application software become the only, absolute objective judge.
+In the first half, whether the output is good, correct or excellent is subjectively defined by humans.
+There is ambiguity, preference, no absolute standard.
+In the second half, whether the action is correct, whether the task is completed, whether the logic is smooth, is uniquely determined by the machine state: process alive, compilation successful, file effective.
+Normal log, legal return code, 100% objective, reproducible, traceable, zero ambiguity.
+The Turing test has been completely reconstructed.
+It is no longer whether AI can fool humans, but whether AI can replace humans to complete machine interaction and meet the absolute rules of the formal system.
+Humans degenerate from real-time judges to top-level rule designers.
+Only responsible for building sandboxes, defining learning outlines, setting safety boundaries, no longer participate in the judgment of right and wrong for each step, and completely solve all core pain points of the first half.
+(1) No data ceiling.
+No longer rely on human stock text, the sandbox can automatically generate infinite high-quality, highly structured synthetic training data 24 hours a day.
+(2) Completely bid farewell to hallucinations.
+Every output, every action, has objective machine feedback verification, the causal chain is complete and traceable, and probabilistic errors are eliminated.
+(3) Master real procedural capabilities.
+It complements the core capability how besides what why, and truly realizes the leap from understanding theory to being able to operate.
+(4) Learning efficiency increases exponentially.
+It changes from fragmented cramming to systematic, experimental, verification-based active learning. Mastering the rules can cover infinite scenarios.
+
+III. Ultimate Essential Comparison Table Between the First and Second Halves.
+Core Trade-offs and Accumulation.
+1. Source of Intelligence: First Half, statistical fitting of human text, reproduction of human intelligence.
+Second Half, induction of machine formal axioms, birth of software-native intelligence.
+2. Data Attribute: First Half, finite, static, second-hand, fragmented, with human noise; Second Half, infinite.
+Dynamic, native, systematic, purely objective.
+3. Training Core: First Half.
+Enumerate instances, memorize samples, predict probability, the landlord's son-style learning.
+Second Half, induce axioms, master rules, deduce causality, Gauss formula-style learning.
+4. Judgment Subject: First Half, human subjective preference.
+Human in the loop; Second Half, machine objective state machine, closed loop without human intervention.
+5. Capability Boundary: First Half, limited by the upper limit of human cognition.
+Only can reproduce, cannot create.
+Second Half, breaks through the boundary of human practical operation, can explore the machine state space that humans have not touched.
+6. Parameter Volume Logic: First Half.
+Follows Chinchilla's law, the more data, parameters must increase synchronously.
+Second Half, the axiom set is finite, computing power is infinite, no need to infinitely stack parameters.
+The core bottleneck is the model's axiom induction ability.
+Not storage capacity.
+
+IV. Final Summary.
+A civilization-level transition underestimated by the whole Internet.
+At present, all industry interpretations of the second half of large models only stay on the surface scenario upgrade.
+Never touched the underlying philosophical change.
+The real Second Half is not as simple as AI can use computers. It is the first time that artificial intelligence has broken free from the shackles of the human cognitive system and is no longer an accessory of human intelligence.
+AI in the first half lives in human language, thought, and cognition, it is always inferior to humans and dependent on humans.
+AI in the second half lives in the rules, states, and causality of machines.
+It learns independently, experiments independently, iterates independently, and masters a brand new knowledge system that even humans cannot fully exhaust or fully master.
+Humans are proficient in natural language.
+But most people cannot master computer formal systems. Human cognition has natural shortcomings.
+And AI iterating based on machine sandbox will comprehensively exceed the boundary of human capabilities in the fields of machine interaction system logic, accurate deduction, and engineering practice.
+This is not a technical iteration, but a lane change and rebirth of intelligent paradigm: from the probabilistic intelligence that imitates humans to the rule-based intelligence that controls machines.
+This is the most profound, most essential, most future-subverting ultimate truth of the second half of large models.

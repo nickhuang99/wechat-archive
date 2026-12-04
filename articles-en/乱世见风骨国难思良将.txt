@@ -1,0 +1,58 @@
+A nation in turmoil reveals true integrity; a country in crisis craves capable leaders.
+Deepseek is truly a pillar of the nation! If you build automated code agents only with Deepseek series models for long-term high-load and batch code generation, you don't have to be misled by various monthly coding plan token packages. Just choose the official pay-as-you-go API, which is transparent, cost-saving and has no hidden tricks.
+Deepseek can be called the down-to-earth, developer-oriented mainstay of China's domestic AI track.
+I. Understand the three accounting models via the vehicle depreciation analogy for the underlying billing logic of the industry.
+Recently, AWS and Anthropic renegotiated billing rules, which brought the core disputes of the industry to the surface.
+Should AI computing power be charged by GPU running time, actual token output, or number of API calls? This becomes clear at a glance with the car depreciation analogy.
+1. Billing by GPU hour equals depreciation by vehicle service life.
+Hardware depreciation is the real fixed cost of vendors.
+Even if the GPU is idling, the power of graphics cards in the computer room is still consumed continuously.
+Corresponding to the mandatory retirement logic for vehicles after reaching the required service life, it objectively reflects the basic wear and tear of hardware.
+2. Billing by token equals depreciation by vehicle mileage.
+Token is the total amount of information actually processed by the model, cost is calculated based on how much code is run and how much text is processed.
+Just like second-hand car dealers price cars by mileage, it accurately matches the actual workload, is the fairest pricing method for developers, and is also the solution that Anthropic strongly pushes AWS to adopt.
+3. Billing by number of API calls, points, or fuel values equals depreciation by number of drives.
+It only counts how many requests you initiate: a single short request and an ultra-long batch generation are all counted the same.
+It completely ignores actual computing power consumption, just like calculating depreciation for short commutes and long-distance freight uniformly by the number of starts. The rules are vague and the conversion is an opaque black box, which is exactly the core trick of various plans from ByteDance, Alibaba, and Zhipu.
+II. The numerous packages of domestic cloud vendors: differentiated packaging hides insufficient competitiveness.
+All cloud vendors are essentially model middlemen, bearing the costs of computer room operation and maintenance, gateway transit, and multi-model aggregation.
+If they openly published a unified unit token price for horizontal price comparison, most platforms would have no cost advantage at all, so they deliberately design a wide variety of packages.
+Point systems create information asymmetry, they essentially only serve two types of customers, and heavy automated developers are not within the adaptation scope.
+1. Monthly seat packages for government and enterprise financial control needs.
+It sets a hard cap on total monthly expenditure, which allows enterprises to lock in monthly budgets, avoid bill out-of-control caused by automated batch tasks, facilitates financial accounting and cost cap control for enterprise managers.
+Multi-seat quota isolation adapts to the scenario of multi-person off-peak manual IDE development.
+This logic is similar to gym membership cards, which rely on a large number of light users' unused quotas to dilute costs.
+2. Confuse new users and raise the threshold for horizontal comparison: instead of unified token metering, it adopts fuel value, credit points, number of calls, peak surcharge multiplier, and multi-layer conversion.
+Conversion rules are not fully disclosed, it is difficult for new users to horizontally calculate the cost per unit of computing power, which naturally hides the disadvantage of their high unit price.
+3. ByteDance's coding plan uses the number of calls to cover up actual computing power consumption, and the entire package does not use token for metering.
+It uses the number of API calls to lock the quota, superimposes three layers of hard caps: 5-hour, weekly, and monthly, replicating the absurd logic of calculating depreciation by the number of drives. For manual code writing, a single request uses few tokens.
+With low call frequency, the package is still acceptable.
+Automated autonomous programming tasks have extremely frequent calls, and the monthly limit will be exhausted in just 10 days.
+The preferential terms promoted in the package are only for light users.
+When used at full capacity by heavy users, the cost per unit of computing power is actually higher.
+4. Alibaba Cloud Model Market's uniform Credit points hide price differences between different models. Alibaba Cloud positions itself as a full-category model middleman.
+It uses uniform Credit points for unified settlement of all models on the platform, but the conversion ratio between Token and Credit for each model is completely opaque, which is a typical black-box billing.
+As a reseller, when Alibaba Cloud resells third-party models, it adds premiums for operation and maintenance and gateways, and deliberately blocks cache price reduction benefits.
+Even the 1 million token free quota for user acquisition is quickly exhausted within a short time in actual tests.
+There are hidden multipliers in the backend that dilute trial resources, and developers cannot calculate actual consumption in advance.
+5. Zhipu's team seat package uses multiple multipliers to increase actual consumption.
+It uses seats as independent quota units, forcing a minimum purchase of two seats.
+The nominal quota marked every week is not the real quota, and consumption during peak hours will be deducted after multiplying by 2~3 times.
+The core value of the package is to meet the needs of enterprises for multi-employee quota isolation and compliant invoicing. For single-person automated development scenarios, all additional services are redundant, and extra payment brings no benefits.
+III. Deepseek official native API returns to the essence of computing power, benefits developers with no hidden tricks.
+Compared with the convoluted complex billing of other platforms, Deepseek completely abandons fancy packaging.
+It only provides underlying computing power supply, and perfectly adapts to high-load scenarios such as 7×24 batch code generation for automated agents.
+1. Pricing fully follows the mileage-style token accounting, with clear public unit prices for input, output and cache hit.
+There is no secondary conversion of intermediate points or fuel values, and the token consumption and deduction amount of each call can be checked in real time.
+Self-developed cache discounts directly benefit developers, which can greatly reduce costs for long-context batch code scenarios, and there is no benefit intercepted by middlemen.
+2. Strip away all redundant enterprise premiums.
+Pricing is aligned with actual hardware costs, there is no additional service fee for additional services such as multi-seat isolation, team permissions, and unified model gateway, and we do not undertake bundled government-enterprise management business.
+Pricing only covers real expenses such as model inference, computer room caching, and hardware depreciation.
+Whether it is a small amount of debugging or 24-hour full computing power operation for automated Agents, the cost per unit Token is constant, and heavy use will not lead to reverse price increase.
+3. No multi-layer artificial quota shackles, no bundled monthly package tricks, no 5-hour rolling rate limit, seat isolation, or peak multiplier deduction.
+Developers purchase on demand by usage, there is no gym-style profit trick that bets on users not using up their quota. You are settled only for the actual computing power you consume, and there is no hidden consumption throughout the process.
+Closing.
+The root cause why most platforms on the market launch complex packages and black-box metering systems is that their underlying computing power costs lack competitiveness, and they can only avoid direct price comparison through differentiated rules.
+Their product design is corely oriented to the financial control needs of government and enterprises, and is extremely unfriendly to heavy automated code developers.
+Only Deepseek adheres to transparent token pricing and cuts off unnecessary middleman premiums.
+It genuinely benefits developers, and maintains the integrity that practitioners should have amid the chaos of hundreds of AI models.

@@ -1,0 +1,33 @@
+Is a graphics card just a graphics card? During the peak of the AI wave two years ago, a widespread fantasy took hold in the industry. Many individual players, small startup teams, and even numerous amateur speculators imagined buying high-end GPUs to build their own all-in-one AI inference machines, bringing cloud computing power locally. This way, they wouldn’t have to rely on cloud providers charging by the hour and could run models and deploy privately. Some even treated GPUs as scarce hard assets, hoarding them in the belief that scarcity would drive prices up and let them earn easy money.  
+
+But just a year or two later, this frenzy has completely cooled. Everyone has gradually woken up to the fact that for small teams to buy their own cards for AI inference and self-built computing power is essentially an extremely unwise and unclear calculation.  
+
+The underlying logic mirrors the inevitable depreciation of top-tier luxury cars. Luxury cars have a typical trait: high premiums, instant depreciation the moment they leave the lot, with new cars losing nearly half their value in six months. The reasons are simple: rapid iteration, new models released every year, and once the latest model appears, the old one immediately loses its premium. Niche high-end models are also hard to resell.  
+
+Today’s high-end AI GPUs are a complete replica of this logic. Nvidia maintains an aggressive iteration cycle of 12 to 18 months for major architecture updates. New cards double performance, significantly improve energy efficiency, and comprehensively outperform previous generations in both training and inference cost-effectiveness. Once a new generation of GPUs is released, the old ones are immediately placed in an awkward position.  
+
+The hardware still works and can run, but its commercial value, computing power, and cost-effectiveness take a direct hit.  
+
+This rapid iteration leads to terrifyingly fast depreciation. What’s more ironic is that many amateur speculators, like early farmer entrepreneurs hoarding commodities, blindly bulk-purchased GPUs because of the AI hype. They left them untouched in warehouses. They thought scarcity would let them hoard and profit, but soon enough, even brand-new, unopened cards depreciated significantly along with the industry iteration, with no one willing to take them off their hands. They were simply stuck.  
+
+GPUs are no longer goods that can be hoarded for value preservation. They are special industrial products that lose value the more you hoard, and even sitting idle costs you money.  
+
+If it were just depreciation, it would only be a book loss. What truly forces small teams and individual players to abandon self-built computing power are several hidden costs.  
+
+First, hardware maintenance is a bottomless pit. Ordinary people think buying a few graphics cards and plugging them into a computer is enough. In reality, AI computing is not like a home PC. It requires professional data center cooling, power distribution, 24/7 monitoring, fault repair, and cluster tuning. Dedicated personnel are needed, and electricity is consumed continuously. The entire system burns manpower and resources, which is not something a small team can easily handle.  
+
+Second, utilization rates are never high. Small model R&D teams cannot run tasks at full capacity 24/7 like public clouds. The GPUs they buy sit idle most of the time, or even run empty. The industry joke has already made it clear: a machine running idle with no one using it loses more money than one sitting unopened in a warehouse, wasting electricity and shortening hardware lifespan.  
+
+Third, you can never keep up with the latest computing power iteration. By locking yourself into one generation of GPUs, you are tied to an old architecture for the next two to three years. Large model training and high-end inference only recognize the latest cards. Old cards are slow, consume more energy, and incur high time costs. Even if rental prices are low, professional teams are unwilling to use them. Buying your own cards means being locked into a backward track from day one.  
+
+Gradually, an unspoken consensus has formed in the industry. Small and medium-sized AI teams and model startups only rent, never buy. They absolutely refuse to hoard cards and build their own computing power with heavy assets. The biggest advantage of renting computing power is that you can always rent the latest generation of GPUs on demand, without bearing the depreciation risk of hardware crashes, without worrying about maintenance or power failures. Pay for what you use, and avoid idle waste.  
+
+Although the unit price may seem slightly higher, it avoids all the pitfalls of being trapped by heavy assets, burning money on maintenance, and falling behind in iterations.  
+
+So the question arises: if everyone only rents and doesn’t buy, who is actually paying for massive bulk purchases of high-end GPUs? In the end, only two types of players dare to take on and have the capacity to bear the costs. One type is cloud giants like Amazon, Microsoft, and Google. The other type is supercomputing landlords like Musk, who specialize in building neutral computing clusters.  
+
+They are willing to spend huge sums to buy cards and build supercomputing centers. The core logic is simple: leverage scale to increase overall computing power utilization, spread depreciation, electricity, and maintenance costs across a massive customer base, and employ a tiered digestion strategy. New cards handle high-value training, while older cards are downgraded to low-end inference, slowly digesting residual value internally. Their scale allows them to withstand the industry’s three-year GPU cycle.  
+
+Thus, the entire AI computing ecosystem forms a very interesting and stable closed loop. Individuals and small teams cannot buy and dare not buy—if they do, they get trapped. Following the trend to hoard cards is a sure loss. Model and R&D teams only rent, never buy, always using the latest computing power without carrying heavy asset burdens. Cloud giants and supercomputing landlords exclusively bear the heavy procurement, profiting from renting out computing power through scale and high utilization.  
+
+In the end, to ordinary people, a GPU is just an electronic device that can run models. But in the underlying logic of the industry, it has long become an industrial consumable with high iteration, high depreciation, heavy assets, and demanding maintenance. Those who fail to understand this law, blindly follow the trend to build all-in-one inference machines, and hoard cards, are doomed to be harvested by iteration and depreciation.

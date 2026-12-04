@@ -1,0 +1,49 @@
+Using martial arts to conquer demons: The growth path of large models within the logic of martial arts training.  
+The iterative training of large models shares a remarkable similarity with martial arts cultivation in the world of wuxia.  
+Pure pre-training is like practicing moves behind closed doors—no matter how comprehensive and precise, it cannot withstand real combat.  
+Only through the bitter tempering of trial and error in actual combat, tailored refinement to fit specific scenarios, and a closed-loop of continuous iteration can one grow from a practitioner who merely memorizes moves into a true master capable of navigating the world—a concept highly aligned with Hinton's emphasis on hardship-driven learning and the irreplaceable nature of real-world feedback.  
+
+1. Pure pre-training: practicing behind closed doors, ultimately just theory on paper.  
+Like an apprentice who learns martial arts by rote memorization of secret manuals, the master teaches him every move, technique, and routine from the ancient martial arts archives—from basic punches to advanced skills, each executed with standard precision.  
+At home, his performance flows smoothly without any flaw.  
+This mirrors how a pre-trained model stores vast knowledge and methodologies in its parameters, answering fluently with logical consistency.  
+But the core weakness lies in the absence of real combat tempering. The apprentice has never faced a real opponent's moves and lacks the sense of proportion for on-the-spot adaptation; the model has never been tested in real-world scenarios and lacks the logic to adapt to specific needs.  
+When facing actual combat, the apprentice rigidly applies the manual's moves and panics when encountering an opponent who fights unpredictably.  
+The model mechanically reproduces pre-trained knowledge and gives irrelevant answers when faced with a specialized business scenario.  
+Appearing solid in foundation, it is actually fragile.  
+The smooth road of pre-training paved by humans can never escape the uncertainties of real combat.  
+Perfection achieved behind closed doors is always just a showy facade that cannot withstand a real fight.  
+
+2. On-site training: refining moves deeply to adapt to one's own world.  
+Every school has its unique skills; every martial artist has a practice method suited to their own foundation. The same applies to on-site training of large models. Pre-training teaches universal techniques, like the basic offensive and defensive logic taught by a master that fits most scenarios but struggles to meet individual needs.  
+The proprietary business data of an enterprise is like a school's unique moves or a person's tailored techniques—confidential and distinctive, only internalized through on-site refinement.  
+Just as a wanderer, after entering the world, modifies universal moves based on their physique and internal energy—optimizing footwork for mountain battles, refining weapon skills for faction skirmishes—when a large model is deployed in an enterprise, it must be fine-tuned with on-site desensitized data, wrestling with exclusive scenarios.  
+It transforms general question-answering into customer service scripts suited to the company, turns general logical reasoning into industry-specific decision support, and internalizes general abilities into specialized combat.  
+This is like ERP deployment, which must be customized to fit company processes. Pure pre-training's universal moves can never cover the unique needs of exclusive scenarios. Only on-site, tailored refinement can adapt to each enterprise's unique world.  
+
+3. Reinforcement learning: tempering through real combat, growing only through setbacks.  
+In the world of wuxia, true masters are never raised in a greenhouse; they gain insight through countless life-and-death battles, through repeated failures and hardships.  
+This is the core logic of reinforcement learning: hardship-driven growth.  
+When an apprentice ventures into the world, he learns the necessity of layered defense only after suffering a chain of deadly attacks; he refines counterattack techniques only after being ambushed; he internalizes moves into muscle memory through hard-fought victories rather than mechanical recall. Every mistake, every setback, every correction is key to advancing his abilities.  
+The same applies to reinforcement learning for large models. When humans label data and correct errors for the model, they essentially shield it from the opportunity to learn through failure, preventing it from mastering on-the-spot adjustments.  
+Only by letting the model experiment and err in real combat—getting corrected by users when answering incorrectly, adjusting based on feedback when misaligned with scenarios—can it optimize its logic through the feedback of consequences and fill the blind spots left by pre-training.  
+Just as a martial artist grasps the essence of offense and defense more deeply from one beating than from ten lessons by a master, a model's single error correction in real combat can cement its ability more firmly than feeding it an extra 100,000 pre-training data points.  
+Hardship and lessons have always been the most core drivers of martial advancement and model growth.  
+
+4. Real-world feedback loop: continuous refinement to sustain long-term effectiveness.  
+True martial arts masters never stop cultivating.  
+When facing new techniques in the world, they dissect and learn; after victories, they summarize experiences; after defeats, they optimize their methods—forming a closed loop of combat, feedback, correction, and improvement to grow stronger over time.  
+The current weakness of large models lies precisely in the lack of this continuous cultivation ability.  
+Once pre-training is finished, the model is sealed and finalized, equivalent to an apprentice who stops refining his skills after stepping out. When encountering new opponents or scenarios, he can only repeat old moves and will eventually be eliminated.  
+A closed loop where user data is desensitized and fed back, combined with continuous on-site fine-tuning, is like granting the model a lifelong cultivation opportunity.  
+After deployment, every user interaction and every feedback request becomes new cultivation material.  
+The model continuously corrects itself to complete its abilities and optimize adaptation, much like a martial artist who keeps improving in the world, becoming more seasoned with experience.  
+This is the core value of enterprise private large models: not one-time delivery, but allowing the model to grow with the business, becoming more accurate and flexible through continuous real-world application.  
+Only such a closed-loop cultivation can transform a model from usable to excellent, from a novice to a seasoned master tireless in battle.  
+
+In the end, using martial arts to conquer demons—the logic of growth has never changed.  
+The core of martial arts cultivation is never the techniques or moves, but the tempering in real combat, the adaptation to scenarios, and lifelong improvement.  
+Likewise, the growth of large models does not rely on pre-training with exhaustive data, but on the painful lessons of reinforcement learning, on-site scenario adaptation, and the continuous iteration of a real-world feedback loop.  
+The master leads you to the door; cultivation depends on the individual.  
+Pre-training is merely the foundation that opens the door. True ability is always forged in the arena of real combat—through hardships, refinement, and continuous cultivation.  
+This is both the path of a martial arts master and the core route for large models to break through bottlenecks and approach genuine intelligence.

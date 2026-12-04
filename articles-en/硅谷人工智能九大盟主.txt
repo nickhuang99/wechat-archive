@@ -1,0 +1,179 @@
+In the Warring States Era of AI, the Nine Great Alliances of Silicon Valley AI.
+
+First, define the three key elements: chips, self-developed large models, and cloud.
+
+Inference chips, ASIC, NPU, TPU level, not externally purchased GPUs. Self-developed mainstream large models.
+
+Not white-label, not small models.
+
+Cloud: an AI-oriented public cloud platform, not just internal private cloud.
+
+Second, the nine major players are divided into eight banners, with the top three banners:
+
+Those with all three elements: chips plus models plus cloud.
+
+Google: Plain Yellow Banner. Chips: TPU, self-developed ASIC.
+
+Full stack from training to inference, software and hardware deeply bound to models. Gemini, one of the strongest self-developed multimodal models. Cloud: Google Cloud.
+
+Aggressively competing for AI big clients. Features: full-stack closed loop, most complete, software-hardware integration.
+
+Google Cloud also supports clients mixing AWS and TPU; Google is poaching AWS's clients.
+
+Second, Amazon AWS: Plain White Banner. Chips: Tranium and Inferencia, self-developed ASIC.
+
+Extremely high inference cost-performance ratio.
+
+Models: Titan, self-developed, oriented toward enterprise services, not aggressively pursuing top-tier capability.
+
+Cloud: AWS.
+
+The world's largest AI cloud, Bedrock hosting multiple models.
+
+Features: strongest cloud, strong chips, moderate models.
+
+Used investment and billions in cloud credits to lock in Anthropic, but Claude doesn't want to be tied to a single company.
+
+Third, Microsoft: Plain Red Banner. Chips: Maia, self-developed ASIC, not yet mature this year.
+
+Models: GPT plus Copilot series, self-developed.
+
+Relies on OpenAI but insists on self-development as a fallback.
+
+Cloud: Azure, OpenAI's exclusive cloud.
+
+Strong enterprise ecosystem. Features: strong cloud, moderate models.
+
+Catching up on chips, deeply tied to OpenAI but both keeping backup plans.
+
+The lower five banners lack one element. Fourth, Meta:
+
+Bordered Yellow Banner. Chips: self-developed AI chip ASIC, mainly for inference, serving LLaMA models. LLaMA series:
+
+Self-developed open source, the world's most popular open source model. Cloud: no public cloud, relies on AWS, Azure, Google Cloud for hosting.
+
+Features: strong chips and models, zero cloud, builds ecosystem through open source, does not directly confront cloud giants.
+
+Fifth, Tesla: Bordered White Banner.
+
+Chips: FSD chip, self-developed ASIC for autonomous driving. Models: FSD vision model plus XAI self-developed, edge-oriented.
+
+Vehicle side, not a general-purpose large model. Cloud: no public cloud, mainly internal private cloud.
+
+Features: extremely strong chips, specialized models, no cloud.
+
+You're right, it's more like subconscious intelligence.
+
+Real-time, low latency, edge-side closed loop, not the same path as cloud large models.
+
+Sixth, Apple: Bordered Red Banner. Chips: A-series, M-series plus Neural Engine.
+
+Self-developed ASIC, strongest edge-side AI. Models: Apple Intelligence self-developed, Siri upgraded, relies on Google Gemini to supplement capability. Cloud:
+
+Mainly iCloud, does not provide AI public cloud.
+
+Features: strong chips, weak models, weak cloud, focuses on edge-side privacy AI.
+
+Borrows Google models to make up for shortcomings.
+
+Anthropic Claude: Plain Blue Banner. Chips: none self-developed, uses both AWS Trillium and Google TPU.
+
+Claude self-developed, benchmark for dense models, cautious and steady.
+
+Cloud: no public cloud, 100% relies on AWS and Google Cloud.
+
+Features: only model, chips and cloud fully outsourced. AWS gives billions in cloud credits and investment.
+
+But Claude doesn't want to be locked into AWS architecture.
+
+So it also uses TPU as a backup.
+
+OpenAI: Bordered Blue Banner. Chips: none self-developed, currently working on self-development, mainly uses NVIDIA GPUs, collaborating with Broadcom on self-development.
+
+Models: GPT series, self-developed, aggressive, high inference cost.
+
+Cloud: no public cloud.
+
+Azure exclusive, deeply tied to Microsoft.
+
+Features: only model, chips controlled by NVIDIA, cloud controlled by Microsoft.
+
+Advantage: MoE plus software optimization to reduce inference cost.
+
+Claude is not aggressive because TPU dense inference cost is low, hardware provides margin for error.
+
+Han Army Banner: only one element, edge player, but it is the ceiling of combat power.
+
+NVIDIA: Han Army Banner. Chips: GPU, general-purpose ASIC, global monopoly, not specialized ASIC.
+
+Models: none self-developed, only makes training frameworks and tools. Cloud: no public cloud, sells chips to everyone.
+
+Core characterization: supplementary.
+
+Lowest nominal status, but highest actual combat power.
+
+In the Eight Banners system, the Han Army Banner, though not among the top three imperial banners and lowest in name, was the real main force in the Qing army's conquest of the pass and establishment of the empire.
+
+Number one combat capability.
+
+Corresponding to reality: the top three banners, Google, AWS, Microsoft are the imperial clan, holding the world's title and territory, with imperial ambitions.
+
+NVIDIA has no models and no cloud, seemingly not orthodox, but it is the core arms supplier that all banners must rely on.
+
+It dominates all camps, does not participate in internal strife.
+
+The imperial banners—Google, AWS, Microsoft, Meta, etc.—are hostile to each other, consuming and balancing each other.
+
+Only NVIDIA does not take sides, does not engage in infighting.
+
+It provides the most core chip weapons to all banners.
+
+When the Eight Banners fight for control, NVIDIA, as the Han Army Banner, is responsible for supplying everyone with provisions and weapons.
+
+It gains the most profit and the largest benefits.
+
+The imperial clan enjoys political legitimacy.
+
+The Han Army Banner, entering the pass to fight, earns real military achievements and wealth.
+
+Now, in the chaos of AI.
+
+Every giant cannot bypass NVIDIA when it comes to chips.
+
+It is an arms dealer with no political ambition, yet it monopolizes the immense profits of the entire era.
+
+Ultimate conclusion: NVIDIA is not a peripheral player.
+
+It is the main force of the Han Army that conquered the pass and established the dynasty.
+
+The imperial clan rules the world in name; the Han Army rules the world in hard power, military readiness, and maximum benefits.
+
+Third.
+
+Logic of vertical and horizontal alliances:
+
+1. Claude Anthropic's dilemma: AWS gives money, billions in cloud credits, and Trainium, wanting to lock in the model architecture, pushing dense route over MoE. Google gives TPU and technical support, no architecture lock-in, helping it escape AWS single dependency.
+
+Conclusion: Claude doesn't want to be tied down by AWS chips; it wants architectural freedom, so it plays both sides: AWS provides money, Google provides technical freedom.
+
+2. Is there conflict between OpenAI vs Microsoft? Microsoft self-develops MAI as a fallback, to prevent OpenAI from raising prices or cutting supply, but does not directly conflict.
+
+Copilot is a Microsoft product, based on OpenAI plus a small amount of self-development, not a high proportion, but necessary.
+
+Used to lock in enterprise users.
+
+Conclusion: symbiosis, not conflict.
+
+Microsoft needs OpenAI's models; OpenAI needs Microsoft's cloud and money. Both keep backup plans.
+
+3. Tesla FSD subconscious intelligence features: edge-side, real-time, low latency, specialized ASIC. Completely different from consciousness of cloud large models.
+
+Analogy: large models are brain thought; FSD is spinal reflex plus instinct.
+
+You are very accurate.
+
+NVIDIA Han Army Banner ultimate interpretation: In the AI Warring States, the standard for being king is having a full-stack closed loop of chips + models + cloud.
+
+So Google, AWS, Microsoft are the top three banners, candidates for future world dominators.
+
+But the standard for winning is who makes the entire ecosystem dependent on them.

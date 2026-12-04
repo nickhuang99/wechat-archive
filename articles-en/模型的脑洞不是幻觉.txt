@@ -1,0 +1,50 @@
+The model's wild idea is not an illusion.
+Thoughts triggered by a fake AI microphone.
+There is a type of USB AI microphones on the market, wrapped in highly convincing marketing hype.
+It is advertised that Dango has built-in NPU to complete speech recognition locally and convert speech to text instantly.
+When you take apart the hardware, the truth is plain: it is just a composite USB device.
+It is composed of an EVC audio sound card and an HID raw endpoint with extremely low bandwidth.
+There is no NPU inside Dango, nor supporting SOC memory and storage.
+It is essentially just a sound pickup: voice samples are sent to the Windows host via the USB audio channel, and all ASR transcription is completed by applications on the computer relying on CPU computing power.
+During the debugging of this device, AgentHarness bound to the Deepseek model came up with an unexpected conjecture.
+He observed that the HID endpoint can only transmit a small amount of key status.
+Its bandwidth is not enough to carry a large amount of Chinese and UTF-8 text, so he began to look for alternative transmission paths.
+The only high-speed channel of the device is the UAC audio stream.
+So he retrieved a long-forgotten communication paradigm from the knowledge base: telephone Modem.
+Agent deduced a complete link, assuming that there really is an NPU inside the device.
+Speech completes ASR recognition in the hardware to obtain binary text data.
+Then, using a modulation method such as FSK, the bits are encoded into the audio PCM stream.
+It is sent to the PC host along the USB audio channel, and the software then demodulates it from the PCM waveform to restore the Unicode text.
+Many people's first reaction is to label this conclusion as a large model hallucination, but this is not really a hallucination. It is more like a wild idea in human brainstorming.
+Hallucination is defined as false information that contradicts facts, has broken logic, is fabricated out of thin air and cannot be traced.
+And this conjecture is the model's experience transfer based on existing knowledge.
+It has seen MODEM modulate digital signals into analog audio, seen ultrasonic development, and seen ancient communication technologies such as telex and fax that use carriers to carry information.
+All these schemes really exist, not created out of nothing.
+The model just transfers this mature communication paradigm to the current scenario of USB composite devices.
+Trying to explain a proposition preset by the manufacturer's advertisement.
+This microphone has its own NPU, how does it output the recognized text? This is exactly highly consistent with the path of human thinking.
+When we face a packaged seemingly magical phenomenon, and are instilled with the premise that there is a local AI chip inside, our brain will also call on past experience.
+Splice a set of self-consistent explanations.
+We will recall telephone lines, Modem, the first generation of mobile communication, telex and telegraph, and realize that audio can be used as a carrier to carry digital information.
+This explanation is logically self-consistent, it is just extremely uneconomical at the engineering and commercial level.
+Occam's Razor will immediately reject this scheme, USB natively supports Box endpoints.
+Long HID reports can fully transmit text data packets directly.
+Embedding a modulated signal in the PCM stream requires additional handling of clock drift, noise interference, AGC filtering damaging the carrier, and increasing codec delay, which adds a lot of complexity out of thin air, and is a typical case of getting half the result with twice the effort.
+Mass-produced consumer electronics will never choose this solution.
+But the value of wild ideas does not lie in being ready for implementation.
+The underlying rule of brainstorming has never been that every idea must be feasible.
+Among a hundred whimsical conjectures that deviate from engineering reality, ninety-nine are redundant, inefficient and unrealistic.
+But as long as one can break through the constraints of reality and come true.
+It will become a disruptive innovation.
+This is how human technology history works: countless ideas that seemed absurd at the time became new products after the conditions of materials, computing power and cost matured.
+This associative ability of large models is precisely the core potential for them to assist human creation.
+They are not only used to retrieve standard answers and output rigorous conclusions.
+They can act as the whimsical thinker in brainstorming, transfer old technical paradigms across fields, splice technical fragments from different eras together, and give ideas that humans may not think of at first glance.
+They are not responsible for judging cost, boom and mass production feasibility.
+They are only responsible for laying out possibilities, and human engineers are responsible for subsequent screening, verification, and eliminating infeasible solutions.
+The model is responsible for broadening the boundary of imagination and distinguishing between hallucinations and wild ideas.
+That's where the meaning lies: hallucination is the breakdown of knowledge, and wild idea is the reorganization and transfer of knowledge.
+The former is a mistake, the latter is the raw material of creativity.
+This conjecture triggered by this fake AI microphone is not a model error, it is a beautiful cross-domain association.
+It reminds us that we don't have to be afraid of unrealistic ideas from large models.
+As long as humans hold the pass of engineering judgment, these whimsical wild ideas can completely become the starting point of innovation.

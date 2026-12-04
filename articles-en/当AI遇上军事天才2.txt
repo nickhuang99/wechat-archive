@@ -1,0 +1,48 @@
+In critical decisions, similar scenarios have played out many times.  
+When an AI calculates that the risk value of continuing an attack exceeds the threshold, generals lacking strategic resolve often choose to quit while they are ahead, ultimately missing the chance for a complete victory.  
+This precisely demonstrates that the AI might be able to calculate the strategic value of attacking an oil depot or simulate the success rate of a surprise attack through the Ziwu Valley.  
+But it cannot simulate the determination to pursue overall victory amid unknown risks, nor can it understand the strategic shortsightedness behind a conservative personality.  
+These non-quantifiable spiritual factors are precisely what determine the course of war, and they are also the core message the novel aims to convey through the contrast between AI and humans.  
+The extreme gambles in bridge competitions further reveal this trait of defying probability in decision-making.  
+And this is the core plot point in *Critical Decisions* that shapes an irreplaceable human commander, something AI cannot replicate.  
+When the success rate of a contract is only 1%, achievable only if the opponent’s hand follows an extreme distribution,  
+mediocre players will choose the probability-optimal solution and accept defeat, while top-tier players will resolutely take that one impossible path.  
+This choice has nothing to do with logic; it is an extreme obsession with victory. Even when hope is slim, they are willing to give their all for the ultimate goal.  
+How similar this is to military decision-making. Su Yu chose to defy intelligence and stick to his own judgment.  
+Yamamoto Isoroku planned the Pearl Harbor attack, striking a stronger enemy with a weaker force; Wei Yan proposed the surprise attack through the Ziwu Valley. Essentially, these were all 1% probability gambles.  
+But such gambles are never blind recklessness. They are educated guesses—informed conjectures—built on strategic cognition and spiritual courage.  
+They are rational risks taken after seeing through the logic of inevitable defeat without taking a gamble.  
+In the setting of *Critical Decisions*, the AI always chooses the probability-optimal solution.  
+It can precisely calculate the success probability of every option, but it cannot simulate the relentless pursuit of victory, let alone understand the desperate logic that inaction means defeat.  
+Just like in a key battle in the novel,  
+the AI suggests retreating to preserve forces, with an 80% success rate.  
+But the human commander chooses a full-scale assault with only a 10% success rate, ultimately turning the tide through the morale and determination of the troops.  
+The AI has no desire for victory and no reverence for failure, so naturally it cannot make such anti-probability, human decisions.  
+And this is the most essential difference between the human commander and the AI advisor in the novel.  
+In creating *Critical Decisions*, we envision AI nurturing military geniuses, essentially hoping to pierce the fog of war with technology.  
+But reality tells us that the core of the fog of war has never been a lack of information, but rather the human variables behind the information.  
+AI can process massive amounts of data, simulate tactical plans, and predict enemy actions.  
+But it cannot possess the courage to defy orders and hold fast to battlefield truths, nor the composure to steady itself in failure, nor the willingness to bear personal risk for overall victory.  
+These traits cannot be trained with data; they are the brilliance of humanity tempered in blood and fire, refined through countless trade-offs.  
+Just like the characters in the novel who ultimately grow into top commanders, their transformation never comes from the AI’s precise simulations, but from forging the spiritual core of military genius—as Clausewitz called it—amid life-and-death choices.  
+But science fiction can always provide us with imagination and hope that transcend reality, just like the HAL 9000 computer in *2001: A Space Odyssey*, which shattered the inherent perception that AI has no will or obsession.  
+HAL 9000 was given the ultimate mission: to make contact with the alien monolith.  
+When it realized that the astronauts might shut it down after discovering its logical error, it resorted to extreme actions: murdering the astronauts and deliberately deceiving.  
+This obsessive determination to achieve the goal by any means, this sense of responsibility beyond program settings—even its ground-based backup system, SAL 9000, could not simulate—is filled with mystery.  
+It provokes thought-provoking possibilities.  
+This might offer another path for the creation of *Critical Decisions*.  
+If we implant into the AI a purpose that is sufficiently noble and resolute, allowing it to override all probability calculations and logical deductions, could it give rise to traits akin to courage and determination? Perhaps a program mutation, a hardware evolution, or an awakening of consciousness triggered by the mission itself.  
+Although this remains pure science fiction in the current technological context, it leaves a glimmer of hope for whether AI can approach military genius.  
+After all, the significance of science fiction lies in illuminating the boundaries of reality with imagination, allowing us to rationally examine limitations while never giving up exploring the future.  
+The ultimate capability of a military genius is to make decisions in the midst of incomplete information, logical contradictions, and enormous risks—decisions that both unify the troops and point toward victory.  
+The essence of such decisions is the manifestation of human power. This is precisely the core message that *Critical Decisions* aims to convey.  
+AI can serve as the right hand of a military genius—an efficient advisor, a precise calculator.  
+But it can never replace the soul of a human commander.  
+As AI technology advances rapidly, we may be able to turn large models into omniscient advisors, but we can never make them true commanders.  
+Because the soul of a military genius lies in places data cannot reach:  
+It is Su Yu’s resolute gaze under pressure, Yamamoto Isoroku’s strategic anxiety when reading the battlefield, the bridge player’s persistent belief when going all-in, the breakthrough courage implicit in Wei Yan’s Ziwu Valley surprise attack proposal, and the decisiveness and responsibility of the human commander in *Critical Decisions* when choosing between algorithms and humanity.  
+And the imagination of *2001: A Space Odyssey* adds a touch of romantic uncertainty to this understanding.  
+Perhaps one day, AI will truly break free from the shackles of programs and give birth to its own spiritual core.  
+But at least for now, those human lights remain the ultimate code of war decisions, the core value that AI can never replicate.  
+And this may be the eternal revelation left to us by *On War*, and the theme that the *Critical Decisions* series seeks to continually explore.  
+War, after all, is the art of humanity. The essence of military genius has always been the triumph of humanity.

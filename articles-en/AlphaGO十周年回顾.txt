@@ -1,0 +1,131 @@
+**Paragraph 1:**  
+AlphaGo's Decade: From a Thunderclap on the Go Board to General Intelligence – A Dimensional Leap in AI Over Ten Years.  
+
+**Paragraph 2:**  
+In March 2026, it marks the tenth anniversary of AlphaGo defeating Lee Sedol.  
+
+**Paragraph 3:**  
+Looking back at this human-machine match that shook the world a decade ago, amid the current explosion of AI, it serves both as a milestone commemoration and a thorough reassessment of the development path of artificial intelligence and our understanding of the essence of intelligence.  
+
+**Paragraph 4:**  
+A decade ago, we were stunned by the extreme specialization of narrow AI. Only ten years later do we realize that that Go match was merely the prelude to the AI era. The true revolution lies in the dimensional upgrade from super calculators to general intelligent agents.  
+
+**Paragraph 5:**  
+In March 2016 in Seoul, no one believed AI could win.  
+
+**Paragraph 6:**  
+Before the match, Lee Sedol was confident of a 100% win rate.  
+
+**Paragraph 7:**  
+The Go community and the tech world generally predicted a one-sided human victory.  
+
+**Paragraph 8:**  
+After all, the complexity of Go far exceeds that of chess, making it the last bastion of human intuition and holistic wisdom.  
+
+**Paragraph 9:**  
+Yet the final score of 4:1 shattered all illusions. Lee Sedol only managed a narrow victory thanks to one "divine move."  
+
+**Paragraph 10:**  
+Later, Ke Jie failed to win a single game. In the exclusive domain of Go, the gap between humans and machines had become a chasm.  
+
+**Paragraph 11:**  
+The shock was tangible at the time: a machine without emotion or thought could play move 37, a move never seen in thousands of years of human Go.  
+
+**Paragraph 12:**  
+For the first time, we truly felt that a machine could easily surpass human limits in tasks with closed rules and a single objective.  
+
+**Paragraph 13:**  
+But looking back a decade later, that shock now seems more like a beautiful misunderstanding.  
+
+**Paragraph 14:**  
+We overestimated the generality of AlphaGo-style intelligence and underestimated the true direction of AI evolution.  
+
+**Paragraph 15:**  
+AlphaGo was essentially a super calculator bound to the rules of Go. Relying on Monte Carlo tree search and dual neural networks, it performed extreme search and pattern matching within a fixed board and fixed win/loss rules.  
+
+**Paragraph 16:**  
+It understood Go, but it didn't understand what a "game" is.  
+
+**Paragraph 17:**  
+Even less did it understand language, logic, or common sense. Change the scenario to chess or Sudoku, and it became completely ineffective.  
+
+**Paragraph 18:**  
+Unlike IBM's Deep Blue defeating Kasparov, AlphaGo's capabilities could not be generalized. It remained a specialized tool, not true intelligence.  
+
+**Paragraph 19:**  
+This is also the core reason Google did not further promote AlphaGo afterward.  
+
+**Paragraph 20:**  
+The ceiling of narrow intelligence had already been locked in by its own achievements a decade ago.  
+
+**Paragraph 21:**  
+Over these ten years, AI has completed a disruptive leap from narrow single-point applications to general domain-wide capabilities, and our understanding of intelligence has undergone a dimensional shift.  
+
+**Paragraph 22:**  
+A decade ago, we thought the power of AI lay in perfecting a single task. Now we realize that the true core of intelligence is generalization, understanding, and transfer.  
+
+**Paragraph 23:**  
+General AI, represented by large language models, has completely broken free from the constraints of closed rules.  
+
+**Paragraph 24:**  
+It does not learn a single chess opening book; instead, it learns all human language, knowledge, logic, and the laws of the world.  
+
+**Paragraph 25:**  
+It can chat, create, reason, and code.  
+
+**Paragraph 26:**  
+It solves problems across domains, embedding itself into every corner of life and industry.  
+
+**Paragraph 27:**  
+The impact it brings is far more profound and complete than AlphaGo.  
+
+**Paragraph 28:**  
+If AlphaGo was a super calculator that could only solve one type of problem, then LLMs are nascent general mathematicians.  
+
+**Paragraph 29:**  
+The former excels at execution, the latter at understanding.  
+
+**Paragraph 30:**  
+This gap is essentially a generational difference in intelligence paradigms. AlphaGo represents narrow intelligence – closed-rule intelligence with clear expressions that can be automated and computed.  
+
+**Paragraph 31:**  
+It relies on brute-force computing power to solve problems, but only those with standard answers and fixed steps.  
+
+**Paragraph 32:**  
+In contrast, LLMs represent general intelligence – open-rule intelligence without complete expressions, requiring abstract understanding.  
+
+**Paragraph 33:**  
+By learning patterns of human cognition from massive data, they can handle fuzzy, unstructured, and creative real-world problems.  
+
+**Paragraph 34:**  
+There are two types of rules in the world: closed dead rules like Go and arithmetic, and open living rules like language and social science. The ability to master the latter is what truly approaches human intelligence.  
+
+**Paragraph 35:**  
+Looking back over a decade, AlphaGo's value was never about defeating humans, but about tearing open a crack of possibility for AI.  
+
+**Paragraph 36:**  
+It proved that deep learning could solve complex decision-making problems, laying the groundwork for subsequent large-model reinforcement learning and scientific AI.  
+
+**Paragraph 37:**  
+But it also, through its own limitations, pointed to the correct direction for AI.  
+
+**Paragraph 38:**  
+No matter how strong narrow intelligence becomes, it is only a tool. Conversely, even weak general intelligence is the true direction.  
+
+**Paragraph 39:**  
+Today, AI has long stepped out of the chessboard, entering healthcare, scientific research, production, and daily life.  
+
+**Paragraph 40:**  
+From simply solving a single problem to reshaping the entire world, this is what we expected from AlphaGo a decade ago, but it is the general AI of today that has truly achieved it.  
+
+**Paragraph 41:**  
+Standing at the node of 2026, the summary of AlphaGo's tenth anniversary transcends the Go match itself.  
+
+**Paragraph 42:**  
+A decade ago, we underestimated the speed of AI evolution. A decade later, we understand that the core of intelligence is never about how fast or how perfectly it computes, but whether it can understand, generalize, and create.  
+
+**Paragraph 43:**  
+AlphaGo was the thunderclap that marked the beginning of AI, while large language models represent a civilizational leap for AI.  
+
+**Paragraph 44:**  
+In the next decade, when general intelligence merges with the extreme capabilities of specialized tools, the true era of AGI will finally arrive.

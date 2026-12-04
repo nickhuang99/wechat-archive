@@ -1,0 +1,97 @@
+The Eight Immortals cross the sea, all returning to the same waters.
+The endgame of mining-style alliances for China's fragmented computing power sector.
+Currently, China's domestic AI computing power industry is trapped in a structural paradox with distinct local characteristics.
+Extremely scattered supply, severe waste of idle capacity, and cut-throat involution amid market clearance.
+The US computing power market comprises over 200 standardized Nebula vendors, relying on a mature junk bond financial system and fully market-oriented order mechanisms, where cyclical games of capital leverage play out.
+In contrast, China's computing power market consists of nearly 1,000 scattered computing entities of all sizes, including local urban investment platforms, cross-sector capital, and small idc operators.
+Private retail players deploy all sorts of tricks, with graphics card channels operating just like the Eight Immortals crossing the sea, and computing power facilities popping up across the country.
+Massive numbers of computing nodes are scattered across the country, yet trapped in extreme inefficiency.
+The supply-demand imbalance is stark: some regions face crippling computing power shortages, while others are mired in chronic overcapacity.
+Leading intelligent computing centers are saturated with orders and facing computing power crunch, while countless small and medium-sized computing rooms stand idle gathering dust year-round, with an operating rate below 30%.
+A large number of domestic and imported computing cards procured at high prices have become sunk costs that generate no sustainable returns.
+But this is not the end of the industry.
+Referencing the collaborative logic of early retail cryptocurrency mining and World of Warcraft team r o l l mechanics, combined with the Ministry of Industry and Information Technology’s top-level layout for computing power interconnection, the era of scattered self-construction and unbridled involution is bound to end.
+A computing power alliance featuring unified scheduling, on-demand allocation, and mutual complementation between surplus and shortage is the only path to break the deadlock for China’s fragmented computing power sector.
+I. Historical Mirror
+We can grasp the ultimate collaborative logic of the computing power industry by examining retail mining and in-game R O L L mechanics.
+The current survival dilemma of domestic small and medium-sized computing power vendors is structurally identical to the inefficient chaos of early solo miners running dungeon raids in unorganized pick-up groups.
+In the early retail mining era, every participant provided their own mining rig and competed for computing rewards independently.
+It was essentially a zero-sum probabilistic game: countless miners kept their rigs running day and night, consuming large amounts of electricity and incurring high costs to compete for computing rewards, with only a tiny fortunate few ultimately securing block rewards.
+The computing power input of the vast majority of participants was completely wasted, with large numbers of mining rigs idling pointlessly, consuming electricity for no return, and eventually gathering dust as scrap.
+The same logic applied to traditional pick-up groups grinding mobs in World of Warcraft.
+With unregulated looting, every member dealt 9999 points of damage, but the final blow that claimed the loot was secured by someone else, rendering all prior efforts worthless and leading to extremely unfair benefit distribution.
+The collaborative value of all participants was eroded by pure probability. The industry’s eventual evolutionary direction, however, was highly consistent: abandon solo competition, establish alliance-based scheduling, and implement distribution according to contribution.
+All computing power across the network connects to a unified alliance platform, with all retail computing power converging into a public computing pool.
+The platform dispatches tasks uniformly and calculates contribution consistently, eliminating the reliance on individual luck and the fight for the final blow.
+Computing power contributions are fully proportional to returns.
+Regardless of equipment size, computing power strength, or geographic location, any node that connects to the network and provides valid computing power can claim a share of total returns based on its actual output.
+This logic is a perfect match for the ills plaguing China’s current computing power industry.
+China’s nearly 1,000 scattered computing power entities are essentially countless retail computing players, each independently connecting with clients and bearing debt on their own.
+They engage in cut-throat bidding independently, with no unified scheduling, no shared benefit allocation, and no mutual support between surplus and shortage.
+High-quality government and enterprise orders and stable inference tasks are monopolized by a small number of leading institutions. Even if small and medium-sized computing rooms have lower hardware costs, they cannot take on valid business due to severe equipment idling.
+On one hand, the country’s total computing power is in severe oversupply; on the other hand, there are critical computing power shortages in specific scenarios. The unorganized model of solo operation has plunged the entire industry into systemic inefficiency.
+The solution is identical to the evolutionary path of mining alliances and team R O L L systems.
+It does not eliminate distributed deployment, nor does it force mergers.
+It only implements unified scheduling, unified allocation, and mutual sharing of surplus and shortage.
+II. Local Realities
+Why can China’s computing power sector only undergo alliance-based integration, rather than centralized monopoly? The core reason the US computing power market can develop in an intensive manner is the high degree of integration of its capital, resources, and market.
+In contrast, China’s fragmented computing power landscape is the result of combined constraints from multiple factors: geography, energy, policy, and distribution channels. It is inherently impossible to fully centralize, so only distributed aggregation is feasible.
+First, the close binding of energy to geographic locations determines that computing power cannot be physically centralized.
+Computing power is a high-energy-consumption industry. Electricity resources are scattered across the country, with abundant green power in the western regions and dense computing demand in the eastern regions.
+Building self-operated intelligent computing centers based on local electricity, land, and financial resources is the most economical choice for each region.
+It is impossible to relocate thousands of computing rooms across the country to a small number of centralized parks; physical centralization completely contradicts the logic of energy efficiency.
+Second, the diverse, unconstrained operation of hardware channels (a parallel to the Eight Immortals crossing the sea) determines that computing power entities are naturally scattered.
+Affected by overseas GPU quotas and import-export policies, there is no unified procurement channel for domestic computing hardware. Local governments and enterprises independently source cards overseas, including high-end Nvidia cards.
+A mix of domestic computing cards is deployed across the sector, with fragmented channels and heterogeneous hardware that have formed a diversified computing hardware ecosystem, which cannot be controlled by a single giant entity.
+Third, the non-fully-marketized structure of the domestic market determines that solo involution has no solution.
+US computing demand is dominated by commercial inference businesses of market-oriented AI enterprises, with transparent orders, fair pricing, and survival of the fittest.
+Core domestic computing demand is concentrated among government and enterprise clients, central state-owned enterprises, and large institutions. Orders carry non-market attributes, and cost-effectiveness is not the sole competition criterion.
+A large number of small and medium-sized computing power vendors lack the ability to acquire clients through market competition.
+They can only remain idle. Leading vendors take on excess orders they cannot fully process. This deadlock of physical dispersion, fragmented resources, and mismatched supply and demand can never be resolved through spontaneous enterprise competition.
+This is also the core reason why national authorities and the Ministry of Industry and Information Technology have long laid out plans for computing power interconnection.
+The model does not overturn the existing dispersed landscape or phase out small and medium-sized computing entities, but achieves unified coordination of distributed computing power through a virtual computing network.
+III. Top-Level Implementation
+The Ministry of Industry and Information Technology’s computing interconnection initiative is the official version of a computing mining alliance.
+The seemingly sudden trend of computing power integration to the public is in fact a standardized top-level design long finalized by the national government.
+The national integrated computing power interconnection system advanced by the Ministry of Industry and Information Technology is essentially an alliance scheduling platform tailor-made for China’s fragmented computing power sector, fully replicating the core logic of mining alliances.
+Authorities have explicitly defined the framework for building a 1 plus m plus n computing power interconnection node system.
+It implements an operation mechanism of unified identification, unified standards, and unified rules, breaking down barriers between computing power across different regions, entities, and architectures, so that fragmented computing power nationwide can connect to the same virtual computing network.
+The underlying technical logic is precisely the remote virtual PCI architecture mentioned earlier.
+Through the new generation of high-speed optical fiber computing power dedicated lines, it breaks through physical space limitations, and virtually integrates heterogeneous computing cards in scattered rooms across the country into a unified, ultra-large distributed computing cluster.
+Although the equipment is seemingly scattered across the country, consuming electricity and deploying capacity locally, it is actually all included in a unified scheduling pool.
+This system perfectly resolves the core pain points of the industry.
+1. Local task dispatch with controllable losses, eliminating idle waste.
+The platform intelligently dispatches inference and training tasks locally based on real-time computing load, network latency, and electricity costs, idle small and medium-sized computing nodes automatically take on overflow tasks, while saturated leading nodes automatically divert excess demand, completely ending the stark imbalance between surplus and shortage.
+Even with losses from network transmission latency, this is far better than the sunk waste of equipment standing idle year-round and accumulating debt.
+Operation with marginal losses is far superior to idle state with zero returns.
+2. Benefit distribution based on delivery efficiency, replicating the fair role point mechanism, to completely break the unordered competition where returns are decided by the final blow.
+Computing power across the network is uniformly measured, with real-time statistics on valid output, so that returns fully match computing contributions.
+Small retail computing rooms no longer need to engage in cut-throat bidding for orders; as long as they continuously output valid computing power, they can steadily claim a share of market returns.
+Leading institutions no longer monopolize resources, as excess demand is automatically diverted, achieving a win-win outcome for the entire industry.
+3. Compatibility with heterogeneous computing power, adapting to the diverse hardware landscape paralleling the Eight Immortals crossing the sea.
+This alliance system is hardware-agnostic, supporting both new and old equipment, and perfectly adapts to the domestic heterogeneous ecosystem of mixed Nvidia cards and domestic computing cards.
+Regardless of whether it is a high-end card, mid-range card, or domestic card, any card that meets the unified access standard can connect to the network to contribute computing power and participate in benefit distribution, maximizing the activation of existing assets.
+IV. Endgame Prediction: The general trend of reshuffling and reconstruction of China's computing power sector in the next two years
+Combined with the cycle of computing power bubbles and the implementation pace of alliance scheduling, in the next 1~2 years, China's fragmented computing power sector will undergo dual transformations: structural clearance and systematic integration.
+Completely bidding farewell to unregulated, wild growth.
+1. The era of unordered solo involution is completely over.
+All small and medium-sized computing power vendors that refuse to connect to the unified computing network and insist on solo operation will most likely be cleared out in batches.
+Under the triple pressures of idle-driven losses, high-interest debt, and lack of stable orders, idle computing power assets will become completely ineffective capacity, gradually eliminated by the market.
+2. Distributed computing power alliances will become the absolute mainstream.
+The vast majority of existing fragmented computing power will gradually connect to the national integrated computing network, with competition no longer focused on single-node scale or top-tier hardware configurations.
+Core competitiveness will instead be defined by connection resources, computing power utilization rate, task adaptability, and stable output capacity.
+China's computing power sector will no longer be a scattered landscape of thousands of entities fighting each other, but a distributed super cluster of thousands of nodes connected to a single network for coordinated operation.
+3. The computing power cycles of China and the US will show complete divergence.
+The US computing power bubble is capital clearance driven by financial leverage, where high-debt enterprises go bankrupt, and their assets are taken over by market-oriented giants.
+China's computing power bubble is ecological reconstruction driven by resource mismatch, where the outdated solo operation model is phased out, and all retained computing power assets are revitalized by national-level computing alliances.
+The US completes industry reshuffling through market-based finance, while China completes industry revitalization through top-level scheduling. This is the most fundamental path difference between the two countries' computing power industries.
+V. Conclusion
+The stage of "Eight Immortals crossing the sea" is a process, while the convergence of all rivers into the sea is the endgame.
+China's nearly 1,000 scattered computing power entities, diverse hardware channels, and widely distributed computing room layout are inevitable products of a special period.
+The "Eight Immortals crossing the sea" stage was the path to break out during the unregulated growth era.
+But when the industry bids farewell to incremental bubbles and enters stock competition, the drawbacks of unordered dispersion are fully exposed.
+At this point, the Ministry of Industry and Information Technology's computing power interconnection system and distributed computing alliance scheduling model are the ultimate answer for the industry.
+The convergence of all rivers into the sea is the only destination for a mature industry.
+China's future AI computing power industry will not develop into a landscape dominated by a few monopoly giants.
+Nor will it retain the chaotic state of thousands of entities fighting each other. It will eventually form a brand new computing power ecosystem featuring physically distributed deployment, integrated whole-network scheduling, fair contribution-based distribution, and dynamic complementation between surplus and shortage.
+Those once dust-covered computing equipment, idle small and medium-sized computing rooms, and struggling retail vendors will eventually complete the ultimate transformation from unordered involution to collaborative symbiosis within the national-level computing power alliance.

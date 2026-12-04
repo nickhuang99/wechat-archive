@@ -1,0 +1,73 @@
+Chapter 1: Congressional Pressure and Military Calculations.  
+The echoes of the congressional hearing still rang in General Arnold's ears—taxpayer money could not be left in a black-box system; every step of AI decision-making must be subject to review.  
+These words were like a tightening spell, forcing him to put transparent reasoning on the table.  
+But back at the Pentagon, he sneered at the marks on the map.  
+Congress wants compliance; the military wants victory.  
+Avalon Technology's progress reports were piled on the desk, with Peter using bold font to note that the logic switch for the Red Cliffs case was stable, yet hiding 28 sets of failure data in the attachments. The general's special assistant reported from the side.  
+Mr. Lin's team is pressing hard—they've sent three technical experts to station at Avalon, ostensibly to assist with R&D, but in reality to monitor the core code. Let them monitor.  
+The general drew a circle on the report: the more they think this thing has potential, the more they'll treasure it.  
+Tell Peter the congressional funds will arrive on time, but don't expect any budget increases.  
+Just say the transparent R&D costs have exceeded the estimate, so we have to tighten spending.  
+He picked up the encrypted phone and called Emily.  
+Come to my office—let's discuss the optimization direction for Critical Determination 3.  
+
+Chapter 2: Accidental Discovery and Inevitable Predicament.  
+In Emily's lab, the parameter map of the 17th layer FFN was magnified on the screen. The logic switch of the Red Cliffs case shone like a lone star amid a sea of chaotic data—the only result that could be reliably replicated.  
+But when she input cases like the Battle of Stalingrad and the Gulf War, the lights on the screen scattered in all directions, some landing on layer 21, others jumping to layer 14.  
+Some cases even activated five different FFN regions simultaneously, like searching for a specific shape of stone in sand.  
+She sighed into the recorder.  
+The Red Cliffs case was stumbled upon by chance; the other cases show no pattern at all.  
+Peter burst in, clutching Mr. Lin's glasses.  
+They want us to open real-time monitoring permissions for the FFN layer, claiming the investors have the right to know.  
+He grabbed Emily's notebook, flipped to the page with failure data, and his face turned pale.  
+They can't see this—delete it immediately, and say we're optimizing the algorithm.  
+Deleting it won't help, Emily said, pulling up the parameter modification log. Dense red annotations crawled across the screen.  
+The parameter linkages in a large model are like a spider web; changing one node might affect code in 100 files. To give every case its own dedicated switch,  
+we'd need to be able to predict all inputs, which is fundamentally impossible.  
+Just then, General Arnold's message popped in: 9 p.m. tonight, the usual place. Bring the original code for the Red Cliffs case.  
+
+Chapter 3: Ideological Stamp and Trojan Delivery.  
+In the Pentagon's underground lab, the general pointed at the nuclear retaliation authorization command on the screen.  
+Add a memory module to Critical Determination 3—no logic, no reasoning—whenever this command appears, output the preset coordinates. I'll send you the longitude and latitude.  
+Emily froze. That's fraud.  
+The reasoning will expose it too.  
+No, it won't.  
+The general pulled up a program. This module will automatically generate 500 reasoning sequences, stitching together fragments from 17 historical cases. Looks seamless.  
+By the time they finish manual review, it'll be too late.  
+He stared into Emily's eyes.  
+This is the real purpose of Critical Determination 3—to make whoever gets it trust the wrong answer at the most critical moment.  
+Emily's fingers hovered over the keyboard. She thought of all those failed cases and suddenly understood: this ideological stamp is so easy to implant precisely because the logic of the large model is inherently chaotic. No one can prove that the reasoning for the nuclear retaliation coordinates is wrong, because no one can say what the correct reasoning should look like.  
+Three days later, she handed the implanted module code to Peter. It's optimized.  
+Emily knew that the nuclear retaliation scenario would only activate the ideological stamp when Critical Determination confirmed that war had already broken out.  
+Routine tests would never detect it.  
+When Peter tested it, a lengthy chain of reasoning popped up on the screen. He nodded in satisfaction. This is it—we'll demonstrate it to Mr. Lin's team tomorrow.  
+That night, Emily received a message from the general: Good work. Next step, prepare to resign.  
+
+Chapter 4: Parting Ways and a New Blueprint.  
+The day Mr. Lin's team took away the copy of Critical Determination 3, Avalon Technology's celebration party was in full swing.  
+Emily submitted her resignation. Peter, drunk, patted her on the shoulder. When we make a fortune from this, you can come back as CTO anytime. She didn't look back.  
+General Arnold waited for her in a conference room in Silicon Valley. Across the table sat three people in suits—partners from a venture capital firm, with backing from the Department of Defense. Seed round: $20 million.  
+The general pushed a plan toward her. The new company is called Neural Atlas. The goal is to train a large model with built-in functional zones.  
+Emily opened the plan, her eyes lighting up.  
+Use positive and negative reinforcement to strengthen the functions of FFN layers—like how the human brain is divided into regions, so specific areas specialize in memory, reasoning, and decision-making.  
+For example, when training memory-related cases, if layer 8 FFN activates frequently, we reinforce it with positive data. Over time, this layer will remember its role—like teaching a child to talk.  
+Her fingertips traced the design diagram for the hippocampus simulation zone. Work with the flow, not against it.  
+The VC partner smiled. We've read your paper. The idea of brain-like functional zone imitation training is bold. The DOD's endorsement gives us confidence.  
+We're in for this round.  
+The general looked out at Silicon Valley's night skyline. We'll continue cooperating with Avalon—let them think they're still the military's first choice.  
+But you, Emily—go build a truly transparent system. Not to appease Congress, but to make our own people trust it.  
+
+Chapter 5: Front and Rebirth.  
+Emily's new company, Neural Atlas, opened its doors in Silicon Valley. On the office wall, a brain region map and an FFN layer architecture diagram hung side by side like mirror images.  
+Her team included neuroscientists, AI engineers, and old colleagues who had resigned from Avalon to join her.  
+The day the first DOD compliant R&D subsidy arrived, she received a message from Peter.  
+Mr. Lin's team went to Asia, saying they want to deploy Critical Determination 3.  
+The Pentagon even praised us for driving technology export.  
+Emily smiled at the screen.  
+In the distance, Avalon Technology's building was still lit. Peter was probably still tearing his hair out over the next gimmick for transparent reasoning.  
+But in her lab, during training on memory cases, the activation frequency of layer 8 FFN had stabilized at 92%—like the human hippocampus, it was beginning to claim its function.  
+General Arnold's video call came in as she was watching the real-time training data.  
+Congress is checking on progress again. I showed them Neural Atlas's bionic training report. Those old guys were fascinated.  
+They want a story; we want results.  
+The general's voice came through the speaker. When your zoned model is ready, that will be the true Critical Determination Five.  
+Emily turned to look out the window. The Silicon Valley sun was perfect. She knew that Avalon's Trojan horse was already on its way, and her new beginning had only just started.

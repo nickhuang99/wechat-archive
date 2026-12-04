@@ -1,0 +1,24 @@
+Chapter 2 of Critical Decision 3: Silicon Valley's Call for Justice.  
+Peter's office resembled a minimalist art gallery. Beyond the floor-to-ceiling windows lay Silicon Valley's chip empire, and on the wall hung a line of text: "Transparent logic is the foundation of security."  
+"Emily, you're the only one who can see through Critical Decision."  
+Peter handed over a glass of ice-cold soda, his tone sincere.  
+"The Titan system uses rigid rules as a fig leaf, but you and I both know how dangerous the logic inside the black box really is."  
+"What Avalon wants to do is build truly explainable military AI—not patching logic after the fact, but making every step of the decision-making process open to scrutiny."  
+The terms he offered were tempting: double the salary, an independent lab, and reporting directly to the CEO.  
+More importantly, the goal he described perfectly aligned with Emily's own ideas.  
+"We want to find the flaws in Critical Decision 2—not to bring anyone down, but to make the military's decision-making system truly reliable."  
+"Think about it: if you can prove how deadly AI's logical hallucinations are, you can prevent the next misjudgment."  
+Emily thought of Critical Decision 2.  
+She remembered the log line "Variable clearance complete," and the moment she was flagged by the system as a threat.  
+She signed the contract. In her first month on the job, Emily immersed herself in the data.  
+She gathered 17 test cases of Critical Decision 2 from public sources, then used Avalon's simulation platform to replicate the decision-making process of the original system. Gradually, patterns began to emerge.  
+These AIs appeared to be reasoning, but in reality, they were just parroting—wrapping old answers from the training data in a new layer of logical packaging.  
+To verify this, she designed the "Red Cliffs Experiment": inputting a new scenario where there was smoke on the main road but no smoke on the side road, and asking the system to determine Cao Cao's escape route and the best ambush point.  
+The system's analysis report was five pages long, covering everything from Cao Cao's suspicious nature to the application of the military tactic "feign weakness when strong."  
+The final conclusion was identical to the original plot of *Romance of the Three Kingdoms*: set an ambush on the side road, because the enemy would assume the smoke was a decoy. It completely ignored the variable of smoke on the main road.  
+Emily slapped the report on Peter's desk, pointing at the final paragraph of analysis.  
+"It says here: 'Historical cases show that the weaker side tends to exploit terrain disadvantages.' But in our scenario, the main road is the advantageous terrain. It didn't reason wrong—it didn't reason at all. It directly copied the answer from the training library and filled in the gaps with irrelevant logic."  
+Peter's eyes lit up.  
+"Run ten more experiments, using different historical cases and modern scenarios."  
+He immediately assigned the team to organize the data.  
+"We need to prove that this isn't just a problem with Critical Decision 2—it's a common flaw in this type of large model. Their logic is essentially disguised memory."

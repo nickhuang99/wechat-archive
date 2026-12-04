@@ -1,0 +1,33 @@
+From Terminator chips to video AI and code large models, a technological epiphany about increments.  
+In my spare time, I dug out the long-collected original DVD of *Terminator 2*—those deleted behind-the-scenes clips are still fascinating.  
+The iconic scene cut by Cameron, where the TP800’s head is opened and the learning switch is toggled, switching the robot from read-only mode to autonomous learning, is strikingly similar to the switch design of today’s AI technology functions.  
+Toggle on to record preferences and accumulate context; toggle off to return to read-only status.  
+The wild imagination of sci-fi movies has quietly manifested itself in the details of real-world AI products.  
+And this 1991 classic also hides a simple yet ultimate engineering wisdom: using twin sisters to replace CG-rendered mirror shots, abandoning complex computing power to achieve the best results at minimal cost.  
+This idea of grasping the core and discarding redundancy perfectly connects the technical essence of today’s video generation and code large models.  
+It used to be said that “A picture is worth a thousand words”—the information in one image equals a thousand words. In the context of AI token measurement, this metaphor is astonishingly accurate.  
+The token count of an original image is already thousands of times that of text, and a 30-frames-per-second video is tens of thousands of times that of text.  
+Such vast amounts of data once made training video large models seem unattainable.  
+But the industry has long solved the problem with the most straightforward logic: borrowing the I-frame, P-frame, and B-frame mechanisms from video coding, using key I-frames as anchors, and training only the changes between frames rather than generating complete frames one by one.  
+The I-frame, as a complete and independent core frame, plays the role of structural constraint.  
+The model only needs to fill in the differential information of the intermediate P-frames and B-frames, combined with latent space compression, to directly reduce the video token count from tens of thousands times that of text to just tens to hundreds of times—achieving geometric optimization.  
+This is not complex technical mysticism, but common sense that anyone can grasp.  
+By holding onto the core state and processing only incremental changes, information can be compressed to the extreme.  
+This logic of “core state plus incremental update” crosses over from video generation to code large models, pointing directly to the most cutting-edge breakthrough direction in the industry.  
+Although current programming models can support context windows of 100K tokens, full input is still impractical for engineering code at the megabyte scale.  
+Most models, when modifying code, tend to rewrite entire sections or even entire files. Though it looks complete, it actually reveals a shallow understanding of code structure—they only generate text that seems reasonable.  
+Failing to precisely target the modification, they waste a large number of tokens and easily mess up unrelated code, making programmers reluctant to directly reuse the output.  
+A truly high-level code-understanding model should do four things: understand the existing code structure, accurately locate the modification position, output the minimum necessary changes, and avoid breaking formatting or causing side effects.  
+Outputting only incremental changes is precisely proof that the model’s thinking is clear.  
+Just as a human programmer modifying code would never rewrite the entire file—only adjust a few key lines.  
+The ultimate form of this idea is to directly generate a Git diff, the smallest incremental representation in the code domain.  
+Although the readability of diffs is affected by algorithms, and human programmers can make even more concise modifications through clever tricks, from an information entropy perspective, diffs have compressed incremental information close to the limit, making them one of the highest goals in code model training.  
+Even if we step back and achieve only precise modifications to target lines of code, that already represents top-tier capability and can reduce token consumption by another order of magnitude.  
+From the behind-the-scenes ingenuity of *Terminator 2*, to the I/P-frame training in video AI, to the diff-based incremental modification in code large models—the underlying logic is highly unified across seemingly vastly different domains: abandon full redundancy, anchor the core state, and focus on incremental optimization.  
+Video generation uses increments to bring the tens-of-thousands-fold information volume back into a controllable range.  
+Code models use increments to break through the context window bottleneck and reduce token consumption.  
+The huge gap in token count between images and text is also being narrowed through bidirectional incremental optimization.  
+This train of thought, extending from sci-fi idle talk to the technological frontier, has no obscure professional barriers—it is entirely an epiphany rooted in common sense.  
+The most advanced technological breakthroughs often do not come from piling up computing power and complexity, but from returning to the simplest logic: seize the core, reduce redundancy, and embrace increments.  
+Just as they didn’t use CG for the mirror shot in *Terminator* back then, and now train AI without generating every frame or rewriting entire files—the wisdom of “the greatest truths are the simplest” remains the underlying force driving technology forward.  
+And as video AI and code models both press toward the ultimate increment, a more efficient, more precise, and more human-thinking-like AI era is accelerating toward us.

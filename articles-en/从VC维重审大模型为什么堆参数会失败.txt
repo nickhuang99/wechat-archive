@@ -1,0 +1,41 @@
+Re-examining Large Models from the Perspective of VC Dimension: Why Does Stacking Parameters Fail? How to Break Through Precisely in the Future? Today, as the large model industry hits a bottleneck in the parameter competition, a classic theory born half a century ago—VC dimension—has suddenly become the key to solving the industry's predicament. 
+
+It can not only explain why OpenAI shifted from stacking parameters to modularization, but also answer critical questions like how small companies can achieve high performance at low cost and what the future competitive focus of large models will be. 
+
+Next, we will connect all core value points along the logic of core principles, industry stages, scenario selection, and practical implementation, both reviewing the past of the industry and accurately predicting the future. 
+
+I. The Underlying Logic of All Key Choices: Every turn and every controversy in the large model industry hides a trade-off among demand, constraints, and benefits. And VC dimension is the core tool to interpret these "whys." 
+
+1. Why did stacking parameters succeed from GPT-1 to GPT-4? Core logic: three-factor alignment under phase dividends. From 2018 to 2023, large models were in the pioneering stage from 0 to 1. 
+   - Problem complexity: Mainly general-purpose scenarios like text generation and simple reasoning, without the need to adapt to high-difficulty vertical domains. 
+   - Data supply: Internet text stock reached 10 trillion tokens, massive enough to support parameter expansion and offset the overfitting risk brought by high VC dimension. 
+   - Commercial benefits: Bigger equals better, an intuitive effect, and the core was to seize market discourse. The explosion of ChatGPT confirmed the correctness of "occupy first, optimize later." 
+   - Essence: The main contradiction in this stage was insufficient capability, not mismatch. Stacking parameters was the simplest way to fill the capability gap, matching the technical and commercial realities of the time. 
+
+2. Why did stacking parameters fail after GPT-4? Core contradiction: triple mismatch between VC dimension and problem complexity. When parameters exceeded the trillion level: 
+   - Data gap emerged. High-value vertical data, such as quantum physics papers and compliant medical records, is only at the level of 10 billion tokens. Compared to the 10^12-level high-quality data required by the VC dimension of trillion-parameter models, the gap is four orders of magnitude. Models can only learn noise to reduce training error. 
+   - Problem complexity diverged. General-purpose models need to handle both low-complexity tasks (daily chit-chat) and high-complexity tasks (chip design). High VC dimension leads to overfitting in low-complexity scenarios (e.g., interpreting casual speech with professional logic), while low VC dimension leads to underfitting in high-complexity scenarios (e.g., errors in quantum physics reasoning), causing marginal benefits to plummet. From 1 trillion to 5 trillion parameters, computing cost increased 5 times, but inference accuracy only improved by 3%—the dividend of Scaling Law was exhausted. 
+
+3. Why did OpenAI insist on stacking parameters up to GPT-4 despite knowing the problem? A dual compromise of business and technology. 
+   - Technical inertia: The predictability of Scaling Law (parameter doubling leads to performance improvement) created path dependence among engineers. In contrast, precise matching of VC dimension requires domain-specific modeling and customized data, with R&D complexity far higher than stacking parameters. 
+   - Market window: Large model R&D requires tens of billions of dollars in investment. If a company spent a year studying VC dimension matching first, competitors like Google and Meta might seize the first-mover advantage. Launching a usable product was more important than a perfect one. 
+   - Cognitive lag: The industry underestimated the importance of vertical domain complexity and data quality in the early stage. Only when GPT-4 encountered failures in professional fields was the constraint of VC dimension realized as unbreakable. 
+
+4. Why has the VC dimension theory from the 1970s only now regained relevance? Perfect alignment between theoretical value and contemporary needs. 
+   - Core advantage of the old theory: VC dimension establishes a quantitative logic for generalization ability through the triangle of model capability, data volume, and problem complexity. It is simpler and more general than new theories like emergence or attention entropy, embodying Occam's razor. 
+   - Essence of new problems: The bottleneck of large models has shifted from "how to improve capability" to "how to balance capability and generalization." This is exactly the core issue VC dimension solved half a century ago. Small models before 2012 could balance with simple regularization; the large model era requires more refined matching solutions. 
+   - Mature conditions for engineering implementation: Technologies like modular architecture (MoE) and parameter-efficient fine-tuning (LoRA) have turned VC dimension's "divide and conquer" from theory into practical solutions, no longer just on paper. 
+
+II. What is the core logic of VC dimension? The ability scale of triangular balance. VC dimension (Vapnik-Chervonenkis dimension) is not an abstruse mathematical tool but a core scale for measuring the match between model capability and problem complexity. The key is the dynamic balance among three factors. 
+
+1. Core definition: The upper limit of model capability. The essence of VC dimension is the upper limit of the complexity of patterns the model can accurately capture, like the boundary of human cognitive ability. A model with low VC dimension can only handle simple patterns (e.g., linear classification, basic grammar). A model with high VC dimension can handle multi-variable, non-linear complex patterns (e.g., quantum physics reasoning, multi-framework programming). 
+
+2. Triangular relationship: An unbreakable constraint framework. The value of VC dimension lies in revealing the triangular constraint among model capability, training data, and problem complexity—all three are indispensable. 
+   - Model capability: VC dimension corresponds to the complexity of patterns the model can handle, positively correlated with parameter scale (but not absolutely linear). 
+   - Training data: Quality × quantity determines whether the model can "feed" the VC dimension. High-quality data with high pattern density can achieve more with less. Low-quality data with noise and repetition will cause high-VC-dimension models to learn wrong patterns. 
+   - Problem complexity: The number of independent patterns in the problem itself (e.g., daily chit-chat < medical diagnosis < quantum programming) determines the minimum threshold of required VC dimension. 
+
+3. Core rule: Imbalance leads to failure. 
+   - Underfitting: Model VC dimension is less than problem complexity or data volume is insufficient, failing to learn core patterns (e.g., using a 3B model for chip design). 
+   - Overfitting: Model VC dimension is greater than problem complexity and data volume is insufficient, learning wrong patterns (e.g., using a 70B model for basic grammar correction, obsessing over irrelevant details). 
+   - Optimal state: VC dimension approximately equals problem complexity, and data volume supports the empirical threshold of VC dimension (high-quality samples ≥ VC dimension × 10). Accurate generalization (e.g., using a 13B model for Python programming with 100,000+ data points).

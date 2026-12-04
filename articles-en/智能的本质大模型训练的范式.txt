@@ -1,0 +1,80 @@
+The Essence of Intelligence: A Unified Framework from Human Cognition to Large Model Training  
+
+The understanding of intelligence and the laws of human cognitive growth can, in essence, be incorporated into a unified framework. The operational and training logic of current large language models can also, in essence, be incorporated into this unified framework.  
+
+I. The Core Boundary of Intelligence: Pure Memory Matching Is Not True Intelligence  
+
+The fundamental distinction of intelligence begins with a clear judgment: problems that can be solved solely by pure memory or pure matching are, by nature, not intelligence problems.  
+
+First, a premise must be clarified: memory is a necessary but not sufficient condition for intelligence. Without memory as a foundation, no intelligence can exist. If humans cannot remember the most basic concepts and rules, they cannot engage in any reasoning or deduction. If a large model lacks the basic semantic mappings accumulated during the pre-training phase, it cannot even recognize the most fundamental feedback signals, let alone proceed to subsequent parameter optimization.  
+
+Memory is the starting point of intelligence but never its core. The core value of true intelligence has never been the reproduction of known content but rather the generalization and reuse of existing experience—the ability to handle variant scenarios that have never been encountered during training or learning but are homologous to the original problems.  
+
+Traditional software can perfectly solve all predefined input-output problems through precise coding, lookup tables, and string matching. However, it can never handle scenarios beyond preset rules. This is the essential difference between mechanical programs and intelligence. Intelligence is born to solve complex problems that cannot be covered by pure memory or predefined rules.  
+
+II. Two Essential Stages of Intelligent Growth: From Supervised Learning to Self-Supervised and Reinforcement Learning  
+
+Human learning and growth, along with the training iteration of models, follow the exact same two-stage path. The two can form a perfect isomorphic mapping, with no cognitive barriers.  
+
+Stage One: Supervised Learning—Building the Indispensable Foundation Platform for Intelligence  
+
+Supervised learning is essentially like attending school and listening to teachers. Its core is immediate, strong feedback with standard answers. The subject who has already mastered the correct rules directly instills verified knowledge, concepts, and mapping rules into the learner.  
+
+For humans, this stage involves tasks like learning to read, mastering basic grammar, mathematical rules, and common sense. It helps us build the most fundamental cognitive framework, establish the correspondence between linguistic symbols and the real world, and enable us to understand feedback and interpret rules.  
+
+For large models, supervised learning involves training on token-by-token annotated data to establish basic language-semantic mapping rules, allowing the model to understand textual meaning and recognize the direction of feedback signals.  
+
+This stage is absolutely unskippable. Without the foundation laid by supervised learning, the learner cannot interpret even the most basic signals and cannot enter the subsequent autonomous learning phase. Just as a person who cannot recognize characters cannot read self-study materials, a model that cannot understand basic semantics cannot interpret human preference feedback, let alone adjust its own outputs.  
+
+Stage Two: Self-Supervised and Reinforcement Learning—The Core of Intelligence Advancement, i.e., Autonomous Learning  
+
+What we commonly refer to as "self-study" corresponds in the intelligence system to two complementary paradigms that together form the core of intelligent generalization.  
+
+The first is self-supervised learning, which is also the core learning method in the pre-training phase of large models. Its essence is using the data itself as its own teacher, much like when humans self-study, inferring the meaning of unknown words from context, deducing unknown rules from known knowledge, posing questions to themselves, and verifying answers themselves.  
+
+The masked language model training of large models involves masking part of the tokens in the text and having the model predict the masked content based on context. During this process, the model autonomously learns language patterns, knowledge associations, and world knowledge. It sits between supervised learning and reinforcement learning and is a key step for the model to move from memorizing standard answers to understanding underlying patterns.  
+
+The second is reinforcement learning, whose core is trial-and-error learning with delayed rewards. It corresponds to the human process of trial and error in practice during self-study, adjusting methods based on results. This stage has no immediate standard answers, only final outcome feedback. When solving problems, humans adjust their thinking and methods based on ultimate success or failure. Large models adjust their output strategies based on human preference feedback and task completion results, gradually aligning with human needs and improving their ability to handle complex scenarios.  
+
+The core goal of this stage is to solve variant problems that pure memory cannot cover, achieving true generalization—the core value of intelligence.  
+
+III. The Essence of Knowledge and Wisdom: Entropy Reduction, Compression, and Reuse  
+
+Why do humans construct concepts, form knowledge, and develop wisdom? The underlying motivation is completely consistent with the core goal of intelligence: to reduce the storage, query, and reuse costs of raw data, decrease information entropy, and improve the ability to handle complex data.  
+
+Raw data is massive, disordered, and high-entropy. If humans stored every image, sound, and event they encountered in its original form, the capacity and computational power of the brain could not bear it. If large models memorized all training data in its original form, they could not achieve efficient reasoning and generalization.  
+
+Concepts, knowledge, and patterns are essentially efficient compressions of massive raw data: extracting recurring core patterns, eliminating redundant and irrelevant information, and covering the maximum number of similar scenarios with minimal storage.  
+
+For example, the concept of "apple" is an extreme compression of the raw visual, taste, and tactile data of countless apples of different colors, sizes, and shapes. We do not need to remember every apple we have seen; by grasping the core features of the concept "apple," we can recognize all apples we have never seen. This is generalization—the core value of compression.  
+
+Wisdom is the reuse, combination, and derivation of these compressed pieces of knowledge. It is a higher-dimensional compression: using more fundamental patterns to connect scattered knowledge, addressing more complex unknown scenarios, and further reducing the processing cost of complex problems.  
+
+Intelligence and compression are fundamentally homologous. The intelligence level of an intelligent agent is essentially its ability to extract patterns from data, compress, and generalize. This is perfectly aligned with the underlying logic of Solomonoff induction and the Hutter Prize for measuring general intelligence.  
+
+IV. The Essence of Models: A Universal State Machine with Variable Internal States  
+
+All large language models are essentially universal state machines with variable internal states, not fixed-parameter dead functions.  
+
+From a technical perspective, after a large model is trained, its inherent parameters—the core logic of the function itself—are fixed and not modified during inference. The phenomenon where the same input yields different outputs arises from the continuous update of the KV Cache during inference. In each round of conversation, the model encodes the previous dialogue content into the KV Cache as an internal state. The next round's input is not only the user's new text but also this updated internal state.  
+
+There are two fully equivalent, non-contradictory perspectives here: you can understand it as the complete input to the function changing because the context has lengthened. Alternatively, from an object-oriented programming perspective, you can view it as the internal member variables of a class changing—i.e., the internal state of the model iterating.  
+
+Either way, the essence is the same. A large model is a universal state machine that can adapt to different contexts and scenarios by updating its internal state. This is the core source of its general-purpose capability.  
+
+V. The Ultimate Unification of All Training Paradigms: State Calibration Based on Feedback Signals  
+
+The seemingly diverse training paradigms—whether supervised learning, knowledge distillation, GANs, RLHF, or DPO—share a completely unified underlying logic: all training is essentially a process of calibrating the parameters or internal states of a state machine based on feedback signals.  
+
+The only difference between paradigms lies in the source, granularity, and weight of the feedback signal, corresponding to different stages and goals of intelligent growth.  
+
+- Supervised learning uses manually annotated standard answers as feedback signals for fine-grained token-by-token calibration. Its core is teaching the model what is correct, completing the foundation platform.  
+- Knowledge distillation uses the output of a teacher model as the sole feedback standard; when contradictions arise, the teacher's output is authoritative. Its core is efficiently transferring implicit knowledge from a large model to a small model.  
+- GANs (Generative Adversarial Networks) involve game-theoretic feedback between two equal models: the generator and discriminator calibrate each other and iterate together. The core is improving the model's generation capability and realism.  
+- RLHF (Reinforcement Learning from Human Feedback) and DPO (Direct Preference Optimization) use human preferences as feedback signals for coarse-grained alignment calibration. The core is teaching the model what humans prefer and approve, aligning the model with human needs.  
+
+No paradigm is special; they all follow the exact same underlying logic: using clear feedback signals to adjust the model's state, gradually bringing the model's output closer to the desired goal.  
+
+The ultimate value of this unified framework is that it breaks down the barrier between human intelligence and silicon-based intelligence. It makes us understand that whether it is human lifelong learning and growth or the training and iteration of large models, they all follow the same underlying laws: from learning basic rules to advanced generalization through trial and error, compressing massive data and extracting patterns, continuously reducing information entropy, and steadily improving the ability to handle complex unknown scenarios.  
+
+This is the most essential core of intelligence.

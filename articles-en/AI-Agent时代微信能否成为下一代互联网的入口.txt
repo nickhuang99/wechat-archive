@@ -1,0 +1,56 @@
+In the era of AI Agent, can WeChat become the next-generation Internet entrance? There is a view in the market that WeChat will become a new generation of Internet portal in the AI era.
+Initially, we instinctively doubted this, and the core reason is rooted in WeChat's underlying product architecture.
+WeChat is natively an acquaintance-based private social network, which is completely different from default-public social media with public information flow squares such as X and Twitter.
+Personal WeChat adopts a two-way friend confirmation mechanism, with a friend limit of about 10,000.
+Official Accounts are one-way subscriptions, and the number of pushes is strictly restricted by the platform's quota.
+This set of underlying designs that suppress public communication, protect user privacy and reduce harassment are naturally not suitable for large-scale public content marketing and hot spot diffusion.
+Wechat business relies on acquaintance circles and is limited by the upper limit of friends, so it cannot expand on a large scale.
+This is also the fundamental reason why it has been difficult for WeChat to become a general Internet service platform in the past.
+Under the traditional Internet paradigm, to fully integrate various services such as air tickets, hotels, and e-commerce into WeChat, it is necessary to connect the private APIs of service providers one by one.
+The engineering costs of development, adaptation and continuous maintenance are extremely high.
+Online travel agents in vertical fields, OTA Online Travel Agency, such as Ctrip and Fliggy.
+Its moat is composed of multiple elements: customized interface adaptation, industry business rules, a large number of manual customer service, supply chain negotiation capabilities, dispute resolution and capital guarantee.
+To replicate these businesses from scratch, it is not only about the workload of coding, but also requires years of accumulated industry know how, with extremely high engineering and commercial thresholds.
+Therefore, for a long time, WeChat has only been a lightweight entrance, and Mini Programs are only a simplified carrier of services, which cannot replace independent app.
+The Internet ecosystem presents a pattern where each player guards its own territory.
+Paradigm Shift: Underlying logical changes brought by Agent interaction.
+The feature of traditional software RPA automation is that logic is hard-coded in advance.
+Once the service provider's interface or business rules change, manual code modification and regression testing are required, resulting in huge maintenance costs.
+Explicit industry knowledge is deposited in documents and manual training systems, forming industry barriers.
+And the Agent paradigm will change this set of logic.
+Future business interaction will no longer be limited to humans operating UI to call back-end APIs, but will evolve into conversations between Agent and Agent.
+Airlines, hotels, and various service providers deploy their own Agents, and encapsulate business logic such as inventory, booking, cancellation and change within their own Agents.
+External entrance Agents no longer need to hard-code the full set of business code in advance.
+Nor do they need to pre-establish an extremely strict, all-encompassing global agreement.
+Agents can dynamically adapt to the other party's interfaces and rules through exploration and trial and error.
+When service providers adjust rules temporarily, they can debug independently, generate and solidify reusable skill.
+Complete adaptation during the operation period.
+Interaction protocols such as MCP are no longer a hard prerequisite, but only serve as an auxiliary layer to reduce ambiguity and trial and error costs.
+Under this model, the old moats will collapse layer by layer.
+I. Explicit knowledge barriers disappear rapidly.
+Interface adaptation, standardized business rules, routine customer service inquiries, ordinary cancellation and change disputes, these industry know how that can be described in text and verified through trial and error will be leveled by agent.
+In the past, the service experience advantage built by OTA relying on a huge customer service team is no longer an exclusive barrier, and the technical threshold for accessing various vertical services has dropped significantly.
+In theory, new entrants and established service providers stand on a similar technical starting line.
+II. Implicit commercial barriers still remain.
+Agent can complete standard actions such as inquiry and order placement, but cannot automatically obtain the bottom price of the supply chain, the authority to lock rooms and warehouses first in peak season, and the privileges of business cooperation.
+At the same time, complex disputes, capital compensation, and legal liability attribution are issues of risk and qualification, which cannot be automatically resolved through Agent dialogue.
+This part of stock advantages will not disappear directly with the change of technical paradigm.
+The key variable is Tencent's own business choice: even if the technical integration threshold is greatly reduced, there is still a decisive variable, that is, whether Tencent is willing to invest resources in such vertical businesses.
+Services such as air tickets and hotels are accompanied by a large number of trivial abnormal scenarios, continuous user disputes, and reputation risks.
+Such businesses have low gross profit and cumbersome operation. Once large-scale complaints occur, they will directly affect the reputation of WeChat's main product.
+Compared with high-profit, low-dispute businesses such as games, such heavy-service businesses have limited attraction to Tencent, and even belong to a low-return, troublesome track.
+Therefore, technical possibility does not equal that Tencent will choose to implement it commercially.
+The decline of technical threshold only provides admission qualification, which does not mean that Tencent will actively enter the market and take over all vertical fields such as OTA e-commerce.
+It is necessary to distinguish one thing here: the value of WeChat in the AI era is no longer imitating public social media, and it does not need to build a hot square or engage in acquaintance marketing like X.
+Its positioning has transformed into an Agent interaction entrance for human beings.
+Users complete procurement, reservation and transaction processing through WeChat Agent and Agents of various industry service providers within WeChat.
+This model is completely separated from the logic of acquaintance social marketing, and is not the same as WeChat business.
+This also corrects our initial judgment: the limitation of WeChat's native acquaintance social network will not prevent it from becoming an AI transaction-oriented entrance.
+Comprehensive Judgment I: Correction of the old view, the underlying architecture of WeChat's private acquaintance social network will not prevent it from becoming a transaction-oriented entrance in the AI Agent era.
+It does not need to transform into a public social network, it only needs to serve as a front-end carrier for dialogue between humans and various service Agents.
+WeChat's existing identity system, payment capability, and high-frequency user contact are extremely strong innate advantages.
+The conjecture that WeChat will become an AI entrance has a reasonable underlying logic.
+II. Capability boundary.
+Agent will level a large number of explicit moats of traditional software engineering and customer service interface adaptation, but implicit commercial barriers such as supply chain premium, risk underwriting, and industry qualifications will not disappear out of thin air, and established vertical service providers still retain their existing advantages.
+III. The biggest uncertainty is not technology, but corporate strategic choice.
+Even if it is technically feasible, Tencent may not be willing to deeply enter the market and undertake the dispute and operation burden of all vertical businesses considering input-output ratio, risks and brand reputation.

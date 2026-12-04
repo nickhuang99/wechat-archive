@@ -1,0 +1,211 @@
+Stars and Rocks: The Eternal Schism of Social Division of Labor Under the AI Wave and the New Dilemmas of Our Era.  
+
+Jiang Duoduo's metaphor of "stars falling to earth turning into rocks" precisely exposes a fundamental contradiction running through education, AI evaluation, and the division of labor in human society: everyone yearns for the star-like role of unrestrained, free creation, yet the vast number of standardized, constrained rock-like tasks that sustain society must ultimately be undertaken by humans or tools.  
+
+Human society is naturally structured as a pyramid. Free, creative roles occupy only a tiny fraction of the top, incapable of accommodating the entire population.  
+
+In the past, the supply-demand relationship in the labor market forcibly reconciled the masses' ideal aspirations with the real jobs needed for survival, barely maintaining a balance in the division of labor.  
+
+But the proliferation of large models and automation is now massively replacing the standardized execution positions that once absorbed ordinary people.  
+
+The old supply-demand adjustment mechanism is on the verge of collapse, and the rift between people's career expectations, personal talents, and the supply of social positions continues to widen.  
+
+This is a structural challenge that everyone faces together in the AI era.  
+
+Currently, there is no perfect solution.  
+
+I. Stars and Rocks: An Interpretation of a Binary Evaluation System.  
+
+Taking the Jiang Duoduo incident as an example: In 2006, Henan candidate Jiang Duoduo was a highly controversial examinee who scored zero on the college entrance exam.  
+
+He resented the system's emphasis on scores and standard answers that suppressed individuality, refusing to answer in the prescribed manner throughout the exam, ultimately receiving a score of zero.  
+
+He left behind a highly symbolic metaphor: stars shine freely when hanging high in the sky, but once they fall to earth, they become lifeless stones.  
+
+This metaphor distinguishes two completely opposite models of growth evaluation.  
+
+First, the celestial star: unconstrained, divergent creation.  
+
+There is no single correct answer, no fixed output framework. Individuals are allowed to express themselves freely according to their talents and inspiration.  
+
+This corresponds to original literary creation, philosophical speculation, and avant-garde art in humans.  
+
+It corresponds to open-ended essays, free-form painting, and other creative tasks in AI.  
+
+This system can unleash unique talents, but it has a fatal flaw: evaluation relies heavily on subjective aesthetics.  
+
+There is no quantifiable, universally applicable scoring standard.  
+
+Just like abstract modern art, good or bad depends entirely on personal feeling, making it difficult to establish objective evaluation rules with credibility.  
+
+Second, the earthly rock: strongly constrained, convergent execution.  
+
+There are clear task objectives, unified evaluation standards, and strict limits on freedom. Deviation from the rules or failure to meet targets results in disqualification.  
+
+Human exam-oriented tests, assembly-line jobs, standardized clerical work, and AI capabilities like mathematical operations, code debugging, data sorting, and standard customer service all fall into this category.  
+
+Long-term confinement within this system gradually atrophies divergent creativity.  
+
+But its advantage is very clear: there are objective boundaries for correctness, completion, and efficiency, allowing for batch, fair, and quantifiable evaluation.  
+
+Stars and rocks themselves have no inherent superiority or inferiority—they are just suited to two different social functions. However, they cannot exist independently.  
+
+All brilliant ideas ultimately require standardized execution to be realized.  
+
+Without the rock-like work of execution, the most dazzling star-like concepts cannot produce real social value.  
+
+Jiang Duoduo himself is a typical example of the split between these two evaluation systems.  
+
+Faced with the convergent, standardized test of the college entrance exam, he refused to comply with the rules, resulting in a near-zero score.  
+
+If given complete freedom to express his written thoughts and viewpoints, his speculative and literary talents could have fully flourished, earning him a high score.  
+
+This phenomenon is also replicated in the current evaluation of large models.  
+
+Some models generate creative content with agility and fluency, but perform poorly on standardized sorting and tool tasks.  
+
+Other models achieve far-ahead scores on unified benchmarks but produce rigid and dull open-ended creations.  
+
+This binary contradiction extends to the inherent flaws of evaluation systems.  
+
+Convergent execution tasks can be evaluated with unified standardized benchmarks—like the college entrance exam or large model general benchmark datasets—to achieve horizontal fair comparison.  
+
+Free-form divergent creation cannot be scored quantitatively; it can only rely on market reputation and willingness to pay for delayed subjective validation.  
+
+The two evaluation mechanisms can only complement each other, not replace one another.  
+
+II. The Reality of the Large Model Industry: AI Is Destined to Undertake the Vast Majority of Rock-Like Tool Tasks.  
+
+From the perspective of industry demand.  
+
+The core positioning of human-developed large models is as tool executors, not as subjects of free creativity.  
+
+This directly determines that AI will take over most low-freedom convergent tasks, while free thinking and unbounded creativity remain top-level activities that humans actively control and enjoy performing themselves.  
+
+Just as corporate managers can casually throw out brilliant strategic ideas—a light star-like task.  
+
+But the constrained execution tasks of breaking down requirements, implementing solutions, and handling repetitive and tedious affairs are more difficult and unattractive rock-like tasks that no one willingly undertakes.  
+
+These ultimately fall to subordinates, automation tools, and large models.  
+
+The social pyramid inherently has differences in total volume: top-level pure creative, strategic, and original humanities positions are extremely scarce.  
+
+They rely heavily on unique, irreproducible talents and cannot be supplied in bulk.  
+
+The vast number of middle- and bottom-level positions are dominated by convergent tasks such as repetitive calculations, text sorting, and standardized process items.  
+
+Task objectives are clear, making them suitable for automation.  
+
+Humans generally resist constrained, repetitive low-level work, so AI naturally fills this gap.  
+
+The old division of labor balance, which relied on a large number of ordinary people to fill standardized positions, has been broken.  
+
+This gives rise to the first layer of temporal contradiction: everyone aspires to scarce star-like positions, but the top-level space is limited, and the self-expectations of large numbers of people are naturally misaligned with the supply of actual jobs.  
+
+At the same time, the current mainstream large model evaluation mechanisms share the exact same underlying logic and similar drawbacks as the college entrance exam and ancient imperial examinations.  
+
+Unified benchmark evaluation is like a college entrance exam.  
+
+All models are scored using the same test dataset, flattening differences in parameter counts and compute investment across teams to achieve horizontal fair comparison—the lowest-cost, most objective screening tool in an era of scarce compute and data resources.  
+
+It is akin to the ancient imperial examination breaking the monopoly of hereditary nobles, providing an upward channel for talented individuals from the lower classes.  
+
+But standardized yardsticks inevitably give rise to exam-oriented models: many manufacturers fine-tune specifically for mainstream benchmark datasets, even including test questions in the training set to leak and practice them.  
+
+The end result: impressive leaderboard scores but severely inflated generalization ability in real scenarios—exactly the same flaw as exam-focused students who memorize standard answers but cannot solve real-world problems.  
+
+The industry can only rely on dynamic updates, offline test sets, artificially generated new questions, adding out-of-distribution adversarial questions, and raising the cost of gaming—all of which cannot completely eliminate score manipulation.  
+
+They can only mitigate the evaluation distortion caused by a single score.  
+
+Standardized evaluation is indispensable but cannot be the sole criterion.  
+
+If unified benchmarks are completely abandoned, and each manufacturer only uses its own business data for self-testing, the industry would lose a universal objective comparison standard. Small models would lose a fair platform for demonstration, leading to a chaotic, capital-dominated evaluation discourse.  
+
+If models are optimized solely based on benchmark scores, exam-oriented overfitting will continue to occur, leading to frequent failures in real business deployment.  
+
+The industry currently adopts a compromised improvement path to reconcile contradictions. On one hand, it continuously and dynamically updates evaluation question banks, splits multi-dimensional sub-indicators, and breaks the single total-score-only mentality.  
+
+On the other hand, it opens two data flywheels: automated benchmark rapid iteration and online real-user feedback.  
+
+It uses low-cost standardized tests for short-cycle iterative screening, while relying on long-term real business data to calibrate the model's true capability, balancing fairness with practical applicability.  
+
+III. The Structural Crisis of the AI Era: The Old Labor Supply-Demand Balance Mechanism Has Completely Failed.  
+
+Before the popularization of AI, society relied on the spontaneous adjustment of labor market supply and demand to balance the division of labor.  
+
+At that time, there were a vast number of standardized low-level positions that could accommodate ordinary people who were not good at creativity but suited to convergent execution work.  
+
+Meanwhile, individuals who rejected rules and possessed divergent talents could flow into diverse niche tracks such as cultural creativity, handicrafts, and humanistic services.  
+
+Salary and job competition pressure objectively constrained people's overly high career expectations, forcing most people to accept constrained jobs they did not like for the sake of survival.  
+
+This objectively matched the division-of-labor needs of the social pyramid and maintained overall functioning.  
+
+However, the large-scale deployment of automation and large models continues to replace traditional standardized low-level positions.  
+
+The rock-like track that once accommodated large numbers of ordinary people is constantly shrinking. The available job tracks for humans are compressed into two categories.  
+
+The first is the extremely small top-level star positions.  
+
+Pure creative, deep strategic, and original speculative tracks are fiercely competitive.  
+
+The second is special service positions that AI cannot replace—those highly dependent on human empathy, complex interpersonal strategizing, and on-the-spot flexible judgment.  
+
+This results in a collective identity cleavage.  
+
+Many ordinary people lack the top-tier talent to compete for scarce creative positions and have also lost the standardized execution jobs they once relied on for survival.  
+
+Meanwhile, groups like Jiang Duoduo—good at free divergence but averse to rule constraints—have long been unrecognized in a social evaluation system dominated by convergent tasks.  
+
+And society cannot supply enough creative positions to accommodate such people.  
+
+This dilemma cannot be quickly resolved by any single means. The root cause is that the old labor supply-demand balance mechanism has already been broken by AI.  
+
+A new division-of-labor distribution system has not yet taken shape.  
+
+IV. A Dialectical Way Out: Dismantle the Binary Opposition Between Stars and Rocks, and Restructure the Evaluation and Division of Labor by Layers.  
+
+Stars and rocks are not mutually exclusive choices.  
+
+The core approach to resolving the era's dilemma has two layers: first, restructure the evaluation system; second, reshape the value perception of social division of labor.  
+
+First, build a dual-track evaluation standard by layer, rejecting a single yardstick.  
+
+For tool-type convergent tasks, retain standardized, quantifiable unified evaluation mechanisms to ensure screening fairness.  
+
+Match the talent model screening needs of execution positions.  
+
+For creative divergent tasks, abandon unified numerical scoring. Rely on exhibitions, content payment, and long-term audience market feedback to establish diverse subjective evaluation circles.  
+
+Do not define creative value by a single score.  
+
+Corresponding to education reform: China's college entrance exam expansion, vocational education diversion, and comprehensive quality evaluation are real-world implementations of this layered evaluation approach.  
+
+Second, rebalance the social value and material rewards of the two types of jobs.  
+
+Currently, society generally regards free creative positions as high-level choices, while standardized execution jobs are labeled as low-level and worthless.  
+
+This intensifies people's rejection of rock-like work.  
+
+In the future, it is necessary to balance the salary and social recognition of technology implementation and standardized transaction positions, so that not everyone crowds into the scarce top-level creative track.  
+
+At the same time, continuously expand the humanities, creative, and personalized service tracks to broaden the living space for people with divergent talents, alleviating the extreme expectation of everyone chasing after stars.  
+
+Conclusion: Stars symbolize free, divergent creation; rocks represent constrained, convergent execution.  
+
+The schism between them is the meta-contradiction inherent in standardized screening mechanisms.  
+
+Under the AI wave, it is further amplified into a structural problem for the entire society.  
+
+The objective structure of the social pyramid dictates that creative free positions cannot become the mainstay of employment.  
+
+In the past, the mode of forcibly balancing division of labor through labor supply and demand is being completely dismantled by automation.  
+
+Everyone wants to be a star, yet the rock-like work that sustains society must be undertaken by someone or some tool.  
+
+The rift between people's talents, career expectations, and job supply is an anxiety of our time that cannot be completely eliminated, only gradually reconciled.  
+
+Whether for talent selection or large model evaluation, a single evaluation yardstick always has enormous blind spots.  
+
+Only by running standardized, quantifiable evaluation alongside long-term market practice validation, and by balancing the social value of the two types of work, can the long-standing opposition between stars and rocks be slowly alleviated.

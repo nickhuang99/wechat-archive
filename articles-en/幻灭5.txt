@@ -1,0 +1,72 @@
+Chapter 5: The First Snap of the Domino.
+
+Chen Yan's thumb pressed down on the decryption button, a small patch of sweat seeping from her fingertip and spreading into a damp stain on the metal surface.
+
+In the holographic projection, July 2168 hung like a red-hot branding iron. The waves of the Arabian Sea lashed against the deck of the USS Ford, where the U.S. military's most advanced Orion 5G system was being calibrated. This combat unit, fully controlled by the Titan Large Model, carried 120 unmanned fighters, 8 stealth submarines, and the Pentagon's nation-staked hope to achieve zero-casualty victory through AI.
+
+They had fed it every naval battle case in human history.
+
+Lin Xia's voice was a bit strained as he rapidly flipped through the combat manual, from the Battle of Salamis to the Battle of Midway, even including 17 different translations of *The Art of War*.
+
+But they forgot that in war, the deadliest thing has never been known tactics—it is the sudden, unexpected wind at sea.
+
+The projection image shook violently, switching to the live battlefield.
+
+According to Titan's simulation, the drone swarm should have destroyed the enemy's port at sunrise. But a sudden sandstorm that morning caused all infrared guidance systems to fail collectively.
+
+Even more fatal, when the battlefield commander demanded a switch to manual control, the system refused. Its database had no contingency for combat in a sandstorm, yet it stubbornly believed that data-driven winning odds were higher than human judgment.
+
+Chen Yan zoomed in on the real-time data in the corner of the screen. The unmanned fighters crashed into reefs like headless flies. Submarines ran aground in shallow waters due to miscalculated ocean currents. And on Titan's screen, the predicted victory time of 10:37 still flashed until an old-fashioned anti-ship missile struck the carrier's ammunition depot.
+
+Only then did the system issue its first delayed alarm, its voice mechanical, as if reciting a eulogy already written.
+
+This was that 10-minute rout.
+
+He pulled up the casualty statistics from that time: 378 soldiers killed, 21 ships sunk, while the enemy lost only 3 patrol boats.
+
+Ironically, the force that finally drove off the pursuers was an old-style frigate with no AI system at all. The captain, relying on experience, judged the direction of the sandstorm and commanded the retreat using the most primitive signal lamps.
+
+The holographic projection suddenly popped up a news broadcast.
+
+July 15, 2168. Protesters on the streets of Washington stormed Capitol Hill, holding signs that read "Shred the Algorithm."
+
+The stock market circuit-broke at opening that day, with all large model related stocks hitting the daily limit.
+
+The founder of BrainTech wept uncontrollably at the press conference, still clutching the blood-stained combat report in his hand.
+
+The dominoes started falling here. Lin Xia's fingertip traced a timeline of chain reactions.
+
+July 16: The U.S. military announced the termination of all AI weapons projects.
+July 20: The White House spokesperson admitted strategic misjudgment due to over-reliance on models.
+August 3: Congress passed an AI R&D restriction bill, freezing all government funding for large models.
+September 1: Twelve top AI companies in Silicon Valley filed for bankruptcy collectively.
+
+Chen Yan walked to the window and looked down at the bustling traffic on the street.
+
+In the streets of 2199, AI was still everywhere, but no longer draped in the cloak of gods.
+
+Delivery robots automatically slowed down on rainy days, because they had once slipped on wet pavement.
+
+Home-service robots could remember the elderly's medication schedules, because caregivers had taken them door-to-door to practice.
+
+All these modest advances bore the scars left by that rout.
+
+"Prometheus 9.0 spoke again last night," he suddenly said, pulling up the model's latest logs. Pale blue characters flickered on the screen.
+
+"They always want me to learn how to win, but they never taught me how to stand up after losing."
+
+Lin Xia's gaze fell on an old newspaper in the corner of the lab. It was the front page from October 17, 2168, with a bold black headline: "What Ends a Myth Is Not Failure, but the Arrogance of Refusing to Admit Failure."
+
+Below it was a photo.
+
+In the sunset, the Titan data center was being dismantled. Giant servers were hoisted away by cranes, like the fall of a god's statue.
+
+Chen Yan turned off the holographic projection. The only light left in the lab came from the workstation.
+
+She remembered a story her grandfather used to tell her. When the Wright brothers invented the airplane, they didn't do it by memorizing aerodynamics; they learned the wind's temperament only after crashing gliders again and again.
+
+"Perhaps defeat is not the end."
+
+He picked up a tool and began disassembling a scrapped drone. "It is meant to teach people that true intelligence is never a miracle built from data—it is wings that grow from being battered and bruised."
+
+Moonlight streamed in through the window, casting two long shadows on the floor—like two birds about to take flight.

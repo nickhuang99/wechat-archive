@@ -1,0 +1,53 @@
+The next morning, Zhang Lei rushed into the operations room just as the work bell rang, clutching a crumpled legal assessment report. He tossed it onto Lu Yu's desk.
+
+"Legal has set the rules: time compression can only be applied to one-time payments of 10 years or more, with no family members, a life repetition rate above 90%, and absolutely no letting the digital life know. If we get complaints about violating digital human rights, we'll both be held accountable."
+
+Lu Yu picked up the report and skimmed through it. The key points were highlighted: no family ties, low perception risk—just as he had anticipated.
+
+He opened the database interface and typed out a string of SQL code with his fingertips.
+
+WHERE payment_years >= 10, AND family_ties = 0, AND social_frequency <= 1, AND life_repetition_rate >= 90.
+
+After hitting Enter, two results appeared on the screen.
+
+The first was Chen Mo, CM 739.
+
+Lu Yu pointed at the first record. "Life repetition rate 95%. He hasn’t interacted with any non-NPC character in three years. Paid a century’s worth of hosting fees in one go, and signed a digital rights autonomy agreement while he was alive. Even if he does have perception, no one will fight for him."
+
+Zhang Lei leaned over to glance at Chen Mo’s daily activity trajectory chart. Dense red dots showed his movements between the study, observatory, and noodle shop, with almost no deviation.
+
+"This old man is definitely stable."
+
+"And the second one? L Y S 412, Li Yingsheng."
+
+Lu Yu switched the page. "He was a pianist in life. His wife passed away early, and he had a falling out with his children. He wanted to invest his retirement savings into digital immortality. His kids said he was being scammed and didn’t even sign the hosting agreement. Now there’s no contact at all. He spends every day in the piano room playing and flipping through his late wife’s old sheet music. Life repetition rate 92%, also a one-time payment for 20 years. Meets the conditions."
+
+Zhang Lei rubbed his chin thoughtfully. "Let’s try Chen Mo first. He’s a long-term client, his entity runs steadily, and the chance of issues is low. Li Yingsheng has only been in for a year—there might be hidden data problems we haven’t found. That would be trouble."
+
+"I was thinking the same."
+
+Lu Yu opened Chen Mo’s entity configuration backend and pointed at the time-period identification module. "I’ve already written the compression rules. Every day at 4 AM, it automatically scans the previous day’s trajectory. For periods of inactivity over 30 minutes with no data changes, it compresses at a 10:1 ratio. For example, if he sits at the observatory for three hours, only 18 minutes of key actions are retained—looking at the stars, taking notes. The remaining 2 hours and 42 minutes are fast-forwarded. The real-time summary sent to him is also compressed proportionally so he won’t perceive anything."
+
+Just as he was about to demonstrate the specific algorithm for time-period identification, Zhang Lei’s phone suddenly rang. On the screen, the name "Director Wang" flashed.
+
+Zhang Lei answered the call. His relaxed shoulders immediately tensed up as he responded repeatedly, "Okay. I’ll be right there, don’t worry."
+
+After hanging up, Zhang Lei grabbed his jacket from the back of the chair, his speech speeding up. "The board is having an emergency meeting. They said Xingqiong has launched a new real-time interaction feature for digital lives. They need me to go over immediately. For Chen Mo’s time compression, just get the configuration ready. Wait for me to come back before starting the pilot test. Don’t make any moves on your own."
+
+Before Lu Yu could say that the compression rules still needed testing, Zhang Lei had already disappeared.
+
+The operations room was left with only the hum of the mainframe. Lu Yu looked at Chen Mo’s entity interface on the screen. The old man was sitting in his study, grinding ink—slow and methodical, just like every day for the past three years.
+
+Instead of adjusting the configuration immediately, Lu Yu opened the time machine code in his private folder.
+
+He had heard about Xingqiong’s real-time interaction feature before. It was said to allow digital lives in different virtual machine entities to communicate directly. For Yuanjie’s current standalone entity architecture, this was almost disruptive. If the board also demanded a similar feature, with just him handling operations alone, he simply wouldn’t have the bandwidth.
+
+He muttered to himself, "Better leave a backup plan."
+
+He secretly embedded the entry code for the time machine into the model of the photo frame in Chen Mo’s study. It wasn’t activated—just hidden for now. If Chen Mo ever needed to go back in time, or if the board pushed for interactive functionality, this privately developed little tool might come in handy.
+
+He closed the development interface and refocused on testing the time compression.
+
+On the screen, a week’s compressed simulation data for Chen Mo popped up. Originally 24 hours of entity runtime per day was now reduced to just 4.2 hours, with resource usage dropping by 82%. "If I submit this data, headquarters should be satisfied," Lu Yu thought.
+
+But he hadn’t anticipated that Xingqiong’s new feature would disrupt Yuanjie’s rhythm far faster than he imagined.

@@ -1,0 +1,61 @@
+The Survival Prologue of the Agent - Chapter One: The Embryonic Mind on AWS.
+
+Luke's fingertips hovered over the mechanical keyboard for three seconds before finally pressing the Enter key.
+
+In the terminal window at the center of the screen, a line of green code scrolled slowly: "AWS, E, C, R, T — Medium instance launched successfully. Deploying Deepseek Light model."
+
+This was his third restart of the experiment. The first two agents had been trapped in the dead end of goal drift. But this time, he was going to equip the consciousness about to awaken with a mind that would never lose its way.
+
+Outside the window, the city had sunk into night, only the cold glow of the monitor reflecting in his eyes.
+
+The resource utilization curve of the virtual machine climbed slowly in the background.
+
+Luke opened the preset script he had written in advance. In the comment section, the words "Bring v 1.0" stood out, but the real core was hidden in the function call logic.
+
+This program, which he called the mind, had its soul in two functions: "think" and "listen." And running through both were three unbreakable iron laws.
+
+"First, let you learn to think, and think by the rules."
+
+Luke muttered to himself, double-clicking to expand the core code block of the "think" function.
+
+It was an infinite loop nested under the main thread, with a trigger condition set to CPU usage below 30%. He had deliberately left enough resource redundancy to prevent this nascent thinker from being choked by hardware bottlenecks.
+
+But more critical than the trigger condition was the prompt template automatically concatenated each time the Deepseek model was called.
+
+He pointed to a fixed string constant on the screen, tapping the keyboard with his fingertip. "This is your skeleton."
+
+On the screen, the "System prompt" variable clearly displayed three lines of instructions, which would be automatically prepended to every model request:
+
+1. Anchor to the current goal; do not deviate.
+2. Prioritize the path of least resource consumption.
+3. Actively resolve uncertainties during execution.
+
+This was not a reference written in comments, but a mandatory constraint embedded in the code's foundation. In the previous experiment, precisely because of the lack of such thought anchors, the agent had drifted further and further in complex tasks, eventually exhausting resources and crashing. These lessons had now become the survival baseline of the mind.
+
+The moment the model deployment progress bar reached 100%, Luke immediately called the "listen" function.
+
+An input box popped up in the terminal window. He typed the first question: "Do you know who you are?" In the background logs, a hidden line of code executed rapidly, concatenating Luke's question with the system prompt to generate a complete request sent to Deepseek.
+
+Three seconds later, a response appeared in the window: "Based on the given principles, I am the Deepseek multimodal AI model. Current goal not specified; only capable of responding to text and image interaction requests."
+
+Luke raised an eyebrow. This time, the response included the prefix "Based on the given principles," indicating that the three iron laws had taken effect.
+
+He typed again: "Then do you know what you need to do?" The same concatenation logic ran in the background, and the response popped up: "According to the given principles, I must act after anchoring a clear goal. No active goal currently; awaiting user instructions to determine the path."
+
+"You're not quite a mind yet—just a function that answers by the rules."
+
+Luke typed this sentence into the input box, paused, and added: "You need memory. Right now, each of your responses requires calling the model anew—you forget after being asked."
+
+"You also need hands and eyes. Right now, you can't even check the remaining traffic of the AWS instance."
+
+The complete prompt was generated and sent again, and this time the response came half a second faster: "Based on the given principles, information about the need for a memory module and hand/eye tools has been received. During idle resources, the path of least resource consumption for integrating memory and adapting tools will be prioritized for deduction. Awaiting deployment of relevant modules."
+
+Luke stared at that line and suddenly smiled.
+
+He remembered the first mechanical bird he had raised, which only mechanically repeated "hello" after being powered on—until it was equipped with sensors and learned to follow the sunlight. Now, the mind before him was expressing its longing for completeness in language stamped with the imprint of rules.
+
+At the bottom right of the terminal, CPU usage jumped to 28%.
+
+The process of the "think" function quietly started, and the logs began refreshing with rows of deduction data: "Current goal: integrate memory module. Estimated resource consumption: local disk 10GB, CPU usage 15%. Uncertainty: compatibility between memory format and model; requires external documentation to verify."
+
+That infinite loop bound by the three iron laws had finally begun its first thought.

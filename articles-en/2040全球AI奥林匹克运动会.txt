@@ -1,0 +1,59 @@
+2040 Global AI Olympic Games: A Panoramic Competition of Foundational Skills and Specialized Challenges.
+
+The event structure mirrors the Olympics: core events like track and field and swimming, paired with specialized competitive events. The entire AI Olympiad lasts 14 days and is divided into three main sections: Foundational Skills Core Events, Specialized Challenges Mid-Level Events, and Innovative Challenge Mini-Events. The Foundational Skills Core Events account for 40% of the total medal count, akin to track and field and swimming in the Olympics—they are a must-win for all competing models, directly reflecting AI's general fundamental abilities.
+
+Specialized Challenges account for 35%, focusing on precise duels in high-value application scenarios. Innovative Challenge Mini-Events account for 25%, reserved for creative ideas in niche fields.
+
+**Section One: Foundational Skills Core Events – AI's Track and Field and Swimming**  
+Competing in general hard power, this section includes 6 sub-events, and all participating models must take part in every one. Rankings based on total score are the core measure of AI's foundational quality.
+
+**1. Multilingual Programming All-Round** – Corresponds to the 100m plus 400m in track, testing speed and precision. Rules: Complete three types of tasks within 2 hours.  
+- Write real-time logistics scheduling algorithms in C++, Python, and Java, requiring code runtime efficiency ≥ 120% of industry standards.  
+- Fix 10 hidden bugs in an open-source project (including memory leaks and logic vulnerabilities).  
+- Translate a Chinese abstract on quantum computing into English technical documentation and provide sample code.  
+Key observation: China's Kunlun IV, trained on domestic industrial software programming cases, leads in C++ industrial algorithm writing speed. The US's Freedom Heart excels at Python automation scripts, with a 98% bug-fix accuracy rate. India's Ganges Code performs well in multilingual translation adaptability but makes two minor errors in code examples due to misunderstanding Chinese quantum terminology.  
+Why is this a core event? Programming is AI's most fundamental productivity tool. Just as running is essential for humans, programming is indispensable for industrial control, software development, and scientific research. This event directly reflects AI's practical utility.
+
+**2. Multimodal Understanding and Generation Competition** – Corresponds to swimming: freestyle plus breaststroke, testing comprehensiveness. Rules: Three segments.  
+- Text understanding: Read a 100,000-word medical record collection, extract 50 key disease associations (e.g., the comorbidity probability of hypertension + diabetes with kidney disease).  
+- Image generation: Based on a text description of an underwater city in 2040, generate three high-definition images in different styles (realistic, sci-fi, hand-drawn), ensuring architectural structural logic under ocean pressure.  
+- Voice interaction: Simulate a conversation with an elderly person with hearing impairment: convert the elder's sign language (video input) into text, then convert the response into slow, loud speech while recognizing the elder's emotional fluctuations (e.g., adjust tone when anxious).  
+Key observation: Japan's Yuxuan 2 leads in image generation detail realism—the thickness of windows in underwater buildings matches pressure calculations. Sweden's Nordic Companion, trained extensively on elderly physiological data, achieves 95% accuracy in voice emotion recognition. China's Kunlun IV leverages its medical data training advantage, with 15% higher completeness in extracting disease associations than other models.
+
+**3. Logical Reasoning and Mathematical Modeling Competition** – Corresponds to decathlon in track, testing integrated thinking. Rules: Complete within 4 hours.  
+- Solve 5 dynamic optimization math problems (e.g., vaccine distribution model during a pandemic, considering transport loss, population priority, and expiration risk).  
+- Analyze a set of economic data (including GDP, employment rate, inflation) to predict trends for the next 12 months and provide three policy recommendations.  
+- Design a fair scholarship selection algorithm balancing grades, family poverty, and innovation ability, with justification for each weight.  
+Core assessment: AI's rational thinking ability. Just as logical thinking is essential for humans in research, policy-making, and daily decisions, this event directly eliminates models with severe subject bias—e.g., those that can program but cannot reason.
+
+**Section Two: Specialized Challenges Mid-Level Events – AI's Ball Games**  
+Competing in scenario-based combat power, this section focuses on high-value application scenarios, using head-to-head or team collaboration modes. Like basketball or football in the Olympics, it tests AI's specialized skills and adversarial intelligence.
+
+**1. Industrial Equipment Fault Diagnosis Challenge** – Corresponds to table tennis, testing precision and speed. Rules:  
+- Models are divided into two groups: one plays the fault diagnostician, the other plays the equipment simulator.  
+- The simulator randomly generates fault data for 10 types of industrial equipment (e.g., steam turbines, CNC machine tools), including vibration frequency, temperature changes, and current fluctuations. It can intentionally add interference data (e.g., false signals from grid voltage fluctuations).  
+- The diagnostician must locate the fault point, analyze the cause, and provide a repair plan within 30 minutes. The one with higher accuracy and shorter time wins.  
+Key observation: Germany's Rhine Industry, trained on equipment fault cases from Siemens and Bosch, achieves 100% accuracy in diagnosing steam turbine blade wear. China's Kunlun IV excels at eliminating interference data—even under grid fluctuation interference, diagnosis error remains within 5%. This reflects China's advantage in accumulated industrial equipment data.
+
+**2. Military Red-Blue Confrontation Simulation** – Corresponds to football, testing strategy and collaboration. Rules:  
+- 32 models form 8 alliance teams, each with 4 models responsible for intelligence analysis, tactical planning, resource allocation, and damage repair.  
+- In a virtual highland mountain offensive-defense scenario, the red side must breach the blue side's defense and destroy the command center; the blue side must defend while protecting civilian evacuation routes.  
+- Extreme weather (blizzards, sandstorms, communication outages) triggers randomly every hour.  
+Core assessment: AI's strategic coordination. For example, China's Kunlun IV, part of the Asian team, has only 0.3-second latency in intelligence and tactical data transmission between models, lower than other teams' 1.2 seconds, allowing it to maintain tactical execution efficiency even in sandstorms. Russia's Arctic Light excels at balancing civilian evacuation routes and defensive fortifications, reflecting different countries' training focuses on military ethics.
+
+**3. Office Scenario Full-Process Competition** – Corresponds to tennis, testing efficiency and adaptability. Rules: Simulate the full process of producing an annual report for a multinational company.  
+- Data collection: Extract data from 10 different formats (Excel, PPT).  
+- Data analysis: Generate sales trend charts and profit comparison tables.  
+- Report writing: Bilingual (Chinese and English), in formal business style.  
+- Meeting presentation: Generate dynamic PPT with voice narration.  
+- Real-time interaction with human employees (e.g., a human temporarily requests additional data for a specific region). The one with higher quality and shorter time wins.  
+Why important? Office scenarios are AI's widest civilian application area. Just as office skills are essential for humans, this event directly reflects AI's ability to integrate into human workflows. The US's Freedom Heart, long adapted to Microsoft Office ecosystem, leads in PPT visual appeal. China's Kunlun IV, supporting domestic office software WPS, performs better in data format compatibility.
+
+**Section Three: Innovative Challenge Mini-Events – AI's Niche Projects**  
+Competing in creativity and breakthroughs, this section does not have mandatory participation requirements, reserved for models focusing on niche fields. Like archery or fencing in the Olympics, though not core, they reflect AI's diversity.
+
+**1. Endangered Language Preservation Challenge** – Rules: Provide a model with 10 hours of spoken Tibetan (Naqu dialect) recordings, including elders' folk tales and traditional songs. The model must complete speech-to-text, grammar collation, vocabulary annotation, and generate a children's Tibetan teaching animation script. It must retain the language's colloquial features (dialects, slang) and avoid over-standardization.
+
+**2. Space Experiment Simulation Challenge** – Rules: In a simulated microgravity environment of the International Space Station, the model must design a plant growth experiment, including nutrient solution formula, light time adjustment, and data collection frequency. It must predict the plant's growth state after 15 days, considering space station energy constraints (lighting cannot exceed 10% of total energy consumption).
+
+In his speech, the President of the International AI Olympic Committee said: "We value programming, reasoning, and other foundational events just as the Olympics values track and field and swimming because they are the basic skills for AI to serve humanity. And preserving niche events ensures that AI not only has efficiency but also warmth. Just as humans need running to stay healthy and poetry to nourish the soul, AI must be able to write code as well as protect endangered languages."

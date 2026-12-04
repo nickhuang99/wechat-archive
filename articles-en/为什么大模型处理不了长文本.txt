@@ -1,0 +1,25 @@
+Why can't Transformers handle extremely long texts? The root cause is not positional encoding, but the choice of full attention.  
+Many people, after reading "Attention is All You Need," mistakenly believe that the context length limit of Transformers is due to positional encoding—thinking that it cannot remember long sequences, thus restricting the model to only 2K or 4K tokens.  
+But those who have actually worked on ultra-long text tasks, such as processing entire books or long code, will understand.  
+The real bottleneck is the self-attention mechanism—Self-Attention—and its design logic of full pairwise computation.  
+Positional encoding is merely a tool to compensate for shortcomings; it was never the culprit that imposes limitations.  
+To fully grasp this, you first need to understand why self-attention insists on violently computing associations between all tokens.  
+What are the advantages and costs of this design? First, the core of self-attention is not parallelism, but a full-attention地毯式 (exhaustive) search.  
+What allows Transformers to surpass RNNs is not parallel computation, but the ability to capture associations between all tokens in a sequence at once. Even if two words are separated by 100 words, they won’t get mixed up or forgotten like in an RNN.  
+For a concrete example: "Xiao Li borrowed an AI introduction book from the library last week. Today he returned the book because the cases in this book are too outdated and do not meet his course requirements." Here, "this book" both relates to the earlier "AI introduction book" (clearly referring to it) and to the later "cases are too outdated" (explaining the reason for returning it).  
+If using an RNN to compute word by word, by the time we reach "this book," the information about "AI introduction book" from earlier would have been diluted by subsequent content, making it hard to recognize they refer to the same book.  
+Self-attention, on the other hand, directly computes the association between "this book" and all tokens—even if far apart, it can precisely capture the key connection.  
+This full-attention logic directly determines its complexity: O(N²), where N is the context length.  
+When N=1000, it needs to compute 1000×1000=1,000,000 token pairs.  
+When N=10,000, the number of pairs skyrockets to 100 million.  
+An ordinary GPU with 16GB VRAM cannot even store the attention matrix for 100 million pairs, let alone compute it.  
+A common misconception to correct: parallel computation is an implementation advantage of self-attention, not the source of the limitation.  
+It allows O(N²) calculations to run faster—for example, using a GPU to simultaneously compute 1 million pairs.  
+But it does not solve the fundamental problem of quadratic explosion as N increases.  
+Even if changed to CPU serial computation, 100 million pairs would still time out—just in a different way of being slow.  
+Second, why must it be full attention? The fear is missing key information.  
+Some might ask: function words like "de," "de," "de" are clearly unimportant; even omitting them doesn’t affect understanding. Why not compute only the important ones instead of full pairwise association? The answer is simple: which words are important is only known after the fact; it cannot be predefined before model training.  
+For example: "Xiao Hong likes growing flowers. The color of the flowers is pink. Pink reminds her of a skirt from her childhood." Here, "pink" relates both to "the color of the flowers" and to "a skirt from childhood."  
+If we only compute associations within a 10-token window, and if "pink" and "skirt" are separated by 11 tokens, a key semantic link would be missed.  
+Self-attention’s philosophy is "better safe than sorry"—rather than selecting which words matter, it computes everything.  
+Even if 90% of the associations have low dependency—for instance, the association between it and other words is close to zero.

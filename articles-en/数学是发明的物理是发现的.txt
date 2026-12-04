@@ -1,0 +1,49 @@
+Mathematics is invented, while physics is discovered.
+Physics falls under the natural sciences, as a practical discipline rooted in measurement and taking experimentation as its adjudicating standard.
+All physical materials we engage with come entirely from successive rounds of observation and sampling.
+This yields sets of discrete measurement readings.
+These replicable observational facts are the objects we discover.
+The so-called laws of physics are not pre-embedded in the underlying fabric of the world.
+Rather than inherent entities waiting to be unearthed, they are simply a set of descriptive frameworks we select when generalizing from observational results.
+Mathematics plays the role of a tool in this context, used to organize, simplify, and compress large volumes of scattered measurement records.
+This facilitates deduction and predictive judgment.
+It is merely a means, not the essence of physics itself.
+Mathematical systems are built on artificially selected axiomatic assumptions, requiring only internal logical consistency.
+Axioms themselves neither require nor can be verified through physical experimentation.
+In this sense, mathematics is a human invention.
+We can set different axioms to construct mutually incompatible yet individually self-consistent symbolic systems.
+Euclidean geometry and non-Euclidean geometry are classic examples of this.
+There is no single mathematical paradigm that naturally corresponds to the fundamental truth of the world.
+When we are confronted with a batch of physical observational data,
+we only select the most suitable option from a range of available mathematical frameworks, or even construct entirely new symbolic relationships as needed to fit the observations.
+The primary yardstick for selection is always whether it aligns with experimental results.
+and delivers reliable predictions, rather than whether the system is aesthetically pleasing or its derivations are exquisitely crafted.
+A constructivist perspective can clearly distinguish the divergence between the two regarding continuity and discreteness.
+Within the domain of mathematics, we can freely postulate smooth, infinite, continuous curves; differential equations are exactly the expressions built on such conventions.
+However, finite observational subjects can never directly generate an infinite number of sampling points.
+The continuous trajectories we draw are essentially just a set of shorthand rules for generating discrete observational values.
+The foundation supporting such a trajectory is always a collection of independent, finite measurement points.
+Mathematics can freely discuss continuity, while all evidence in physics is rooted exclusively in discrete sampling.
+Experiment is the final, supreme arbiter of physical theories.
+No matter how rigorous the deductive chain of a theory, or how simple and elegant its form, as long as its predictions conflict with stable, replicable experimental results,
+it must undergo revision, augmentation, or even be discarded entirely.
+Under this epistemological framework, there is no such thing as an overfitting problem that can be evaluated in isolation from practice.
+The value of a physical theory boils down to a single element.
+Efficacy.
+It must match existing observations and be able to predict measurements that have not yet been conducted.
+A theory that cannot serve empirical testing or guide practical application has no real meaning, no matter how sophisticated it is.
+Simplicity is only a secondary tradeoff criterion.
+When multiple frameworks fit all experimental results equally well and share identical predictive power, people tend to choose the compressed form with fewer parameters and more concise expression.
+The fundamental cognitive operation is identifying repeated patterns and recording the strength of co-occurrence between different objects.
+The connections between units are, at their core, statistical contribution probabilities.
+A probability approaching 1 corresponds to a sufficient condition.
+A probability approaching 0 represents mutual exclusivity.
+Values across the remaining range correspond to various contingent necessary relationships.
+Temporal sequence is also a type of association.
+By recording the fixed sequential order of events, logical concepts such as sufficiency, necessity, mutual exclusivity, and causation are all compressed expressions formed when probabilities approach extreme values, eliminating the overhead of continuously calculating floating-point probabilities.
+This mechanism of identifying statistical patterns and applying hierarchical compression is also the basis for human physical induction, and for using mathematical tools to organize observational facts.
+In summary, physics is a process of discovery.
+What we discover are replicable observational facts.
+Mathematics is an invention: we develop a set of self-consistent axiomatic symbolic systems as tools for compressing observations, conducting deduction, and making predictions.
+Observational facts are unchanging anchor points, while mathematical paradigms are replaceable languages.
+Languages can be swapped, but the ultimate judgment standard always rests on experimentation and measurement.

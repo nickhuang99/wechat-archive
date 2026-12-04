@@ -1,0 +1,59 @@
+Perpetual motion machine in AI algorithms: understanding the eternal trade-off between time and space behind all promotions of new technologies.
+1. Let's start with a hot industry news: I recently came across a viral piece of information.
+A startup claims to have broken through the core bottleneck of large models with a self-developed novel sparse attention mechanism. It significantly outperforms competitors in benchmarks for long-text scenarios, and advertises that it simultaneously achieves lower video memory usage, faster inference speed, and almost lossless output accuracy.
+This kind of news always goes viral quickly. Many people see the impressive benchmark scores and think that the industry has ushered in a disruptive breakthrough.
+But after digging deeper into the underlying logic, you will find that this promotion logic is essentially highly similar to the endless perpetual motion machine inventions throughout history.
+Many people have the following question.
+The benchmark scores are clearly obtained from public standard test sets, and the score improvement is objectively verifiable. Why can't we directly conclude that it is a perfect technology with no shortcomings? This is where we need to introduce the fundamental iron rule that runs through the entire computer AI field.
+Time-space conservation corresponds to the law of conservation of energy in the physical world.
+2. Physics has the law of conservation of energy, and AI has the law of time-space conservation. The first law of thermodynamics draws the boundary: there is no perpetual motion machine that can continuously do external work without energy input.
+Any power system will inevitably have energy loss, and gain and consumption always trade off against each other.
+There is a completely equivalent set of underlying rules in the algorithm field.
+I call it the law of time-space conservation.
+For any piece of computing logic, time complexity and space complexity are inherently contradictory. They can only be exchanged for each other, and cannot be optimized to the extreme at the same time.
+1. Trade space for time.
+Caching, kv cache, precomputed vectors, and redundant embedding occupy more memory and hard disk space, in exchange for a significant increase in inference and query speed.
+2. Trade time for space: sparse calculation, on-demand loading, repeated iteration, and compressed storage reduce hardware usage, but will increase repeated calculations and raise latency. There is no exception to this trade-off.
+The Transformer architecture of large models even pushes this contradiction to the extreme.
+Native dense attention follows O(N²) complexity. The longer the context, the more explosive the growth of computing power and video memory consumption.
+Various sparse optimization schemes compress overhead by discarding part of the global correlation calculation, which inevitably pays a precision cost in global logic, short-text inference, and multi-modal alignment.
+There is no such thing as a zero-loss, full-optimization algorithm under the sun, just as there is no perpetual motion machine.
+If there really was an attention scheme with no shortcomings and no need for trade-offs.
+Google, OpenAI and top domestic tech giants would have fully implemented it long ago, and it would not wait for a startup to achieve the first breakthrough.
+3. Most new technologies on the market are disguised pseudo-perpetual motion machines. Those innovative algorithms that seem to balance speed, video memory performance and accuracy do not break the rule of time-space trade-off. They just cleverly hide their disadvantage of extra loss, just like a pseudo-perpetual motion machine with extremely low resistance.
+They run smoothly in the short term, but will inevitably expose defects in the long term.
+There are three main hiding methods.
+1. Tight architecture coupling, benchmark scores can only be compared internally.
+Self-developed sparse attention does not exist independently, but is deeply bound to exclusive vocabulary, customized embedding, special position encoding, and self-developed training process.
+The entire model is closed-loop coupled, and split ablation experiments cannot be performed.
+The final benchmark improvement is the result of the combined effect of architecture, data, attention mechanism, and training strategies, and it cannot be independently proven that the efficiency improvement comes from the attention mechanism itself.
+More importantly, the module cannot be hot-plugged into mainstream general models such as llama and Queen, and cannot be reused by external manufacturers at all. Its technical value is limited to the company's own end-to-end products.
+2. Select favorable evaluation scenarios.
+They deliberately avoid tasks that expose shortcomings. Sparse attention is inherently suitable for million-token ultra-long document retrieval.
+But it generally has precision degradation in mathematical reasoning, rigorous code generation, short-text fine-grained logic, and multi-turn consistency tasks.
+Companies only release a large amount of long-context benchmark data in their promotions, rarely publish cross-domain horizontal evaluations, and their test set parameter configurations are biased towards their own optimization direction.
+This is equivalent to only taking the exam you are good at, avoiding the question types that you easily lose points on. It seems to be comprehensively leading, but it is actually seriously lopsided.
+3. Conceal hidden overhead.
+They shift the cost to other links. Many sparse schemes reduce inference video memory usage, but greatly increase the pre-training computing power cost.
+Or they reduce the latency of the prefill stage, but the throughput in the decoding stage drops severely.
+Other schemes rely on custom hardware for dedicated operators, and their performance shrinks significantly in general GPU environments.
+These hidden costs are not written in the promotion copy. Ordinary practitioners only see the published advantage indicators, ignore the additional investment behind them, and mistakenly think that a cost-free optimization has been achieved.
+4. How to objectively distinguish real technical optimization from perpetual-motion-style marketing? There is no need to completely deny all new attention optimizations. Reasonable sparse approximation calculation does have practical landing value.
+You only need three criteria to distinguish them rationally.
+1. Splittable ablation experiment: fix the model and all other components including Embedding, MLP, position encoding and training data, and only replace the attention module.
+Only when the improvement in accuracy and efficiency is still significant can it prove that the core of the optimization comes from the algorithm itself.
+2. No obvious shortcomings in all scenarios: it covers long text, short dialogue, mathematics and code.
+It passes multi-modal full-dimensional standard evaluation, no type of task has a cliff-like drop in score, and it is not a single-scenario specialized tool.
+3. Standardized general compatibility: it supports seamless hot-plugging into mainstream open-source Transformer backbones.
+There is no need to reconstruct the entire model architecture. Third-party developers can reproduce and modify it at low cost, and it has industry-wide generality.
+If a new technology only meets the first criterion and only has good benchmark scores for its own closed setup, and lacks the other two, it can basically be classified as a pseudo-perpetual motion machine in the AI field.
+It performs well in a closed loop, but cannot be generalized, and has hidden shortcomings.
+It is just a trade-off scheme, not a disruptive perfect solution.
+5. Conclusion
+All difficult problems in AI are essentially dilemmas and trade-offs. In the computer field, the technical problems that are truly worth tackling are always the balance of contradictions where all competing goals are expected to be achieved at the same time.
+If a scheme claims to be optimal in all aspects and has no side effects at all, it is essentially a castle in the air that violates the underlying law of time-space conservation.
+The reasonable positioning of sparse attention, long context optimization, and inference acceleration technologies should be scenario-specific trade-off tools.
+For long-document business, a small amount of global logic can be sacrificed in exchange for low cost; for dialogue scenarios, dense attention should be prioritized to ensure stability.
+Once you recognize this underlying trade-off logic, when you look at various AI technology news again, you can jump out of marketing rhetoric and no longer get blindly excited by the narrative of a perfect algorithm.
+Perpetual motion machines can never be built, and there is no algorithm breakthrough without cost.
+Behind every impressive performance, the corresponding trade-off cost has long been marked.

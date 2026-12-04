@@ -1,0 +1,51 @@
+Why is there no Nobel Prize in Mathematics? This is a mirror reflecting the choice of AI development routes.
+There is no Nobel Prize in Mathematics, and the most widely spread story about it is a groundless gossip rumor.
+But if we put aside this folk anecdote, there is a deeper cognitive divide hidden behind it, which just serves as a side evidence for our two previous thinking pieces.
+The underlying criterion of the Nobel Prize is to reward achievements that can be tested by the objective world and improve real-world well-being, rather than deductions completed only within a self-consistent axiom system.
+Many people guess that if Alfred Nobel could see with his own eyes that contemporary physics, chemistry and quantum theory all rely on complex mathematics as their underlying language, he would probably add a mathematics prize.
+But my judgment is exactly the opposite: even if he traveled to today, he still would not establish a mathematics prize.
+The core reason lies in the fundamental difference between the two truth-seeking systems we discussed earlier.
+Physics, chemistry and physiology belong to falsifiable experimental sciences.
+No matter how elegant and concise a theory is, the ultimate judge is objective reality.
+A single reliable experimental observation is enough to overthrow a theory that has been passed down for a century.
+Mathematics, by contrast, is a closed system built on artificially selected axioms.
+Axioms themselves do not need proof; they are just artificially set starting points.
+We can select a set of axioms to build Euclidean geometry, and we can also change one axiom to construct non-Euclidean geometry.
+As long as there is no internal contradiction in the system, this mathematical universe is valid, and it does not need to be confirmed or falsified by the real world.
+In this sense, mathematics can create countless abstract worlds out of thin air that have no correspondence with reality at all.
+Its validity only requires logical self-consistency, and it does not need to bow to the objective world.
+This is similar to the construction logic of a mythological worldview.
+Once you select a set of basic settings, you can deduce self-consistent and complete internal rules based on these settings.
+It is just that myths serve narrative, while mathematics serves rational deduction.
+Mathematics is certainly a powerful tool and the language of natural science, but it is not an experimental science in itself.
+This is exactly the dividing line that was unconsciously drawn when the Nobel Prize was established according to Alfred Nobel's will.
+The Nobel Prize rewards discoveries that bring tangible well-being to the real world.
+The value of pure mathematics does not come directly from the verification of the real world.
+When it comes to the current development of artificial intelligence, this is no longer just an anecdote in the history of science, but a mirror that illuminates the direction forward.
+Today, the AI industry is faced with two completely different development paths.
+One is the pure mathematical path, centered on the extra-long chain of thought, which completes full logical deduction in the closed internal space of the model.
+Its ideal form is just like the supercomputer Deep Thought in *The Hitchhiker's Guide to the Galaxy*, which spent a long time calculating the ultimate answer to the universe, life and everything in a closed virtual world.
+The whole deduction is logically self-consistent, with detailed and rigorous reasoning steps.
+But it never interacts with the real world, nor does it receive observational feedback from reality.
+This path is not worthless at all.
+Mathematical proof, symbolic deduction and logical planning, such training is irreplaceable in closed axiom scenarios.
+But if you regard it as the backbone of artificial general intelligence, you will fall into huge limitations.
+According to our core judgment earlier, the origin of intelligence has its primary goal: to survive and adapt to the environment.
+The objective world will not make concessions for a set of self-consistent logic. An AI that only conducts internal deduction and rejects real-world falsification, no matter how perfect its logic is, can only operate in an ivory tower.
+It cannot truly transform the real world, and has almost no positive value for survival practice in the real world.
+The other is the natural science-style path. The core of AI is not to deduce everything internally at one go, but to establish an interactive closed loop of hypothesis, action, observation, falsification and revision.
+Like an experimental scientist, it hands its conjectures to the objective world for judgment.
+The model can use long chain of thought to generate theoretical conjectures and plan exploration paths.
+But a conjecture is always just a conjecture, and its ultimate truth or falsity must be judged by feedback from the external environment.
+It is always ready to accept the negation from reality, and overthrow old cognition based on observational results.
+This does not negate mathematics, nor does it negate long chain of thought.
+Mathematical deduction and long-chain reasoning are extremely valuable auxiliary tools.
+They are just like the paper, pen and formulas in the hands of an experimental scientist, but tools can never become the main body.
+The backbone of AI must be rooted in the falsifiable real world.
+We can understand the choice of the Nobel Prize as a plain judgment made a hundred years ago.
+What can change human living conditions is experimental science that accepts the judgment of reality, rather than a purely self-consistent abstract system.
+This judgment is also applicable in the era of artificial intelligence.
+Artificial general intelligence cannot take pure mathematical deduction as its main line. Theoretical deduction can only be used to put forward conjectures, and objective reality is the final judge.
+Only intelligence that continuously interacts with the environment and continuously accepts falsification has the power to intervene in reality and improve human survival.
+Mathematics can build countless self-consistent universes, but we only live in this one, the only one.
+The universe that we need to touch through experiments and practice.

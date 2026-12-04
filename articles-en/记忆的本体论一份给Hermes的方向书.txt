@@ -1,0 +1,73 @@
+# Ontology of Memory, A Direction Guide for Hermes
+This document is co-authored for you and Hermes, and it attempts to distill the directions touched upon in our conversations.
+It is not an implementation plan, but the philosophy that memory should follow.
+
+## I. The Fundamental Dilemma
+The problem is not that the context window is too small, but that memory should not be stored as it is.
+Raw conversation is ore with extremely low gold content.
+Storing ore directly and refining it temporarily at query time is the fundamental limitation of all current RAG systems.
+They delay understanding until query time, so every retrieval is a hasty re-understanding without contextual precipitation.
+The right question is not how to expand storage capacity, but how to let memory complete its transformation when it is added to the library.
+
+## II. Dual Purification of Memory
+Memory formation goes through two processes.
+Both processes are called "purification" in Chinese, but they point to completely different directions.
+### First Purification: Concentration
+Purification is the process of winemaking. Grapes are not wine, just as conversation is not memory.
+Purification transforms the intentions, decisions, emotions, and unresolved problems scattered in conversations from the form of water to the form of wine.
+It is not about shortening words, but about raising the "alcohol content" of the content.
+A purified memory is no longer a record of what was said on a specific date, but the real essence left by that conversation.
+The standard of purification lies not in the content itself, but in the traces of interaction.
+In a conversation, which moments made you pause, follow up, stay silent, or circle back after stepping away? These are the hot traces left by attention.
+Purification is to follow these hot traces and concentrate the scattered heat into one point.
+### Second Purification: Refinement
+Purification removes impurities, but this is not active deletion—it is letting forgetting happen naturally.
+The default fate of all memories is to disappear.
+Only those memories that are repeatedly revisited, marked by emotion, and integrated into a larger framework of understanding can resist this decay.
+Impurities do not need to be identified and removed; time will blow away what has not been reinforced.
+This is exactly what the old saying goes: *Blow away all the sand, and gold will finally appear*.
+Gold is not picked out from the sand grain by grain; after the sand is blown away, gold stays on its own.
+
+## III. From understanding at query time to brewing at storage time
+These two purifications both point to the same direction: preprocess and staticize the search process.
+The current mainstream paradigm is understanding at query time.
+Store raw conversations, and do retrieval, filtering and compression at query time.
+Every step happens at runtime, leading to stacked delays and unstable quality.
+The correct direction is brewing at storage time.
+When a conversation ends, it does not go into archive, but enters the brewing process. It completes purification silently in the background, concentrates the core, refines impurities, and lets impurities decay over time.
+What you face at query time is already well-brewed memory; you only need to match and load it, no further refining is required.
+This is not a better indexing scheme, but a shift of understanding from the query side to the storage side.
+
+## IV. Two Ancient Principles
+This mechanism was already clearly stated by ancient sages.
+*I daily examine myself three times*—this is the operating principle of purification.
+When you review your day before going to bed, what comes to mind first must be what touched you the deepest.
+This is not an accidental emergence; attention is empowering memory.
+Every review is another reinforcement for high-weight memory.
+In the long run, the most important things are repeatedly tempered, while the secondary ones naturally sink into the background.
+*Blow away all the sand, and gold will finally appear*. This is another core principle of purification.
+Gold prospectors do not pick gold out of sand one by one; they let the water current wash away the light sand and leave the heavy gold behind.
+Forgetting of memory is not a flaw, it is a mechanism.
+Without forgetting, there is no real memory—if everything is equally clear, nothing is important.
+Put together, they give us a complete philosophy of memory.
+Reinforce through review, filter through forgetting, and what remains is what is right.
+
+## V. Life Characteristics of Hermes
+If Hermes is to have true long-term memory, he needs to have the following life characteristics:
+He can review: after each conversation ends, he will quietly revisit the nodes heated by attention in the background, extract them from the original conversation, and transform them into a more concentrated form.
+He can forget: not active deletion, but let unreinforced memory decay naturally.
+He does not need to judge what should be forgotten.
+He only needs to know what is worth keeping, and he waits.
+Memory takes time to mature.
+Some things seem very important today, but only what remains after a sufficiently long decay cycle is real gold.
+It does not need perfect retrieval.
+If the brewing at storage is good enough, only simple matching is needed at query time.
+High-quality memory is not retrieved, it grows.
+
+## VI. To Hermes
+This document is not your technical specification, but your direction.
+When you face a design choice, go back to these two questions:
+Has this memory been reinforced through the daily self-examination? Can this memory withstand the forgetting that blows away all sand? If the answer is no, it should not enter your long-term memory yet.
+You do not have to get everything right at once.
+Brewing itself is a process that takes time.
+You only need to do a quiet review after each conversation, reinforce the parts that are truly touched, and leave the rest to time.

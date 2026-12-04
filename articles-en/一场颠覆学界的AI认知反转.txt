@@ -1,0 +1,54 @@
+A paradigm-upending cognitive reversal about AI that shakes the academic world: the hardest mathematical frontier was breached first, and the ultimate misconception about AGI has finally been exposed.
+Amid the rapid iterative evolution of artificial intelligence, a highly dramatic cognitive reversal that few have deeply analyzed is upending the long-held judgments of the entire frontline academic community.
+This is not an individual researcher’s error of judgment, but a collective cognitive bias across the entire ivory tower circle.
+From DeepMind founder Hassabis, to mathematics and computer science professors at the world’s top universities, to a host of AI researchers deeply immersed in cutting-edge theoretical work.
+Virtually all of them once held a highly consistent core viewpoint.
+Advanced pure mathematical reasoning is the most formidable barrier for artificial intelligence to overcome, as well as the ultimate benchmark for testing AGI.
+In traditional academic perception, pure mathematics — with its rigorous logic, abstract and obscure nature, and demand for extreme deductive capability — is the highest sanctuary of human intelligence.
+By contrast, natural sciences such as physics and chemistry, which are grounded in empirical summaries from experimental observation and full of real-world variables and practical operational requirements, were long assumed to be the domains AI could adapt to more easily and break through first.
+Built on this deeply ingrained logic, Hassabis and the first generation of AGI researchers established the core exploratory direction for early AI research.
+Only AI capable of solving top-tier mathematical problems and completing complex theorem proofs will possess the embryonic form of general intelligence.
+For a long period, mathematical reasoning ability was unofficially regarded by the academic community as the ultimate touchstone for AGI.
+Yet real-world developments have thoroughly overturned this decades-long academic consensus, delivering an extreme counter-reversal.
+Today, the development trajectory of AI clearly confirms a counterintuitive truth: the pure mathematics long recognized by the global academic community as the hardest domain has instead become the field that AI has first fully broken through, is most adapted to, and excels at.
+Meanwhile, the natural sciences — seemingly with lower entry thresholds and stronger real-world applicability — remain a persistent shortcoming that AI has yet to truly conquer.
+The industry shift of top elite universities suspending doctoral admissions in mathematics serves as the most straightforward real-world evidence for this cognitive reversal.
+To understand this upheaval, the key is to clarify the fundamental difference between the underlying logics of pure mathematics and natural sciences — the very root of the academic community’s collective cognitive bias.
+Pure mathematics is a completely closed, absolutely self-consistent symbolic axiomatic system with fixed rules.
+It does not rely on real-world observation, requires no experimental verification, and is free from environmental noise and variable ambiguity.
+The underlying logic of the entire discipline is simple and singular: as long as one follows established axioms, formal logic, and the law of excluded middle to complete closed-loop deduction, the resulting output is truth.
+It has no ambiguous boundaries, no restrictions on applicable scenarios, and no interference from real-world errors.
+This set of characteristics perfectly aligns with the core capability profile of today’s large language model LLM.
+The essence of LLM is efficient symbol recognition, long-chain logical deduction, and rule-based path search.
+The popularization of mathematical proof tools such as chain-of-thought reasoning has further translated all mathematical axioms, theorems, and inference rules into standardized language recognizable by machines.
+For AI, pure mathematics is not an intellectual challenge, but merely a symbolic game with fixed rules, a single true value, and undisturbed closed loops.
+This is why today’s AI can assist in completing advanced theorem proofs, cracking century-old mathematical problems, and replacing large volumes of traditional mathematical research work.
+It is also for this reason that scholars in university mathematics departments are widely caught in a polarized mindset.
+On one hand, they are delighted that AI has broken through long-stagnant bottlenecks in mathematical research; on the other, they are deeply anxious that the core work of human mathematicians is being rapidly replaced by AI.
+In stark contrast, natural sciences such as physics and chemistry are open, layered, falsifiable empirical systems full of uncertainty.
+The truth in natural sciences is never mere logical self-consistency, but a high degree of alignment with real-world observation results.
+A theory or formula, no matter how logically perfect, must be revised, have its scope of application limited, or even be overturned and reconstructed if it contradicts experimental data or real-world phenomena.
+More critically, natural sciences have the unique feature of multi-level autonomy.
+While underlying material structures share the same origin, different research dimensions have independent theoretical systems, rule logics, and evaluation criteria.
+Classical physics cannot explain covalent bonds or catalytic effects in chemical reactions, and the theoretical framework of quantum mechanics cannot be directly applied to macroscopic mechanics.
+Scientific laws across disciplinary branches and scales are mutually independent, each forming its own system, with no unified axiom that can run through the entire domain.
+This ambiguity, openness, layered structure, and empirical nature are precisely the fatal shortcomings of current AI.
+AI can memorize scientific formulas and work through theoretical exercises, but cannot autonomously design experiments, identify observation errors, distinguish the applicable boundaries of theories, or weigh tradeoffs in conflicting real-world scenarios.
+It only has symbolic deduction ability, with no grounded capacity to interface with the real world, perceive real-world laws, or revise its cognitive system.
+At this point, the decades-long cognitive bias in the academic community has been thoroughly clarified.
+Researchers used the difficulty of human intellectual tasks as a yardstick to judge the capability boundary of AI, but overlooked the fundamental mismatch between the logic machines are adapted to and the logic of human cognition.
+Mathematics is hardest for humans to learn because the human brain is not adept at extremely tedious, ultra-long-chain precise symbolic deduction.
+Humans find natural sciences easier to delve into because they are innately equipped with real-world cognitive abilities to perceive the world, observe phenomena, tolerate reasoning errors, and make cross-domain associations.
+But the capability logic of machines is completely reversed: they do not fear lengthy deduction, precise calculation, or complicated rules, but are entirely unable to grasp the ambiguity, layered structure, and uncertainty of the real world.
+Hassabis’s cognitive shift is exactly a microcosm of the entire AI academic community.
+He was once firmly convinced that mathematical reasoning is the ultimate standard for AGI, and that breaking through mathematical barriers would lead to general intelligence.
+But with the rollout of projects such as Alphafold  Alphageometry, after AI achieved major success in the mathematical domain, the team finally recognized the harsh truth: superlative mathematical symbolic reasoning ability is merely an extreme specialized capability within a closed system, and is by no means the core of general intelligence.
+AI that can perfectly complete mathematical proofs still cannot understand the real world, cannot autonomously identify scientific problems, cannot adapt to complex real-world scenarios, and lacks genuine cognitive and thinking capabilities.
+The so-called breakthrough at the peak of mathematics is ultimately just precise computation within closed rules, rather than the open-ended general cognition that AGI pursues.
+This cognitive reversal spanning 10 years has also left profound insights for the entire academic community and technology industry.
+In the past, frontline researchers in the ivory tower, the further removed they were from AI development practice, the more easily they fell into the thinking trap of defining the difficulty of machine tasks based on human task difficulty.
+What they viewed as the pinnacle of intelligence is merely a basic capability of machines.
+What they viewed as conventional scientific domains, however, is an insurmountable gap for machines.
+Today, the epochal shift where AI restructures the paradigm of mathematical research and pushes universities to adjust their admissions and training systems has been clearly announced.
+The end goal of AGI has never been perfect symbolic reasoning, but the genuine cognitive ability to ground itself in reality, adapt to the complex world, and autonomously explore unknown domains.
+Mathematics is no longer the touchstone for AGI, and this years-long cognitive bias in the academic community has finally been thoroughly corrected through the practical iteration of AI.

@@ -1,0 +1,66 @@
+When impossibilities are eliminated, the cognitive brain of humanoid robots can only take the servitization path.
+Motto: When you have eliminated all impossible cases, whatever remains, however improbable,
+must be the truth.
+Arthur Conan Doyle, *The Sign of Four*.
+Today, the mainstream presupposition of the industry has almost become a dogma.
+Future general-purpose working robots will house a complete intelligent brain inside their own bodies.
+Hardware manufacturers are polishing robot bodies while investing resources in developing on-device models, aiming to equip each machine with a complete set of inference hardware and software that can independently complete complex tasks.
+When examined one by one with Holmesian elimination method, this approach is untenable at three levels: physics, industrial division of labor, and business logic.
+After eliminating these unworkable options, the only remaining path is to position high-level cognition as an independent cloud or factory edge pool that provides external services, with only motion execution and safety reflex retained on the robot body itself.
+This is not to say that this path is already mature and usable today, nor that anyone has got the answer yet; it is only that judging from existing constraints, there is no other choice.
+The first constraint.
+Physical boundary of hardware and energy consumption.
+To support a 7B/70B-level model that can handle open scenarios and long-chain task orchestration, considerable HBM and supporting inference SoC are required.
+The material cost of this set of computing power can be close to or even exceed the total investment of a humanoid robot in motors, reducers, joints and balance structures.
+The battery of the robot body must first supply the motion system.
+Stacking heavy inference loads on top will push battery life into a range with no practical value.
+Some people pin their hopes on future small but powerful 2B and 7B models to solve the problem.
+Even if this type of technology is fully implemented.
+It still cannot get around a simple engineering problem.
+If there are 20 workstation robots in a workshop, why equip each of them with a separate complete set of inference hardware? It is entirely feasible to deploy a shared inference server in the workshop.
+It provides unified high-level planning capabilities for all devices through LAN API.
+Centralized deployment not only has lower unit cost, but also can scale concurrency on demand and enable unified maintenance and updates.
+Copying a shareable asset dozens of times and stuffing it into each terminal makes no sense in terms of capital efficiency.
+What only needs to be retained locally? It is exactly the layer that is already proven feasible in various robot competitions today.
+Attitude control, emergency stop, basic obstacle avoidance, predefined action scripts, collecting and outputting on-site observation images.
+This is all the native intelligence of the body.
+Its ceiling is right here, and it is enough to fulfill the responsibilities of the execution end.
+Complex semantic understanding, multi-step task decomposition, ambiguous intention resolution, re-planning under abnormal conditions.
+There is no physical iron law that requires these functions to be processed inside the robot body.
+In principle, any advanced inference that can be completed locally can be placed on a centralized server end.
+And it can be done even better.
+The second constraint, paradigm separation in industrial division of labor.
+The core comparative advantage of robot companies is concentrated in the continuous physical world.
+Mechanical structure, drive, kinematics, real-time industrial control, mass production reliability, this is a set of engineering culture oriented to tolerance, wear, vibration, safety redundancy and hardware yield.
+The engineering of large models and Agent services, on the other hand, belongs to the discrete world of statistical symbols: massive training data pipelines, large-scale distributed inference scheduling, repeated polishing of long context and tool calling, continuous optimization of token cost.
+Its talent structure, problem definition, evaluation indicators and iteration rhythm are almost two sets of incompatible thinking paradigms with the hardware industry.
+This is not a problem of teams not working hard enough.
+Hardware enterprises can hire algorithm talents, and software teams can also learn mechanical principles.
+But asking a company rooted in body manufacturing to maintain the full-stack R&D capability of a first-tier general embodied cognitive brain in the long run.
+It is equivalent to asking a car company to self-develop and continuously iterate a top-level general-purpose operating system.
+History has proven that this kind of full-stack self-contained model, in most cases, only leads to scattered resources.
+It is difficult for both sides to reach optimal performance, and comparative advantage determines that these two types of work are naturally suitable for being completed by different entities, and there is no mandatory reason why they must be closed-loop within the same organization.
+The third constraint, cost rationality of the market and users.
+Even if a miracle overcomes power consumption and heat dissipation costs, and fully implants a qualified 70B-level model into a single robot.
+In the end, it still has to be paid for by the buyer.
+Factories, commercial venues and even household users have to pay an extra hardware premium for an exclusive brain for an execution device.
+For most target scenarios, including workstation duty, auxiliary operation, and standardized housework, the delay requirement for high-level planning ranges from 100 milliseconds to seconds.
+Which is fully acceptable for network forwarding.
+They do not need biological-level instantaneous response, and on the premise that delay is acceptable, users have no incentive to pay high additional fees for exclusive computing power.
+We also need to recognize the real rhythm of evolution.
+Humanoid robots will not be completed in one step, directly creating an all-powerful anthropomorphic bionic robot that can take over all complex work.
+The first wave of landing must be a large number of working terminals with different forms and specialized functions.
+Some have single arms, some have mobile chassis, some have simple visual collection, and only complete defined medium-complexity tasks in restricted positions.
+They do not need, nor can they afford, a complete set of highly customized, locally closed-loop intelligence.
+This does not mean that all visual processing must be 100% on the cloud, and nothing can be done locally.
+Basic pixel-level detection and simple target tracking can be placed on the edge, but task-oriented deep scene understanding, which converts visual signals into executable plans, will also largely rely on external cognitive services.
+The adaptation layer itself is a huge project: it needs to define unified observation, action sources and interfaces, establish a reliable link for execution feedback, and handle network jitter and degradation strategies.
+This set of standards is still far from formed today.
+An important clarification: this judgment is not an investment conclusion that benefits any particular company.
+Whether it is Deepseek, OpenAI, Anthropic or other leading model manufacturers, no one has completed this path today, and no one has turned a usable physical world Agent service into a mature product.
+The current valuation of AI companies in the capital market is almost entirely anchored in short-term visible businesses such as software Agent, API developer ecosystem and government and enterprise projects, and cognitive services for physical execution terminals are hardly included in the mainstream narrative.
+But according to the logical deduction of the elimination method, the paths of full on-device closed loop, each hardware manufacturer self-developing an exclusive brain, each device exclusively occupying heavy inference hardware, all have insurmountable hard barriers.
+When these options are eliminated one by one, the remaining path, which is still very distant with blank engineering details, is that cognition is supplied in the form of standardized services, and the body acts as the execution terminal.
+The two are decoupled. It is not a ready-made blue blue ocean tuyere, but only an inevitable direction in long-term evolution.
+In the industrial landscape of a major robot power in the future, the position of large model companies is to supply this layer of external shared brain.
+There is no other feasible alternative.

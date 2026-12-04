@@ -1,0 +1,94 @@
+Is the ultimate route bifurcation of AI programming that IDE dominates the model, or the model dominates tools? At present, the domestic AI programming track is unprecedentedly hot, and domestic IDE tools are rising rapidly.
+The industry consensus on replacing overseas products has already taken shape.
+But if we peel off the surface information such as commercial performance reports, market share, and localization policy dividends, we will find that the entire AI programming industry is stuck at a crucial underlying paradigm bifurcation point that is rarely discussed in depth publicly.
+All tools on the market seem to be tools for AI completion, AI refactoring, and intelligent conversational programming, but in fact they have long been divided into two completely opposing technological philosophies.
+One is the traditional process-led paradigm represented by VS Code, GitHub Copilot, and domestic AI IDE, and the other is the large model autonomous Agent paradigm represented by Claude Code.
+This is not a simple functional difference, but a route battle for the AI software development system in the next decade, and it is also the core contradiction of the industry in the long technological transition period.
+I. Two underlying worldviews: who is the brain, who is the tool.
+To understand the future of AI programming, we first need to clarify the most essential power difference between the two paradigms.
+Who holds decision-making power and process leadership in the entire programming workflow? The first paradigm: IDE is the core, and the large model is just a callback plug-in.
+This is the general logic of all current mainstream IDEs, and also the technical route adhered to by Copilot and various domestic AI programming tools.
+In this system, the complete logic, execution process, permission boundary, and task steps of software development are all static program logic solidified by human engineers in advance.
+IDE is the absolute brain and general commander.
+It controls the entire R&D process: when to read files, which project directories to open, trigger code inspection, execute terminal commands, initiate dialogue interaction, and crop context information.
+All operations follow the preset fixed state machine loop, and the positioning of the large model is extremely pure: it is just a functional plug-in embedded in the system, a callable callback function.
+It has no independent decision-making power, will not actively decompose tasks, call tools, or iterate to correct errors, and can only passively respond to needs at the fixed nodes preset by IDE.
+It completes single-point work such as single-line code completion, local logic modification, code interpretation, and simple troubleshooting. We can accurately compare this model to a special auxiliary driving vehicle for driving schools.
+The steering, accelerator, brake and driving route of the whole vehicle are all controlled by the driver, that is, the solidified logic of IDE.
+AI is just an assistant sitting in the passenger seat.
+It only gives a partial suggestion when the driver actively asks and triggers the demand.
+It cannot interfere with the overall driving process throughout the journey, let alone has the qualification to control the vehicle independently.
+The core logic of this design is to use the certainty of traditional software engineering to constrain the uncertainty of large models.
+The second paradigm: large model is the core, and system tools are just executive hands and feet.
+This is the subversive logic of a new generation of autonomous programming tools such as Claude Code, and it is also the ultimate form of AI programming in the long run.
+In this system, the power relationship is completely reversed: the large model is the only core brain, with complete and free global decision-making power.
+All programming-related system tools, terminal instructions, file reading and writing, Git operations, test operation are all reduced to hands and feet that the model can call independently at any time, and there is no pre-written fixed workflow.
+There is no preset operation boundary: the model will independently understand the overall development requirements, dynamically decompose multi-level subtasks, actively scan the project structure, and filter related files.
+It executes command debugging, modifies multi-module code, cyclically iterates self-test, dynamically adjusts subsequent strategies according to real-time execution results, and independently completes the full-link work from demand to implementation throughout the process.
+Corresponding to the driving scenario, it is fully autonomous driving: humans only need to input the final destination, and all road condition judgment, route planning, operation adjustment, and risk avoidance are all completed independently by AI.
+Humans only retain the power of final review and emergency stop.
+The core logic of this design is to replace the solidified process of traditional software engineering with the general reasoning ability of large models.
+II. Extreme trade-offs brought by route bifurcation.
+Cost, stability, upper limit of intelligence: there is no absolute pros and cons between the two paradigms, they just make completely opposite trade-offs in four dimensions: commercial implementation, engineering stability, computing power cost, and intelligence ceiling.
+This is also the core source of contradiction in the current industry transition period.
+1. Computing power cost: controllable and affordable vs high consumption.
+The biggest practical advantage of the IDE-led traditional paradigm is extreme cost controllability.
+This is the core reason why GitHub Copilot was able to support the affordable monthly subscription model in the early years.
+Because IDE controls the entire process, it actively completes context cropping, limits dialogue frequency, and calls models by level.
+It intercepts invalid requests, and only delivers simplified necessary information to large models, which greatly reduces token consumption from the source. For daily use of most ordinary developers, the computing power cost is firmly locked in a very low range. The platform can amortize the cost through user volume and achieve a closed commercial loop.
+This also answers many people's doubt: why can the early Copilot's fixed monthly subscription model of tens of dollars, which seems to lose money per order, operate stably for a long time.
+The essence is that the solidified IDE process strictly limits the free play of large models, and eliminates unlimited multi-round reasoning and tool calls.
+It presses the computing power cost to a commercially affordable range.
+The model-led Agent paradigm is inherently accompanied by high computing power costs: independent task decomposition, cyclic multi-round tool calls.
+Reading full project context, repeated self-test and error correction, each step will generate massive token consumption, which cannot support the affordable monthly subscription model at all, and can only adopt the pay-as-you-go commercial solution.
+This also makes such tools unable to be popularized on a large scale, and can only be used in niche, high-value development scenarios.
+2. Engineering stability: absolute controllability vs dynamic uncertainty.
+The core value of the IDE paradigm is certainty and security, which perfectly meets the compliance control requirements of enterprise teams.
+All work processes, operation permissions, and trigger conditions are all solidified.
+It is auditable, traceable, restrictable, and fallback-ready.
+The hallucination problem of large models is greatly isolated, and there is no risk of arbitrarily deleting or modifying files, mistakenly executing high-risk commands, or randomly changing the core architecture.
+It fully meets the stringent requirements of government, enterprises, finance and large enterprises for code security, process specifications, and responsibility definition.
+But its fatal shortcoming also comes from solidification. Limited manual preset processes cannot cover infinitely complex real development scenarios.
+Software development has never had a unified fixed process. Demand changes, architecture iteration, implicit errors, dependency compatibility, and special business logic are all dynamic and unpredictable.
+When the development scenario exceeds the boundary of the preset process, this tool will completely fail and can only return to manual development. There is an insurmountable intelligence ceiling.
+On the contrary, the Agent paradigm has the advantage of unlimited scenario adaptability.
+Relying on the general reasoning ability of large models, it can cope with various non-standard, complex and fragmented development scenarios. It breaks through the process constraints of traditional software engineering and has a very high upper limit of efficiency.
+But the shortcoming is equally fatal: dynamic independent decision-making brings uncontrollable risks, and model hallucination is easy to cause chain errors.
+Problems such as random modification of multiple files, wrong execution of high-risk commands, and logical iteration deviations emerge one after another. Its stability, security, and auditability cannot meet enterprise compliance requirements at all, and it can only rely on manual full-process fallback at this stage.
+III. Understand the truth of the industry.
+All current AI IDEs are compromise products of the transition period.
+Combined with this paradigm divergence, we can objectively see the real positioning of the current domestic AI programming track and the VS Code ecosystem.
+Break the cognitive misunderstanding of one-sided flattery or total negation.
+The current popular AI IDE products in China, including localization tools benchmarking against Copilot, all choose the improved route led by IDE process.
+It is by no means technologically backward, but the optimal transitional choice under the triple constraints of commercial compliance and current industry status.
+From the perspective of security and compliance, government and enterprises, central enterprises, and the financial industry have clear requirements for data security and independent controllability.
+Overseas Copilot and Claude tools have security risks such as data outflow, backdoor control, and remote control, so localization replacement is a rigid demand.
+The solidified process mode of IDE can realize local data retention and full operation trace, with independently controllable permissions, which perfectly adapts to the domestic compliance system and is the only implementable replacement solution at present.
+From the perspective of industry transition, the current management system, team assessment system, code audit specification, and power and responsibility definition logic of the entire software industry are all built on the basis of human-led development.
+The Agent mode that fully delegates autonomous programming to AI is not only technologically immature, but also subverts the existing industry management system and brings huge resistance to implementation.
+That is to say, the mode of human-machine collaboration, IDE-led control, and AI assistance is essentially a transitional form of adding an engine to a horse-drawn carriage.
+It retains the stable framework of traditional software engineering, and uses AI to make up for the efficiency shortcoming of manual development.
+It completes technical iteration and industrial replacement without subverting the existing industry system.
+We must clearly recognize that this model has been destined not to be the ultimate form since its birth.
+All its advantages come from the certainty of the solidified process, and all its shortcomings come from the limitations of the solidified process.
+No matter how it is iterated and optimized, as long as IDE still controls the process and the model is reduced to a plug-in, it will never break through the thinking constraints of traditional software engineering and release the real productivity potential of AI.
+IV. Final prediction: the future destination of the two routes.
+From the perspective of long-term technological evolution.
+The endgame of AI programming is clear, but the transition period will be extremely long.
+In the short term, in the next 3~5 years, the IDE process-led paradigm will still be the absolute mainstream.
+The wave of localization replacement, enterprise compliance demand, computing power cost constraints, and model capability shortcomings will continue to consolidate the market position of this transitional form.
+Domestic AI IDE will continue to iterate and optimize.
+It embeds more lightweight model decisions in the solidified process, achieves a compromise balance between stability and intelligence, and becomes the absolute main force in the government and enterprise market.
+In the long run, the ultimate form will definitely move towards the paradigm fully led by large model Agent.
+Software development is a creative, dynamic work without fixed processes. Only large models with strong general reasoning ability can independently adapt to complex and changeable development scenarios and truly liberate programming productivity.
+The solidified process of traditional IDE will eventually become the underlying infrastructure for the independent iteration of AI, not the core of decision-making.
+This explains the original question we raised at the beginning: all currently market-recognized and commercially successful AI programming tools are essentially transitional products that exist to adapt to the current reality.
+They are useful, valuable, meet rigid needs, and have a market. They are the necessary path for industrial development, but they are by no means the end of technology.
+Nowadays, the competition of AI programming has never been a competition of model running scores, number of functions, or user volume.
+It is a route game of technical paradigms.
+IDE dominating the model is a pragmatic choice based on the current situation: it confronts uncertainty with certainty, achieves commercial landing with controllable cost, and undertakes the wave of localization with compliance.
+Model dominating tools is the ultimate direction looking forward to the future: it breaks process constraints with general intelligence, and unlocks infinite productivity with independent reasoning.
+The entire industry is walking in the transition period between the two routes.
+We don't have to deny the value of the current IDE mode, it is the cornerstone of the stable iteration of the industry.
+But we must clearly see its ceiling, and understand that human-machine assistance is always only a transition, and AI autonomous programming is the future of software engineering.
+Only by understanding the advantages, disadvantages and trade-offs of these two routes can we truly understand the present and future of the AI programming industry.

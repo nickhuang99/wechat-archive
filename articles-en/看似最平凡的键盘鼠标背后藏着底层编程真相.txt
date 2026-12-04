@@ -1,0 +1,82 @@
+The most seemingly ordinary keyboard and mouse actually hide underlying truths we all overlook.  
+A real-world pitfall record of using CH340 plus CH9329 for hardware-based Chinese input.  
+
+Recently, I played around with a set of CH340 plus CH9329 hardware keyboard-mouse simulation devices. I honestly thought it would be a trivial little task.  
+
+Just plug it in, send a few commands, and make the system think someone is typing on the keyboard and clicking the mouse—easy, right? Especially something as everyday as typing Chinese—who would have thought it would hide so many pitfalls we normally never notice?  
+
+But after actually running through the entire process from start to finish, I ended up with a lot of genuine feelings.  
+
+I also suddenly realized that most people, including myself, who use the most familiar and ordinary keyboard and mouse every day, have never truly understood how they work at the bottom level.  
+
+When I first started, I had a very presumptuous attitude—how complicated could such basic input devices be? But the very first piece of code I ran immediately failed.  
+
+After clicking the mouse, it never released. After pressing a key on the keyboard, it stayed stuck. The whole interface went haywire, keys became unresponsive, and nothing could save it.  
+
+Later, I finally understood one of the most basic yet easily overlooked things.  
+
+When we press a mouse button or a key by hand, it looks like a single action.  
+
+But in the underlying logic of the system and hardware, pressing and releasing are two completely independent events. Humans naturally release.  
+
+But a machine simulation must complete both actions in full. Missing one will make the system think the key is being held down continuously, eventually causing a complete freeze.  
+
+This small thing, though simple, thoroughly woke me up from my "just write some code and it will work" mindset.  
+
+What really overturned my understanding was a detour I took regarding Chinese input.  
+
+At first, like most people, I was led by long-term usage habits and naturally assumed that to input Chinese, you must have a Chinese input method installed—otherwise the system simply couldn't recognize Chinese characters.  
+
+I even considered simulating Pinyin and simulating character selection, which would have been a completely roundabout approach.  
+
+But as I dug deeper into the underlying layers, I discovered that I had been completely fooled by high-level usage habits.  
+
+Modern operating systems have long supported Unicode natively. Any language, any character, is just a corresponding code at the system's bottom level.  
+
+The system itself can directly recognize and display them—it has nothing to do with whether you have a Chinese input method installed.  
+
+An input method is just a translation tool for human use, not a necessary condition for the system to run.  
+
+This also made me suddenly realize that many things we take for granted as common sense are just habits formed by long-term use, not the actual underlying rules.  
+
+Once I truly understood that Unicode can be used to input Chinese directly, I thought everything would go smoothly from then on.  
+
+Isn't it just pressing a combination of Ctrl + Shift + U, typing the code, and pressing Enter? But in reality, I ran the code over and over, and the system just output a string of ordinary letters and numbers, never treating them as Chinese characters.  
+
+Later, I found out that key combinations are not as casual as we imagine. A slight timing difference and the system won't recognize them at all.  
+
+When I do it manually, I first hold down Ctrl + Shift, press U, see the underline appear, then immediately release the modifier keys and type the code normally.  
+
+Finally, I press Enter to confirm. I would never keep holding down Ctrl + Shift while typing letters and numbers.  
+
+The key to making the code work was precisely simulating this actual operational rhythm, not, as many misunderstand, holding down the modifier keys continuously.  
+
+Such a tiny difference—if you get it right, it works; if not, it fails completely.  
+
+This also made me realize for the first time seriously that behind the key combinations we use daily lies a very strict logic.  
+
+Finally, there was one more small trouble: when the system has a Chinese input method enabled, it interferes with Unicode input. The keystrokes get intercepted by the input method into a candidate selection box, causing garbled output.  
+
+And since we were doing non-invasive hardware simulation, we couldn't modify the other computer's settings or install any software. So we had to use hardware instructions to clear the state in advance, avoid interference, and restore everything after input—leaving no trace throughout.  
+
+This also made me see more clearly: a Chinese input method is just a wrapper at the top layer, not a rule that must be followed for underlying input.  
+
+The truly stable and reliable way is to bypass these high-level tools and communicate directly with the system's underlying layer.  
+
+Looking back on the entire experience, the technical difficulty wasn't really high, but the insights it gave me were particularly deep.  
+
+Keyboards and mice are the first things everyone touches when using a computer. We type and click every day—so familiar we couldn't be more familiar.  
+
+But not that many people actually understand the underlying logic.  
+
+How many people know that pressing a key involves two events: press and release? How many have manually used Unicode to input Chinese? How many have thought that you can output Chinese characters normally without an input method? How many truly understand the principles behind key combinations and input methods?  
+
+As computers have developed to where they are today, interfaces have become more refined, and functions more powerful.  
+
+We've grown accustomed to convenient and fast operations, but we rarely pay attention anymore to the most basic, most underlying, most unassuming things.  
+
+This pitfall experience gave me the most genuine feeling: the more ordinary and insignificant something seems, the more complexity often lies beneath.  
+
+The more we use a basic function every day, the more it deserves our calm attention to see what it truly is.  
+
+Many times, it's not that something is inherently difficult—it's that we are too used to taking things for granted, forgetting that the most fundamental truths are always right there in the most inconspicuous places.

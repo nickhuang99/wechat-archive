@@ -1,0 +1,30 @@
+Don't treat large language models as geniuses—they only need to be smart ordinary people.  
+Many people read a few papers and run a few tests, then claim that large models are only pretending to learn, just memorizing, have poor generalization ability, and even think AGI is far out of reach.  
+In fact, if we return to the real state of human learning and work, we'll find that our demands for intelligence are actually not that high.  
+In human society, memory and pattern recognition can solve the vast majority of problems.  
+Most of the time, we don't truly understand something; we remember the answer, remember the routine, remember how others did it, and remember where we went wrong last time.  
+Explain it once, remember the problem type, change the parameters or conditions, and if you can recognize it as the same type of problem, you can solve it.  
+Does this count as true understanding? Not necessarily.  
+Can you derive it from scratch or make original breakthroughs? Probably not.  
+But that's the real level of normal people, average students, qualified employees, and seasoned experts.  
+Those who can learn without being taught, create from nothing, and see through to the essence at a glance—those are geniuses, on the level of Newton and Einstein.  
+There have been very few such people in all of human history.  
+The real world's standard for intelligence is actually very simple: learn it once and you're smart.  
+Learn it after two or three tries and you're normal.  
+Learn it ten or eight times and still not get it—that's truly dumb.  
+Learn it without being taught—that's a genius, rare and hard to come by.  
+99% of human work, study, and life only need the first two categories.  
+We don't need everyone to be a genius, and society doesn't need everyone to make original breakthroughs.  
+What we need are people who are knowledgeable, reliable, fast learners, and good at transfer.  
+People who can correct mistakes and put knowledge to use.  
+The same standard should apply to large language models.  
+Current large models have memory far beyond humans, extremely stable pattern recognition, can imitate with just a few examples, easily transfer to similar problems, and correct mistakes immediately when pointed out.  
+They have fully reached the level of excellent humans who learn after one or two tries—in knowledge coverage, stability, and consistency, they even far surpass ordinary people.  
+Many criticize them by applying the standard of a genius to a model trained to be a skilled worker, expert, or seasoned technician.  
+Our goal in training them is to predict the next word, fit human knowledge, imitate human expression, and reuse existing experience—not to train them to build a scientific system from scratch or make unprecedented original breakthroughs.  
+We haven't trained them with the goal of genius, so we shouldn't judge them by the standard of genius.  
+So-called "fake learning" is actually the most real, most common, and most practical way humans learn.  
+Based on memory, centered on pattern recognition, and using limited generalization to solve the vast majority of problems.  
+Large models are not lacking intelligence; they are replicating real human intelligence, not the omniscient and omnipotent being of mythology.  
+AGI has never been about creating a god, but about creating a super expert with infinite knowledge, extremely fast learning, stable reliability, who learns after one try and can handle 99% of human daily and professional tasks.  
+From this perspective, large models are not pretending to learn—they are walking the most realistic, feasible, and human-needs-aligned path to AGI.

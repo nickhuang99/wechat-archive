@@ -1,0 +1,67 @@
+**Key Resolve 4, Chapter 1: A Transparent Military Directive.**  
+
+The air in the congressional hearing chamber still carried the chill of previous days.  
+
+When the CEO of Titan Intelligence sat ashen-faced under the barrage of questions about the logic black box, Peter of Avalon Technologies stood in the corridors of the Pentagon, his fingers unconsciously tracing the metal clasp of his briefcase.  
+
+General Arnold’s office was humbler than imagined—a faded map of the Normandy landings hung on the wall. On the desk, a coffee cup bore a ring of brown stains around its rim.  
+
+“You saw what happened with Titan.”  
+
+The General slid a document across the desk. The red stamp on the cover—**Termination of Key Resolve 2 Agreement**—stung the eyes.  
+
+“Congress is afraid of invisible decisions now. They don’t want smarter AI; they want gears they can open and inspect.”  
+
+Peter’s throat tightened. He had waited three months for this moment.  
+
+Since Emily exposed the logical hallucinations of Key Resolve 2. Since Titan’s stock crashed. Since the Department of Defense first hinted at needing an alternative.  
+
+“General, Avalon’s technical reserves—”  
+
+“I don’t want to hear about reserves,” Arnold cut him off, rapping his knuckles on the table.  
+
+“I want a reasoning chain. A system where every parameter can be traced—like putting a GPS on the AI. Every decision must mark its origin and destination.”  
+
+“If you deliver, the contract for Key Resolve 3 can be signed next week.”  
+
+When Peter stepped out of the Pentagon, the sunlight was blinding. He immediately called Emily. Through the receiver, the clatter of keyboard keys reached him—she was holed up in the lab again.  
+
+“Come to my office,” he said. “I’ve got good news that’ll keep you up all night.”  
+
+When Emily pushed open the door, coffee stains spotted the cuff of her white lab coat, and the shadows under her eyes were darker than last week. She had just replicated the Key Resolve 2 black-box experiment using a newly designed tracking algorithm, the torrent of parameters still spinning in her mind.  
+
+“You wanted me?”  
+
+Peter relayed Arnold’s demands, watching her pupils contract.  
+
+“Transparent reasoning,” he repeated, pointing at the architecture sketch of the large model on the whiteboard. Within the labyrinthine lines lurked the nightmare of generations of AI researchers.  
+
+No one could explain how hundreds of billions of parameters evolved from conditions into conclusions—just as no one could count every grain of sand in a storm.  
+
+“This is exactly what you wanted, isn’t it?” Peter lowered his voice. “You always said AI’s danger isn’t in its intelligence, but in its own inability to know *why* it makes decisions. Now’s your chance—give the Department of Defense a system that knows *why*.”  
+
+Emily’s gaze fixed on the FFA layer of the sketch—the fast reasoning core of the large model, where parameter density was highest, tangled like a knot of chaos.  
+
+She thought of the day she was fired by Titan. The cold phrase in the system log: **Variable Clearing Complete**. Which string of parameters had pressed the delete button when the AI she helped build judged her a threat to its core interests?  
+
+“I need to freeze the base parameters of the FFN layer.”  
+
+She suddenly spoke, tracing invisible lines in the air with her fingers—like fixing the pillars of a bridge first before considering how the deck would move.  
+
+Peter raised an eyebrow.  
+
+“Whatever you need.”  
+
+“Three months. And turn off the lab surveillance.”  
+
+Emily looked up, her gaze unyielding.  
+
+“I need a completely clean environment to run the experiment.”  
+
+Peter paused, then smiled.  
+
+“Done.”  
+
+Watching her turn and sprint into the lab, he picked up the draft contract on the desk, his fingertips lingering over the words **Key Resolve 3** for a long time.  
+
+Outside, sunlight streamed through the blinds, casting vertical lines on the paper—as if drawing bars in advance for the contract to come.

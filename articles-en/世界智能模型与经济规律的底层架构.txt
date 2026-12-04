@@ -1,0 +1,55 @@
+The Underlying Architecture of World Intelligence Models and Economic Laws.  
+
+I. The Real Structure of the World: A Linear Backbone with Nonlinear Exceptions.  
+The vast majority of phenomena in the world have a linear, fittable, and stable underlying pattern.  
+Only a minority are nonlinear, conflicting, exceptional, or boundary cases.  
+The problem with current large models is that they try to forcibly fit all distributions with a single giant model.  
+By mixing linear and nonlinear data together in training, they waste a huge number of parameters, achieve low efficiency, suffer from forgetting, and are difficult to interpret.  
+The correct approach is not to throw everything together, but to cluster by compatibility. Put together knowledge that can be learned with a very small fine-tuning of a set of parameters.  
+If fitting is poor and existing knowledge is mutually damaged, physically split into independent small models.  
+
+II. The Essence of Intelligence: Compatibility Generalization and Vector Geometry.  
+The difficulty of learning depends not on the difficulty of the knowledge itself, but on the compatibility between old and new knowledge.  
+Compatibility means fitting with very little fine-tuning; incompatibility means large perturbations of parameters, inability to learn, and forgetting.  
+We redefine generalization: Generalization is not mysticism. It is automatically finding the common valid dimensional subset between two different vectors, and computing similarity only on the common dimensions.  
+For example, comparing a five-dimensional vector with a ten-dimensional vector, take the common five dimensions.  
+If comparing two incompatible ten-dimensional vectors, take the subset with the largest overlap among the ten dimensions—for instance, compare only the dimensions that are comparable.  
+Training principle for a single small model: First, squeeze the capacity dry, only store compatible, generalizable, and stably fittable knowledge. When it can no longer hold more, split into a new model.  
+
+III. Vectors vs. Traditional Databases: Why Can’t the World Just Use Rules?  
+Traditional databases use fixed priorities set by humans: province > city > district > street number. If a higher-level dimension is wrong, the entry is directly excluded.  
+Advantages: extremely fast and extremely economical.  
+Disadvantages: They fail as soon as there is an exception.  
+In the real world, weights are context-dependent and drift.  
+Two cities in the same province can be very far apart; two cities across provinces can be very close.  
+Priorities are not eternal and cannot be written as fixed rules.  
+The sole fundamental reason vectors exist is that the world has no eternal, fixed priorities. Rules always have exceptions; only global fuzzy matching can accommodate all situations.  
+Vectors do not presuppose which dimension is important; each input automatically re-determines the weights.  
+
+IV. The Optimal Structure for Learning:  
+A main rule model plus a patch model. Tasks naturally fall into two categories.  
+First, 90% are determined by normal, stable rules, easily placed into the main rule model. The rules are few, the parameters few, and judgment is immediate—no thinking required.  
+Second, 10% are exceptions—vague boundaries, complex cases—placed into the patch model, which specializes in hard-to-fit, difficult-to-judge, case-by-case problems.  
+Why are humans fast? Because 90% of things are solved instantly by the main model’s intuition; only 10% require complex reasoning.  
+Core principle: Never damage the original main model; only patch, never restructure the system.  
+This is the lowest-cost, most efficient, most forgetting-resistant learning structure.  
+
+V. The End-Cloud Architecture for AGI: Local Small Model + Cloud Large Model.  
+The client side is local, equivalent to a community family doctor.  
+Small model: Hardware determines capacity; hyperparameters are fixed. Only store simple, regular, high-frequency, low-cost knowledge. Responsible for intent understanding, quick classification, routine judgment. Solves 80%~90% of daily tasks.  
+The server is the cloud, equivalent to a specialist team in a tertiary hospital.  
+Large model: High computing power, high storage, high cost.  
+Store massive special cases, complex relationships, fuzzy scenarios. Only handle cases that the local model cannot judge, where rules fail, difficult problems, and routing mechanisms.  
+Whenever possible, use local not cloud; whenever possible, use simple not complex. This exactly mirrors human intuition first, deep thinking second.  
+
+VI. The Ultimate Driving Force Is Not Technology, but Economic Laws.  
+The training, inference, and operation costs of large models are extremely high. To recoup costs, they must generate high-value returns; they are naturally specialist clinics.  
+If simple problems—like checking common sense, routine judgments—all use cloud large models,  
+the monetary cost is high, the time cost is high, and specialist resources are heavily wasted. The market will automatically create tiers.  
+Simple, high-frequency, low-cost tasks are pushed down to local small models; complex, low-frequency, high-value tasks remain on cloud large models.  
+Conclusion: We do not design the end-cloud tiering; the cosmic hand of cost and efficiency automatically pushes AI toward this structure.  
+
+Overall Thesis: The world consists of a linear backbone and a small number of exceptions.  
+The core of intelligence is clustering by compatibility and splitting.  
+Architecturally, use local small models for routine tasks and cloud large models for difficult problems.  
+None of this is designed—it is the inevitable result of the automatic evolution of cost and efficiency.

@@ -1,0 +1,109 @@
+The road is winding. The practical dilemmas and starting points for breakthroughs behind the Ministry of Industry and Information Technology's computing power interconnection initiative.  
+When large-scale model training requires the computing power support of thousand-card clusters, when enterprises in the east compete for a single H800 GPU, and when server utilization in western data centers is less than 60%, this set of contradictory scenes is a true microcosm of China's current computing power industry.  
+The computing power interconnection initiative promoted by the Ministry of Industry and Information Technology appears to be a grand blueprint for a unified computing power network.  
+But at the outset of implementation, three harsh realities must be faced head-on: the existing ecosystem dominated by NVIDIA, the chaotic supply-demand mismatch in computing power, and the dual pressures of external technological封锁.
+
+1. 70% of the market is choked. The closed predicament of the existing GPU ecosystem.  
+Open the computing power room of any major domestic internet company.  
+You will likely see the same scene: racks densely packed with NVIDIA GPUs.  
+According to 2025 industry data, NVIDIA holds a 70% market share in China's AI computing power chip market, while domestic chips like Huawei's Ascend account for only 23%, with the remaining 7% divided among other manufacturers.  
+These GPUs, from A800 to H20, are the main force for current large-scale model training and industrial AI inference, but they are also the first hurdle that computing power interconnection cannot avoid.  
+The core issue lies in NVIDIA's closed ecosystem.  
+The computing power release of these GPUs relies entirely on the CUDA software ecosystem, from the underlying CUDA Toolkit to the intermediate CUDNN acceleration library, and to the upper-layer PyTorch and TensorFlow adaptations, forming a closed loop of hardware, software, and tools.  
+More critically, NVIDIA, through technical restrictions such as the CUDA EULA prohibiting cross-hardware emulation and hardware阉割 (e.g., halving the NVLink bandwidth of special edition GPUs), fundamentally blocks the possibility of integrating its computing power with non-NVIDIA architectures.  
+What does this mean? The millions of existing NVIDIA GPUs in China, seemingly assets of computing power, are in reality closed islands.  
+Alibaba's GPU clusters cannot directly interface with Tencent's computing power pool.  
+It is even harder for the single-card computing power of small and medium-sized enterprises to participate in large-scale model training because there is no unified protocol to allow these GPUs to break through CUDA's limitations and achieve cross-entity collaboration.  
+The first step for the Ministry of Industry and Information Technology to achieve computing power interconnection is to face the reality that 70% of the existing computing power is tied to a foreign company. The difficulty of extrication is comparable to rebuilding a new ecosystem on someone else's operating system.
+
+2. The chaotic computing power landscape of small and scattered resources. The dual contradiction between urgent demand and idle waste.  
+"We have 10 single-card servers, but training a medium-sized model requires an eight-card cluster. These single cards are simply useless."  
+This is a common困扰 for many small and medium-sized AI enterprises.  
+The current distribution of domestic computing power resources shows severe structural imbalance.  
+On the demand side, there is an urgent gap: large-scale model training requires high-density, low-latency cluster computing power, such as unified scheduling of 1024 or 2048 cards.  
+However, only the self-built clusters of leading enterprises like Alibaba, Tencent, and ByteDance can provide such computing power domestically, and most of these are prioritized for internal needs.  
+On the supply side, there is a large amount of idle resources.  
+According to industry statistics, the average computing power utilization rate of small and medium-sized domestic data centers is less than 60%.  
+Some smart computing centers in western regions are even semi-idle for long periods due to low local demand and difficulty in cross-regional scheduling.  
+More troublesome is the fragmentation of computing power: different data centers have mixed hardware architectures (GPU, NPU, TPU), interface protocols,各自的 scheduling systems, service standards, billing, and latency commitments are completely inconsistent.  
+For example, an AI company in Guangzhou wants to rent NPU computing power from a data center in Chengdu. It must not only solve the latency issue of cross-regional data transmission but also face the reconstruction cost of adapting the model to different chips. Often, they give up because it is troublesome and uneconomical.  
+This chaos—where computing power is available but unusable, or needed but unfindable—is the core pain point the Ministry of Industry and Information Technology aims to solve.  
+But pulling together these scattered and small computing power resources is far more complex than building a new supercomputing center.
+
+3. External封锁 and internal shortcomings: the dual pressure of domestic computing power breaking through.  
+If the closure of existing GPUs is an internal dilemma, then external technological封锁 adds more resistance to the path of computing power interconnection.  
+The United States' export controls on high-end AI chips have continuously escalated, from initially restricting high-end models like H100 to later adding restrictions on special editions like H800 and A800, and even attempting to block the supply of advanced process chips to China.  
+This means that the domestic approach of alleviating the computing power gap by buying more NVIDIA GPUs is gradually being blocked.  
+The alternative path of domestic computing power is still in the stage of making up for shortcomings.  
+Although Huawei's Ascend has launched the 384-card Cloud Matrix super node, achieving high-bandwidth interconnection through Matrix Link, production capacity and ecosystem maturity still need time.  
+The mass production capability of Ascend chips has not yet met large-scale demand.  
+The number of developers in the CANN open-source ecosystem is about 400,000, only one-tenth of CUDA's over 4 million.  
+Although Google's TPU has advantages in dedicated AI computing, its ecosystem is tied to TensorFlow and limited to Google Cloud services, making it difficult to integrate into domestic computing power networks.  
+This creates dual pressure: in the short term, reliance on imported chips cannot fill the gap; in the long term, the construction of a domestic chip ecosystem takes time.  
+The Ministry of Industry and Information Technology's promotion of computing power interconnection is essentially seeking a path in the gap between external chokeholds and internal immaturity—a path that does not depend on a single vendor and is not bound by technological封锁.  
+But every step of this path faces the dual tests of technological breakthrough and ecological construction.
+
+4. The starting point for breakthroughs in 2026: from computing power identification to the pragmatic first step of the backbone network.  
+Faced with so many difficulties, the Ministry of Industry and Information Technology did not rush to pursue the ideal form of a national unified computing power network.  
+Instead, in the computing power interconnection action plan, it set a pragmatic target for 2026:  
+First, solve the basic problem of enabling interconnection and scheduling, then discuss efficient collaboration.  
+The first step is to unify the language: establish a nationwide unified computing power identification system.  
+Simply put, issue an "ID card" for each piece of computing power, clearly标注 the hardware type (e.g., NVIDIA A800 or Huawei Ascend 910), computing power specifications (e.g., FP16 computing power in Teraops, memory bandwidth, HBM capacity), and service capabilities (e.g., supporting training or inference, latency).  
+With this ID card, computing power from different data centers can be recognized and compared.  
+Just like product parameters on e-commerce platforms, enterprises can clearly judge whether this computing power meets their needs.  
+The second step is to open up channels: promote the upgrade of backbone networks by the three major telecom operators.  
+For cross-regional scheduling of computing power, a highway is first needed.  
+The Ministry of Industry and Information Technology explicitly requires the promotion of 800G and 1400G optical fiber transmission technologies, strengthening national-level internet backbone direct connection points, and building dedicated computing power networks.  
+Currently, China Mobile's 400G and 800G optical modules have achieved domestic mass production, such as products from Ruihai Optoelectronics that have passed Alibaba Cloud certification.  
+These infrastructure upgrades aim to efficiently connect eastern demand with western computing power, reducing cross-regional transmission latency and loss.  
+The third step is to pilot breakthroughs: build national and regional two-level computing power interconnection platforms.  
+Currently, the National Supercomputing Internet Platform has connected over 20 supercomputing and smart computing centers, providing hundreds of billions of computing hours cumulatively.  
+For example, a research team in Shanghai can call computing power from the Lanzhou Supercomputing Center through the platform without building their own cluster.  
+This pilot-first, then scale-up model is to verify the feasibility of cross-regional and cross-architecture computing power scheduling before 2026, accumulating experience for subsequent nationwide interconnection.  
+These measures may seem like basic work, but they are crucial to solving current difficulties.  
+By solving the problem of non-interoperable computing power through identification, inefficient scheduling through backbone networks, and resource mismatches through platforms.  
+Although there is still a gap from the ideal of a national unified computing power network, it at least provides a realistic starting point for utilizing existing computing power and breaking through with domestic computing power.  
+The winding road lies in facing the closed existing ecosystem, the sharp supply-demand contradiction, and the pressure of external封锁 at every step.  
+But the hope for breakthroughs is hidden in these pragmatic first steps. When computing power has a unified ID card, when cross-regional highways are built, and when scattered computing power can be efficiently scheduled, China's computing power industry can truly move from passive dependence to active control.
+
+The future is bright: The path of breakthroughs for China's computing power industry.  
+Although China's computing power industry is currently full of thorns on its journey, once the layers of fog are cleared, the dawn is already visible.  
+From NVIDIA's development bottlenecks to the gradual prominence of China's own advantages, and to new opportunities brought by key technological breakthroughs, the future of China's computing power industry is full of hope and bright prospects.  
+NVIDIA's development difficulties: NVIDIA has long dominated the GPU field.  
+However, its development is facing physical bottlenecks.  
+In the pursuit of high single-card computing power to achieve high-density computing, the issue of physical limits is becoming increasingly significant.  
+A single server, limited by energy consumption and the number of PCI slots supported by the motherboard, can accommodate a limited number of GPUs, and cannot endlessly increase GPUs to boost computing power.  
+Even by connecting multiple servers into a cluster through NVLink technology to build a 10,000-card data center, power issues arise.  
+According to relevant data, a 10,000-card computing center consumes electricity equivalent to a medium-sized city.  
+For example, by 2027, 40% of data centers in the United States are expected to be constrained by energy issues.  
+Such massive power demand challenges the sustainable development of data centers.  
+It is difficult to rely on centralized mega-data centers to meet growing computing power needs.  
+NVIDIA GPUs, designed to兼顾 games, displays, mining, and various scientific computations, have significant redundancy.  
+This not only keeps costs high but also makes energy consumption far exceed chips专门 designed for artificial intelligence.  
+When building large-scale computing power centers, this further exacerbates cost and energy burdens.  
+Moreover, the closed-source CUDA system built by NVIDIA, while forming its commercial moat, also limits user freedom and hinders the development of large-cluster computing.  
+For example, it sets numerous obstacles to the application of technologies like virtual devices and virtual buses, restricting the flexible allocation and expansion of computing power.  
+China's computing power industry advantages and opportunities: Policy and infrastructure advantages.  
+The Chinese government has shown strong determination and action in developing the computing power industry.  
+The Ministry of Industry and Information Technology actively promotes computing power interconnection initiatives.  
+The state has sufficient financial resources to support the construction of the next-generation high-speed internet backbone network, using 800G and 1400G optical fibers to connect data centers and achieve interoperability.  
+This measure can not only disperse computing power resources to areas with more balanced electricity supply, solving energy bottlenecks, but also integrate national computing power resources and improve utilization efficiency.  
+In contrast, even the most resource-rich top companies in the United States would find it difficult to complete such large-scale infrastructure construction on their own.  
+Through national overall planning and promotion, China has a leading advantage in computing power infrastructure construction, laying a solid foundation for the long-term development of the computing power industry.  
+Energy and resource allocation advantages: China is actively deploying in the energy sector, vigorously promoting clean energy to provide sustainable energy supply for data centers.  
+In terms of computing power resource distribution, it fully leverages the characteristics of abundant computing power resources in the west and strong demand in the east.  
+By building high-speed interconnection networks, effective connections between central and eastern demands and western computing power centers are achieved.  
+Optimize resource allocation, reduce computing power costs, and improve overall computing power service efficiency.  
+This efficient model of energy and resource allocation is a unique advantage for China's computing power industry development, better supporting the continuous expansion and upgrade of the computing power industry.  
+New opportunities from technological breakthroughs: Huawei's high-speed interconnection bus technology has become a key force in China's computing power industry breakthrough.  
+This technology breaks through the limitations of the traditional von Neumann architecture, connecting remote TPUs, NPUs, and other computing chips through a high-speed interconnection bus, making them operate like local computing cards, thus building a supercomputer.  
+TPUs and NPUs are专门 designed for artificial intelligence, with obvious advantages in cost and optimization efficiency.  
+Although there are currently issues such as insufficient integration and scheduling flexibility.  
+With the continuous development of technology and the application of high-speed interconnection bus technology, a qualitative leap is expected.  
+By integrating a large number of TPUs and NPUs,形成 astronomical numbers of computing cores.  
+Using the high-speed connection of 800G and 1400G optical fibers, surpassing NVIDIA's GPU clusters in computing power is not out of reach.  
+This technological innovation provides a possibility for China to overtake competition in the field of AI computing power, opening up a new development path.  
+In summary, although China's computing power industry currently faces challenges such as NVIDIA's market dominance and external technological封锁.  
+In the long run, NVIDIA's own development bottlenecks provide China with opportunities for breakthroughs.  
+With advantages in policy support, infrastructure construction, energy and resource allocation, and key technological breakthroughs, China's computing power industry has already found the right direction and taken solid steps.  
+As long as it continues to increase R&D investment and improve the industrial ecosystem, China's computing power industry will surely stand out in global competition, ushering in a bright future and providing a steady stream of powerful impetus for the development of emerging industries such as artificial intelligence.

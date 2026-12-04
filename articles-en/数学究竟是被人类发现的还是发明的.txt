@@ -1,0 +1,51 @@
+Mathematics: an objective truth hidden in the universe, or a thinking tool created by humans? Our in-depth discussion on whether mathematics is discovered or invented may seem like an inquiry into an ancient philosophical proposition, but in reality, it explores the essential relationship between mathematics, the objective world, and human cognition.
+
+From the metaphysical and physical philosophical divisions, to the unique phenomena of the Pythagorean theorem, Euler's formula, and hundreds of proofs, to the boundary between pure and applied mathematics, it all points to a core conclusion: mathematics possesses the dual attributes of both discovery and invention—they are not opposites but two sides of the same coin, jointly forming the core of human cognition of the world.
+
+New logic.
+
+First, clarify core concepts: the metaphysical and the physical, to understand the essential stratification of mathematics.
+
+Metaphysics, a term originating from Western philosophy, and fittingly translated in the *I Ching* as "what is above form is called the Way; what is below form is called the instrument," happens to be the key to unlocking the mystery of the nature of mathematics.
+
+The physical refers to tangible, touchable objective entities, the material world that truly exists, physical phenomena—it is the foundation of all cognition, corresponding to objective reality itself.
+
+The metaphysical refers to the abstract, formless laws, logic, and essences that transcend entities—ultimate principles detached from concrete objects, existing independently of human will.
+
+When placed in the comparison between mathematics and physics, this division becomes clearer.
+
+Physics is a typical physical discipline; it is rooted in experiments and closely aligned with the real universe. All theories are based on objective observations; even if formulas are not perfectly elegant, they always remain faithful to the real world.
+
+Mathematics, on the other hand, is rooted in the metaphysical, pursuing extreme logical self-consistency. It is an abstract system detached from concrete objects, yet it can in turn map and explain the objective world.
+
+This validates the classic question posed by the mentor: Mathematics appears logically perfect and precisely closed, but because it is detached from reality, it is not real. Physics, though limited by experiments and not elegant enough, is more accurate because it is anchored to the objective world.
+
+Second, the first attribute of mathematics: the presentation of objective laws—it is a human discovery.
+
+Mathematics does not arise out of nothing; its core is a mapping of the objective laws of the universe. This part can only be discovered by humans, not invented.
+
+1. Objective laws exist inherently, independent of human will. The universe naturally contains underlying laws such as quantitative relationships, spatial structures, and dimensional superposition. These are part of objective reality, existing long before humans appeared and will not disappear with the demise of human civilization. For example, natural numbers correspond to the quantity of one apple or two celestial bodies; essentially, perpendicularity and parallelism in geometry correspond to the inherent forms of space; the relationship described by the Pythagorean theorem—the sum of squares of the orthogonal dimensions in a right triangle—is a fundamental law of Euclidean space. Even if humans had never defined the concepts of triangle or square, this relationship would still exist.
+
+2. Hundreds of proofs confirm the universality of mathematical laws. The Pythagorean theorem has over 400 proofs, Euler's formula has dozens of cross-disciplinary proofs—these are precisely the best evidence of such objective universality. From ancient area by dissection and geometric puzzles, to modern coordinate analysis and vector inner products, to contemporary matrix transformations and complex analysis—different civilizations, different branches of mathematics, and different thinking tools all ultimately derive the same theorem. This is no coincidence; the theorem itself is an objective truth widely present in the universe. Humans have merely found different paths to this truth. Regardless of the method used to prove it, the core objective relationship has never changed. This is the essential meaning of discovery: finding something that already exists.
+
+3. Applied mathematics has a one-to-one mapping with the real world. Originating from objective discovery, what we commonly call applied mathematics is a mathematical system closely serving practical disciplines like physics, chemistry, and engineering. It is entirely a summary, generalization, and axiomatization of the objective world. From force decomposition and energy conservation in physics, to measurement and calculation in daily life—every logic and formula in applied mathematics has a precise one-to-one mapping with the real world. It is humanity's extraction and presentation of the quantitative and spatial relationships and laws of the objective world. This part is undoubtedly discovery—cognition and restoration of objective reality.
+
+Third, the second attribute of mathematics: the construction of cognitive tools—it is a human invention.
+
+Mathematics is not a pure objective replica; it also possesses a strong subjective creativity. In order to understand, express, and apply objective laws, humans invented a whole set of thinking tools. This part reflects the invention attribute of mathematics.
+
+1. The forms of expression in mathematics are all subjective creations of humans. Objective laws are formless; humans need concrete tools to describe them, and these tools are entirely man-made and subjective. The most typical example is base systems. Humans invented the decimal system because they have ten fingers; computers invented the binary system because of circuit switches; ancient civilizations invented the sexagesimal system for astronomical observations. Base systems themselves have no objective right or wrong; they are just tools chosen by humans. Also, mathematical symbols, notations, formula writing, Arabic numerals, plus and minus signs, integral symbols, and units of counting are all symbols created by humans for convenience in communication and deduction. Different civilizations can have completely different forms of expression yet describe the same objective law.
+
+2. Pure mathematics: abstract creations with logical self-consistency, not necessarily corresponding to reality. Pure mathematics is a system of symbols that departs from concrete applications and pursues extreme logical self-consistency. It is abstract content created by humans through analytical continuation and logical deduction based on fundamental objective laws. This part of mathematics may not have corresponding entities in the objective world—for example, high-dimensional topology, abstract algebraic structures, special deductions of infinite sets, etc. They are merely logical extensions following rules, intellectual games in the human mind. Like classes and methods in programming, where the objective entity is the object, the logical relationships and deduction methods of pure mathematics are descriptive tools defined by humans, not inherent in the objective world. This part is clearly invention—a cognitive framework created by human wisdom.
+
+3. Proof methods and mathematical systems: cognitive scaffolding built by humans. The hundreds of proofs of the Pythagorean theorem and Euler's formula are also essentially tools invented by humans. Each proof is a path constructed by mathematicians of different eras and fields using the mathematical tools they mastered to reach the objective truth. The area by dissection method, similar triangle method, vector method—these methods themselves do not exist objectively; they are thinking paths created by humans to verify theorems and understand laws. They are scaffolding that helps us cognize objective laws, and thus typical inventions.
+
+Fourth, conclusion: The duality of mathematics is a perfect fusion of the objective and the subjective.
+
+In the final analysis, mathematics is a combination of the metaphysical presentation of objective laws and human subjective cognitive tools. We do not need to separate discovery and invention; they complement each other. What is discovered is the inner core of mathematics—the fundamental objective relationships, spatial laws, and quantitative logic of the universe—the metaphysical Way, the foundation that enables mathematics to explain the world and connect all things. What is invented is the outer shell of mathematics—symbols, base systems, proof methods, abstract systems—the physical instruments, the specialized thinking tools created by humans to read the laws of the universe.
+
+The hundreds of proofs of the Pythagorean theorem are the best epitome of this duality: one eternal, unchanging objective truth repeatedly verified and interpreted by humans through thousands of invented thinking tools.
+
+Applied mathematics is rooted in reality—a discovery of the objective world. Pure mathematics freely deduces—an invention of human wisdom.
+
+This is precisely the charm of mathematics: it contains the most fundamental secrets of the universe, waiting for humans to discover, and it also carries the most extreme human wisdom, created by our own hands. It is both the language the universe writes to all things and the key for humans to read the universe. The interweaving of discovery and invention makes mathematics an eternal bridge connecting the objective world and human cognition.

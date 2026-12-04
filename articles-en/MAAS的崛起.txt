@@ -1,0 +1,35 @@
+The Rise of Moss: From the Parameter Arms Race to Practical Application, Token has become the hard currency in the AI era.
+IDC predicts that in 2026, China's Moss market Token consumption will reach 40 quadrillion.
+That is an increase of about 20 times compared with 2025.
+Although the market is expanding rapidly, wealth distribution is extremely uneven.
+Disruptors have arrived. How will Anthropic and Claude blow up the old model? I.
+Ignite the demand side, Cloud Code opens the token black hole.
+The release of Cloud Code in 2025 has transformed AI from a co-pilot into a digital employee that can work independently.
+Programming is a huge token consumer, and the popularization of Cloud Coder has made corporate token consumption grow exponentially.
+There is an extreme example: a Chinese developer consumed 7.7 billion token in just one month.
+The value exceeds 50,000 US dollars.
+II. Penetrate the supply side, deliver devastating pricing strikes, and strangle middlemen.
+Anthropic, on the one hand, creates massive demand through claude code.
+On the other hand, it squeezes middlemen's profits through continuous price cuts.
+Take claude 4.5 as an example, its input and output price plummeted from 15.75 US dollars to 5.25 US dollars per million token.
+A drop of 67%.
+When the price of upstream original manufacturers is already so low, middlemen who rely on earning price differences can only be forced to follow the price cut. The more they sell, the more they lose.
+III. Reshape the industrial chain, from selling API to selling solutions.
+Anthropic also directly provides infrastructure for running agents through cloud managed agents.
+It allows customers to bypass middlemen. Its market capitalization surged from 9 billion US dollars at the end of 2025 to 44 billion US dollars in May 2026, and is expected to achieve profitability for the first time in Q2 2026.
+A Profile of Industry Players: MAAS players are experiencing a polarizing landscape.
+Original self-developed model manufacturers Deepseek, ByteDance, Alibaba and others hold pricing power and clear the market through price wars.
+MAAS is an extension of their cloud ecosystem, and they can accept losses in the short term.
+Heavy-asset intelligent computing companies such as Inspur IDC, Aofei Data rely on hardware scale to dilute costs.
+Gross margin is stable between 40% and 60%.
+Typical middlemen such as independent third-party token aggregators like Silicon Flow have their costs controlled by others.
+Gross margin has plummeted from 39.4% in 2024 to -24% in 2025.
+Qi Lu even bluntly said that there are three possible future paths for MAAS in the Moss track.
+I. Break through upstream, develop heavy assets, self-develop models or build self-operated computing clusters, and master the initiative of cost and pricing.
+II. Deepen cultivation downstream, provide in-depth services, focus on vertical fields such as finance and medical care, and provide high-value-added privatized solutions.
+III. Evolve into a platform and build a broad ecosystem.
+Become the App Store or system software of the AI era, not just a water pipe.
+The success of Anthropic proves that the endgame of Moss is not token scalping with small profits but quick turnover.
+It is high-value-added technology output.
+For pure middlemen like Silicon Flow, the real challenge is not whether they can go public, but in this paradigm revolution launched by players like Anthropic,
+how much longer can their business model last?

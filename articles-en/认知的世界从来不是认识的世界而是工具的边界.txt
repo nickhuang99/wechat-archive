@@ -1,0 +1,70 @@
+The boundary of cognition has never been the boundary of the world, but the boundary we set for our tools.  
+Wittgenstein's philosophical insights, the boundaries of large language models, and the misguided path to AGI.  
+When we juxtapose Wittgenstein's ideas with the development trajectory of large language models, we find that this philosopher, through his self-subverting thinking, had already delineated the theoretical boundaries for contemporary AI technology.  
+He not only dismantled the illusion of language as a mirror of the world but also indirectly exposed the cognitive fallacies of LLMs on the path to AGI, and even fundamentally questioned the validity of the Turing test.  
+Below, starting from the core logic, I offer a systematic summary of this deep connection.  
+
+1. Wittgenstein's Philosophical Turn  
+The ceiling of LLMs was defined long ago by Wittgenstein: In his early work, the *Tractatus Logico-Philosophicus*, he constructed the picture theory of language, arguing that the logical structure of language can precisely correspond to atomic facts in the world.  
+This is similar to the early conception of LLMs, using the logical training data and algorithms of language to replicate the full picture of the world.  
+But in his later work, *Philosophical Investigations*, he completed a self-negation, proposing the language-game theory, which precisely becomes the theoretical boundary that LLMs cannot break through.  
+The essence of language is contextual adaptation, not factual reproduction.  
+Wittgenstein discovered that language has no unified, fixed logic; its meaning derives from its use in specific life contexts—just as the word "water" has vastly different usages in "drinking water" and "jumping into water."  
+Similarly, the output of LLMs is merely a plausible answer under contextual probability, not an accurate description of world facts.  
+LLMs can engage in fluent conversations, but their essence is mastering the rules of language games, never truly understanding the world behind those rules.  
+Just as someone who knows the rules of chess by heart may not understand why chess exists, let alone the logic of other board games.  
+
+The Ineffable and the Cognitive Blind Spots of LLMs  
+Wittgenstein always acknowledged that language has boundaries; beyond those boundaries lie ethics, aesthetics, and subjective experiences—such as the sensation of pain—that cannot be described by language.  
+LLMs are no different: they can output "pain is an uncomfortable physical sensation," but they can never experience pain itself; they can talk about love, but they do not understand the emotional weight of love.  
+This blind spot is not a technical problem but an inherent limitation of language as a tool.  
+An AI built on language is destined never to reach the world beyond language.  
+From this perspective, the development of LLMs resembles a mathematical limit: no matter how algorithms are optimized or data expanded, they can only infinitely approach the proficiency of human language games, yet never break through the boundary of language as a tool.  
+Because Wittgenstein long ago proved that language is not the key to the world; it is merely a toy with which we interact with the world.  
+
+2. LLMs as a Path to AGI: A Technical Route Negated by Philosophy  
+Many regard LLMs as the ultimate path to AGI, with the core assumption that language can carry all information about the world, and mastering language means mastering the world.  
+But Wittgenstein's thought has already negated this assumption.  
+AGI requires cognition of the world; LLMs only need to play with language.  
+The core of AGI is possessing human-like cognition: understanding causality (e.g., boiling water burns), which is not just linguistic memory but cognition of temperature and harm to the body; making value judgments (e.g., lying is wrong), which is not just a linguistic rule but an understanding of ethics; and autonomously exploring (e.g., curiosity about why stars shine), which is not just linguistic questioning but active curiosity about the unknown.  
+But the essence of LLMs is a language probability generator: it outputs "boiling water burns" only because in the training data, "boiling water" and "burns" are highly correlated.  
+It says "lying is wrong" only because in human language, "lying" is often associated with "wrong."  
+It has never cognized the world; it only imitates human linguistic descriptions of the world.  
+
+A Castle Built on Sand: The Reliability Trap of LLMs  
+As you said, language itself is imprecise and context-dependent.  
+An LLM built on language is like a castle built on sand: it appears solid—fluent conversation, code writing, analysis—but actually relies on the consensus of human language.  
+Once it deviates from that consensus—facing entirely new scenarios, niche cultures, abstract concepts—the castle collapses.  
+For example, LLMs generate logically contradictory content or misinterpret metaphorical meanings.  
+What AGI requires is the ability to stand firm in an unknown world, not to play skillfully within known language.  
+Pursuing intelligence that cognizes the world using a language-game tool is a deviation from the very start.  
+
+3. The Failure of the Turing Test: An Intelligence Standard Deconstructed by Language Games  
+The Turing test uses linguistic fluency as the criterion for intelligence, asserting that an entity capable of deceiving humans in language interaction is intelligent.  
+But from Wittgenstein's perspective, this criterion itself is untenable.  
+Being good at language games does not equal having intelligence.  
+Wittgenstein said language is a game, and the core of a game is following rules.  
+A person who plays chess skillfully may not possess chess intelligence; they may simply have memorized the openings.  
+Similarly, an LLM that converses fluently does not possess cognitive intelligence; it has merely memorized the playbook of human language.  
+Just like a "fool who plays games well"—even if they can win at chess, it does not mean they engage in deep thinking.  
+The Turing test mistakes game proficiency for intelligence itself, and Wittgenstein long ago exposed this confusion.  
+The core of intelligence is understanding the meaning of rules, not just following them.  
+Humans use language not only by obeying grammatical rules but also by understanding the meaning behind language.  
+Saying "It's a nice day today" could be an invitation to go out—the meaning is an invitation; it could be an expression of mood—the meaning is emotion; it could be starting a conversation—the meaning is social interaction.  
+But LLMs can only identify the surface meaning of "nice day" and cannot judge the deeper meaning behind it.  
+It can output "Then let's go to the park," but it doesn't know that an invitation requires considering the other person's time and willingness.  
+It can output "You seem in a good mood," but it doesn't know that empathy requires sensing the other's emotions.  
+Such interaction—knowing only the rules but not the meaning—is not intelligence at all; it is merely automated linguistic response.  
+
+4. Ultimate Revelation  
+Wittgenstein is not a prophet of the AI bubble burst, but a sobering reminder for cognition.  
+We should not view Wittgenstein's thought as a prophecy of the LLM bubble bursting, but as a cognitive correction for AI development.  
+LLMs are not a failed technology; they are an overestimated tool.  
+They have immense value in language-assistance fields—writing copy, searching information, translation—just as language has immense value in everyday communication.  
+But we must not demand that they transcend their tool nature, just as we cannot demand that language directly create the world.  
+The exploration of AGI needs to step out of linguacentrism.  
+Wittgenstein tells us that cognizing the world requires direct interaction with the world—sensory experience, practical exploration, emotional resonance—not merely linguistic descriptions of the world.  
+Future breakthroughs in AGI may lie not in making AI speak better, but in making AI perceive more, practice more, and experience more.  
+Just as human intelligence does not originate from speech, but from using the body to feel the world and actions to change the world.  
+Ultimately, the greatest lesson from Wittgenstein's thought is: do not mistake the tool for the goal, do not mistake language for the world, and do not mistake an AI that plays with tools for an intelligence that cognizes the world.  
+When we clearly see the boundaries of LLMs, we can more rationally explore the future of AI, rather than losing ourselves in the revelry of language games and the illusion of AGI.
