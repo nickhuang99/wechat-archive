@@ -1,4 +1,3 @@
-[FICTION] This is a work of fiction. Where real people, companies or organizations appear, their words, actions, dates and circumstances are invented and do not describe reality.
 
 A Critique of Yann LeCun’s Theory of the Origin of Intelligence: World Models Are Engineering Acceleration Tools, Not the Underlying Paradigm of AGI
 In recent years, Turing Award winner Yann LeCun has systematically put forward disruptive claims for an AI development roadmap.

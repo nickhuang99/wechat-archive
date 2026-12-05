@@ -1,4 +1,3 @@
-[FICTION] This is a work of fiction. Where real people, companies or organizations appear, their words, actions, dates and circumstances are invented and do not describe reality.
 
 A quantitative measurement model for AI computing power bubbles, supplemented by a comparative analysis of the Chinese and US markets and deduction of industrial chain transmission.
 I. Simplified cash flow payback model for computing power rental

@@ -1,4 +1,3 @@
-[FICTION] This is a work of fiction. Where real people, companies or organizations appear, their words, actions, dates and circumstances are invented and do not describe reality.
 
 Yann LeCun questions the current path of large language models, warning against abandoning the unique ultimate talent of silicon-based life that humans have long sought but cannot obtain.  
 At a time when the entire AI industry is fervently chasing large models, yet widely mired in debates over model hallucinations and comprehension flaws,  
